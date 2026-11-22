@@ -1,0 +1,292 @@
+{
+  "title": "Fisika Kelas XI - Gelombang, Bunyi, dan Cahaya (Paket 3)",
+  "topic": "Gelombang, Gelombang Bunyi, dan Gelombang Cahaya",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Penyeteman Seruling dan Tabung Resonator Bambu",
+      "text": [
+        "Seorang pengrajin alat musik tradisional di Jawa Barat membuat seruling bambu yang bekerja sebagai pipa organa terbuka ketika seluruh lubang nadanya ditutup. Salah satu seruling memiliki panjang efektif kolom udara 42,5 cm dan diuji di ruang bengkel dengan cepat rambat bunyi di udara 340 m/s.",
+        "Di meja yang sama, pengrajin juga menyiapkan sebuah tabung resonator bambu kedua yang salah satu ujungnya tertutup rapat oleh ruas buku bambu (bekerja sebagai pipa organa tertutup) dengan panjang kolom udara mula-mula 25 cm."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Pengujian Laser Dua Warna pada Celah Ganda dan Kisi Difraksi",
+      "text": [
+        "Sebuah meja optik dilengkapi dengan dua sumber laser monokromatik: laser biru-hijau berpanjang gelombang 480 nm dan laser merah berpanjang gelombang 640 nm. Pada tahap pertama, kedua berkas laser diarahkan tegak lurus melewati celah ganda Young yang jarak antarcelahnya 0,32 mm, dan pola interferensinya ditangkap pada layar sejauh 2,0 m.",
+        "Pada tahap kedua, celah ganda dilepas dan diganti dengan sebuah kisi difraksi yang memiliki 2.500 garis/cm, lalu hanya sinar laser merah (640 nm) yang diarahkan tegak lurus pada kisi tersebut."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Ketika seberkas gelombang bunyi atau gelombang cahaya merambat dari udara masuk ke dalam air, kelajuan rambat dan panjang gelombangnya mengalami perubahan. Namun, terdapat satu besaran gelombang yang nilainya selalu tetap karena hanya ditentukan oleh sumber getarnya, yaitu ....",
+      "options": {
+        "A": "cepat rambat gelombang",
+        "B": "panjang gelombang",
+        "C": "bilangan gelombang",
+        "D": "frekuensi gelombang"
+      },
+      "answer": "D",
+      "explanation": "Saat gelombang berpindah dari satu medium ke medium lain yang berbeda kerapatan optik atau mekaniknya, cepat rambat gelombang (v) berubah. Karena frekuensi gelombang (f) semata-mata bergantung pada seberapa cepat sumber gelombang bergetar, nilai frekuensi (dan periode) selalu tetap.<br>Akibat hubungan v = λf dengan f tetap, perubahan cepat rambat v diikuti oleh perubahan panjang gelombang λ serta bilangan gelombang k = 2π/λ."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Di dalam oven microwave yang piring putarnya dilepas, pantulan gelombang mikro oleh dinding logam membentuk gelombang stasioner sehingga bagian makanan tertentu tetap dingin sementara bagian di sebelahnya sangat panas. Bagian makanan yang tetap dingin tersebut terletak tepat pada ....",
+      "options": {
+        "A": "titik simpul gelombang stasioner, karena interferensi destruktif membuat amplitudo getaran di titik itu selalu nol",
+        "B": "titik perut gelombang stasioner, karena amplitudo getaran di titik itu bernilai maksimum",
+        "C": "titik simpul gelombang stasioner, karena frekuensi gelombang mikro di titik itu turun menjadi nol",
+        "D": "titik perut gelombang stasioner, karena seluruh energi gelombang diserap habis oleh udara di sekitarnya"
+      },
+      "answer": "A",
+      "explanation": "Gelombang stasioner memiliki titik-titik simpul (amplitudo nol karena kedua gelombang berlawanan arah selalu berinterferensi destruktif) dan titik-titik perut (amplitudo maksimum karena interferensi konstruktif).<br>Di titik simpul, medan gelombang mikro hampir tidak bergetar sehingga molekul air pada makanan di titik itu tidak ikut bergetar dan makanan tetap dingin. Piring putar dipasang agar seluruh bagian makanan melewati titik perut secara merata."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah pipa organa terbuka dan sebuah pipa organa tertutup memiliki panjang tabung yang sama persis dan ditiup di dalam ruangan yang sama. Perbandingan frekuensi nada dasar pipa organa terbuka terhadap frekuensi nada dasar pipa organa tertutup tersebut adalah ....",
+      "options": {
+        "A": "2 : 1",
+        "B": "1 : 1",
+        "C": "1 : 2",
+        "D": "4 : 1"
+      },
+      "answer": "A",
+      "explanation": "Pada pipa organa terbuka sepanjang L, panjang gelombang nada dasarnya adalah λ<sub>buka</sub> = 2L, sehingga frekuensi nada dasarnya f<sub>0,buka</sub> = v / (2L).<br>Pada pipa organa tertutup sepanjang L, panjang gelombang nada dasarnya adalah λ<sub>tutup</sub> = 4L, sehingga frekuensi nada dasarnya f<sub>0,tutup</sub> = v / (4L).<br>Dengan demikian, perbandingannya adalah:<br>f<sub>0,buka</sub> : f<sub>0,tutup</sub> = [v / (2L)] : [v / (4L)] = ½ : ¼ = 2 : 1.<br>Perbandingan 1 : 2 terbalik urutannya, sedangkan 4 : 1 keliru membandingkan langsung faktor penyebut dengan mengkuadratkannya."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Seekor lebah madu yang mendengung pada jarak tertentu menghasilkan taraf intensitas bunyi sebesar 40 dB. Jika 100 ekor lebah identik mendengung bersamaan pada jarak yang sama dari pendengar, taraf intensitas bunyi total yang terdengar adalah ....",
+      "options": {
+        "A": "50 dB",
+        "B": "60 dB",
+        "C": "80 dB",
+        "D": "4.000 dB"
+      },
+      "answer": "B",
+      "explanation": "Untuk n sumber bunyi identik yang berbunyi bersamaan pada jarak yang sama, taraf intensitas totalnya mengikuti skala logaritma:<br>TI<sub>n</sub> = TI<sub>1</sub> + 10 log n = 40 + 10 log 100 = 40 + 10(2) = 60 dB.<br>Nilai 50 dB adalah taraf intensitas untuk 10 ekor lebah (10 log 10 = 10 dB), sedangkan 4.000 dB keliru mengalikan langsung 40 dB dengan 100."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Sebuah mobil pemadam kebakaran melaju mendekati seorang pejalan kaki yang berdiri diam di trotoar sambil membunyikan sirene. Pejalan kaki tersebut mendengar nada sirene lebih tinggi daripada frekuensi aslinya karena ....",
+      "options": {
+        "A": "cepat rambat gelombang bunyi di udara bertambah besar sebesar kelajuan mobil pemadam kebakaran",
+        "B": "getaran mesin mobil yang melaju kencang memperbesar frekuensi getaran membran sirene di atas mobil",
+        "C": "muka-muka gelombang bunyi di depan mobil merenggang sehingga panjang gelombang yang diterima menjadi lebih panjang",
+        "D": "muka-muka gelombang bunyi di depan mobil merapat sehingga panjang gelombang yang sampai ke pejalan kaki menjadi lebih pendek"
+      },
+      "answer": "D",
+      "explanation": "Ketika sumber bunyi bergerak mendekati pengamat, setiap puncak gelombang baru dipancarkan dari posisi yang lebih maju daripada puncak sebelumnya. Akibatnya, jarak antarmuka gelombang (panjang gelombang λ') di depan sumber menjadi lebih pendek.<br>Karena cepat rambat bunyi v di udara tetap (hanya bergantung pada medium udara), panjang gelombang yang memendek membuat frekuensi yang diterima pengamat (f<sub>p</sub> = v / λ') menjadi lebih tinggi.<br>Cepat rambat bunyi di udara tidak bertambah oleh laju mobil, dan frekuensi asli membran sirene tetap."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Cahaya matahari yang dipantulkan oleh permukaan air danau yang tenang sebagian besar terpolarisasi pada arah mendatar (horizontal). Agar silau cahaya pantulan tersebut dapat diredam secara maksimal oleh kacamata polaroid, sumbu transmisi lensa kacamata harus dipasang pada arah ....",
+      "options": {
+        "A": "miring membentuk sudut 45° terhadap arah mendatar",
+        "B": "mendatar (sejajar dengan arah polarisasi cahaya pantul)",
+        "C": "sembarang arah karena bahan polaroid menyerap seluruh arah getar secara merata",
+        "D": "vertikal (tegak lurus terhadap arah polarisasi cahaya pantul)"
+      },
+      "answer": "D",
+      "explanation": "Menurut Hukum Malus (I = I<sub>1</sub> cos<sup>2</sup> θ), cahaya terpolarisasi akan diserap seluruhnya (I = 0) apabila sumbu transmisi analisator (kacamata polaroid) membentuk sudut θ = 90° (tegak lurus) terhadap arah polarisasi cahaya datang.<br>Karena cahaya silau pantulan permukaan air terpolarisasi mendatar, sumbu transmisi lensa kacamata polaroid harus dipasang vertikal agar komponen mendatar tersebut tertahan.<br>Jika dipasang mendatar (θ = 0°), silau justru diteruskan maksimum."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Seutas tali digetarkan sehingga terbentuk gelombang berjalan ke arah sumbu-x positif dengan amplitudo 6 cm, frekuensi 8 Hz, dan cepat rambat 16 m/s. Jika pada saat t = 0 titik asal x = 0 mulai bergerak ke atas, persamaan simpangan gelombang tersebut (dengan x dan y dalam meter serta t dalam sekon) adalah ....",
+      "options": {
+        "A": "y = 0,06 sin(16πt − πx)",
+        "B": "y = 6 sin(16πt − 2πx)",
+        "C": "y = 0,06 sin(16πt + πx)",
+        "D": "y = 0,06 sin(8πt − 2πx)"
+      },
+      "answer": "A",
+      "explanation": "Ubah amplitudo ke satuan SI (meter): A = 6 cm = 0,06 m.<br>Frekuensi sudut: ω = 2πf = 2π(8) = 16π rad/s.<br>Panjang gelombang: λ = v / f = 16 / 8 = 2 m, sehingga bilangan gelombang k = 2π / λ = 2π / 2 = π rad/m.<br>Karena titik asal mulai bergerak ke atas (+A) dan gelombang merambat ke arah sumbu-x positif (−kx), persamaannya adalah:<br>y = 0,06 sin(16πt − πx).<br>Tanda +πx menyatakan gelombang merambat ke kiri, sedangkan 8πt lupa mengalikan frekuensi dengan 2π."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "image": "p3-gelombang.svg",
+      "question": "Perhatikan pola gelombang stasioner pada tali dengan ujung pantul bebas (cincin licin) berikut. Jarak dari ujung pantul bebas (P<sub>1</sub> di x = 0) sampai titik simpul ketiga (S<sub>3</sub>) adalah 75 cm. Jika frekuensi getaran tali 20 Hz, cepat rambat gelombang pada tali tersebut adalah ....",
+      "options": {
+        "A": "20 m/s",
+        "B": "15 m/s",
+        "C": "12 m/s",
+        "D": "10 m/s"
+      },
+      "answer": "C",
+      "explanation": "Pada gelombang stasioner ujung bebas, ujung pantul (x = 0) merupakan perut pertama (P<sub>1</sub>). Letak simpul ke-(n + 1) dari ujung bebas adalah x<sub>S</sub> = (2n + 1) × ¼λ.<br>Untuk simpul ketiga (S<sub>3</sub>, yaitu n = 2):<br>x<sub>S3</sub> = (5/4)λ = 75 cm → λ = 75 × 4 / 5 = 60 cm = 0,6 m.<br>Cepat rambat gelombang pada tali:<br>v = λf = 0,6 m × 20 Hz = 12 m/s.<br>Nilai 10 m/s muncul jika memakai rumus simpul ketiga ujung terikat (x = λ + ½λ = 1,5λ → λ = 50 cm), sedangkan 15 m/s menganggap 75 cm sama dengan 1λ."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebuah batang logam homogen memiliki massa jenis 8.000 kg/m<sup>3</sup> dan modulus Young 1,28 × 10<sup>11</sup> Pa. Waktu yang diperlukan gelombang bunyi untuk merambat dari satu ujung ke ujung lainnya sepanjang batang logam tersebut jika panjang batang 200 m adalah ....",
+      "options": {
+        "A": "0,025 s",
+        "B": "0,05 s",
+        "C": "0,10 s",
+        "D": "0,50 s"
+      },
+      "answer": "B",
+      "explanation": "Cepat rambat bunyi di dalam zat padat (batang logam) memenuhi:<br>v = √(E / ρ) = √(1,28 × 10<sup>11</sup> / 8.000) = √(1,6 × 10<sup>7</sup>) = √(16 × 10<sup>6</sup>) = 4.000 m/s.<br>Waktu tempuh gelombang bunyi sepanjang L = 200 m adalah:<br>t = L / v = 200 / 4.000 = 0,05 s.<br>Nilai 0,10 s muncul jika menghitung waktu pergi-pulang (2L/v), sedangkan 0,50 s muncul jika salah menyederhanakan pangkat sepuluh di dalam akar (memperoleh v = 400 m/s)."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Seutas senar biola yang panjangnya tetap menghasilkan nada dasar berfrekuensi 300 Hz ketika diberi gaya tegangan 100 N. Agar senar tersebut menghasilkan nada dasar berfrekuensi 450 Hz, gaya tegangan senar harus diubah menjadi ....",
+      "options": {
+        "A": "150 N",
+        "B": "200 N",
+        "C": "225 N",
+        "D": "300 N"
+      },
+      "answer": "C",
+      "explanation": "Frekuensi nada dasar dawai adalah f<sub>0</sub> = v / (2L) dengan v = √(F / μ). Karena panjang L dan massa jenis linear μ tetap, frekuensi berbanding lurus dengan akar kuadrat tegangan (f ∝ √F), atau F ∝ f<sup>2</sup>:<br>F<sub>2</sub> / F<sub>1</sub> = (f<sub>2</sub> / f<sub>1</sub>)<sup>2</sup> = (450 / 300)<sup>2</sup> = (1,5)<sup>2</sup> = 2,25.<br>Gaya tegangan yang diperlukan:<br>F<sub>2</sub> = 2,25 × 100 N = 225 N.<br>Nilai 150 N muncul jika menganggap frekuensi berbanding lurus dengan tegangan tanpa akar kuadrat (1,5 × 100 N)."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Sebuah pipa organa terbuka yang panjangnya 68 cm ditiup hingga menghasilkan nada atas kedua. Jika cepat rambat bunyi di udara 340 m/s, frekuensi bunyi yang dihasilkan serta banyaknya titik simpul gelombang di dalam pipa tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "1.000 Hz dan 4 simpul",
+        "B": "750 Hz dan 3 simpul",
+        "C": "750 Hz dan 4 simpul",
+        "D": "500 Hz dan 2 simpul"
+      },
+      "answer": "B",
+      "explanation": "Frekuensi nada ke-n pada pipa organa terbuka adalah f<sub>n</sub> = (n + 1)v / (2L). Untuk nada atas kedua (n = 2, harmonik ketiga):<br>f<sub>2</sub> = 3 × 340 / (2 × 0,68) = 1.020 / 1,36 = 750 Hz.<br>Pada pipa organa terbuka, kedua ujung pipa selalu merupakan perut gelombang. Nada dasar (n = 0) memiliki 1 simpul di tengah, nada atas pertama (n = 1) memiliki 2 simpul, dan nada atas kedua (n = 2) memiliki 3 simpul (serta 4 perut).<br>Nilai 500 Hz dan 2 simpul adalah untuk nada atas pertama, sedangkan 4 adalah jumlah perut pada nada atas kedua, bukan jumlah simpul."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sebuah pengeras suara kecil memancarkan gelombang bunyi secara merata ke segala arah. Pada jarak 10 m dari pengeras suara, taraf intensitas bunyi terukur sebesar 80 dB (ambang pendengaran I<sub>0</sub> = 10<sup>−12</sup> W/m<sup>2</sup>). Daya akustik bunyi yang dipancarkan pengeras suara tersebut adalah ....",
+      "options": {
+        "A": "0,01π W",
+        "B": "0,04π W",
+        "C": "0,4π W",
+        "D": "4π W"
+      },
+      "answer": "B",
+      "explanation": "Hubungan taraf intensitas dengan intensitas bunyi:<br>TI = 10 log(I / I<sub>0</sub>) → 80 = 10 log(I / 10<sup>−12</sup>) → I = 10<sup>−12</sup> × 10<sup>8</sup> = 10<sup>−4</sup> W/m<sup>2</sup>.<br>Daya akustik yang menyebar ke permukaan bola berjari-jari r = 10 m adalah:<br>P = I × 4πr<sup>2</sup> = 10<sup>−4</sup> × 4π × (10)<sup>2</sup> = 0,04π W.<br>Nilai 0,01π W muncul jika lupa faktor 4 pada luas permukaan bola (4πr<sup>2</sup>), sedangkan 0,4π W lupa mengkuadratkan jari-jari r."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Pada percobaan celah ganda Young, jarak antara dua pita terang yang berdekatan pada layar adalah 3,6 mm ketika celah disinari cahaya merah berpanjang gelombang 600 nm. Jika tanpa mengubah jarak celah maupun jarak layar, sumber cahaya diganti dengan cahaya biru berpanjang gelombang 450 nm, jarak antara dua pita terang yang berdekatan menjadi ....",
+      "options": {
+        "A": "4,8 mm",
+        "B": "3,6 mm",
+        "C": "2,7 mm",
+        "D": "1,8 mm"
+      },
+      "answer": "C",
+      "explanation": "Pada interferensi celah ganda Young, jarak antara dua pita terang yang berdekatan memenuhi Δy = λL / d.<br>Karena jarak layar L dan jarak celah d tetap, maka Δy berbanding lurus dengan panjang gelombang λ:<br>Δy<sub>2</sub> / Δy<sub>1</sub> = λ<sub>2</sub> / λ<sub>1</sub> → Δy<sub>2</sub> = (450 / 600) × 3,6 mm = ¾ × 3,6 mm = 2,7 mm.<br>Nilai 4,8 mm muncul jika membalik perbandingan menjadi (600 / 450) × 3,6 mm."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Seberkas sinar laser hijau berpanjang gelombang 500 nm diarahkan tegak lurus pada sebuah kisi difraksi. Pada layar yang berjarak 2,0 m dari kisi, pita terang orde kedua terbentuk pada jarak 40 cm dari terang pusat. Dengan pendekatan sudut kecil (sin θ ≈ y/L), banyaknya garis tiap milimeter pada kisi tersebut adalah ....",
+      "options": {
+        "A": "500 garis/mm",
+        "B": "400 garis/mm",
+        "C": "200 garis/mm",
+        "D": "100 garis/mm"
+      },
+      "answer": "C",
+      "explanation": "Syarat terang orde ke-n pada kisi difraksi untuk sudut kecil adalah d(y / L) = nλ.<br>Untuk orde kedua (n = 2), y = 40 cm = 0,4 m, L = 2,0 m, dan λ = 500 nm = 5 × 10<sup>−7</sup> m:<br>d = nλL / y = (2 × 5 × 10<sup>−7</sup> × 2,0) / 0,4 = 5 × 10<sup>−6</sup> m = 5 × 10<sup>−3</sup> mm.<br>Banyaknya garis tiap milimeter adalah:<br>N = 1 / d = 1 / (5 × 10<sup>−3</sup> mm) = 200 garis/mm.<br>Nilai 100 garis/mm muncul jika memakai n = 1, sedangkan 400 garis/mm muncul jika salah mengalikan faktor 2 pada penyebut."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Dua sumber bunyi identik A dan B masing-masing memancarkan bunyi berfrekuensi 345 Hz. Sumber A diletakkan diam di dekat seorang pengamat yang juga diam, sedangkan sumber B digerakkan menjauhi pengamat dengan kelajuan tetap. Jika cepat rambat bunyi di udara 340 m/s dan pengamat mendengar 5 layangan bunyi setiap sekon dari perpaduan bunyi A dan B, kelajuan gerak sumber B adalah ....",
+      "options": {
+        "A": "20 m/s",
+        "B": "15 m/s",
+        "C": "10 m/s",
+        "D": "5 m/s"
+      },
+      "answer": "D",
+      "explanation": "Dari sumber A yang diam, pengamat mendengar frekuensi f<sub>A</sub> = 345 Hz.<br>Karena sumber B bergerak menjauhi pengamat, frekuensi yang diterima dari B (f<sub>pB</sub>) lebih rendah daripada 345 Hz. Dengan frekuensi pelayangan f<sub>p</sub> = 5 Hz, diperoleh:<br>f<sub>pB</sub> = f<sub>A</sub> − f<sub>p</sub> = 345 − 5 = 340 Hz.<br>Gunakan persamaan Efek Doppler untuk pengamat diam (v<sub>p</sub> = 0) dan sumber menjauh (+v<sub>B</sub>):<br>f<sub>pB</sub> = [v / (v + v<sub>B</sub>)] × f<sub>s</sub> → 340 = [340 / (340 + v<sub>B</sub>)] × 345.<br>Bagi kedua ruas dengan 340:<br>1 = 345 / (340 + v<sub>B</sub>) → 340 + v<sub>B</sub> = 345 → v<sub>B</sub> = 5 m/s.<br>Nilai 10 m/s, 15 m/s, dan 20 m/s akan menghasilkan frekuensi layangan yang lebih besar daripada 5 Hz."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Seberkas cahaya alami (tak terpolarisasi) dengan intensitas I<sub>0</sub> diarahkan tegak lurus melewati susunan tiga keping polaroid berurutan P<sub>1</sub>, P<sub>2</sub>, dan P<sub>3</sub>. Sumbu transmisi P<sub>1</sub> dan P<sub>3</sub> saling tegak lurus (90°), sedangkan keping P<sub>2</sub> yang berada di antara keduanya memiliki sumbu transmisi yang membentuk sudut 30° terhadap P<sub>1</sub>. Intensitas cahaya yang keluar dari keping P<sub>3</sub> adalah ....",
+      "options": {
+        "A": "3/16 I<sub>0</sub>",
+        "B": "0",
+        "C": "9/32 I<sub>0</sub>",
+        "D": "3/32 I<sub>0</sub>"
+      },
+      "answer": "D",
+      "explanation": "Cahaya tak terpolarisasi setelah melewati polaroid pertama P<sub>1</sub> memiliki intensitas:<br>I<sub>1</sub> = ½I<sub>0</sub> (terpolarisasi searah sumbu P<sub>1</sub>).<br>Saat melewati keping tengah P<sub>2</sub> yang bersudut θ<sub>12</sub> = 30° terhadap P<sub>1</sub>:<br>I<sub>2</sub> = I<sub>1</sub> cos<sup>2</sup> 30° = ½I<sub>0</sub> × (½√3)<sup>2</sup> = ⅜I<sub>0</sub> (arah polarisasi kini berputar mengikuti sumbu P<sub>2</sub>).<br>Karena P<sub>3</sub> tegak lurus P<sub>1</sub> (90°), maka sudut antara sumbu P<sub>2</sub> dan P<sub>3</sub> adalah θ<sub>23</sub> = 90° − 30° = 60°. Saat melewati P<sub>3</sub>:<br>I<sub>3</sub> = I<sub>2</sub> cos<sup>2</sup> 60° = ⅜I<sub>0</sub> × (½)<sup>2</sup> = ⅜I<sub>0</sub> × ¼ = 3/32 I<sub>0</sub>.<br>Nilai 0 keliru karena penyisipan P<sub>2</sub> memutar bidang polarisasi sehingga tidak lagi tegak lurus P<sub>3</sub>, 3/16 I<sub>0</sub> lupa faktor ½ di P<sub>1</sub>, dan 9/32 I<sub>0</sub> keliru memakai sudut 30° lagi di P<sub>3</sub>."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, frekuensi nada dasar dan frekuensi nada atas pertama yang dihasilkan oleh seruling bambu pertama (pipa organa terbuka) berturut-turut adalah ....",
+      "options": {
+        "A": "200 Hz dan 400 Hz",
+        "B": "400 Hz dan 1.200 Hz",
+        "C": "400 Hz dan 800 Hz",
+        "D": "200 Hz dan 600 Hz"
+      },
+      "answer": "C",
+      "explanation": "Seruling bambu pertama bekerja sebagai pipa organa terbuka dengan panjang L<sub>1</sub> = 42,5 cm = 0,425 m.<br>Frekuensi nada dasar (n = 0):<br>f<sub>0</sub> = v / (2L<sub>1</sub>) = 340 / (2 × 0,425) = 340 / 0,85 = 400 Hz.<br>Frekuensi nada atas pertama (n = 1, harmonik kedua):<br>f<sub>1</sub> = 2f<sub>0</sub> = 2 × 400 Hz = 800 Hz.<br>Nilai 200 Hz dan 600 Hz muncul jika keliru menggunakan rumus pipa organa tertutup (v/4L dan 3v/4L), sedangkan 1.200 Hz adalah nada atas kedua (3f<sub>0</sub>)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, pengrajin ingin memotong sedikit ujung terbuka tabung resonator bambu kedua (pipa organa tertutup) agar frekuensi nada atas pertamanya tepat beresonansi (sama) dengan frekuensi nada atas kedua seruling bambu pertama. Panjang bagian tabung resonator kedua yang harus dipotong (dibuang) adalah ....",
+      "options": {
+        "A": "3,75 cm",
+        "B": "6,25 cm",
+        "C": "10,83 cm",
+        "D": "21,25 cm"
+      },
+      "answer": "A",
+      "explanation": "Frekuensi nada atas kedua seruling pertama (pipa terbuka, harmonik ketiga):<br>f<sub>2,buka</sub> = 3f<sub>0</sub> = 3 × 400 Hz = 1.200 Hz.<br>Frekuensi nada atas pertama tabung resonator kedua (pipa tertutup, juga harmonik ketiga) adalah f<sub>1,tutup</sub> = 3v / (4L<sub>2</sub>'). Agar beresonansi (f<sub>1,tutup</sub> = 1.200 Hz):<br>1.200 = (3 × 340) / (4L<sub>2</sub>') → L<sub>2</sub>' = 1.020 / 4.800 = 0,2125 m = 21,25 cm.<br>Karena panjang awal tabung kedua adalah 25 cm, maka panjang bagian yang harus dipotong (dibuang) adalah:<br>ΔL = 25 cm − 21,25 cm = 3,75 cm.<br>Nilai 21,25 cm adalah panjang tabung yang tersisa setelah dipotong, bukan panjang bagian yang dipotong."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, pada tahap pertama (percobaan celah ganda Young), selisih jarak antara garis terang kedua laser merah dan garis terang kedua laser biru-hijau yang terbentuk pada layar adalah ....",
+      "options": {
+        "A": "1 mm",
+        "B": "2 mm",
+        "C": "6 mm",
+        "D": "8 mm"
+      },
+      "answer": "B",
+      "explanation": "Pada celah ganda Young, jarak garis terang ke-n dari terang pusat adalah y<sub>n</sub> = nλL / d.<br>Untuk terang kedua (n = 2) laser merah (λ<sub>m</sub> = 640 nm):<br>y<sub>2,merah</sub> = [2 × (640 × 10<sup>−9</sup>) × 2,0] / (0,32 × 10<sup>−3</sup>) = 8 × 10<sup>−3</sup> m = 8 mm.<br>Untuk terang kedua (n = 2) laser biru-hijau (λ<sub>b</sub> = 480 nm):<br>y<sub>2,biru</sub> = [2 × (480 × 10<sup>−9</sup>) × 2,0] / (0,32 × 10<sup>−3</sup>) = 6 × 10<sup>−3</sup> m = 6 mm.<br>Selisih jarak kedua garis terang tersebut:<br>Δy<sub>2</sub> = 8 mm − 6 mm = 2 mm.<br>Nilai 1 mm adalah selisih jarak untuk terang pertama (n = 1), sedangkan 6 mm dan 8 mm adalah jarak masing-masing terang kedua dari terang pusat."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, pada tahap kedua (percobaan kisi difraksi dengan laser merah 640 nm), nilai sinus sudut deviasi (sin θ) untuk garis terang orde kedua serta jumlah seluruh garis terang (maksimum interferensi) yang dapat terbentuk pada layar lebar di belakang kisi berturut-turut adalah ....",
+      "options": {
+        "A": "0,32 dan 13 garis terang",
+        "B": "0,32 dan 6 garis terang",
+        "C": "0,16 dan 13 garis terang",
+        "D": "0,32 dan 12 garis terang"
+      },
+      "answer": "A",
+      "explanation": "Tetapan kisi (jarak antarcelah):<br>d = 1 / 2.500 cm = 4 × 10<sup>−4</sup> cm = 4 × 10<sup>−6</sup> m = 4.000 nm.<br>Untuk garis terang orde kedua (n = 2):<br>sin θ<sub>2</sub> = 2λ / d = (2 × 640 nm) / 4.000 nm = 1.280 / 4.000 = 0,32.<br>Orde terang tertinggi yang dapat terbentuk pada layar memenuhi syarat sin θ<sub>n</sub> &lt; 1:<br>n &lt; d / λ = 4.000 / 640 = 6,25 → n<sub>maks</sub> = 6.<br>Artinya terdapat 6 garis terang di sisi kiri, 6 garis terang di sisi kanan, dan 1 garis terang pusat (n = 0), sehingga jumlah seluruh garis terang pada layar adalah:<br>N<sub>terang</sub> = 6 + 1 + 6 = 13 garis terang.<br>Nilai 12 garis terang lupa menghitung terang pusat (n = 0), sedangkan 6 garis terang hanya menghitung jumlah orde di satu sisi."
+    }
+  ]
+}

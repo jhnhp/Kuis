@@ -1,0 +1,293 @@
+{
+  "title": "Fisika Kelas XI - Fluida (Paket 3)",
+  "topic": "Fluida Statis dan Fluida Dinamis",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Tandon Air Desa Mandiri di Lereng Merbabu",
+      "text": [
+        "Pemerintah desa di lereng Gunung Merbabu membangun tandon air silinder terbuka yang berdiri langsung di atas lantai halaman beton yang rata. Ketinggian permukaan air di dalam tandon dijaga tetap pada H = 4,0 m di atas lantai halaman.",
+        "Massa jenis air di dalam tandon 1.000 kg/m<sup>3</sup>, percepatan gravitasi g = 10 m/s<sup>2</sup>, dan luas penampang tandon jauh lebih besar daripada luas lubang keran maupun lubang kebocoran pada dindingnya."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Pengujian Terowongan Angin Laboratorium Aerodinamika",
+      "text": [
+        "Sebuah laboratorium aerodinamika menguji aliran udara di dalam terowongan angin (<i>wind tunnel</i>) mendatar. Udara bermassa jenis ρ<sub>udara</sub> = 1,20 kg/m<sup>3</sup> dialirkan melalui seksi uji utama yang memiliki luas penampang A<sub>1</sub> = 0,60 m<sup>2</sup>, kemudian melewati bagian leher terowongan yang menyempit menjadi A<sub>2</sub> = 0,40 m<sup>2</sup> pada ketinggian yang sama.",
+        "Di seksi uji utama dipasang tabung Pitot yang terhubung ke manometer pipa U berisi air berwarna (ρ' = 1.000 kg/m<sup>3</sup>, g = 10 m/s<sup>2</sup>) untuk memantau kelajuan aliran udara v<sub>1</sub>."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Pernyataan berikut yang tepat mengenai perbedaan antara tekanan hidrostatis dan tekanan total (mutlak) pada suatu titik di dalam danau terbuka adalah ....",
+      "options": {
+        "A": "tekanan hidrostatis sudah mencakup tekanan udara luar, sedangkan tekanan total hanya bergantung pada luas permukaan danau",
+        "B": "tekanan tepat di permukaan air danau (h = 0) memiliki tekanan hidrostatis dan tekanan total yang sama-sama bernilai nol",
+        "C": "tekanan hidrostatis bernilai tetap di setiap kedalaman, sedangkan tekanan total makin kecil ketika kedalaman bertambah",
+        "D": "tekanan hidrostatis hanya disebabkan oleh berat kolom air di atas titik tersebut (ρgh), sedangkan tekanan total adalah jumlah tekanan udara luar dan tekanan hidrostatis (P<sub>0</sub> + ρgh)"
+      },
+      "answer": "D",
+      "explanation": "Tekanan hidrostatis (P<sub>h</sub> = ρgh) adalah tekanan yang semata-mata dihasilkan oleh berat zat cair di atas titik ukur.<br>Pada wadah atau danau yang terbuka ke atmosfer, udara luar ikut menekan permukaan air dengan tekanan P<sub>0</sub>, sehingga tekanan total (mutlak) di kedalaman h adalah P = P<sub>0</sub> + ρgh.<br>Di permukaan danau (h = 0), tekanan hidrostatis bernilai nol tetapi tekanan totalnya sama dengan P<sub>0</sub> (bukan nol)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Prinsip fisika yang menjadi dasar kerja sistem rem hidrolik mobil dan kursi hidrolik dokter gigi adalah ....",
+      "options": {
+        "A": "tekanan yang diberikan pada zat cair di dalam ruang tertutup diteruskan sama besar ke segala arah",
+        "B": "benda yang tercelup di dalam cairan hidrolik mengalami gaya angkat sebesar berat cairan yang dipindahkan",
+        "C": "makin cepat cairan hidrolik mengalir di dalam pipa sempit, makin besar tekanan statisnya",
+        "D": "gaya tekan pada pengisap kecil diteruskan dengan besar gaya yang tetap sama ke pengisap besar"
+      },
+      "answer": "A",
+      "explanation": "Sistem hidrolik bekerja berdasarkan Hukum Pascal: tekanan yang diberikan pada zat cair di dalam ruang tertutup diteruskan oleh zat cair itu sama besar ke segala arah (P<sub>1</sub> = P<sub>2</sub>).<br>Karena P = F/A tetap, maka pada pengisap yang luas penampangnya lebih besar akan dihasilkan gaya F yang jauh lebih besar (jadi yang sama besar adalah tekanannya, bukan gayanya)."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sepotong balok gabus homogen bermassa jenis 250 kg/m<sup>3</sup> terapung tenang di permukaan air tawar (ρ<sub>air</sub> = 1.000 kg/m<sup>3</sup>). Persentase volume balok gabus yang muncul di <b>atas</b> permukaan air adalah ....",
+      "options": {
+        "A": "25%",
+        "B": "50%",
+        "C": "75%",
+        "D": "80%"
+      },
+      "answer": "C",
+      "explanation": "Untuk benda yang terapung di dalam satu jenis fluida, fraksi volume yang tercelup di bawah permukaan air adalah:<br>V<sub>tercelup</sub> / V = ρ<sub>benda</sub> / ρ<sub>fluida</sub> = 250 / 1.000 = 0,25 = 25%.<br>Dengan demikian, bagian volume balok gabus yang muncul di <b>atas</b> permukaan air adalah 100% − 25% = 75%.<br>Nilai 25% merupakan jebakan bagi yang langsung menjawab bagian yang tercelup di dalam air."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Tiga pipa kapiler kaca yang bersih dengan jari-jari berbeda (r<sub>1</sub> &lt; r<sub>2</sub> &lt; r<sub>3</sub>) dicelupkan tegak lurus ke dalam sebuah bejana berisi air berwarna. Keadaan permukaan air di dalam ketiga pipa kapiler yang akan teramati adalah ....",
+      "options": {
+        "A": "permukaan air naik paling tinggi pada pipa berjari-jari paling besar (r<sub>3</sub>) karena dapat menampung lebih banyak air",
+        "B": "permukaan air di ketiga pipa naik sampai ketinggian yang sama karena dicelupkan ke dalam bejana yang sama",
+        "C": "permukaan air di ketiga pipa turun di bawah permukaan air bejana, dengan penurunan terdalam pada pipa r<sub>1</sub>",
+        "D": "permukaan air di ketiga pipa naik di atas permukaan air bejana, dengan kenaikan paling tinggi terjadi pada pipa berjari-jari paling kecil (r<sub>1</sub>)"
+      },
+      "answer": "D",
+      "explanation": "Air membasahi dinding kaca (adhesi &gt; kohesi, sudut kontak θ &lt; 90°), sehingga permukaan air di dalam pipa kapiler akan naik.<br>Menurut rumus kapilaritas h = (2γ cos θ) / (ρgr), kenaikan h berbanding terbalik dengan jari-jari pipa r. Oleh karena itu, pipa yang paling sempit (r<sub>1</sub>) mengalami kenaikan air paling tinggi.<br>Penurunan permukaan zat cair hanya terjadi jika kohesi &gt; adhesi (seperti raksa di dalam pipa kaca)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Sebuah pompa air mengisi tandon berkapasitas 360 liter hingga penuh dalam waktu 2 menit melalui sebuah selang. Besar debit aliran air yang keluar dari selang tersebut dalam satuan SI (m<sup>3</sup>/s) adalah ....",
+      "options": {
+        "A": "1,8 × 10<sup>−3</sup> m<sup>3</sup>/s",
+        "B": "3,0 × 10<sup>−3</sup> m<sup>3</sup>/s",
+        "C": "1,8 × 10<sup>−1</sup> m<sup>3</sup>/s",
+        "D": "3,0 × 10<sup>−1</sup> m<sup>3</sup>/s"
+      },
+      "answer": "B",
+      "explanation": "Ubah volume dan waktu ke satuan SI terlebih dahulu:<br>V = 360 liter = 360 × 10<sup>−3</sup> m<sup>3</sup> = 0,36 m<sup>3</sup>.<br>t = 2 menit = 2 × 60 s = 120 s.<br>Debit aliran air: Q = V / t = 0,36 m<sup>3</sup> / 120 s = 0,003 m<sup>3</sup>/s = 3,0 × 10<sup>−3</sup> m<sup>3</sup>/s.<br>Nilai 1,8 × 10<sup>−1</sup> m<sup>3</sup>/s atau 1,8 × 10<sup>−3</sup> m<sup>3</sup>/s lupa mengubah menit menjadi detik (membagi dengan 2, bukan 120)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Pada alat penyemprot parfum, ketika bola karet dipencet sehingga udara menyembur kencang melewati ujung atas pipa kecil yang tercelup ke dalam cairan parfum, cairan parfum naik melalui pipa dan menyembur menjadi kabut halus. Prinsip fisika yang menyebabkan cairan parfum naik di dalam pipa adalah ....",
+      "options": {
+        "A": "pencetan bola karet menghilangkan gaya gravitasi bumi pada cairan parfum di dalam botol",
+        "B": "udara yang bergerak cepat di ujung atas pipa menghasilkan tekanan tinggi yang menarik cairan parfum ke atas",
+        "C": "tegangan permukaan parfum bertambah besar ketika terkena tiupan udara cepat dari bola karet",
+        "D": "udara yang bergerak cepat di ujung atas pipa memiliki tekanan lebih rendah daripada tekanan udara di dalam botol yang menekan permukaan parfum"
+      },
+      "answer": "D",
+      "explanation": "Menurut prinsip Bernoulli, fluida yang mengalir dengan kelajuan lebih tinggi memiliki tekanan statis yang lebih rendah.<br>Ketika udara disemburkan cepat di ujung atas pipa vertikal, tekanan udara di ujung pipa turun menjadi lebih rendah daripada tekanan udara di ruang dalam botol parfum. Selisih tekanan inilah yang mendorong cairan parfum naik melalui pipa.<br>Aliran udara cepat menurunkan tekanan (bukan menaikkan tekanan), dan cairan selalu terdorong dari tekanan tinggi ke tekanan rendah."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah pipa U mula-mula berisi raksa (ρ<sub>Hg</sub> = 13.600 kg/m<sup>3</sup>). Ke dalam kaki kiri dituangkan alkohol (ρ<sub>alk</sub> = 800 kg/m<sup>3</sup>) setinggi 34 cm, lalu ke dalam kaki kanan dituangkan air (ρ<sub>air</sub> = 1.000 kg/m<sup>3</sup>) hingga permukaan raksa di kedua kaki pipa kembali berada pada ketinggian yang tepat sama. Tinggi kolom air di kaki kanan adalah ....",
+      "options": {
+        "A": "25,0 cm",
+        "B": "27,2 cm",
+        "C": "34,0 cm",
+        "D": "42,5 cm"
+      },
+      "answer": "B",
+      "explanation": "Karena permukaan raksa di kedua kaki pipa berada pada ketinggian yang sama, tekanan hidrostatis kolom alkohol di kaki kiri harus sama besar dengan tekanan hidrostatis kolom air di kaki kanan pada bidang batas raksa:<br>ρ<sub>alk</sub> g h<sub>alk</sub> = ρ<sub>air</sub> g h<sub>air</sub><br>800 × 34 = 1.000 × h<sub>air</sub> → h<sub>air</sub> = 27.200 / 1.000 = 27,2 cm.<br>Nilai 42,5 cm diperoleh jika membalik perbandingan massa jenis (34 × 1.000 / 800), sedangkan 34,0 cm menganggap tinggi kedua cairan sama meskipun massa jenisnya berbeda."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah dongkrak hidrolik memiliki pengisap kecil berluas penampang A<sub>1</sub> = 8 cm<sup>2</sup> dan pengisap besar berluas penampang A<sub>2</sub> = 200 cm<sup>2</sup>. Untuk mengangkat beban seberat 15.000 N setinggi 2 cm pada pengisap besar, besar gaya tekan minimum pada pengisap kecil dan jarak turunnya pengisap kecil (fluida dianggap tak termampatkan) berturut-turut adalah ....",
+      "options": {
+        "A": "600 N dan 50 cm",
+        "B": "750 N dan 40 cm",
+        "C": "3.000 N dan 10 cm",
+        "D": "600 N dan 2 cm"
+      },
+      "answer": "A",
+      "explanation": "Langkah 1 — Hitung gaya tekan minimum pada pengisap kecil dengan Hukum Pascal:<br>F<sub>1</sub> = (A<sub>1</sub> / A<sub>2</sub>) F<sub>2</sub> = (8 / 200) × 15.000 = (1 / 25) × 15.000 = 600 N.<br>Langkah 2 — Karena fluida tak termampatkan, volume cairan yang berpindah sama (A<sub>1</sub>s<sub>1</sub> = A<sub>2</sub>s<sub>2</sub>, selaras dengan kekekalan usaha F<sub>1</sub>s<sub>1</sub> = F<sub>2</sub>s<sub>2</sub>):<br>s<sub>1</sub> = (A<sub>2</sub> / A<sub>1</sub>) s<sub>2</sub> = (200 / 8) × 2 cm = 25 × 2 cm = 50 cm.<br>Pasangan 600 N dan 2 cm keliru menganggap jarak perpindahan kedua pengisap sama besar."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebuah komponen logam padat ditimbang di udara menunjukkan berat 54 N. Ketika komponen tersebut dicelupkan seluruhnya ke dalam air (ρ<sub>air</sub> = 1.000 kg/m<sup>3</sup>, g = 10 m/s<sup>2</sup>), berat semunya terukur sebesar 34 N. Volume komponen logam dan massa jenis logam tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "2,0 × 10<sup>−3</sup> m<sup>3</sup> dan 2.700 kg/m<sup>3</sup>",
+        "B": "2,0 × 10<sup>−3</sup> m<sup>3</sup> dan 1.700 kg/m<sup>3</sup>",
+        "C": "5,4 × 10<sup>−3</sup> m<sup>3</sup> dan 2.700 kg/m<sup>3</sup>",
+        "D": "3,4 × 10<sup>−3</sup> m<sup>3</sup> dan 1.588 kg/m<sup>3</sup>"
+      },
+      "answer": "A",
+      "explanation": "Langkah 1 — Hitung gaya apung dan volume benda:<br>F<sub>A</sub> = w<sub>udara</sub> − w<sub>semu</sub> = 54 N − 34 N = 20 N.<br>Karena tercelup seluruhnya, V = F<sub>A</sub> / (ρ<sub>air</sub>g) = 20 / (1.000 × 10) = 2,0 × 10<sup>−3</sup> m<sup>3</sup>.<br>Langkah 2 — Hitung massa dan massa jenis logam:<br>m = w<sub>udara</sub> / g = 54 / 10 = 5,4 kg → ρ<sub>b</sub> = m / V = 5,4 / (2,0 × 10<sup>−3</sup>) = 2.700 kg/m<sup>3</sup>.<br>Nilai 1.700 kg/m<sup>3</sup> keliru memakai berat semu 34 N untuk menghitung massa benda, sedangkan 3,4 × 10<sup>−3</sup> m<sup>3</sup> memakai berat semu 34 N sebagai gaya apung."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "image": "p3-multilapis.svg",
+      "question": "Perhatikan gambar kubus padat homogen yang melayang setimbang di bidang batas antara lapisan minyak (ρ<sub>1</sub> = 750 kg/m<sup>3</sup>) di bagian atas dan lapisan air garam (ρ<sub>2</sub> = 1.150 kg/m<sup>3</sup>) di bagian bawah. Jika 40% volume kubus berada di dalam lapisan air garam dan 60% sisanya berada di dalam lapisan minyak, massa jenis kubus tersebut adalah ....",
+      "options": {
+        "A": "990 kg/m<sup>3</sup>",
+        "B": "850 kg/m<sup>3</sup>",
+        "C": "950 kg/m<sup>3</sup>",
+        "D": "910 kg/m<sup>3</sup>"
+      },
+      "answer": "D",
+      "explanation": "Dalam keadaan melayang setimbang di bidang batas dua cairan, berat kubus diimbangi oleh jumlah gaya apung dari lapisan minyak dan lapisan air garam:<br>w = F<sub>A1</sub> + F<sub>A2</sub> → ρ<sub>kubus</sub> V g = ρ<sub>1</sub> (0,60 V) g + ρ<sub>2</sub> (0,40 V) g<br>ρ<sub>kubus</sub> = 0,60 ρ<sub>1</sub> + 0,40 ρ<sub>2</sub> = (0,60 × 750) + (0,40 × 1.150) = 450 + 460 = 910 kg/m<sup>3</sup>.<br>Nilai 950 kg/m<sup>3</sup> keliru mengambil rata-rata langsung (750 + 1.150)/2 seolah-olah terbagi 50%-50%, sedangkan 990 kg/m<sup>3</sup> menukar persentase volume (0,40 × 750 + 0,60 × 1.150)."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Sebuah pipa kapiler kaca berjari-jari 0,25 mm dicelupkan tegak lurus ke dalam larutan sabun hingga larutan naik setinggi 2,4 cm di dalam pipa. Jika massa jenis larutan sabun 1.000 kg/m<sup>3</sup>, sudut kontak larutan dengan kaca 0° (cos 0° = 1), dan g = 10 m/s<sup>2</sup>, tegangan permukaan larutan sabun tersebut adalah ....",
+      "options": {
+        "A": "0,30 N/m",
+        "B": "0,060 N/m",
+        "C": "0,030 N/m",
+        "D": "0,015 N/m"
+      },
+      "answer": "C",
+      "explanation": "Ubah jari-jari dan tinggi kenaikan ke satuan SI: r = 0,25 mm = 2,5 × 10<sup>−4</sup> m dan h = 2,4 cm = 2,4 × 10<sup>−2</sup> m.<br>Dari rumus kapilaritas h = (2γ cos θ) / (ρgr), diperoleh:<br>γ = (ρgrh) / (2 cos θ) = (1.000 × 10 × 2,5 × 10<sup>−4</sup> × 2,4 × 10<sup>−2</sup>) / (2 × 1) = 0,060 / 2 = 0,030 N/m.<br>Nilai 0,060 N/m lupa membagi dengan 2, sedangkan 0,30 N/m salah mengonversi sentimeter atau milimeter ke meter."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sebuah balok logam berpermukaan dasar rata seluas 0,08 m<sup>2</sup> ditarik mendatar di atas lapisan minyak pelumas setebal 1,5 mm. Untuk menjaga agar balok bergerak dengan kelajuan tetap 0,75 m/s diperlukan gaya tarik mendatar sebesar 12 N. Koefisien viskositas minyak pelumas tersebut adalah ....",
+      "options": {
+        "A": "3,0 Pa·s",
+        "B": "0,45 Pa·s",
+        "C": "0,30 Pa·s",
+        "D": "0,15 Pa·s"
+      },
+      "answer": "C",
+      "explanation": "Ubah tebal lapisan minyak ke satuan SI: d = 1,5 mm = 1,5 × 10<sup>−3</sup> m.<br>Dari rumus gaya viskositas lapisan fluida F = ηAv / d, diperoleh:<br>η = (F × d) / (A × v) = (12 × 1,5 × 10<sup>−3</sup>) / (0,08 × 0,75) = 0,018 / 0,06 = 0,30 Pa·s.<br>Nilai 3,0 Pa·s muncul jika salah mengubah 1,5 mm menjadi 1,5 × 10<sup>−2</sup> m."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Air (ρ = 1.000 kg/m<sup>3</sup>, g = 10 m/s<sup>2</sup>) dipompa melalui pipa dari lantai dasar (h<sub>1</sub> = 0 m) menuju lantai dua yang berada pada ketinggian h<sub>2</sub> = 4,0 m. Di lantai dasar, kelajuan air v<sub>1</sub> = 2,0 m/s dan tekanannya P<sub>1</sub> = 180 kPa. Jika pipa di lantai dua lebih sempit sehingga kelajuan air menjadi v<sub>2</sub> = 4,0 m/s, tekanan air di lantai dua (P<sub>2</sub>) adalah ....",
+      "options": {
+        "A": "134 kPa",
+        "B": "140 kPa",
+        "C": "146 kPa",
+        "D": "174 kPa"
+      },
+      "answer": "A",
+      "explanation": "Gunakan persamaan Bernoulli lengkap antara lantai dasar (1) dan lantai dua (2):<br>P<sub>1</sub> + ½ρv<sub>1</sub><sup>2</sup> + ρgh<sub>1</sub> = P<sub>2</sub> + ½ρv<sub>2</sub><sup>2</sup> + ρgh<sub>2</sub><br>P<sub>2</sub> = P<sub>1</sub> + ½ρ(v<sub>1</sub><sup>2</sup> − v<sub>2</sub><sup>2</sup>) + ρg(h<sub>1</sub> − h<sub>2</sub>)<br>P<sub>2</sub> = 180.000 + ½(1.000)(2<sup>2</sup> − 4<sup>2</sup>) + 1.000(10)(0 − 4,0)<br>P<sub>2</sub> = 180.000 − 6.000 − 40.000 = 134.000 Pa = 134 kPa.<br>Nilai 140 kPa mengabaikan perubahan kelajuan aliran, 174 kPa mengabaikan kenaikan ketinggian 4,0 m, sedangkan 146 kPa keliru menambahkan perubahan energi kinetik (+6 kPa)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "image": "p3-fluida.svg",
+      "question": "Perhatikan gambar venturimeter tanpa manometer berikut. Air mengalir melalui penampang utama yang luasnya A<sub>1</sub> = 10 cm<sup>2</sup> menuju leher sempit yang luasnya A<sub>2</sub> = 8 cm<sup>2</sup>. Jika selisih tinggi permukaan air pada kedua tabung vertikal adalah Δh = 45 cm dan g = 10 m/s<sup>2</sup>, kelajuan aliran air di penampang utama (v<sub>1</sub>) adalah ....",
+      "options": {
+        "A": "5,0 m/s",
+        "B": "4,0 m/s",
+        "C": "3,0 m/s",
+        "D": "2,4 m/s"
+      },
+      "answer": "B",
+      "explanation": "Kelajuan aliran pada penampang utama venturimeter tanpa manometer memenuhi rumus:<br>v<sub>1</sub> = A<sub>2</sub> √[2gΔh / (A<sub>1</sub><sup>2</sup> − A<sub>2</sub><sup>2</sup>)]<br>Substitusikan A<sub>1</sub> = 10 cm<sup>2</sup>, A<sub>2</sub> = 8 cm<sup>2</sup>, dan Δh = 0,45 m:<br>v<sub>1</sub> = 8 × √[(2 × 10 × 0,45) / (10<sup>2</sup> − 8<sup>2</sup>)] = 8 × √(9 / 36) = 8 × 0,5 = 4,0 m/s.<br>Nilai 5,0 m/s adalah kelajuan air di bagian leher sempit (v<sub>2</sub> = 10 × 0,5), sedangkan 3,0 m/s hanya menghitung √(2gΔh) tanpa faktor perbandingan luas penampang."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Sebuah pesawat terbang memiliki luas total kedua sayapnya 50 m<sup>2</sup>. Saat terbang mendatar pada ketinggian yang massa jenis udaranya 1,0 kg/m<sup>3</sup>, kelajuan aliran udara di permukaan atas sayap adalah 90 m/s dan di permukaan bawah sayap adalah 70 m/s. Besar gaya angkat yang dihasilkan oleh kedua sayap pesawat tersebut adalah ....",
+      "options": {
+        "A": "160 kN",
+        "B": "80 kN",
+        "C": "40 kN",
+        "D": "10 kN"
+      },
+      "answer": "B",
+      "explanation": "Gaya angkat sayap pesawat dihitung dari selisih tekanan Bernoulli antara permukaan bawah dan permukaan atas sayap:<br>F<sub>angkat</sub> = ½ρ(v<sub>atas</sub><sup>2</sup> − v<sub>bawah</sub><sup>2</sup>)A = ½ × 1,0 × (90<sup>2</sup> − 70<sup>2</sup>) × 50<br>F<sub>angkat</sub> = 0,5 × (8.100 − 4.900) × 50 = 0,5 × 3.200 × 50 = 80.000 N = 80 kN.<br>Nilai 160 kN lupa mengalikan faktor ½, nilai 10 kN keliru menggunakan (90 − 70)<sup>2</sup> = 400, sedangkan 40 kN membagi dua hasil akhir."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Sebutir bola kuarsa padat berjari-jari 2,0 mm dan bermassa jenis 2.600 kg/m<sup>3</sup> dijatuhkan ke dalam tabung berisi minyak jarak yang bermassa jenis 980 kg/m<sup>3</sup> dan berkoefisien viskositas 0,80 Pa·s (g = 10 m/s<sup>2</sup>). Kelajuan terminal bola kuarsa tersebut di dalam minyak jarak adalah ....",
+      "options": {
+        "A": "3,6 cm/s",
+        "B": "2,9 cm/s",
+        "C": "1,8 cm/s",
+        "D": "0,9 cm/s"
+      },
+      "answer": "C",
+      "explanation": "Ubah jari-jari bola ke satuan SI: r = 2,0 mm = 2,0 × 10<sup>−3</sup> m.<br>Kelajuan terminal bola di dalam fluida kental memenuhi persamaan:<br>v<sub>T</sub> = 2r<sup>2</sup>g(ρ<sub>b</sub> − ρ<sub>f</sub>) / (9η)<br>v<sub>T</sub> = [2 × (2,0 × 10<sup>−3</sup>)<sup>2</sup> × 10 × (2.600 − 980)] / (9 × 0,80)<br>v<sub>T</sub> = (8,0 × 10<sup>−5</sup> × 1.620) / 7,2 = 0,1296 / 7,2 = 0,018 m/s = 1,8 cm/s.<br>Nilai sekitar 2,9 cm/s diperoleh jika mengabaikan gaya apung minyak (memakai ρ<sub>b</sub> = 2.600 saja), 0,9 cm/s lupa faktor 2 di pembilang, dan 3,6 cm/s memakai faktor 4/9."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, sebuah keran penguji yang berluas penampang 2,0 cm<sup>2</sup> dipasang pada kedalaman h<sub>1</sub> = 0,45 m di bawah permukaan air tandon (yakni pada ketinggian h<sub>2</sub> = 3,55 m dari lantai halaman). Kelajuan pancaran air saat keran dibuka dan volume air yang tertampung selama 1 menit berturut-turut adalah ....",
+      "options": {
+        "A": "3,0 m/s dan 0,6 liter",
+        "B": "9,0 m/s dan 108 liter",
+        "C": "8,4 m/s dan 101 liter",
+        "D": "3,0 m/s dan 36 liter"
+      },
+      "answer": "D",
+      "explanation": "Menurut Teorema Torricelli, kelajuan air keluar dari keran bergantung pada kedalaman keran dari permukaan air bebas (h<sub>1</sub> = 0,45 m):<br>v = √(2gh<sub>1</sub>) = √(2 × 10 × 0,45) = √9 = 3,0 m/s.<br>Debit pancaran air: Q = Av = (2,0 × 10<sup>−4</sup> m<sup>2</sup>) × 3,0 m/s = 6,0 × 10<sup>−4</sup> m<sup>3</sup>/s = 0,6 L/s.<br>Volume air yang keluar selama t = 1 menit = 60 s:<br>V = Q × t = 0,6 L/s × 60 s = 36 liter.<br>Nilai 0,6 liter belum dikalikan 60 detik, nilai 8,4 m/s keliru memakai tinggi keran dari lantai (3,55 m) sebagai kedalaman, dan 9,0 m/s lupa menarik akar kuadrat."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, jika sebuah lubang kebocoran kecil terbentuk pada dinding tandon di kedalaman h<sub>1</sub> = 0,80 m di bawah permukaan air (sehingga tinggi lubang dari lantai adalah h<sub>2</sub> = 3,20 m), jarak mendatar jatuhnya air di lantai (x) serta jarak pancaran mendatar maksimum (x<sub>maks</sub>) yang dapat dicapai oleh lubang mana pun pada dinding tandon setinggi H = 4,0 m tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "3,2 m dan 4,0 m",
+        "B": "3,2 m dan 8,0 m",
+        "C": "4,0 m dan 3,2 m",
+        "D": "1,6 m dan 2,0 m"
+      },
+      "answer": "A",
+      "explanation": "Langkah 1 — Hitung jarak pancaran mendatar x untuk h<sub>1</sub> = 0,80 m dan h<sub>2</sub> = 3,20 m:<br>x = 2√(h<sub>1</sub>h<sub>2</sub>) = 2√(0,80 × 3,20) = 2√2,56 = 2 × 1,6 = 3,2 m.<br>Langkah 2 — Jangkauan mendatar mencapai maksimum ketika lubang berada tepat di tengah-tengah tinggi kolom air (h<sub>1</sub> = h<sub>2</sub> = ½H = 2,0 m):<br>x<sub>maks</sub> = 2√(2,0 × 2,0) = 4,0 m (sama dengan tinggi total kolom air H).<br>Pasangan 1,6 m dan 2,0 m lupa mengalikan faktor 2 pada rumus 2√(h<sub>1</sub>h<sub>2</sub>), sedangkan 3,2 m dan 8,0 m mengalikan tinggi total H dengan 2."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, ketika kipas terowongan angin diatur sehingga kelajuan udara di seksi uji utama mencapai v<sub>1</sub> = 30 m/s, selisih tinggi permukaan air berwarna (h) pada kedua kaki manometer tabung Pitot adalah ....",
+      "options": {
+        "A": "2,7 cm",
+        "B": "4,5 cm",
+        "C": "5,4 cm",
+        "D": "10,8 cm"
+      },
+      "answer": "C",
+      "explanation": "Dari persamaan tabung Pitot v = √(2ρ'gh / ρ<sub>udara</sub>), kuadratkan kedua ruas untuk memperoleh selisih tinggi cairan manometer h:<br>h = (ρ<sub>udara</sub> v<sub>1</sub><sup>2</sup>) / (2ρ'g) = (1,20 × 30<sup>2</sup>) / (2 × 1.000 × 10) = 1.080 / 20.000 = 0,054 m = 5,4 cm.<br>Nilai 10,8 cm muncul jika lupa faktor 2 di penyebut, sedangkan 4,5 cm lupa mengalikan dengan massa jenis udara 1,20 kg/m<sup>3</sup>."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, ketika udara mengalir di seksi uji utama (A<sub>1</sub> = 0,60 m<sup>2</sup>) dengan kelajuan v<sub>1</sub> = 30 m/s lalu melewati bagian leher terowongan yang menyempit (A<sub>2</sub> = 0,40 m<sup>2</sup>), besar penurunan tekanan statis udara dari seksi utama ke bagian leher (P<sub>1</sub> − P<sub>2</sub>) adalah ....",
+      "options": {
+        "A": "1.350 Pa",
+        "B": "675 Pa",
+        "C": "540 Pa",
+        "D": "135 Pa"
+      },
+      "answer": "B",
+      "explanation": "Langkah 1 — Hitung kelajuan udara di bagian leher terowongan dengan persamaan kontinuitas:<br>v<sub>2</sub> = (A<sub>1</sub> / A<sub>2</sub>) v<sub>1</sub> = (0,60 / 0,40) × 30 = 1,5 × 30 = 45 m/s.<br>Langkah 2 — Hitung penurunan tekanan statis dengan persamaan Bernoulli pada terowongan mendatar (h<sub>1</sub> = h<sub>2</sub>):<br>P<sub>1</sub> − P<sub>2</sub> = ½ρ<sub>udara</sub>(v<sub>2</sub><sup>2</sup> − v<sub>1</sub><sup>2</sup>) = ½ × 1,20 × (45<sup>2</sup> − 30<sup>2</sup>)<br>P<sub>1</sub> − P<sub>2</sub> = 0,60 × (2.025 − 900) = 0,60 × 1.125 = 675 Pa.<br>Nilai 1.350 Pa lupa mengalikan faktor ½, nilai 135 Pa keliru memakai kuadrat selisih kelajuan (45 − 30)<sup>2</sup> = 225, sedangkan 540 Pa salah menghitung v<sub>2</sub> = 40 m/s."
+    }
+  ]
+}

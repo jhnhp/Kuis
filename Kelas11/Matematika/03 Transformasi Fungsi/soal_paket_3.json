@@ -1,0 +1,292 @@
+{
+  "title": "Matematika Kelas XI - Transformasi Fungsi (Paket 3)",
+  "topic": "Pergeseran, Pencerminan, Peregangan, Pemampatan, dan Pemodelan Fungsi",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Air Mancur Taman Kota Surabaya",
+      "text": [
+        "Di sebuah taman kota di Surabaya, pipa pancuran menyemprotkan air dari ujung nosel setinggi 1,2 meter di atas permukaan kolam (x = 0). Semburan air membentuk lintasan parabola hasil transformasi dari y = x<sup>2</sup> dan mencapai tinggi maksimum 3 meter pada jarak mendatar 3 meter dari nosel.",
+        "Pengelola taman berencana menyorotkan lampu warna-warni tepat di sepanjang rentang jarak mendatar x tempat ketinggian air semburan mencapai minimal 2,2 meter di atas permukaan kolam."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Budidaya Mikroalga Spirulina",
+      "text": [
+        "Sebuah balai budidaya di Lampung mengamati biomassa mikroalga Spirulina di Tangki A. Mula-mula (t = 0) biomassa yang ditebar sebesar 25 gram, dan setiap 4 hari biomassanya selalu berlipat dua sehingga dimodelkan oleh B<sub>A</sub>(t) = 25 · 2<sup>t/4</sup>.",
+        "Pada percobaan lanjutan, Tangki B ditebar dengan massa awal dan laju pertumbuhan yang sama persis dengan Tangki A, tetapi penebarannya dilakukan 4 hari lebih lambat (dimulai pada t = 4)."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Seorang peneliti mengamati jumlah sel ragi dalam wadah percobaan yang terus berlipat dua setiap 3 jam. Keluarga fungsi induk yang paling tepat untuk memodelkan pertumbuhan tersebut adalah ....",
+      "options": {
+        "A": "fungsi eksponensial y = 2<sup>x</sup>",
+        "B": "fungsi nilai mutlak y = |x|",
+        "C": "fungsi kuadrat y = x<sup>2</sup>",
+        "D": "fungsi linear y = x"
+      },
+      "answer": "A",
+      "explanation": "Besaran yang tumbuh atau meluruh dengan faktor pengali tetap (berlipat dua setiap selang waktu sama) dimodelkan oleh keluarga fungsi eksponensial y = 2<sup>x</sup>.<br>Fungsi linear cocok untuk perubahan dengan laju penambahan tetap, sedangkan fungsi kuadrat cocok untuk fenomena naik lalu turun seperti lintasan lemparan."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Titik (5, −2) terletak pada grafik y = f(x). Bayangan titik tersebut pada grafik y = f(x + 3) adalah ....",
+      "options": {
+        "A": "(5, 1)",
+        "B": "(5, −5)",
+        "C": "(8, −2)",
+        "D": "(2, −2)"
+      },
+      "answer": "D",
+      "explanation": "Bentuk y = f(x + 3) = f(x − (−3)) menggeser grafik 3 satuan ke kiri sehingga koordinat x berkurang 3 dan y tetap:<br>(5 − 3, −2) = (2, −2).<br>Pengecoh (8, −2) keliru menggeser ke kanan, sedangkan (5, 1) keliru menggeser ke atas."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Grafik fungsi y = 3<sup>x</sup> digeser 5 satuan ke bawah. Persamaan asimtot datar grafik hasil pergeseran tersebut adalah ....",
+      "options": {
+        "A": "y = 0",
+        "B": "y = 5",
+        "C": "x = −5",
+        "D": "y = −5"
+      },
+      "answer": "D",
+      "explanation": "Grafik y = 3<sup>x</sup> memiliki asimtot datar y = 0. Setelah digeser 5 satuan ke bawah menjadi y = 3<sup>x</sup> − 5, asimtot datarnya ikut bergeser 5 satuan ke bawah menjadi y = −5.<br>Pengecoh x = −5 keliru karena eksponensial memiliki asimtot datar (y = k), bukan asimtot tegak."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Hasil pencerminan grafik fungsi y = 4x − 7 terhadap sumbu y adalah ....",
+      "options": {
+        "A": "y = −4x − 7",
+        "B": "y = 4x + 7",
+        "C": "y = −4x + 7",
+        "D": "y = 7x − 4"
+      },
+      "answer": "A",
+      "explanation": "Pencerminan terhadap sumbu y mengganti setiap x dengan −x:<br>y = f(−x) = 4(−x) − 7 = −4x − 7.<br>Pengecoh y = −4x + 7 adalah hasil pencerminan terhadap sumbu x (−f(x)), bukan sumbu y."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Grafik fungsi y = x<sup>2</sup> − 2 diregangkan secara vertikal dengan faktor 4. Persamaan grafik hasilnya adalah ....",
+      "options": {
+        "A": "y = x<sup>2</sup> + 2",
+        "B": "y = 4x<sup>2</sup> − 2",
+        "C": "y = 4x<sup>2</sup> − 8",
+        "D": "y = 16x<sup>2</sup> − 2"
+      },
+      "answer": "C",
+      "explanation": "Peregangan vertikal dengan faktor 4 mengalikan <b>seluruh</b> f(x) dengan 4:<br>y = 4(x<sup>2</sup> − 2) = 4x<sup>2</sup> − 8.<br>Pengecoh y = 4x<sup>2</sup> − 2 lupa mengalikan konstanta −2 dengan 4, sedangkan y = 16x<sup>2</sup> − 2 merupakan hasil pemampatan horizontal f(4x)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Grafik fungsi y = f(4x) diperoleh dari grafik y = f(x) melalui ....",
+      "options": {
+        "A": "pergeseran 4 satuan ke kiri",
+        "B": "pemampatan horizontal dengan faktor ¼",
+        "C": "peregangan vertikal dengan faktor 4",
+        "D": "peregangan horizontal dengan faktor 4"
+      },
+      "answer": "B",
+      "explanation": "Pada y = f(bx) dengan b > 1, setiap koordinat x dibagi b sehingga grafik termampatkan (menyempit) secara horizontal dengan faktor 1/b.<br>Untuk b = 4, grafiknya dimampatkan horizontal dengan faktor ¼.<br>Pengecoh 'peregangan horizontal dengan faktor 4' terbalik arah pengaruh parameter di dalam kurung."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Grafik fungsi kuadrat y = x<sup>2</sup> − 6x + 11 diperoleh dari grafik y = x<sup>2</sup> dengan menggeser ....",
+      "options": {
+        "A": "6 satuan ke kanan dan 11 satuan ke atas",
+        "B": "3 satuan ke kanan dan 11 satuan ke atas",
+        "C": "3 satuan ke kanan dan 2 satuan ke atas",
+        "D": "3 satuan ke kiri dan 2 satuan ke atas"
+      },
+      "answer": "C",
+      "explanation": "Ubah ke bentuk puncak dengan melengkapkan kuadrat:<br>y = (x<sup>2</sup> − 6x + 9) − 9 + 11 = (x − 3)<sup>2</sup> + 2.<br>Dari y = (x − 3)<sup>2</sup> + 2 terlihat h = 3 (geser 3 satuan ke kanan) dan k = 2 (geser 2 satuan ke atas).<br>Pengecoh '6 satuan ke kanan dan 11 satuan ke atas' langsung membaca koefisien bentuk umum tanpa melengkapkan kuadrat."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "image": "p3-grafik.svg",
+      "question": "Grafik pada gambar merupakan hasil transformasi fungsi induk y = √x yang berpangkal di (−3, −2) dan melalui titik (1, 2). Persamaan grafik tersebut adalah ....",
+      "options": {
+        "A": "y = 2√(x + 3) + 2",
+        "B": "y = 2√(x − 3) − 2",
+        "C": "y = √(x + 3) − 2",
+        "D": "y = 2√(x + 3) − 2"
+      },
+      "answer": "D",
+      "explanation": "Titik pangkal (0, 0) pada y = √x bergeser ke (−3, −2), sehingga bentuk fungsinya y = a√(x + 3) − 2.<br>Substitusikan titik (1, 2): 2 = a√(1 + 3) − 2 ⇔ 4 = 2a ⇔ a = 2.<br>Jadi persamaannya y = 2√(x + 3) − 2.<br>Pengecoh y = √(x + 3) − 2 keliru karena pada x = 1 nilainya 0, bukan 2, sedangkan y = 2√(x − 3) − 2 berpangkal di (3, −2)."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Grafik fungsi y = 2<sup>x</sup> + 1 dicerminkan terhadap garis mendatar y = 4. Persamaan bayangan grafik dan asimtot datarnya berturut-turut adalah ....",
+      "options": {
+        "A": "y = −2<sup>x</sup> + 7 dan asimtot y = 7",
+        "B": "y = 2<sup>−x</sup> + 7 dan asimtot y = 7",
+        "C": "y = −2<sup>x</sup> + 9 dan asimtot y = 9",
+        "D": "y = −2<sup>x</sup> + 3 dan asimtot y = 3"
+      },
+      "answer": "A",
+      "explanation": "Pencerminan terhadap garis mendatar y = c memenuhi y = 2c − f(x).<br>Dengan c = 4: y = 2(4) − (2<sup>x</sup> + 1) = 8 − 2<sup>x</sup> − 1 = −2<sup>x</sup> + 7.<br>Asimtot awal y = 1 berjarak 3 satuan di bawah y = 4, sehingga bayangannya berada 3 satuan di atas y = 4, yaitu y = 7.<br>Pengecoh y = −2<sup>x</sup> + 3 keliru memakai c − f(x) alih-alih 2c − f(x), sedangkan y = −2<sup>x</sup> + 9 lupa mengurangkan +1."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Grafik fungsi induk y = 1/x dimampatkan horizontal dengan faktor ½, digeser 3 satuan ke kanan, lalu digeser 2 satuan ke bawah. Persamaan grafik hasil transformasi tersebut adalah ....",
+      "options": {
+        "A": "y = 1/(2x + 6) − 2",
+        "B": "y = 1/(2x − 6) − 2",
+        "C": "y = 1/(2x − 3) − 2",
+        "D": "y = 2/(x − 3) − 2"
+      },
+      "answer": "B",
+      "explanation": "Lakukan langkah secara berurutan:<br>1) Pemampatan horizontal faktor ½ (b = 2): y = 1/(2x).<br>2) Geser 3 satuan ke kanan (ganti x dengan x − 3): y = 1/(2(x − 3)) = 1/(2x − 6).<br>3) Geser 2 satuan ke bawah: y = 1/(2x − 6) − 2.<br>Cek: asimtot tegaknya 2x − 6 = 0 ⇔ x = 3 ✓. Pengecoh y = 1/(2x − 3) − 2 lupa tanda kurung sehingga asimtotnya keliru di x = 1,5."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Diketahui fungsi h(x) = 3|x − 4| − 5. Koordinat titik sudut (titik minimum) dan daerah hasil (range) fungsi h berturut-turut adalah ....",
+      "options": {
+        "A": "(4, 5) dan y ≥ 5",
+        "B": "(4, −5) dan y ≥ −5",
+        "C": "(−4, −5) dan y ≥ −5",
+        "D": "(4, −5) dan y ≤ −5"
+      },
+      "answer": "B",
+      "explanation": "Nilai mutlak selalu tak negatif (|x − 4| ≥ 0) dan mencapai minimum 0 saat x = 4.<br>Maka nilai minimumnya h(4) = 3(0) − 5 = −5 di titik sudut (4, −5), dan karena a = 3 &gt; 0 grafik terbuka ke atas dengan range y ≥ −5.<br>Pengecoh (−4, −5) terbalik tanda h, sedangkan y ≤ −5 berlaku jika koefisien a negatif."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Titik Q'(5, 11) merupakan bayangan dari titik Q(p, q) pada grafik y = f(x) setelah ditransformasikan menjadi grafik y = 2f(x − 3) + 1. Koordinat titik asal Q(p, q) adalah ....",
+      "options": {
+        "A": "(8, 6)",
+        "B": "(2, 23)",
+        "C": "(2, 5)",
+        "D": "(8, 5)"
+      },
+      "answer": "C",
+      "explanation": "Pada y = 2f(x − 3) + 1, titik (p, q) dipetakan ke (p + 3, 2q + 1).<br>Karena bayangannya (5, 11):<br>p + 3 = 5 ⇔ p = 2, dan 2q + 1 = 11 ⇔ 2q = 10 ⇔ q = 5.<br>Jadi titik asal Q adalah (2, 5). Pengecoh (8, 5) menambah 3 alih-alih mengurangkan 3, sedangkan (2, 23) menerapkan transformasi maju lagi (2 × 11 + 1) pada koordinat bayangan."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Grafik y = x<sup>2</sup> mula-mula digeser 2 satuan ke atas, <b>kemudian</b> hasilnya diregangkan secara vertikal dengan faktor 3. Persamaan grafik hasil akhirnya adalah ....",
+      "options": {
+        "A": "y = 3x<sup>2</sup> + 6",
+        "B": "y = 3x<sup>2</sup> + 2",
+        "C": "y = 9x<sup>2</sup> + 6",
+        "D": "y = 3(x + 2)<sup>2</sup>"
+      },
+      "answer": "A",
+      "explanation": "Kerjakan tepat sesuai urutan yang diminta:<br>1) Geser 2 satuan ke atas: y<sub>1</sub> = x<sup>2</sup> + 2.<br>2) Regangkan vertikal faktor 3 (kalikan seluruh y<sub>1</sub> dengan 3): y = 3(x<sup>2</sup> + 2) = 3x<sup>2</sup> + 6.<br>Pengecoh y = 3x<sup>2</sup> + 2 adalah hasil jika diregangkan dulu baru digeser 2 ke atas — urutan transformasi vertikal tidak boleh ditukar!"
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Grafik y = √x dicerminkan terhadap sumbu y, lalu digeser 4 satuan ke kanan. Persamaan grafik hasil transformasi beserta daerah asalnya (domain) berturut-turut adalah ....",
+      "options": {
+        "A": "y = −√(x − 4) dengan domain x ≥ 4",
+        "B": "y = √(4 − x) dengan domain x ≥ 4",
+        "C": "y = √(−x − 4) dengan domain x ≤ −4",
+        "D": "y = √(4 − x) dengan domain x ≤ 4"
+      },
+      "answer": "D",
+      "explanation": "1) Cerminkan terhadap sumbu y (ganti x dengan −x): y = √(−x).<br>2) Geser 4 satuan ke kanan (ganti x dengan x − 4): y = √(−(x − 4)) = √(4 − x).<br>3) Syarat akar terdefinisi: 4 − x ≥ 0 ⇔ x ≤ 4.<br>Pengecoh y = √(−x − 4) lupa memberi tanda kurung pada −(x − 4) sehingga justru menggeser ke kiri 4 satuan, sedangkan y = −√(x − 4) tertukar dengan cermin sumbu x."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Titik A(4, −6) terletak pada grafik y = f(x). Bayangan titik A pada grafik y = −½f(½x − 3) + 2 adalah ....",
+      "options": {
+        "A": "(8, 5)",
+        "B": "(11, 5)",
+        "C": "(14, −1)",
+        "D": "(14, 5)"
+      },
+      "answer": "D",
+      "explanation": "Faktorkan koefisien x terlebih dahulu: ½x − 3 = ½(x − 6), sehingga bentuknya y = −½f(½(x − 6)) + 2 dengan a = −½, b = ½, h = 6, dan k = 2.<br>Hitung bayangan (p/b + h, aq + k):<br>x' = 4/(½) + 6 = 8 + 6 = 14 (cek: ½(14) − 3 = 4 ✓).<br>y' = (−½)(−6) + 2 = 3 + 2 = 5.<br>Jadi bayangannya (14, 5). Pengecoh (11, 5) lupa memfaktorkan ½ dari −3 (menghitung 8 + 3 = 11), sedangkan (8, 5) keliru mengalikan 4 dengan ½ alih-alih membaginya."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Sebuah parabola g(x) = a(x − h)<sup>2</sup> + k memiliki titik puncak (3, −8) dan memotong sumbu x di titik (5, 0). Jika grafik g(x) dicerminkan terhadap sumbu x, lalu digeser 2 satuan ke atas, titik potong grafik hasil akhir dengan sumbu y adalah ....",
+      "options": {
+        "A": "(0, −8)",
+        "B": "(0, −12)",
+        "C": "(0, 10)",
+        "D": "(0, 28)"
+      },
+      "answer": "A",
+      "explanation": "Puncak (3, −8) memberi g(x) = a(x − 3)<sup>2</sup> − 8. Melalui (5, 0): a(5 − 3)<sup>2</sup> − 8 = 0 ⇔ 4a = 8 ⇔ a = 2, sehingga g(x) = 2(x − 3)<sup>2</sup> − 8.<br>Dicerminkan terhadap sumbu x: y = −2(x − 3)<sup>2</sup> + 8. Digeser 2 satuan ke atas: h(x) = −2(x − 3)<sup>2</sup> + 10.<br>Titik potong sumbu y (x = 0): h(0) = −2(−3)<sup>2</sup> + 10 = −18 + 10 = −8, yaitu (0, −8).<br>Pengecoh (0, −12) keliru menukar urutan (digeser 2 ke atas dulu baru dicerminkan), sedangkan (0, 10) lupa menghitung suku −2(−3)<sup>2</sup>."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, urutan transformasi dari y = x<sup>2</sup> yang membentuk model lintasan air mancur tersebut adalah ....",
+      "options": {
+        "A": "pemampatan vertikal faktor 0,2, pencerminan terhadap sumbu x, lalu geser 3 satuan ke kiri dan 3 satuan ke atas",
+        "B": "pemampatan vertikal faktor 0,2, pencerminan terhadap sumbu x, lalu geser 3 satuan ke kanan dan 3 satuan ke atas",
+        "C": "peregangan vertikal faktor 0,2, pencerminan terhadap sumbu y, lalu geser 3 satuan ke kanan dan 3 satuan ke atas",
+        "D": "pemampatan vertikal faktor 0,5, pencerminan terhadap sumbu x, lalu geser 3 satuan ke kanan dan 3 satuan ke atas"
+      },
+      "answer": "B",
+      "explanation": "Puncak lintasan (3, 3) memberi y = a(x − 3)<sup>2</sup> + 3.<br>Melalui ujung nosel (0; 1,2): a(0 − 3)<sup>2</sup> + 3 = 1,2 ⇔ 9a = −1,8 ⇔ a = −0,2.<br>Jadi modelnya y = −0,2(x − 3)<sup>2</sup> + 3: karena |a| = 0,2 &lt; 1 terjadi pemampatan vertikal faktor 0,2, tanda negatif berarti pencerminan terhadap sumbu x, lalu h = 3 (kanan 3) dan k = 3 (atas 3)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, panjang rentang jarak mendatar tempat ketinggian air semburan mencapai minimal 2,2 meter adalah ....",
+      "options": {
+        "A": "2 meter",
+        "B": "4 meter",
+        "C": "5 meter",
+        "D": "6 meter"
+      },
+      "answer": "B",
+      "explanation": "Cari batas jarak x saat y = 2,2 m:<br>−0,2(x − 3)<sup>2</sup> + 3 = 2,2 ⇔ −0,2(x − 3)<sup>2</sup> = −0,8 ⇔ (x − 3)<sup>2</sup> = 4.<br>Diperoleh x − 3 = −2 (x = 1 m) atau x − 3 = 2 (x = 5 m).<br>Ketinggian air ≥ 2,2 m terjadi pada rentang 1 ≤ x ≤ 5, sehingga panjang rentangnya 5 − 1 = 4 meter.<br>Pengecoh 2 meter hanya menghitung separuh rentang dari puncak ke satu sisi, sedangkan 5 meter hanya membaca batas kanan x = 5."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, rumus biomassa Tangki B untuk t ≥ 4 sebagai hasil translasi grafik Tangki A adalah ....",
+      "options": {
+        "A": "B<sub>B</sub>(t) = 25 · 2<sup>t/4</sup> + 4",
+        "B": "B<sub>B</sub>(t) = 25 · 2<sup>(t + 4)/4</sup>",
+        "C": "B<sub>B</sub>(t) = 25 · 2<sup>(t − 4)/4</sup>",
+        "D": "B<sub>B</sub>(t) = 25 · 2<sup>t/4</sup> − 4"
+      },
+      "answer": "C",
+      "explanation": "Penebaran 4 hari lebih lambat menggeser seluruh grafik pertumbuhan 4 satuan ke kanan pada sumbu waktu t.<br>Translasi 4 satuan ke kanan mengganti t dengan t − 4, sehingga B<sub>B</sub>(t) = B<sub>A</sub>(t − 4) = 25 · 2<sup>(t − 4)/4</sup>.<br>Cek: pada saat mulai t = 4, B<sub>B</sub>(4) = 25 · 2<sup>0</sup> = 25 gram ✓. Pengecoh 2<sup>(t + 4)/4</sup> justru menggeser 4 hari lebih awal."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, jumlah total biomassa gabungan dari Tangki A dan Tangki B pada hari ke-12 (t = 12) adalah ....",
+      "options": {
+        "A": "600 gram",
+        "B": "400 gram",
+        "C": "300 gram",
+        "D": "200 gram"
+      },
+      "answer": "C",
+      "explanation": "Hitung biomassa masing-masing tangki pada t = 12:<br>Tangki A: B<sub>A</sub>(12) = 25 · 2<sup>12/4</sup> = 25 · 2<sup>3</sup> = 25 × 8 = 200 gram.<br>Tangki B: B<sub>B</sub>(12) = 25 · 2<sup>(12 − 4)/4</sup> = 25 · 2<sup>2</sup> = 25 × 4 = 100 gram.<br>Total gabungan = 200 + 100 = 300 gram.<br>Pengecoh 400 gram lupa keterlambatan 4 hari pada Tangki B (200 + 200), sedangkan 600 gram keliru memakai (t + 4)/4 untuk Tangki B (200 + 400)."
+    }
+  ]
+}

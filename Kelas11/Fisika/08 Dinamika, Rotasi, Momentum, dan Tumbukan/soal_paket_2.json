@@ -1,0 +1,294 @@
+{
+  "title": "Fisika Kelas XI - Dinamika, Rotasi, Momentum, dan Tumbukan (Paket 2)",
+  "topic": "Hukum-Hukum Newton, Dinamika Gerak, Dinamika Rotasi, Momentum dan Impuls, serta Tumbukan Lenting dan Tidak Lenting",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Tumbukan Dua Keping Hoki di Lapisan Es",
+      "text": [
+        "Dua keping hoki, Keping P bermassa 3 kg dan Keping Q bermassa 1 kg, meluncur saling mendekat pada satu garis lurus di atas permukaan es mendatar yang licin.",
+        "Sesaat sebelum bertumbukan, Keping P bergerak ke kanan dengan kelajuan 4 m/s, sedangkan Keping Q bergerak ke kiri dengan kelajuan 4 m/s."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Sistem Katrol Silinder Pejal dan Beban Gantung",
+      "text": [
+        "Sebuah katrol besar berbentuk silinder pejal homogen (<i>I</i> = (1/2)<i>MR</i><sup>2</sup>) memiliki massa <i>M</i> = 4 kg dan jari-jari <i>R</i> = 0,2 m. Katrol tersebut dapat berputar tanpa gesekan pada poros mendatar yang tetap.",
+        "Seutas tali ringan dililitkan pada tepi katrol, lalu ujung bawah tali digantungi sebuah beban bermassa <i>m</i> = 3 kg. Sistem kemudian dilepas dari keadaan diam (<i>g</i> = 10 m/s<sup>2</sup>) dan tali tidak slip terhadap katrol."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Sebuah balok meluncur di atas permukaan es mendatar yang sangat licin dengan kecepatan tetap 4 m/s ke arah timur. Berdasarkan Hukum I Newton, resultan gaya yang bekerja pada balok tersebut adalah ....",
+      "options": {
+        "A": "berarah ke timur dan sebanding dengan kecepatan balok",
+        "B": "berarah ke barat untuk mengimbangi kecepatan balok",
+        "C": "sama dengan nol karena balok bergerak lurus beraturan (kecepatan tetap)",
+        "D": "sama dengan hasil kali massa dan kelajuan balok"
+      },
+      "answer": "C",
+      "explanation": "Menurut Hukum I Newton, benda yang bergerak lurus beraturan (kecepatan <i>v</i> tetap, sehingga percepatan <i>a</i> = 0) memiliki resultan gaya sama dengan nol (Σ<i>F</i> = 0)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Gaya tetap sebesar <i>F</i> yang bekerja pada benda bermassa <i>m</i> menghasilkan percepatan 6 m/s<sup>2</sup>. Jika gaya yang sama diberikan pada benda kedua yang bermassa 3<i>m</i>, maka percepatan yang dialami benda kedua adalah ....",
+      "options": {
+        "A": "2 m/s<sup>2</sup>",
+        "B": "3 m/s<sup>2</sup>",
+        "C": "9 m/s<sup>2</sup>",
+        "D": "18 m/s<sup>2</sup>"
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan Hukum II Newton (<i>a</i> = <i>F</i> / <i>m</i>), percepatan berbanding terbalik dengan massa untuk gaya yang tetap. Jika massa menjadi 3 kali lipat, maka percepatan menjadi (1/3) × 6 = 2 m/s<sup>2</sup>."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Empat benda tegar memiliki massa <i>m</i> dan jari-jari <i>R</i> yang sama besar, yaitu: (1) bola pejal, (2) silinder pejal, (3) bola berongga tipis, dan (4) cincin tipis. Urutan benda dari yang memiliki momen inersia <b>terkecil hingga terbesar</b> terhadap sumbu simetri pusatnya adalah ....",
+      "options": {
+        "A": "(4) – (3) – (2) – (1)",
+        "B": "(1) – (2) – (3) – (4)",
+        "C": "(2) – (1) – (3) – (4)",
+        "D": "(1) – (3) – (2) – (4)"
+      },
+      "answer": "B",
+      "explanation": "Momen inersia masing-masing benda tegar adalah:<br>(1) Bola pejal: <i>I</i> = (2/5)<i>mR</i><sup>2</sup> = 0,40 <i>mR</i><sup>2</sup><br>(2) Silinder pejal: <i>I</i> = (1/2)<i>mR</i><sup>2</sup> = 0,50 <i>mR</i><sup>2</sup><br>(3) Bola berongga: <i>I</i> = (2/3)<i>mR</i><sup>2</sup> ≈ 0,67 <i>mR</i><sup>2</sup><br>(4) Cincin tipis: <i>I</i> = 1,00 <i>mR</i><sup>2</sup>.<br>Jadi urutan dari terkecil ke terbesar adalah (1) – (2) – (3) – (4)."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Sebuah benda tegar dikatakan berada dalam keadaan <b>keseimbangan statis</b> yang sempurna apabila memenuhi syarat ....",
+      "options": {
+        "A": "resultan gaya Σ<i>F</i> = 0 saja, meskipun resultan momen gaya Σ<i>τ</i> ≠ 0",
+        "B": "resultan momen gaya Σ<i>τ</i> = 0 saja, meskipun resultan gaya Σ<i>F</i> ≠ 0",
+        "C": "momen inersia benda sama dengan nol (<i>I</i> = 0)",
+        "D": "resultan gaya translasi Σ<i>F</i> = 0 dan resultan momen gaya rotasi Σ<i>τ</i> = 0 secara bersamaan"
+      },
+      "answer": "D",
+      "explanation": "Syarat keseimbangan statis benda tegar ada dua dan harus terpenuhi bersamaan: keseimbangan translasi (Σ<i>F</i> = 0) agar tidak bergeser dan keseimbangan rotasi (Σ<i>τ</i> = 0) agar tidak berputar."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Sebuah truk bermassa 4.000 kg melaju dengan kelajuan 10 m/s, sedangkan sebuah sedan bermassa 1.000 kg melaju searah dengan kelajuan 30 m/s. Perbandingan besar momentum truk terhadap momentum sedan adalah ....",
+      "options": {
+        "A": "1 : 3",
+        "B": "3 : 4",
+        "C": "4 : 3",
+        "D": "4 : 1"
+      },
+      "answer": "C",
+      "explanation": "Momentum linear <i>p</i> = <i>m v</i>:<br>• <i>p</i><sub>truk</sub> = 4.000 × 10 = 40.000 kg·m/s.<br>• <i>p</i><sub>sedan</sub> = 1.000 × 30 = 30.000 kg·m/s.<br>• Perbandingan <i>p</i><sub>truk</sub> : <i>p</i><sub>sedan</sub> = 40.000 : 30.000 = 4 : 3."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Dua kelereng yang memiliki <b>massa sama besar</b> mengalami tumbukan sentral <b>lenting sempurna</b> (<i>e</i> = 1). Jika sebelum tumbukan kelereng pertama bergerak dengan kecepatan +8 m/s dan kelereng kedua diam, maka sesaat setelah tumbukan ....",
+      "options": {
+        "A": "kelereng pertama berhenti (0 m/s) dan kelereng kedua bergerak dengan kecepatan +8 m/s",
+        "B": "kedua kelereng menempel dan bergerak bersama dengan kecepatan +4 m/s",
+        "C": "kelereng pertama memantul dengan kecepatan −4 m/s dan kelereng kedua bergerak +4 m/s",
+        "D": "kelereng pertama memantul dengan kecepatan −8 m/s dan kelereng kedua tetap diam"
+      },
+      "answer": "A",
+      "explanation": "Pada tumbukan sentral lenting sempurna (<i>e</i> = 1) antara dua benda yang <b>bermassa sama</b> (<i>m</i><sub>1</sub> = <i>m</i><sub>2</sub>), kedua benda akan saling <b>bertukar kecepatan</b>: <i>v</i><sub>1</sub>' = <i>v</i><sub>2</sub> = 0 m/s dan <i>v</i><sub>2</sub>' = <i>v</i><sub>1</sub> = +8 m/s."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah kotak perkakas bermassa 10 kg terletak di atas lantai mendatar kasar dengan koefisien gesek statis <i>μ</i><sub>s</sub> = 0,5 dan koefisien gesek kinetis <i>μ</i><sub>k</sub> = 0,3 (<i>g</i> = 10 m/s<sup>2</sup>). Jika kotak tersebut ditarik mendatar dengan gaya <i>F</i> = 60 N, maka besar gaya gesek yang bekerja pada kotak dan percepatan kotak berturut-turut adalah ....",
+      "options": {
+        "A": "<i>f</i> = 50 N dan <i>a</i> = 1,0 m/s<sup>2</sup>",
+        "B": "<i>f</i> = 30 N dan <i>a</i> = 3,0 m/s<sup>2</sup>",
+        "C": "<i>f</i> = 30 N dan <i>a</i> = 6,0 m/s<sup>2</sup>",
+        "D": "<i>f</i> = 50 N dan <i>a</i> = 3,0 m/s<sup>2</sup>"
+      },
+      "answer": "B",
+      "explanation": "Gaya normal <i>N</i> = <i>mg</i> = 100 N. Batas gesek statis maksimum: <i>f</i><sub>s,maks</sub> = <i>μ</i><sub>s</sub><i>N</i> = 0,5 × 100 = 50 N.<br>Karena <i>F</i> = 60 N &gt; 50 N, kotak sudah <b>bergerak meluncur</b> sehingga berlaku gaya gesek kinetis:<br>• <i>f</i><sub>k</sub> = <i>μ</i><sub>k</sub><i>N</i> = 0,3 × 100 = 30 N.<br>• Percepatan: <i>a</i> = (<i>F</i> − <i>f</i><sub>k</sub>) / <i>m</i> = (60 − 30) / 10 = 3,0 m/s<sup>2</sup>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "image": "p2-miring.svg",
+      "question": "Perhatikan gambar balok bermassa 5 kg yang ditarik <b>ke atas</b> sejajar bidang miring kasar (<i>θ</i> = 37°, <i>μ</i><sub>k</sub> = 0,25) dengan gaya tetap <i>F</i> = 50 N (<i>g</i> = 10 m/s<sup>2</sup>, sin 37° = 0,6, cos 37° = 0,8). Besar percepatan balok menaiki bidang miring tersebut adalah ....",
+      "options": {
+        "A": "1,0 m/s<sup>2</sup>",
+        "B": "4,0 m/s<sup>2</sup>",
+        "C": "6,0 m/s<sup>2</sup>",
+        "D": "2,0 m/s<sup>2</sup>"
+      },
+      "answer": "D",
+      "explanation": "Saat balok bergerak <b>ke atas</b> bidang miring, baik komponen berat <i>mg</i> sin 37° maupun gaya gesek kinetis <i>f</i><sub>k</sub> keduanya mengarah <b>ke bawah</b> bidang miring (melawan <i>F</i>):<br>• <i>mg</i> sin 37° = 50 × 0,6 = 30 N.<br>• <i>f</i><sub>k</sub> = <i>μ</i><sub>k</sub> <i>mg</i> cos 37° = 0,25 × 50 × 0,8 = 10 N.<br>• Σ<i>F</i> = <i>F</i> − <i>mg</i> sin 37° − <i>f</i><sub>k</sub> = 50 − 30 − 10 = 10 N.<br>• Percepatan: <i>a</i> = Σ<i>F</i> / <i>m</i> = 10 / 5 = 2,0 m/s<sup>2</sup>."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Dua balok, <i>m</i><sub>A</sub> = 2 kg dan <i>m</i><sub>B</sub> = 3 kg, bersentuhan berdampingan di atas lantai mendatar yang licin. Jika gaya mendatar <i>F</i> = 25 N mendorong balok A sehingga kedua balok bergerak bersama ke kanan, maka besar gaya kontak (dorongan) yang diberikan balok A kepada balok B adalah ....",
+      "options": {
+        "A": "10 N",
+        "B": "12 N",
+        "C": "15 N",
+        "D": "25 N"
+      },
+      "answer": "C",
+      "explanation": "• Tinjau sistem kedua balok: <i>a</i> = <i>F</i> / (<i>m</i><sub>A</sub> + <i>m</i><sub>B</sub>) = 25 / (2 + 3) = 5 m/s<sup>2</sup>.<br>• Tinjau balok B saja (yang hanya didorong oleh gaya kontak dari A): <i>N</i><sub>AB</sub> = <i>m</i><sub>B</sub> · <i>a</i> = 3 × 5 = 15 N."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Seorang penumpang bermassa 50 kg berdiri di atas timbangan badan di dalam sebuah lift (<i>g</i> = 10 m/s<sup>2</sup>). Jika timbangan menunjukkan bacaan sebesar 625 N, maka keadaan gerak lift saat itu adalah ....",
+      "options": {
+        "A": "bergerak dengan percepatan 2,5 m/s<sup>2</sup> ke arah atas",
+        "B": "bergerak dengan percepatan 2,5 m/s<sup>2</sup> ke arah bawah",
+        "C": "bergerak naik dengan kecepatan tetap 2,5 m/s",
+        "D": "bergerak dengan percepatan 1,25 m/s<sup>2</sup> ke arah atas"
+      },
+      "answer": "A",
+      "explanation": "Berat asli penumpang adalah <i>w</i> = <i>mg</i> = 500 N. Karena bacaan timbangan <i>N</i> = 625 N &gt; 500 N, percepatan lift berarah ke atas:<br><i>N</i> = <i>m</i>(<i>g</i> + <i>a</i>) → 625 = 50(10 + <i>a</i>) → 12,5 = 10 + <i>a</i> → <i>a</i> = +2,5 m/s<sup>2</sup> (ke atas)."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "image": "p2-torsi.svg",
+      "question": "Perhatikan gambar batang sepanjang 0,8 m yang dapat berputar pada poros O di ujung kirinya. Gaya <i>F</i><sub>1</sub> = 20 N bekerja tegak lurus batang pada jarak 0,4 m dari O, sedangkan gaya <i>F</i><sub>2</sub> = 30 N bekerja di ujung kanan batang (0,8 m dari O) dengan sudut 30° terhadap batang (sin 30° = 0,5). Jika arah putar berlawanan jarum jam ditetapkan positif (+), maka resultan momen gaya terhadap poros O adalah ....",
+      "options": {
+        "A": "+4,0 N·m (berlawanan jarum jam)",
+        "B": "−4,0 N·m (searah jarum jam)",
+        "C": "+20,0 N·m (berlawanan jarum jam)",
+        "D": "−16,0 N·m (searah jarum jam)"
+      },
+      "answer": "B",
+      "explanation": "• Torsi oleh <i>F</i><sub>1</sub> (memutar berlawanan jarum jam / CCW = +): <i>τ</i><sub>1</sub> = +<i>r</i><sub>1</sub><i>F</i><sub>1</sub> sin 90° = +0,4 × 20 × 1 = +8,0 N·m.<br>• Torsi oleh <i>F</i><sub>2</sub> (memutar searah jarum jam / CW = −): <i>τ</i><sub>2</sub> = −<i>r</i><sub>2</sub><i>F</i><sub>2</sub> sin 30° = −0,8 × 30 × 0,5 = −12,0 N·m.<br>• Resultan torsi: Σ<i>τ</i> = +8,0 − 12,0 = −4,0 N·m (searah jarum jam)."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sebuah silinder pejal (<i>I</i> = (1/2)<i>mR</i><sup>2</sup>) bermassa 2 kg menggelinding murni tanpa slip di atas lantai mendatar dengan kelajuan pusat massa 4 m/s. Energi kinetik total (translasi + rotasi) yang dimiliki silinder pejal tersebut adalah ....",
+      "options": {
+        "A": "8 J",
+        "B": "16 J",
+        "C": "20 J",
+        "D": "24 J"
+      },
+      "answer": "D",
+      "explanation": "Energi kinetik total benda menggelinding tanpa slip (<i>ω</i> = <i>v</i>/<i>R</i>) adalah:<br><i>E</i><sub>k,total</sub> = <i>E</i><sub>k,trans</sub> + <i>E</i><sub>k,rot</sub> = (1/2)<i>mv</i><sup>2</sup> + (1/2)((1/2)<i>mR</i><sup>2</sup>)(<i>v</i>/<i>R</i>)<sup>2</sup> = (3/4)<i>mv</i><sup>2</sup>.<br>Substitusi nilai: <i>E</i><sub>k,total</sub> = (3/4) × 2 × 4<sup>2</sup> = (3/4) × 32 = 24 J."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah papan jungkat-jungkit homogen yang ditumpu tepat di tengahnya berada dalam keadaan mendatar. Anak pertama yang beratnya 300 N duduk pada jarak 1,2 m di sebelah kiri titik tumpu. Agar jungkat-jungkit tetap seimbang mendatar, anak kedua yang beratnya 400 N harus duduk di sebelah kanan titik tumpu pada jarak ....",
+      "options": {
+        "A": "0,6 m dari titik tumpu",
+        "B": "0,8 m dari titik tumpu",
+        "C": "0,9 m dari titik tumpu",
+        "D": "1,6 m dari titik tumpu"
+      },
+      "answer": "C",
+      "explanation": "Syarat keseimbangan rotasi terhadap titik tumpu (Σ<i>τ</i> = 0):<br><i>w</i><sub>1</sub> · <i>d</i><sub>1</sub> = <i>w</i><sub>2</sub> · <i>d</i><sub>2</sub> → 300 × 1,2 = 400 × <i>d</i><sub>2</sub> → 360 = 400 <i>d</i><sub>2</sub> → <i>d</i><sub>2</sub> = 0,9 m."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah bola kasti bermassa 0,2 kg dilempar mendatar ke arah dinding kanan dengan kelajuan 15 m/s, lalu memantul balik ke arah kiri dengan kelajuan 10 m/s. Besar dan arah impuls yang diberikan dinding pada bola kasti adalah ....",
+      "options": {
+        "A": "5,0 N·s ke arah kiri",
+        "B": "5,0 N·s ke arah kanan",
+        "C": "1,0 N·s ke arah kiri",
+        "D": "2,5 N·s ke arah kiri"
+      },
+      "answer": "A",
+      "explanation": "Tetapkan arah ke kanan positif (+) dan ke kiri negatif (−): <i>v</i> = +15 m/s dan <i>v'</i> = −10 m/s.<br><i>I</i> = Δ<i>p</i> = <i>m</i>(<i>v'</i> − <i>v</i>) = 0,2 × (−10 − 15) = 0,2 × (−25) = −5,0 N·s (5,0 N·s ke arah kiri)."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "image": "p2-impuls.svg",
+      "question": "Dalam sebuah servis tenis, raket memukul bola tenis bermassa 0,06 kg yang mula-mula diam di udara. Hubungan gaya pukul <i>F</i> terhadap waktu kontak <i>t</i> ditunjukkan oleh grafik segitiga di atas. Kelajuan bola tenis tepat saat lepas dari senar raket pada <i>t</i> = 0,04 s adalah ....",
+      "options": {
+        "A": "25 m/s",
+        "B": "50 m/s",
+        "C": "75 m/s",
+        "D": "100 m/s"
+      },
+      "answer": "B",
+      "explanation": "Impuls sama dengan luas segitiga di bawah grafik <i>F</i>–<i>t</i>:<br>• <i>I</i> = (1/2) × alas × tinggi = (1/2) × 0,04 × 150 = 3,0 N·s.<br>• Karena bola mula-mula diam (<i>v</i> = 0): <i>I</i> = <i>m v'</i> → <i>v'</i> = 3,0 / 0,06 = 50 m/s."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Sebuah bola karet dijatuhkan bebas dari ketinggian <i>h</i><sub>0</sub> di atas lantai dan memantul berulang-ulang. Jika pada pantulan <b>kedua</b> bola mencapai ketinggian maksimum <i>h</i><sub>2</sub> = 81 cm dan koefisien restitusi antara bola dan lantai adalah <i>e</i> = 0,6, maka ketinggian awal <i>h</i><sub>0</sub> saat bola dijatuhkan adalah ....",
+      "options": {
+        "A": "1,35 m",
+        "B": "2,25 m",
+        "C": "3,60 m",
+        "D": "6,25 m"
+      },
+      "answer": "D",
+      "explanation": "Setiap kali memantul, tinggi pantulan dikalikan dengan <i>e</i><sup>2</sup>: <i>h</i><sub>1</sub> = <i>e</i><sup>2</sup><i>h</i><sub>0</sub> dan <i>h</i><sub>2</sub> = <i>e</i><sup>4</sup><i>h</i><sub>0</sub>.<br>Untuk <i>e</i> = 0,6 = 3/5, nilai <i>e</i><sup>4</sup> = (3/5)<sup>4</sup> = 81 / 625.<br>Maka <i>h</i><sub>0</sub> = <i>h</i><sub>2</sub> / <i>e</i><sup>4</sup> = 0,81 m × (625 / 81) = 6,25 m."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage_id": "teks1",
+      "question": "Berdasarkan teks, jika kedua keping hoki bertumbukan <b>tidak lenting sama sekali</b> (<i>e</i> = 0) sehingga menempel sesudah tumbukan, maka kecepatan gabungan kedua keping sesaat setelah tumbukan adalah ....",
+      "options": {
+        "A": "1,0 m/s ke arah kanan",
+        "B": "2,0 m/s ke arah kiri",
+        "C": "2,0 m/s ke arah kanan",
+        "D": "4,0 m/s ke arah kanan"
+      },
+      "answer": "C",
+      "explanation": "Ambil arah ke kanan positif (+): <i>v</i><sub>P</sub> = +4 m/s dan <i>v</i><sub>Q</sub> = −4 m/s.<br>• Momentum awal total: <i>p</i><sub>awal</sub> = 3(+4) + 1(−4) = 12 − 4 = +8 kg·m/s.<br>• Saat menempel (<i>e</i> = 0): (<i>m</i><sub>P</sub> + <i>m</i><sub>Q</sub>)<i>v'</i> = +8 → (3 + 1)<i>v'</i> = +8 → <i>v'</i> = +2,0 m/s (2,0 m/s ke arah kanan)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage_id": "teks1",
+      "question": "Berdasarkan teks, apabila tumbukan antara Keping P dan Keping Q berlangsung <b>lenting sebagian</b> dengan koefisien restitusi <i>e</i> = 0,5, maka kecepatan Keping P dan Keping Q sesaat setelah tumbukan adalah ....",
+      "options": {
+        "A": "<i>v</i><sub>P</sub>' = 1,0 m/s ke kanan dan <i>v</i><sub>Q</sub>' = 5,0 m/s ke kanan",
+        "B": "<i>v</i><sub>P</sub>' = 0 m/s dan <i>v</i><sub>Q</sub>' = 8,0 m/s ke kanan",
+        "C": "<i>v</i><sub>P</sub>' = 1,0 m/s ke kiri dan <i>v</i><sub>Q</sub>' = 3,0 m/s ke kanan",
+        "D": "<i>v</i><sub>P</sub>' = 2,0 m/s ke kanan dan <i>v</i><sub>Q</sub>' = 6,0 m/s ke kanan"
+      },
+      "answer": "A",
+      "explanation": "① Kekekalan momentum: 3<i>v</i><sub>P</sub>' + 1<i>v</i><sub>Q</sub>' = +8 → <i>v</i><sub>Q</sub>' = 8 − 3<i>v</i><sub>P</sub>'.<br>② Restitusi (<i>e</i> = 0,5): <i>v</i><sub>Q</sub>' − <i>v</i><sub>P</sub>' = 0,5 × (4 − (−4)) = 4.<br>③ Substitusi <i>v</i><sub>Q</sub>': (8 − 3<i>v</i><sub>P</sub>') − <i>v</i><sub>P</sub>' = 4 → 4<i>v</i><sub>P</sub>' = 4 → <i>v</i><sub>P</sub>' = +1,0 m/s (ke kanan) dan <i>v</i><sub>Q</sub>' = 1 + 4 = +5,0 m/s (ke kanan)."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage_id": "teks2",
+      "question": "Berdasarkan teks, dengan memperhitungkan momen inersia katrol silinder pejal (<i>M</i> = 4 kg), percepatan turunnya beban <i>m</i> = 3 kg adalah ....",
+      "options": {
+        "A": "4,28 m/s<sup>2</sup>",
+        "B": "6,00 m/s<sup>2</sup>",
+        "C": "7,50 m/s<sup>2</sup>",
+        "D": "10,0 m/s<sup>2</sup>"
+      },
+      "answer": "B",
+      "explanation": "• Tinjau rotasi katrol silinder pejal (<i>τ</i> = <i>Iα</i> dengan <i>α</i> = <i>a</i>/<i>R</i>):<br><i>R T</i> = ((1/2)<i>MR</i><sup>2</sup>)(<i>a</i>/<i>R</i>) → <i>T</i> = (1/2)<i>M a</i>.<br>• Tinjau translasi beban <i>m</i> yang bergerak turun: <i>mg</i> − <i>T</i> = <i>ma</i>.<br>• Substitusi <i>T</i>: <i>mg</i> = (<i>m</i> + (1/2)<i>M</i>)<i>a</i> → <i>a</i> = 30 / (3 + (1/2)(4)) = 30 / 5 = 6,00 m/s<sup>2</sup>."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage_id": "teks2",
+      "question": "Berdasarkan teks, besar tegangan tali <i>T</i> dan percepatan sudut katrol <i>α</i> selama beban bergerak turun berturut-turut adalah ....",
+      "options": {
+        "A": "<i>T</i> = 18 N dan <i>α</i> = 20 rad/s<sup>2</sup>",
+        "B": "<i>T</i> = 12 N dan <i>α</i> = 15 rad/s<sup>2</sup>",
+        "C": "<i>T</i> = 15 N dan <i>α</i> = 30 rad/s<sup>2</sup>",
+        "D": "<i>T</i> = 12 N dan <i>α</i> = 30 rad/s<sup>2</sup>"
+      },
+      "answer": "D",
+      "explanation": "Dari soal sebelumnya diperoleh percepatan linear <i>a</i> = 6,0 m/s<sup>2</sup>:<br>• Tegangan tali: <i>T</i> = (1/2)<i>M a</i> = (1/2)(4)(6,0) = 12 N (atau dari <i>T</i> = <i>m</i>(<i>g</i> − <i>a</i>) = 3(10 − 6) = 12 N).<br>• Percepatan sudut katrol: <i>α</i> = <i>a</i> / <i>R</i> = 6,0 / 0,2 = 30 rad/s<sup>2</sup>."
+    }
+  ]
+}

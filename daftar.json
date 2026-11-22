@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T18:42:23",
+  "generated": "2026-11-22T14:13:28",
   "kuis": [
     {
       "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah",
@@ -998,6 +998,30 @@
       "path": "Kelas11/Fisika/01 Vektor/soal.json"
     },
     {
+      "title": "Fisika Kelas XI - Vektor (Paket 2)",
+      "topic": "Vektor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "01 Vektor"
+      ],
+      "path": "Kelas11/Fisika/01 Vektor/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Vektor (Paket 3)",
+      "topic": "Vektor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "01 Vektor"
+      ],
+      "path": "Kelas11/Fisika/01 Vektor/soal_paket_3.json"
+    },
+    {
       "title": "Fisika Kelas XI - Kinematika",
       "topic": "Kinematika: Gerak Lurus, Gerak Relatif, Gerak Parabola, dan Gerak Melingkar Beraturan",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -1008,6 +1032,30 @@
         "02 Kinematika"
       ],
       "path": "Kelas11/Fisika/02 Kinematika/soal.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Kinematika (Paket 2)",
+      "topic": "Kinematika: Gerak Lurus, Gerak Relatif, Gerak Parabola, dan Gerak Melingkar Beraturan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "02 Kinematika"
+      ],
+      "path": "Kelas11/Fisika/02 Kinematika/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Kinematika (Paket 3)",
+      "topic": "Kinematika: Gerak Lurus, Gerak Relatif, Gerak Parabola, dan Gerak Melingkar Beraturan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "02 Kinematika"
+      ],
+      "path": "Kelas11/Fisika/02 Kinematika/soal_paket_3.json"
     },
     {
       "title": "Fisika Kelas XI - Dinamika Gerak Partikel",
@@ -1022,6 +1070,30 @@
       "path": "Kelas11/Fisika/03 Dinamika Gerak Partikel/soal.json"
     },
     {
+      "title": "Fisika Kelas XI - Dinamika Gerak Partikel (Paket 2)",
+      "topic": "Dinamika Gerak Partikel: Hukum Newton, Jenis-Jenis Gaya, Momentum dan Impuls, serta Gerak Rotasi",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "03 Dinamika Gerak Partikel"
+      ],
+      "path": "Kelas11/Fisika/03 Dinamika Gerak Partikel/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Dinamika Gerak Partikel (Paket 3)",
+      "topic": "Dinamika Gerak Partikel: Hukum Newton, Jenis-Jenis Gaya, Momentum dan Impuls, serta Gerak Rotasi",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "03 Dinamika Gerak Partikel"
+      ],
+      "path": "Kelas11/Fisika/03 Dinamika Gerak Partikel/soal_paket_3.json"
+    },
+    {
       "title": "Fisika Kelas XI - Fluida",
       "topic": "Fluida Statis dan Fluida Dinamis",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -1032,6 +1104,30 @@
         "04 Fluida"
       ],
       "path": "Kelas11/Fisika/04 Fluida/soal.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Fluida (Paket 2)",
+      "topic": "Fluida Statis dan Fluida Dinamis",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "04 Fluida"
+      ],
+      "path": "Kelas11/Fisika/04 Fluida/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Fluida (Paket 3)",
+      "topic": "Fluida Statis dan Fluida Dinamis",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "04 Fluida"
+      ],
+      "path": "Kelas11/Fisika/04 Fluida/soal_paket_3.json"
     },
     {
       "title": "Fisika Kelas XI - Gelombang, Bunyi, dan Cahaya",
@@ -1046,6 +1142,30 @@
       "path": "Kelas11/Fisika/05 Gelombang, Bunyi, dan Cahaya/soal.json"
     },
     {
+      "title": "Fisika Kelas XI - Gelombang, Bunyi, dan Cahaya (Paket 2)",
+      "topic": "Gelombang, Gelombang Bunyi, dan Gelombang Cahaya",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "05 Gelombang, Bunyi, dan Cahaya"
+      ],
+      "path": "Kelas11/Fisika/05 Gelombang, Bunyi, dan Cahaya/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Gelombang, Bunyi, dan Cahaya (Paket 3)",
+      "topic": "Gelombang, Gelombang Bunyi, dan Gelombang Cahaya",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "05 Gelombang, Bunyi, dan Cahaya"
+      ],
+      "path": "Kelas11/Fisika/05 Gelombang, Bunyi, dan Cahaya/soal_paket_3.json"
+    },
+    {
       "title": "Fisika Kelas XI - Kalor",
       "topic": "Suhu, Kalor, Perubahan Wujud, Pemuaian, dan Perpindahan Kalor",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -1058,6 +1178,30 @@
       "path": "Kelas11/Fisika/06 Kalor/soal.json"
     },
     {
+      "title": "Fisika Kelas XI - Kalor (Paket 2)",
+      "topic": "Suhu, Kalor, Perubahan Wujud, Pemuaian, dan Perpindahan Kalor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "06 Kalor"
+      ],
+      "path": "Kelas11/Fisika/06 Kalor/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Kalor (Paket 3)",
+      "topic": "Suhu, Kalor, Perubahan Wujud, Pemuaian, dan Perpindahan Kalor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "06 Kalor"
+      ],
+      "path": "Kelas11/Fisika/06 Kalor/soal_paket_3.json"
+    },
+    {
       "title": "Fisika Kelas XI - Termodinamika",
       "topic": "Gas Ideal, Proses dan Hukum-Hukum Termodinamika, Mesin Kalor, dan Pompa Kalor",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -1068,6 +1212,66 @@
         "07 Termodinamika"
       ],
       "path": "Kelas11/Fisika/07 Termodinamika/soal.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Termodinamika (Paket 2)",
+      "topic": "Gas Ideal, Proses dan Hukum-Hukum Termodinamika, Mesin Kalor, dan Pompa Kalor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "07 Termodinamika"
+      ],
+      "path": "Kelas11/Fisika/07 Termodinamika/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Termodinamika (Paket 3)",
+      "topic": "Gas Ideal, Proses dan Hukum-Hukum Termodinamika, Mesin Kalor, dan Pompa Kalor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "07 Termodinamika"
+      ],
+      "path": "Kelas11/Fisika/07 Termodinamika/soal_paket_3.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Dinamika, Rotasi, Momentum, dan Tumbukan",
+      "topic": "Hukum-Hukum Newton, Dinamika Gerak, Dinamika Rotasi, Momentum dan Impuls, serta Tumbukan Lenting dan Tidak Lenting",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "08 Dinamika, Rotasi, Momentum, dan Tumbukan"
+      ],
+      "path": "Kelas11/Fisika/08 Dinamika, Rotasi, Momentum, dan Tumbukan/soal.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Dinamika, Rotasi, Momentum, dan Tumbukan (Paket 2)",
+      "topic": "Hukum-Hukum Newton, Dinamika Gerak, Dinamika Rotasi, Momentum dan Impuls, serta Tumbukan Lenting dan Tidak Lenting",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "08 Dinamika, Rotasi, Momentum, dan Tumbukan"
+      ],
+      "path": "Kelas11/Fisika/08 Dinamika, Rotasi, Momentum, dan Tumbukan/soal_paket_2.json"
+    },
+    {
+      "title": "Fisika Kelas XI - Dinamika, Rotasi, Momentum, dan Tumbukan (Paket 3)",
+      "topic": "Hukum-Hukum Newton, Dinamika Gerak, Dinamika Rotasi, Momentum dan Impuls, serta Tumbukan Lenting dan Tidak Lenting",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Fisika",
+      "topik": [
+        "08 Dinamika, Rotasi, Momentum, dan Tumbukan"
+      ],
+      "path": "Kelas11/Fisika/08 Dinamika, Rotasi, Momentum, dan Tumbukan/soal_paket_3.json"
     },
     {
       "title": "Kimia Kelas XI - Struktur Atom dan Sistem Periodik Unsur",
@@ -1190,6 +1394,30 @@
       "path": "Kelas11/Matematika/01 Analisis Data Bivariat/soal.json"
     },
     {
+      "title": "Matematika Kelas XI - Analisis Data Bivariat (Paket 2)",
+      "topic": "Tabel Silang, Frekuensi Relatif Bersyarat, Korelasi, dan Garis Best-Fit",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "01 Analisis Data Bivariat"
+      ],
+      "path": "Kelas11/Matematika/01 Analisis Data Bivariat/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas XI - Analisis Data Bivariat (Paket 3)",
+      "topic": "Tabel Silang, Frekuensi Relatif Bersyarat, Korelasi, dan Garis Best-Fit",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "01 Analisis Data Bivariat"
+      ],
+      "path": "Kelas11/Matematika/01 Analisis Data Bivariat/soal_paket_3.json"
+    },
+    {
       "title": "Matematika Kelas XI - Komposisi Fungsi dan Fungsi Invers",
       "topic": "Operasi Fungsi, Komposisi Fungsi, dan Fungsi Invers",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -1200,6 +1428,30 @@
         "02 Komposisi Fungsi dan Fungsi Invers"
       ],
       "path": "Kelas11/Matematika/02 Komposisi Fungsi dan Fungsi Invers/soal.json"
+    },
+    {
+      "title": "Matematika Kelas XI - Komposisi Fungsi dan Fungsi Invers (Paket 2)",
+      "topic": "Operasi Fungsi, Komposisi Fungsi, dan Fungsi Invers",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "02 Komposisi Fungsi dan Fungsi Invers"
+      ],
+      "path": "Kelas11/Matematika/02 Komposisi Fungsi dan Fungsi Invers/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas XI - Komposisi Fungsi dan Fungsi Invers (Paket 3)",
+      "topic": "Operasi Fungsi, Komposisi Fungsi, dan Fungsi Invers",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "02 Komposisi Fungsi dan Fungsi Invers"
+      ],
+      "path": "Kelas11/Matematika/02 Komposisi Fungsi dan Fungsi Invers/soal_paket_3.json"
     },
     {
       "title": "Matematika Kelas XI - Transformasi Fungsi",
@@ -1214,6 +1466,30 @@
       "path": "Kelas11/Matematika/03 Transformasi Fungsi/soal.json"
     },
     {
+      "title": "Matematika Kelas XI - Transformasi Fungsi (Paket 2)",
+      "topic": "Pergeseran, Pencerminan, Peregangan, Pemampatan, dan Pemodelan Fungsi",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "03 Transformasi Fungsi"
+      ],
+      "path": "Kelas11/Matematika/03 Transformasi Fungsi/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas XI - Transformasi Fungsi (Paket 3)",
+      "topic": "Pergeseran, Pencerminan, Peregangan, Pemampatan, dan Pemodelan Fungsi",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "03 Transformasi Fungsi"
+      ],
+      "path": "Kelas11/Matematika/03 Transformasi Fungsi/soal_paket_3.json"
+    },
+    {
       "title": "Matematika Kelas XI - Lingkaran",
       "topic": "Sudut pada Lingkaran, Garis Singgung, dan Tali Busur",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -1224,6 +1500,30 @@
         "04 Lingkaran"
       ],
       "path": "Kelas11/Matematika/04 Lingkaran/soal.json"
+    },
+    {
+      "title": "Matematika Kelas XI - Lingkaran (Paket 2)",
+      "topic": "Sudut Lingkaran, Persamaan Lingkaran, Garis Singgung, dan Dua Lingkaran",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "04 Lingkaran"
+      ],
+      "path": "Kelas11/Matematika/04 Lingkaran/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas XI - Lingkaran (Paket 3)",
+      "topic": "Sudut Lingkaran, Persamaan Lingkaran, Garis Singgung, dan Dua Lingkaran",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 11",
+      "mapel": "Matematika",
+      "topik": [
+        "04 Lingkaran"
+      ],
+      "path": "Kelas11/Matematika/04 Lingkaran/soal_paket_3.json"
     },
     {
       "title": "Biologi Kelas XII - Enzim",

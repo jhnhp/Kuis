@@ -1,0 +1,293 @@
+{
+  "title": "Matematika Kelas XI - Analisis Data Bivariat (Paket 2)",
+  "topic": "Tabel Silang, Frekuensi Relatif Bersyarat, Korelasi, dan Garis Best-Fit",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Kebiasaan Sarapan dan Fokus Belajar",
+      "text": [
+        "Survei di SMA Nusantara terhadap 200 siswa kelas XI mencatat kebiasaan sarapan dan tingkat fokus pada jam pelajaran pertama.",
+        "Dari 120 siswa yang rutin sarapan, 84 merasa sangat fokus, 24 cukup fokus, dan 12 kurang fokus. Dari 80 siswa yang jarang sarapan, 28 merasa sangat fokus, 28 cukup fokus, dan 24 kurang fokus."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Ketinggian Tempat dan Suhu Udara",
+      "text": [
+        "Tim geografi pelajar mengukur suhu udara rata-rata siang hari y (°C) pada lima pos pendakian di lereng sebuah gunung dengan ketinggian x (dalam ratusan meter di atas permukaan laut): (4, 28), (8, 25), (12, 23), (16, 21), dan (20, 18).",
+        "Model regresi linear data tersebut adalah ŷ = 30,2 − 0,6x dengan koefisien korelasi r = −0,997 pada rentang pengamatan 400 m hingga 2.000 m."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Seorang pustakawan mencatat nomor kode rak buku dan lama peminjaman (dalam hari) untuk setiap transaksi. Pasangan jenis data bivariat yang tepat adalah ....",
+      "options": {
+        "A": "kategorikal dan numerikal",
+        "B": "keduanya data univariat",
+        "C": "numerikal dan numerikal",
+        "D": "kategorikal dan kategorikal"
+      },
+      "answer": "A",
+      "explanation": "Nomor kode rak meskipun berupa angka hanyalah label lokasi yang tidak bermakna jika dioperasikan secara aritmetika, sehingga termasuk data kategorikal.<br>Lama peminjaman (hari) merupakan hasil pengukuran/pencacahan yang bermakna jika dirata-rata, sehingga termasuk data numerikal.<br>Pengecoh numerikal dan numerikal muncul karena terkecoh oleh kode rak yang ditulis dengan angka."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Seorang petani meneliti apakah dosis pupuk organik (kg/petak) memengaruhi hasil panen cabai (kg/petak). Variabel bebas dan penyajian grafik yang paling tepat adalah ....",
+      "options": {
+        "A": "dosis pupuk sebagai variabel bebas; disajikan dengan tabel silang",
+        "B": "dosis pupuk sebagai variabel bebas; disajikan dengan diagram pencar",
+        "C": "hasil panen sebagai variabel bebas; disajikan dengan diagram batang bertumpuk",
+        "D": "hasil panen sebagai variabel bebas; disajikan dengan diagram pencar"
+      },
+      "answer": "B",
+      "explanation": "Dosis pupuk merupakan variabel penjelas yang diduga memengaruhi hasil panen, sehingga dosis pupuk adalah variabel bebas (x) dan hasil panen adalah variabel terikat (y).<br>Karena kedua variabel bersifat numerikal, hubungan keduanya paling tepat disajikan menggunakan diagram pencar.<br>Tabel silang dan diagram batang bertumpuk digunakan untuk pasangan variabel kategorikal."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Data kedatangan siswa di dua gedung sekolah disajikan dalam matriks berordo 2 × 2 (baris 1: naik angkutan umum, baris 2: naik motor; kolom 1: tepat waktu, kolom 2: terlambat). Gedung Utara memiliki matriks baris pertama [42  8] dan baris kedua [55  15], sedangkan Gedung Selatan memiliki baris pertama [38  12] dan baris kedua [45  5]. Jika kedua matriks dijumlahkan, banyak siswa naik angkutan umum yang terlambat di kedua gedung seluruhnya adalah ....",
+      "options": {
+        "A": "13 siswa",
+        "B": "20 siswa",
+        "C": "27 siswa",
+        "D": "80 siswa"
+      },
+      "answer": "B",
+      "explanation": "Siswa naik angkutan umum yang terlambat berada pada baris 1 kolom 2.<br>Jumlahkan elemen seletak pada baris 1 kolom 2: 8 + 12 = 20 siswa.<br>Pengecoh 80 siswa adalah jumlah elemen baris 1 kolom 1 (tepat waktu), sedangkan 27 siswa keliru menjumlahkan elemen baris yang berbeda (12 + 15)."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "image": "p2-pencar.svg",
+      "question": "Diagram pencar pada gambar menunjukkan hubungan kecepatan mobil (km/jam) dan efisiensi bahan bakar (km/L). Bentuk hubungan kedua variabel tersebut adalah ....",
+      "options": {
+        "A": "korelasi negatif kuat",
+        "B": "tidak ada pola sama sekali",
+        "C": "tidak linear (berbentuk kurva)",
+        "D": "korelasi positif kuat"
+      },
+      "answer": "C",
+      "explanation": "Titik-titik pada diagram pencar mula-mula naik hingga mencapai puncak di sekitar 70 km/jam, lalu turun kembali pada kecepatan yang lebih tinggi.<br>Pola seperti ini jelas teratur, tetapi melengkung sehingga disebut hubungan tidak linear (berbentuk kurva).<br>Pengecoh korelasi positif kuat atau negatif kuat keliru karena arah titik berubah dari naik menjadi turun."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Pada suatu diagram pencar, sebagian besar titik data terletak di kuadran kiri bawah dan kanan atas relatif terhadap titik rata-rata (x̄, ȳ). Tanda kovarians Cov(X, Y) data tersebut adalah ....",
+      "options": {
+        "A": "tidak dapat ditentukan tandanya",
+        "B": "selalu nol",
+        "C": "positif",
+        "D": "negatif"
+      },
+      "answer": "C",
+      "explanation": "Di kanan atas titik (x̄, ȳ), nilai (x<sub>i</sub> − x̄) &gt; 0 dan (y<sub>i</sub> − ȳ) &gt; 0 sehingga hasil kalinya positif.<br>Di kiri bawah titik (x̄, ȳ), keduanya negatif sehingga hasil kalinya juga positif.<br>Karena rata-rata hasil kali simpangannya didominasi bilangan positif, Cov(X, Y) bertanda positif. Pengecoh negatif berlaku jika titik dominan di kiri atas dan kanan bawah."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Garis regresi linear suatu data adalah ŷ = 15 + 2,5x. Jika salah satu titik pengamatan adalah (6, 28), maka nilai residual titik tersebut adalah ....",
+      "options": {
+        "A": "−2",
+        "B": "2",
+        "C": "13",
+        "D": "30"
+      },
+      "answer": "A",
+      "explanation": "Hitung nilai prediksi saat x = 6: ŷ = 15 + 2,5 × 6 = 15 + 15 = 30.<br>Residual dihitung dengan e = y − ŷ = 28 − 30 = −2 (titik berada 2 satuan di bawah garis).<br>Pengecoh 2 muncul jika terbalik menghitung ŷ − y, sedangkan 30 adalah nilai prediksinya, bukan residual."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Survei terhadap 200 pengunjung perpustakaan mencatat pilihan format bacaan. Dari 120 pengunjung pelajar, 72 memilih buku cetak dan 48 memilih buku digital. Dari 80 pengunjung mahasiswa, 32 memilih buku cetak dan 48 memilih buku digital. Frekuensi relatif bersyarat pengunjung yang memilih buku digital pada kelompok mahasiswa adalah ....",
+      "options": {
+        "A": "24%",
+        "B": "40%",
+        "C": "50%",
+        "D": "60%"
+      },
+      "answer": "D",
+      "explanation": "Frekuensi relatif bersyarat pada kelompok mahasiswa dihitung dengan membagi banyak mahasiswa pemilih buku digital dengan jumlah seluruh mahasiswa:<br>48/80 × 100% = 60%.<br>Pengecoh 24% adalah 48/200 (frekuensi relatif terhadap total), 50% adalah 48/96 (bersyarat kolom buku digital), dan 40% adalah proporsi buku digital pada kelompok pelajar (48/120)."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Kovarians Cov(X, Y) dari lima pasang data (1, 9), (2, 6), (3, 6), (4, 5), dan (5, 4) adalah ....",
+      "options": {
+        "A": "2,2",
+        "B": "−0,44",
+        "C": "−2,2",
+        "D": "−11"
+      },
+      "answer": "C",
+      "explanation": "Rata-rata: x̄ = (1 + 2 + 3 + 4 + 5)/5 = 3 dan ȳ = (9 + 6 + 6 + 5 + 4)/5 = 6.<br>Hasil kali simpangan (x<sub>i</sub> − x̄)(y<sub>i</sub> − ȳ): (−2)(3) = −6; (−1)(0) = 0; (0)(0) = 0; (1)(−1) = −1; (2)(−2) = −4.<br>Jumlahnya −6 + 0 + 0 − 1 − 4 = −11, sehingga Cov(X, Y) = −11/5 = −2,2.<br>Pengecoh −11 lupa membagi dengan n = 5, sedangkan 2,2 keliru tanda."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Data jarak rumah ke stasiun (X) dan harga sewa kamar bulanan (Y) memiliki Cov(X, Y) = −12, simpangan baku σ<sub>x</sub> = 4, dan σ<sub>y</sub> = 5. Nilai koefisien korelasi Pearson r beserta kategori kekuatannya adalah ....",
+      "options": {
+        "A": "r = −0,60 (korelasi negatif kuat)",
+        "B": "r = 0,60 (korelasi positif sedang)",
+        "C": "r = −1,33 (korelasi negatif kuat)",
+        "D": "r = −0,60 (korelasi negatif sedang)"
+      },
+      "answer": "D",
+      "explanation": "Koefisien korelasi Pearson: r = Cov(X, Y)/(σ<sub>x</sub> · σ<sub>y</sub>) = −12/(4 × 5) = −12/20 = −0,60.<br>Tanda negatif menunjukkan arah berlawanan, dan |r| = 0,60 berada pada rentang 0,3 ≤ |r| &lt; 0,7 sehingga tergolong korelasi negatif sedang.<br>Pengecoh −1,33 keliru menjumlahkan σ<sub>x</sub> + σ<sub>y</sub> = 9 (sekaligus mustahil karena |r| tidak boleh melebihi 1)."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Garis regresi linear suatu data adalah ŷ = 5 + 2,5x. Jika rata-rata nilai variabel terikat adalah ȳ = 30, maka rata-rata nilai variabel bebas x̄ adalah ....",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "14",
+        "D": "80"
+      },
+      "answer": "A",
+      "explanation": "Garis regresi kuadrat terkecil selalu melalui titik rata-rata (x̄, ȳ), sehingga ȳ = 5 + 2,5x̄.<br>30 = 5 + 2,5x̄ ⇔ 2,5x̄ = 25 ⇔ x̄ = 10.<br>Pengecoh 14 keliru menambahkan 5 (35/2,5), 12 lupa mengurangkan intersep 5, dan 80 terbalik memasukkan 30 sebagai x."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Persamaan garis regresi hubungan usia laptop dalam tahun (x) dan harga jual bekas dalam juta rupiah (y) adalah ŷ = 12,4 − 1,35x. Arti bilangan −1,35 pada model tersebut adalah ....",
+      "options": {
+        "A": "setiap bertambah 1 tahun usia laptop, prediksi harga jual bekas turun Rp1.350.000,00",
+        "B": "koefisien korelasi antara usia laptop dan harga jual adalah −1,35",
+        "C": "setiap harga jual turun Rp1.000.000,00, usia laptop bertambah 1,35 tahun",
+        "D": "harga laptop baru saat usia 0 tahun adalah Rp1.350.000,00"
+      },
+      "answer": "A",
+      "explanation": "Pada persamaan ŷ = a + bx, gradien b = −1,35 menyatakan perubahan prediksi y (dalam juta rupiah) untuk setiap kenaikan 1 satuan x (1 tahun).<br>Jadi setiap bertambah 1 tahun usia laptop, prediksi harga jual turun 1,35 juta rupiah atau Rp1.350.000,00.<br>Harga saat x = 0 adalah intersep 12,4 juta rupiah, sedangkan koefisien korelasi tidak mungkin bernilai −1,35."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "image": "p2-residual.svg",
+      "question": "Gambar berikut menampilkan plot residual e = y − ŷ terhadap variabel x dari suatu model garis regresi linear. Kesimpulan yang paling tepat mengenai kecocokan model linear tersebut adalah ....",
+      "options": {
+        "A": "garis regresi pasti salah hitung karena terdapat residual bernilai negatif",
+        "B": "model linear kurang cocok karena titik residual membentuk pola melengkung yang teratur",
+        "C": "model linear sangat cocok karena pola melengkung menunjukkan korelasi yang kuat",
+        "D": "model linear sangat cocok karena titik residual tersebar di atas dan di bawah garis e = 0"
+      },
+      "answer": "B",
+      "explanation": "Model regresi linear dikatakan cocok apabila titik-titik pada plot residual menyebar acak tanpa pola di sekitar garis e = 0.<br>Pada gambar, residual membentuk pola busur melengkung (negatif di kiri dan kanan, positif di tengah), yang menandakan hubungan sebenarnya tidak linear.<br>Keberadaan residual negatif adalah hal wajar karena pada garis kuadrat terkecil jumlah seluruh residual selalu nol."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Penelitian hubungan banyak jam latihan mingguan dan waktu tempuh lari 100 meter menghasilkan koefisien korelasi r = −0,80. Persentase variasi waktu tempuh yang dipengaruhi oleh faktor lain di luar jam latihan adalah ....",
+      "options": {
+        "A": "80%",
+        "B": "64%",
+        "C": "36%",
+        "D": "20%"
+      },
+      "answer": "C",
+      "explanation": "Koefisien determinasi r<sup>2</sup> = (−0,80)<sup>2</sup> = 0,64 = 64%, artinya 64% variasi waktu tempuh dapat dijelaskan oleh hubungan linear dengan jam latihan.<br>Sisanya, 1 − r<sup>2</sup> = 100% − 64% = 36%, dipengaruhi oleh faktor lain di luar model atau variasi acak.<br>Pengecoh 64% adalah bagian yang dijelaskan model, sedangkan 20% keliru menghitung 100% − 80% tanpa menguadratkan r."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Pengamatan hubungan suhu ruang penyimpanan x (°C) dan daya tumbuh benih y menghasilkan koefisien korelasi Pearson r = 0,02, padahal pada diagram pencar titik-titiknya membentuk lengkungan parabola yang sangat rapi. Pernyataan yang tepat adalah ....",
+      "options": {
+        "A": "suhu dan daya tumbuh benih sama sekali tidak berhubungan karena r mendekati 0",
+        "B": "r ≈ 0 hanya menunjukkan tidak ada hubungan linear, sedangkan hubungan tidak linear tetap mungkin kuat",
+        "C": "garis regresi linear tetap dapat memprediksi daya tumbuh benih dengan sangat akurat",
+        "D": "nilai r pasti salah hitung karena setiap data berpola rapi memiliki |r| mendekati 1"
+      },
+      "answer": "B",
+      "explanation": "Koefisien korelasi Pearson r hanya mengukur kekuatan hubungan berbentuk garis lurus (linear).<br>Pada pola parabola simetris, tren naik di kiri dan tren turun di kanan saling meniadakan sehingga r mendekati 0 meskipun hubungan fungsionalnya sangat kuat.<br>Karena itu, kita harus selalu memeriksa diagram pencar dan tidak menyimpulkan tidak ada hubungan hanya dari r ≈ 0."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Diketahui lima pasangan data (x, y): (1, 12), (2, 10), (3, 9), (4, 6), dan (5, 3). Persamaan garis regresi linear metode kuadrat terkecil untuk data tersebut adalah ....",
+      "options": {
+        "A": "ŷ = 14,6 + 2,2x",
+        "B": "ŷ = 14,0 − 2,0x",
+        "C": "ŷ = 14,6 − 2,2x",
+        "D": "ŷ = 1,4 − 2,2x"
+      },
+      "answer": "C",
+      "explanation": "Diperoleh n = 5, Σx = 15, Σy = 40, Σxy = 12 + 20 + 27 + 24 + 15 = 98, dan Σx<sup>2</sup> = 55.<br>Gradien b = (5 × 98 − 15 × 40)/(5 × 55 − 15<sup>2</sup>) = (490 − 600)/(275 − 225) = −110/50 = −2,2.<br>Dengan x̄ = 3 dan ȳ = 8, intersep a = ȳ − bx̄ = 8 − (−2,2)(3) = 8 + 6,6 = 14,6. Jadi ŷ = 14,6 − 2,2x.<br>Pengecoh ŷ = 1,4 − 2,2x keliru menghitung 8 − 6,6 karena lupa tanda negatif pada b."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Lima pasang data (x, y) dimodelkan dengan garis regresi kuadrat terkecil ŷ = 4 + 3x. Empat titik data pertama memiliki residual berturut-turut +1,5; −2,0; +0,5; dan +1,0. Jika nilai x titik kelima adalah 6, maka nilai pengamatan y titik kelima adalah ....",
+      "options": {
+        "A": "24",
+        "B": "23",
+        "C": "22",
+        "D": "21"
+      },
+      "answer": "D",
+      "explanation": "Pada garis regresi kuadrat terkecil, jumlah seluruh residual selalu tepat nol: Σe<sub>i</sub> = 0.<br>1,5 − 2,0 + 0,5 + 1,0 + e<sub>5</sub> = 0 ⇔ 1,0 + e<sub>5</sub> = 0 ⇔ e<sub>5</sub> = −1,0.<br>Prediksi pada x = 6 adalah ŷ<sub>5</sub> = 4 + 3(6) = 22. Karena e<sub>5</sub> = y<sub>5</sub> − ŷ<sub>5</sub>, maka y<sub>5</sub> = 22 + (−1,0) = 21.<br>Pengecoh 23 keliru menambahkan +1 (terbalik tanda residual), sedangkan 22 menganggap residual titik kelima bernilai 0."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, selisih frekuensi relatif bersyarat siswa yang merasa sangat fokus antara kelompok rutin sarapan dan kelompok jarang sarapan adalah ....",
+      "options": {
+        "A": "28%",
+        "B": "35%",
+        "C": "56%",
+        "D": "70%"
+      },
+      "answer": "B",
+      "explanation": "Kelompok rutin sarapan yang sangat fokus: 84/120 × 100% = 70%.<br>Kelompok jarang sarapan yang sangat fokus: 28/80 × 100% = 35%.<br>Selisih keduanya = 70% − 35% = 35% (35 poin persen).<br>Pengecoh 28% keliru membagi selisih frekuensi mentah dengan total 200 siswa, yaitu (84 − 28)/200, sedangkan 56% adalah proporsi sangat fokus seluruh siswa (112/200)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Seorang siswa menyimpulkan dari data tersebut bahwa sarapan pagi pasti menjadi penyebab tunggal siswa menjadi sangat fokus di kelas. Evaluasi yang paling tepat terhadap kesimpulan tersebut adalah ....",
+      "options": {
+        "A": "kesimpulan terlalu jauh; data survei menunjukkan asosiasi kuat (70% vs 35%), tetapi belum membuktikan sebab-akibat tanpa mengendalikan faktor lain seperti lama tidur",
+        "B": "kesimpulan tepat karena selisih frekuensi 84 siswa dan 28 siswa sangat mencolok",
+        "C": "kesimpulan tidak dapat dievaluasi karena banyak siswa yang rutin sarapan berbeda dengan yang jarang sarapan",
+        "D": "kesimpulan keliru karena tidak ada asosiasi antara kebiasaan sarapan dan tingkat fokus belajar"
+      },
+      "answer": "A",
+      "explanation": "Perbandingan proporsi sangat fokus 70% berbanding 35% menunjukkan adanya asosiasi yang kuat antara kebiasaan sarapan dan fokus belajar.<br>Namun, survei pengamatan tidak dapat membuktikan sebab-akibat tunggal karena bisa ada variabel ketiga seperti kualitas tidur atau disiplin harian.<br>Perbedaan ukuran kelompok (120 vs 80) bukan penghalang evaluasi karena sudah diatasi melalui frekuensi relatif bersyarat."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, prediksi suhu udara pada ketinggian 1.500 m di atas permukaan laut adalah ....",
+      "options": {
+        "A": "39,2 °C",
+        "B": "29,3 °C",
+        "C": "24,2 °C",
+        "D": "21,2 °C"
+      },
+      "answer": "D",
+      "explanation": "Karena satuan x adalah ratusan meter, ketinggian 1.500 m bersesuaian dengan x = 15 (berada di dalam rentang data 4–20, sehingga interpolasi).<br>ŷ = 30,2 − 0,6 × 15 = 30,2 − 9 = 21,2 °C.<br>Pengecoh 29,3 °C keliru memasukkan x = 1,5 (ribuan meter), sedangkan 39,2 °C menambahkan 9 bukannya mengurangkan."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Jika model pada teks dipakai untuk memprediksi suhu pada ketinggian 6.000 m (x = 60), diperoleh ŷ = −5,8 °C. Selain itu, andaikan terdapat satu data salah catat (60, 28) yang ikut dimasukkan ke perhitungan regresi, pernyataan yang paling tepat adalah ....",
+      "options": {
+        "A": "prediksi pada 6.000 m pasti akurat karena |r| mendekati 1, dan titik (60, 28) tidak mengubah garis karena hanya satu titik",
+        "B": "titik (60, 28) hanya menggeser intersep a tanpa memengaruhi gradien b maupun koefisien korelasi r",
+        "C": "prediksi pada 6.000 m termasuk interpolasi, dan titik (60, 28) membuat gradien garis makin curam ke bawah",
+        "D": "prediksi pada 6.000 m termasuk ekstrapolasi jauh yang berisiko, dan titik (60, 28) bertindak sebagai titik berpengaruh (leverage) yang menarik garis lebih mendatar serta melemahkan |r|"
+      },
+      "answer": "D",
+      "explanation": "Ketinggian 6.000 m (x = 60) sangat jauh di luar rentang pengamatan 400–2.000 m (x = 4–20), sehingga termasuk ekstrapolasi jauh yang tidak terjamin keakuratannya meski |r| mendekati 1.<br>Titik (60, 28) terletak sangat jauh di arah x dengan nilai y tinggi, sehingga menjadi titik berpengaruh (leverage) yang menarik ujung kanan garis ke atas dan melemahkan kekuatan korelasi negatif secara drastis."
+    }
+  ]
+}

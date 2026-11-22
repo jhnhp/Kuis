@@ -1,0 +1,293 @@
+{
+  "title": "Fisika Kelas XI - Kinematika (Paket 3)",
+  "topic": "Kinematika: Gerak Lurus, Gerak Relatif, Gerak Parabola, dan Gerak Melingkar Beraturan",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Penerjunan Kapsul Obat oleh Drone Medis di Lembah Papua",
+      "text": [
+        "Sebuah drone logistik medis terbang mendatar dengan kelajuan tetap 20 m/s pada ketinggian 80 m di atas lapangan pendaratan darurat yang datar di sebuah lembah.",
+        "Drone tersebut melepaskan kapsul obat berpelindung benturan tanpa kecepatan awal vertikal terhadap drone. Percepatan gravitasi di lokasi tersebut g = 10 m/s<sup>2</sup> dan hambatan udara diabaikan."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Pengamatan Hujan dan Lokomotif dari Jendela Kereta Api",
+      "text": [
+        "Saat udara tenang tanpa angin, butir-butir air hujan di sekitar Stasiun Cirebon jatuh vertikal ke bawah dengan kelajuan tetap 8 m/s terhadap tanah.",
+        "Pada saat yang sama, sebuah kereta api penumpang melaju lurus di lintasan datar ke arah timur dengan kelajuan tetap 54 km/jam terhadap tanah. Di jalur sebelahnya yang sejajar, sebuah lokomotif langsir bergerak ke arah barat dengan kelajuan tetap 18 km/jam terhadap tanah."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Seorang kurir bersepeda dari kantor pos sejauh 900 m ke arah selatan, lalu berbelok 1.200 m ke arah timur dalam waktu total 5 menit. Kelajuan rata-rata dan besar kecepatan rata-rata kurir tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "420 m/s dan 300 m/s",
+        "B": "5 m/s dan 7 m/s",
+        "C": "7 m/s dan 5 m/s",
+        "D": "7 m/s dan 7 m/s"
+      },
+      "answer": "C",
+      "explanation": "Selang waktu perjalanan: Δt = 5 menit = 5 × 60 = 300 s.<br>Jarak total = 900 + 1.200 = 2.100 m → kelajuan rata-rata = 2.100 / 300 = 7 m/s.<br>Besar perpindahan (lintasan saling tegak lurus): |Δ<b>r</b>| = √(900<sup>2</sup> + 1.200<sup>2</sup>) = 1.500 m → besar kecepatan rata-rata = 1.500 / 300 = 5 m/s.<br>Pengecoh 5 m/s dan 7 m/s menukar kelajuan rata-rata dengan kecepatan rata-rata, sedangkan 420 m/s dan 300 m/s lupa mengubah menit ke sekon."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Di sebuah jalan tol lurus, bus antarkota melaju dengan kelajuan tetap 90 km/jam ke arah timur, sedangkan sebuah truk barang melaju di lajur sebelahnya dengan kelajuan tetap 70 km/jam juga ke arah timur. Kecepatan truk relatif terhadap pengemudi bus adalah ....",
+      "options": {
+        "A": "160 km/jam ke timur",
+        "B": "20 km/jam ke timur",
+        "C": "160 km/jam ke barat",
+        "D": "20 km/jam ke barat"
+      },
+      "answer": "D",
+      "explanation": "Tetapkan arah timur sebagai arah positif: v<sub>bus</sub> = +90 km/jam dan v<sub>truk</sub> = +70 km/jam.<br>Kecepatan truk relatif terhadap bus:<br>v<sub>truk,bus</sub> = v<sub>truk</sub> − v<sub>bus</sub> = 70 − 90 = −20 km/jam.<br>Tanda negatif menunjukkan arah ke barat, artinya menurut pengemudi bus yang melaju lebih cepat, truk tampak bergerak mundur 20 km/jam ke arah barat.<br>Pengecoh 160 km/jam menjumlahkan kedua kelajuan seolah-olah kedua kendaraan bergerak berlawanan arah."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah kereta komuter yang sedang melaju dengan kelajuan 72 km/jam mengerem secara teratur dengan perlambatan tetap 1,25 m/s<sup>2</sup> hingga berhenti di stasiun. Waktu pengereman dan jarak yang ditempuh kereta sejak mulai mengerem hingga berhenti berturut-turut adalah ....",
+      "options": {
+        "A": "16 s dan 160 m",
+        "B": "57,6 s dan 1.152 m",
+        "C": "25 s dan 200 m",
+        "D": "16 s dan 320 m"
+      },
+      "answer": "A",
+      "explanation": "Ubah kelajuan awal ke satuan SI: v<sub>0</sub> = 72 km/jam = 72 / 3,6 = 20 m/s.<br>Saat berhenti v<sub>t</sub> = 0, sehingga dari v<sub>t</sub> = v<sub>0</sub> − at diperoleh:<br>0 = 20 − 1,25t → t = 20 / 1,25 = 16 s.<br>Jarak pengereman: s = v<sub>0</sub><sup>2</sup> / (2a) = 20<sup>2</sup> / (2 × 1,25) = 400 / 2,5 = 160 m.<br>Pengecoh 320 m lupa faktor 2 pada penyebut rumus v<sub>0</sub><sup>2</sup>/(2a), sedangkan 57,6 s lupa mengubah 72 km/jam menjadi 20 m/s."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Seorang siswa melempar bola kasti vertikal ke atas dengan kelajuan awal 12 m/s. Jika g = 10 m/s<sup>2</sup> dan hambatan udara diabaikan, tinggi maksimum di atas titik lempar serta waktu total sejak bola dilempar hingga kembali ke ketinggian semula berturut-turut adalah ....",
+      "options": {
+        "A": "7,2 m dan 1,2 s",
+        "B": "7,2 m dan 2,4 s",
+        "C": "14,4 m dan 2,4 s",
+        "D": "14,4 m dan 1,2 s"
+      },
+      "answer": "B",
+      "explanation": "Waktu untuk mencapai titik tertinggi (v<sub>y</sub> = 0):<br>t<sub>puncak</sub> = v<sub>0</sub> / g = 12 / 10 = 1,2 s.<br>Karena gerak naik dan turun simetris, waktu total kembali ke ketinggian semula adalah t<sub>total</sub> = 2 × 1,2 = 2,4 s.<br>Tinggi maksimum: h<sub>maks</sub> = v<sub>0</sub><sup>2</sup> / (2g) = 12<sup>2</sup> / (2 × 10) = 144 / 20 = 7,2 m.<br>Pengecoh 1,2 s hanya menghitung waktu naik, sedangkan 14,4 m lupa membagi dengan faktor 2 pada rumus tinggi maksimum."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Sebuah bola ditendang miring ke atas dengan kelajuan awal v<sub>0</sub> dan sudut elevasi θ (0° < θ < 90°) dari permukaan lapangan datar. Jika hambatan udara diabaikan dan percepatan gravitasi adalah g, maka tepat saat bola berada di titik tertinggi lintasannya berlaku ....",
+      "options": {
+        "A": "kelajuan bola sebesar v<sub>0</sub> cos θ berarah mendatar dan percepatannya sebesar g ke bawah",
+        "B": "kelajuan bola sebesar v<sub>0</sub> cos θ berarah mendatar dan percepatannya sama dengan nol",
+        "C": "kelajuan bola sebesar v<sub>0</sub> sin θ berarah vertikal dan percepatannya sebesar g ke bawah",
+        "D": "kelajuan bola sama dengan nol dan percepatannya sebesar g ke bawah"
+      },
+      "answer": "A",
+      "explanation": "Pada gerak parabola, komponen vertikal kecepatan di titik tertinggi bernilai nol (v<sub>y</sub> = 0), tetapi komponen mendatarnya tetap konstan sebesar v<sub>x</sub> = v<sub>0</sub> cos θ.<br>Dengan demikian, kelajuan bola di titik puncak tidak nol, melainkan v = v<sub>0</sub> cos θ berarah mendatar.<br>Selama di udara (termasuk di titik puncak), bola selalu dipengaruhi gravitasi sehingga percepatannya tetap sebesar g berarah vertikal ke bawah."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Sebuah kabin bianglala bergerak melingkar beraturan dengan jari-jari lintasan 14 m dan memerlukan waktu 44 s untuk menempuh satu putaran penuh. Jika π = 22/7, kecepatan sudut dan kelajuan linear kabin tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "7 rad/s dan 2 m/s",
+        "B": "2/7 rad/s dan 4 m/s",
+        "C": "1/7 rad/s dan 7 m/s",
+        "D": "1/7 rad/s dan 2 m/s"
+      },
+      "answer": "D",
+      "explanation": "Kecepatan sudut dihitung dari periode T = 44 s:<br>ω = 2π / T = (2 × 22/7) / 44 = (44/7) / 44 = 1/7 rad/s.<br>Kelajuan linear kabin: v = ω r = (1/7) × 14 = 2 m/s.<br>Pengecoh 7 rad/s membalik pembagian T/(2π), sedangkan 2/7 rad/s dan 4 m/s mengalikan faktor 2 dua kali."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Posisi sebuah perahu <i>remote control</i> di permukaan kolam dinyatakan oleh vektor <b>r</b>(t) = ((t<sup>2</sup> − t + 2)<b>i</b> + (4t + 1)<b>j</b>) m, dengan t dalam sekon. Vektor kecepatan rata-rata dan besar kecepatan rata-rata perahu tersebut dalam selang waktu t = 1 s hingga t = 3 s berturut-turut adalah ....",
+      "options": {
+        "A": "(3<b>i</b> + 4<b>j</b>) m/s dan 7 m/s",
+        "B": "(6<b>i</b> + 8<b>j</b>) m/s dan 10 m/s",
+        "C": "(3<b>i</b> + 4<b>j</b>) m/s dan 5 m/s",
+        "D": "(5<b>i</b> + 4<b>j</b>) m/s dan √41 m/s"
+      },
+      "answer": "C",
+      "explanation": "Hitung vektor posisi pada t<sub>1</sub> = 1 s dan t<sub>2</sub> = 3 s:<br><b>r</b>(1) = (1<sup>2</sup> − 1 + 2)<b>i</b> + (4(1) + 1)<b>j</b> = (2<b>i</b> + 5<b>j</b>) m.<br><b>r</b>(3) = (3<sup>2</sup> − 3 + 2)<b>i</b> + (4(3) + 1)<b>j</b> = (8<b>i</b> + 13<b>j</b>) m.<br>Perpindahan dalam selang Δt = 3 − 1 = 2 s adalah Δ<b>r</b> = (8 − 2)<b>i</b> + (13 − 5)<b>j</b> = (6<b>i</b> + 8<b>j</b>) m.<br>Vektor kecepatan rata-rata: <b>v</b><sub>rata</sub> = Δ<b>r</b> / Δt = (6<b>i</b> + 8<b>j</b>) / 2 = (3<b>i</b> + 4<b>j</b>) m/s.<br>Besarnya: |<b>v</b><sub>rata</sub>| = √(3<sup>2</sup> + 4<sup>2</sup>) = 5 m/s.<br>Pengecoh (5<b>i</b> + 4<b>j</b>) m/s adalah kecepatan sesaat pada t = 3 s, sedangkan (6<b>i</b> + 8<b>j</b>) m adalah perpindahan Δ<b>r</b> yang belum dibagi Δt."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah partikel bergerak lurus sepanjang sumbu-x dengan persamaan posisi x(t) = t<sup>3</sup> − 9t<sup>2</sup> + 15t + 10, dengan x dalam meter dan t dalam sekon. Posisi dan percepatan partikel tepat pada saat partikel berhenti sesaat untuk pertama kalinya (t > 0) berturut-turut adalah ....",
+      "options": {
+        "A": "−15 m dan 12 m/s<sup>2</sup>",
+        "B": "10 m dan −18 m/s<sup>2</sup>",
+        "C": "17 m dan 0 m/s<sup>2</sup>",
+        "D": "17 m dan −12 m/s<sup>2</sup>"
+      },
+      "answer": "D",
+      "explanation": "Partikel berhenti sesaat ketika kecepatan sesaatnya bernilai nol (v(t) = 0):<br>v(t) = dx/dt = 3t<sup>2</sup> − 18t + 15 = 0 → t<sup>2</sup> − 6t + 5 = 0 → (t − 1)(t − 5) = 0.<br>Partikel berhenti sesaat pertama kali pada t = 1 s.<br>Posisi saat t = 1 s: x(1) = 1<sup>3</sup> − 9(1<sup>2</sup>) + 15(1) + 10 = 17 m.<br>Fungsi percepatan: a(t) = dv/dt = 6t − 18, sehingga pada t = 1 s diperoleh a(1) = 6(1) − 18 = −12 m/s<sup>2</sup>.<br>Pengecoh 0 m/s<sup>2</sup> mengira saat kecepatan nol maka percepatannya ikut nol, sedangkan −15 m dan 12 m/s<sup>2</sup> adalah nilai pada t = 5 s (berhenti sesaat kedua)."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "image": "p3-vt.svg",
+      "question": "Grafik kecepatan (v) terhadap waktu (t) berikut menggambarkan gerak sebuah robot inspeksi di dalam pipa lurus selama 10 s. Jarak tempuh total dan perpindahan robot selama 10 s tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "42 m dan 42 m",
+        "B": "42 m dan 18 m",
+        "C": "18 m dan 42 m",
+        "D": "30 m dan 18 m"
+      },
+      "answer": "B",
+      "explanation": "Luas daerah antara grafik v–t dan sumbu waktu menyatakan besar perubahan posisi:<br>• Selang 0–6 s (trapesium di atas sumbu-t, gerak maju): L<sub>1</sub> = ½ × (6 + 4) × 6 = 30 m.<br>• Selang 6–10 s (segitiga di bawah sumbu-t, gerak berbalik arah): L<sub>2</sub> = ½ × 4 × 6 = 12 m.<br>Jarak tempuh adalah jumlah seluruh panjang lintasan tanpa memedulikan arah: 30 + 12 = 42 m.<br>Perpindahan memperhatikan tanda arah: Δx = 30 − 12 = 18 m.<br>Pengecoh 18 m dan 42 m menukar urutan jarak tempuh dengan perpindahan, sedangkan 42 m dan 42 m mengabaikan tanda negatif saat robot berbalik arah."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Mobil A dan mobil B mula-mula terpisah sejauh 160 m pada jalan lurus. Pada saat bersamaan, mobil A bergerak ke timur dengan kelajuan tetap 12 m/s, sedangkan mobil B bergerak dari keadaan diam ke barat (menuju mobil A) dengan percepatan tetap 2 m/s<sup>2</sup>. Waktu yang diperlukan hingga kedua mobil berpapasan dan jarak titik papasan dari posisi awal mobil A berturut-turut adalah ....",
+      "options": {
+        "A": "11,4 s dan 137 m",
+        "B": "8 s dan 64 m",
+        "C": "8 s dan 96 m",
+        "D": "10 s dan 120 m"
+      },
+      "answer": "C",
+      "explanation": "Saat kedua mobil berpapasan pada waktu t, jumlah jarak tempuh keduanya sama dengan jarak pisah awal (160 m):<br>s<sub>A</sub> + s<sub>B</sub> = 160 → 12t + ½(2)t<sup>2</sup> = 160 → t<sup>2</sup> + 12t − 160 = 0.<br>Faktorkan persamaan kuadrat tersebut: (t + 20)(t − 8) = 0 → t = 8 s (ambil t > 0).<br>Jarak titik papasan dari posisi awal mobil A: s<sub>A</sub> = 12 × 8 = 96 m.<br>Pengecoh 64 m adalah jarak titik papasan diukur dari posisi awal mobil B (s<sub>B</sub> = 8<sup>2</sup> = 64 m)."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sulit",
+      "question": "Sebuah bola dilempar vertikal ke atas dari tepi balkon gedung setinggi 30 m di atas tanah dengan kelajuan awal 25 m/s (g = 10 m/s<sup>2</sup> dan gesekan udara diabaikan). Tinggi maksimum yang dicapai bola diukur dari permukaan tanah serta waktu total sejak bola dilempar hingga menyentuh tanah berturut-turut adalah ....",
+      "options": {
+        "A": "61,25 m dan 6 s",
+        "B": "31,25 m dan 5 s",
+        "C": "61,25 m dan 5 s",
+        "D": "31,25 m dan 6 s"
+      },
+      "answer": "A",
+      "explanation": "Tinggi kenaikan bola di atas balkon: Δy = v<sub>0</sub><sup>2</sup> / (2g) = 25<sup>2</sup> / (2 × 10) = 625 / 20 = 31,25 m.<br>Tinggi maksimum diukur dari permukaan tanah: H<sub>maks</sub> = 30 + 31,25 = 61,25 m.<br>Untuk mencari waktu saat menyentuh tanah (y = 0, dengan tanah sebagai acuan dan arah ke atas positif):<br>y(t) = y<sub>0</sub> + v<sub>0</sub>t − ½gt<sup>2</sup> → 0 = 30 + 25t − 5t<sup>2</sup>.<br>Bagi kedua ruas dengan −5: t<sup>2</sup> − 5t − 6 = 0 → (t − 6)(t + 1) = 0 → t = 6 s.<br>Pengecoh 31,25 m mengukur tinggi maksimum dari balkon (bukan dari tanah), sedangkan 5 s adalah waktu saat bola baru kembali melewati ketinggian balkon."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "image": "p3-parabola.svg",
+      "question": "Seorang atlet panahan melepaskan anak panah dari ketinggian 1,8 m di atas tanah datar dengan kelajuan awal v<sub>0</sub> = 30 m/s dan sudut elevasi 37° terhadap horizontal (sin 37° = 0,6; cos 37° = 0,8; g = 10 m/s<sup>2</sup>), seperti ditunjukkan pada gambar. Pada papan sasaran tegak yang berjarak mendatar 48 m dari pemanah, ketinggian titik tumbuk anak panah diukur dari tanah adalah ....",
+      "options": {
+        "A": "16,0 m",
+        "B": "17,8 m",
+        "C": "18,0 m",
+        "D": "37,8 m"
+      },
+      "answer": "B",
+      "explanation": "Komponen kecepatan awal anak panah:<br>v<sub>0x</sub> = 30 cos 37° = 30 × 0,8 = 24 m/s dan v<sub>0y</sub> = 30 sin 37° = 30 × 0,6 = 18 m/s.<br>Waktu yang diperlukan anak panah untuk menempuh jarak mendatar x = 48 m:<br>t = x / v<sub>0x</sub> = 48 / 24 = 2 s.<br>Ketinggian anak panah dari tanah pada saat t = 2 s:<br>y = y<sub>0</sub> + v<sub>0y</sub>t − ½gt<sup>2</sup> = 1,8 + 18(2) − ½(10)(2<sup>2</sup>) = 1,8 + 36 − 20 = 17,8 m.<br>Pengecoh 16,0 m lupa menambahkan tinggi awal pelepasan 1,8 m, sedangkan 18,0 m adalah tinggi puncak maksimum anak panah (pada t = 1,8 s)."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Dua bola identik, P dan Q, dilontarkan dari tanah datar dengan kelajuan awal v<sub>0</sub> yang sama besar, masing-masing dengan sudut elevasi θ<sub>P</sub> = 30° dan θ<sub>Q</sub> = 60° (hambatan udara diabaikan). Perbandingan tinggi maksimum bola P terhadap bola Q (H<sub>P</sub> : H<sub>Q</sub>) serta perbandingan jangkauan mendatarnya (X<sub>P</sub> : X<sub>Q</sub>) berturut-turut adalah ....",
+      "options": {
+        "A": "1 : 3 dan 1 : 3",
+        "B": "1 : 3 dan 1 : 1",
+        "C": "1 : 1 dan 1 : 3",
+        "D": "1 : √3 dan 1 : 1"
+      },
+      "answer": "B",
+      "explanation": "Tinggi maksimum gerak parabola di tanah datar memenuhi H<sub>maks</sub> = (v<sub>0</sub><sup>2</sup> sin<sup>2</sup>θ) / (2g).<br>Karena v<sub>0</sub> dan g sama, H<sub>P</sub> : H<sub>Q</sub> = sin<sup>2</sup>30° : sin<sup>2</sup>60° = (½)<sup>2</sup> : (½√3)<sup>2</sup> = ¼ : ¾ = 1 : 3.<br>Jangkauan mendatar memenuhi X<sub>maks</sub> = (v<sub>0</sub><sup>2</sup> sin 2θ) / g. Karena 30° dan 60° merupakan pasangan sudut komplemen (30° + 60° = 90°), maka sin(60°) = sin(120°), sehingga X<sub>P</sub> : X<sub>Q</sub> = 1 : 1.<br>Pengecoh 1 : √3 lupa menguadratkan nilai sin θ pada rumus tinggi maksimum."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Mobil uji A dan mobil uji B sama-sama bergerak melingkar beraturan di lintasan uji. Jari-jari lintasan mobil B adalah dua kali jari-jari lintasan mobil A (r<sub>B</sub> = 2r<sub>A</sub>), sedangkan kelajuan linear mobil B adalah tiga kali kelajuan linear mobil A (v<sub>B</sub> = 3v<sub>A</sub>). Perbandingan besar percepatan sentripetal mobil B terhadap mobil A (a<sub>s,B</sub> : a<sub>s,A</sub>) adalah ....",
+      "options": {
+        "A": "9 : 2",
+        "B": "3 : 2",
+        "C": "9 : 4",
+        "D": "18 : 1"
+      },
+      "answer": "A",
+      "explanation": "Percepatan sentripetal dinyatakan oleh a<sub>s</sub> = v<sup>2</sup> / r.<br>Perbandingan percepatan sentripetal mobil B terhadap mobil A:<br>a<sub>s,B</sub> / a<sub>s,A</sub> = (v<sub>B</sub> / v<sub>A</sub>)<sup>2</sup> × (r<sub>A</sub> / r<sub>B</sub>) = 3<sup>2</sup> × (1 / 2) = 9 / 2 (atau 9 : 2).<br>Pengecoh 3 : 2 lupa menguadratkan perbandingan kelajuan v, sedangkan 18 : 1 keliru mengalikan dengan perbandingan jari-jari."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Sebuah kipas ventilasi pabrik yang sedang berputar tetap pada laju 600 rpm dimatikan sehingga mengalami perlambatan sudut tetap dan berhenti tepat setelah 20 s. Besar perlambatan sudut kipas dan banyaknya putaran yang ditempuh kipas sejak dimatikan hingga berhenti berturut-turut adalah ....",
+      "options": {
+        "A": "0,5π rad/s<sup>2</sup> dan 50 putaran",
+        "B": "2π rad/s<sup>2</sup> dan 100 putaran",
+        "C": "π rad/s<sup>2</sup> dan 200 putaran",
+        "D": "π rad/s<sup>2</sup> dan 100 putaran"
+      },
+      "answer": "D",
+      "explanation": "Frekuensi awal kipas: f<sub>0</sub> = 600 / 60 = 10 Hz, sehingga kecepatan sudut awal ω<sub>0</sub> = 2πf<sub>0</sub> = 20π rad/s.<br>Kipas berhenti (ω<sub>t</sub> = 0) dalam t = 20 s:<br>0 = 20π − α(20) → α = π rad/s<sup>2</sup>.<br>Sudut tempuh hingga berhenti: θ = ½(ω<sub>0</sub> + ω<sub>t</sub>)t = ½(20π + 0)(20) = 200π rad.<br>Karena 1 putaran = 2π rad, banyaknya putaran adalah n = 200π / (2π) = 100 putaran.<br>Pengecoh 200 putaran lupa membagi sudut 200π rad dengan 2π rad/putaran."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Sebuah roda gila (<i>flywheel</i>) berjari-jari 40 cm mulai berputar dari keadaan diam dengan percepatan sudut tetap α = 5 rad/s<sup>2</sup>. Tepat pada saat roda telah menempuh sudut putar θ = 1,2 rad, besar percepatan total sebuah titik di tepi roda adalah ....",
+      "options": {
+        "A": "2,0 m/s<sup>2</sup>",
+        "B": "4,8 m/s<sup>2</sup>",
+        "C": "5,2 m/s<sup>2</sup>",
+        "D": "6,8 m/s<sup>2</sup>"
+      },
+      "answer": "C",
+      "explanation": "Dengan jari-jari r = 40 cm = 0,4 m dan ω<sub>0</sub> = 0, gunakan persamaan GMBB tanpa waktu untuk mencari ω<sup>2</sup> saat θ = 1,2 rad:<br>ω<sup>2</sup> = ω<sub>0</sub><sup>2</sup> + 2αθ = 0 + 2(5)(1,2) = 12 (rad/s)<sup>2</sup>.<br>Hitung kedua komponen percepatan titik di tepi roda:<br>• Percepatan tangensial: a<sub>t</sub> = α r = 5 × 0,4 = 2,0 m/s<sup>2</sup>.<br>• Percepatan sentripetal: a<sub>s</sub> = ω<sup>2</sup> r = 12 × 0,4 = 4,8 m/s<sup>2</sup>.<br>Karena a<sub>t</sub> dan a<sub>s</sub> saling tegak lurus, percepatan totalnya adalah:<br>a = √(a<sub>t</sub><sup>2</sup> + a<sub>s</sub><sup>2</sup>) = √(2,0<sup>2</sup> + 4,8<sup>2</sup>) = √(4 + 23,04) = √27,04 = 5,2 m/s<sup>2</sup>.<br>Pengecoh 4,8 m/s<sup>2</sup> hanya menghitung a<sub>s</sub>, 2,0 m/s<sup>2</sup> hanya menghitung a<sub>t</sub>, dan 6,8 m/s<sup>2</sup> menjumlahkan 2,0 + 4,8 secara langsung."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, waktu yang diperlukan kapsul obat sejak dilepaskan oleh drone hingga menyentuh lapangan serta jarak mendatar titik jatuh kapsul dari posisi pelepasan berturut-turut adalah ....",
+      "options": {
+        "A": "8 s dan 160 m",
+        "B": "4 s dan 160 m",
+        "C": "2,8 s dan 56 m",
+        "D": "4 s dan 80 m"
+      },
+      "answer": "D",
+      "explanation": "Saat dilepaskan dari drone yang terbang mendatar, kapsul obat memiliki kecepatan awal vertikal v<sub>0y</sub> = 0 dan kecepatan mendatar tetap v<sub>x</sub> = 20 m/s.<br>Waktu jatuh ditentukan oleh gerak vertikal: h = ½gt<sup>2</sup> → 80 = ½(10)t<sup>2</sup> → t<sup>2</sup> = 16 → t = 4 s.<br>Jarak mendatar yang ditempuh kapsul selama jatuh: x = v<sub>x</sub> t = 20 × 4 = 80 m.<br>Pengecoh 8 s membagi 80 dengan 10 tanpa akar, sedangkan 2,8 s lupa faktor ½ pada rumus h = ½gt<sup>2</sup>."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, tepat pada saat kapsul obat dilepaskan oleh drone, seorang petugas medis yang semula berdiri diam di lapangan pada jarak mendatar 100 m di depan posisi drone langsung berlari lurus menyongsong titik jatuh kapsul dengan percepatan tetap. Agar petugas tersebut tiba di titik pendaratan tepat bersamaan dengan mendaratnya kapsul di tanah, besar percepatan lari petugas adalah ....",
+      "options": {
+        "A": "1,25 m/s<sup>2</sup>",
+        "B": "5,0 m/s<sup>2</sup>",
+        "C": "2,5 m/s<sup>2</sup>",
+        "D": "10,0 m/s<sup>2</sup>"
+      },
+      "answer": "C",
+      "explanation": "Dari perhitungan gerak parabola kapsul, kapsul mendarat setelah t = 4 s pada jarak mendatar x = 80 m di depan titik pelepasan.<br>Karena petugas mula-mula berdiri 100 m di depan titik pelepasan, jarak yang harus ditempuh petugas untuk mencapai titik pendaratan kapsul adalah:<br>s = 100 − 80 = 20 m.<br>Petugas berlari dari keadaan diam (v<sub>0</sub> = 0) selama t = 4 s:<br>s = ½ a t<sup>2</sup> → 20 = ½ × a × 4<sup>2</sup> → 20 = 8a → a = 2,5 m/s<sup>2</sup>.<br>Pengecoh 5,0 m/s<sup>2</sup> lupa faktor ½ pada rumus GLBB (20/4 = 5), sedangkan 10,0 m/s<sup>2</sup> menggunakan jarak 80 m (bukan 20 m)."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, kelajuan kereta api penumpang dalam satuan SI (m/s) serta kecepatan lokomotif langsir relatif terhadap masinis kereta api penumpang berturut-turut adalah ....",
+      "options": {
+        "A": "20 m/s dan 25 m/s ke barat",
+        "B": "15 m/s dan 20 m/s ke barat",
+        "C": "15 m/s dan 20 m/s ke timur",
+        "D": "15 m/s dan 10 m/s ke barat"
+      },
+      "answer": "B",
+      "explanation": "Konversi kelajuan ke satuan SI (bagi 3,6):<br>• Kereta api penumpang (ke timur, pilih positif): v<sub>KA</sub> = +54 / 3,6 = +15 m/s.<br>• Lokomotif langsir (ke barat, negatif): v<sub>L</sub> = −18 / 3,6 = −5 m/s.<br>Kecepatan lokomotif relatif terhadap masinis kereta api:<br>v<sub>L,KA</sub> = v<sub>L</sub> − v<sub>KA</sub> = −5 − 15 = −20 m/s, yaitu 20 m/s ke arah barat.<br>Pengecoh 10 m/s ke barat mengurangkan kelajuan tanpa memperhatikan bahwa keduanya bergerak berlawanan arah."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, menurut penumpang yang duduk diam di dalam kereta api sambil melihat ke luar jendela samping, besar kecepatan jatuhnya butir-butir air hujan serta nilai tangen sudut kemiringan lintasan hujan terhadap garis vertikal (tan θ) berturut-turut adalah ....",
+      "options": {
+        "A": "17 m/s dan 15/8",
+        "B": "13 m/s dan 8/15",
+        "C": "17 m/s dan 8/15",
+        "D": "23 m/s dan 15/8"
+      },
+      "answer": "A",
+      "explanation": "Terhadap tanah, vektor kecepatan hujan adalah <b>v</b><sub>HT</sub> = −8<b>j</b> m/s (vertikal ke bawah) dan vektor kecepatan kereta adalah <b>v</b><sub>KT</sub> = +15<b>i</b> m/s (mendatar ke timur).<br>Kecepatan hujan relatif terhadap penumpang kereta adalah:<br><b>v</b><sub>HK</sub> = <b>v</b><sub>HT</sub> − <b>v</b><sub>KT</sub> = (−15<b>i</b> − 8<b>j</b>) m/s.<br>Besar kecepatan hujan menurut penumpang: |<b>v</b><sub>HK</sub>| = √((−15)<sup>2</sup> + (−8)<sup>2</sup>) = √(225 + 64) = √289 = 17 m/s.<br>Sudut kemiringan θ diukur terhadap garis vertikal (sumbu-y), sehingga:<br>tan θ = |v<sub>x</sub>| / |v<sub>y</sub>| = 15 / 8.<br>Pengecoh 8/15 mengukur sudut terhadap arah horizontal (bukan vertikal), sedangkan 23 m/s menjumlahkan 15 + 8 secara aljabar."
+    }
+  ]
+}

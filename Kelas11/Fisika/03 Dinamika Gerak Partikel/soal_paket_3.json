@@ -1,0 +1,293 @@
+{
+  "title": "Fisika Kelas XI - Dinamika Gerak Partikel (Paket 3)",
+  "topic": "Dinamika Gerak Partikel: Hukum Newton, Jenis-Jenis Gaya, Momentum dan Impuls, serta Gerak Rotasi",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Pengujian Kecepatan Proyektil di Laboratorium Forensik",
+      "text": [
+        "Untuk mengukur kelajuan lontar sebuah pelontar pegas tanpa sensor optik, tim laboratorium fisika menggunakan metode tumbukan satu dimensi. Sebuah balok sasaran berbahan kayu lunak bermassa 0,95 kg diletakkan diam di atas permukaan meja datar yang kasar dengan koefisien gesek kinetis μ<sub>k</sub> = 0,25 (g = 10 m/s<sup>2</sup>).",
+        "Sebuah proyektil uji bermassa 0,05 kg ditembakkan mendatar ke arah balok sasaran. Proyektil menumbuk balok dan langsung bersarang di dalamnya dalam waktu yang sangat singkat, lalu keduanya meluncur bersama sejauh 1,8 m di atas meja sebelum akhirnya berhenti."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Kopling Roda Gila pada Mesin Penggilingan Padi",
+      "text": [
+        "Di sebuah penggilingan padi di Karawang, mekanik merancang sistem kopling rotasi yang terdiri atas dua piringan logam sesumbu yang dapat berputar bebas tanpa gesekan poros. Piringan utama A berbentuk silinder pejal bermassa 12 kg dan berjari-jari 0,5 m (I = ½mR<sup>2</sup>) mula-mula berputar dengan kecepatan sudut tetap 20 rad/s.",
+        "Piringan kopling B yang memiliki momen inersia 1,0 kg·m<sup>2</sup> mula-mula diam di atas poros yang sama. Ketika tuas kopling ditarik, piringan B merapat hingga menempel sesumbu dengan piringan A dan keduanya berputar bersama-sama."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Sebuah peti kemas bermassa 2 ton diturunkan secara vertikal menggunakan kabel derek (<i>crane</i>) di pelabuhan dengan <b>kelajuan tetap</b> 1,5 m/s ke arah bawah. Jika berat peti kemas adalah <i>w</i>, tegangan kabel derek adalah <i>T</i>, dan hambatan udara diabaikan, hubungan gaya pada diagram benda bebas peti kemas saat itu adalah ....",
+      "options": {
+        "A": "T > w, karena kabel derek harus menahan peti kemas agar tidak jatuh bebas",
+        "B": "T = 0, karena peti kemas bergerak searah dengan percepatan gravitasi",
+        "C": "T = w, karena peti kemas bergerak dengan kecepatan tetap sehingga percepatannya nol",
+        "D": "w > T, karena peti kemas sedang bergerak turun ke arah bawah"
+      },
+      "answer": "C",
+      "explanation": "Kelajuan tetap ke arah bawah berarti kecepatan peti kemas konstan, sehingga percepatannya nol (<i>a</i> = 0).<br>Menurut Hukum I Newton, resultan gaya vertikal pada peti kemas harus sama dengan nol: Σ<i>F<sub>y</sub></i> = <i>T</i> − <i>w</i> = 0 → <i>T</i> = <i>w</i>.<br>Anggapan bahwa benda yang bergerak ke bawah pasti memiliki <i>w</i> &gt; <i>T</i> adalah miskonsepsi umum: kondisi <i>w</i> &gt; <i>T</i> hanya berlaku jika peti kemas sedang <b>dipercepat</b> ke bawah."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Sistem pengereman <i>Anti-lock Braking System</i> (ABS) pada kendaraan modern dirancang agar roda tidak terkunci penuh dan tidak terseret (selip) di atas aspal saat pengemudi menginjak rem secara mendadak. Prinsip fisika di balik rancangan tersebut adalah ....",
+      "options": {
+        "A": "memanfaatkan gaya gesek statis maksimum ban yang nilainya lebih besar daripada gaya gesek kinetis",
+        "B": "meniadakan gaya gesek antara ban dan jalan agar jarak pengereman menjadi lebih pendek",
+        "C": "memanfaatkan gaya gesek kinetis ban yang nilainya selalu lebih besar daripada gaya gesek statis",
+        "D": "memperkecil gaya normal aspal pada ban sehingga massa kendaraan berkurang saat mengerem"
+      },
+      "answer": "A",
+      "explanation": "Selama roda masih menggelinding tanpa selip terhadap permukaan jalan, titik kontak ban dengan aspal sesaat berada dalam keadaan diam relatif sehingga bekerja gaya gesek statis.<br>Jika roda terkunci dan terseret (selip), gesekan berubah menjadi gaya gesek kinetis. Karena koefisien gesek statis lebih besar daripada koefisien gesek kinetis (<i>μ</i><sub>s</sub> &gt; <i>μ</i><sub>k</sub>), mencegah roda mengunci membuat gaya pengereman maksimum tetap besar dan ban tetap dapat dikemudikan."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Satelit komunikasi mengorbit Bumi pada lintasan melingkar dengan kelajuan tetap. Gaya nyata pada diagram benda bebas satelit yang berperan sebagai gaya sentripetal untuk mempertahankan satelit tetap pada orbitnya adalah ....",
+      "options": {
+        "A": "gaya dorong mesin roket satelit yang menyala terus-menerus sepanjang orbit",
+        "B": "gaya normal dari lapisan atmosfer atas yang menyangga badan satelit",
+        "C": "gaya sentrifugal yang mendorong satelit keluar menjauhi pusat Bumi",
+        "D": "gaya gravitasi Bumi pada satelit yang mengarah ke pusat Bumi"
+      },
+      "answer": "D",
+      "explanation": "Gaya sentripetal bukanlah gaya jenis baru, melainkan resultan gaya nyata yang mengarah ke pusat lingkaran.<br>Pada satelit yang mengorbit Bumi di ruang hampa, satu-satunya gaya yang bekerja dan mengarah ke pusat Bumi adalah gaya tarik gravitasi Bumi. Gaya gravitasi inilah yang terus-menerus membelokkan arah gerak satelit sehingga lintasannya melingkar."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Sebuah instrumen seismograf memiliki massa 12 kg ketika ditimbang di Bumi. Instrumen tersebut kemudian dibawa oleh wahana pendarat ke permukaan Bulan yang memiliki percepatan gravitasi sekitar seperenam percepatan gravitasi Bumi. Pernyataan yang tepat mengenai instrumen tersebut di permukaan Bulan adalah ....",
+      "options": {
+        "A": "massanya tetap 12 kg dan beratnya juga tetap sama karena jumlah materinya tidak berubah",
+        "B": "massanya menyusut menjadi 2 kg, sedangkan beratnya tetap sama seperti di Bumi",
+        "C": "massanya tetap 12 kg, sedangkan beratnya menjadi seperenam beratnya di Bumi",
+        "D": "massa dan beratnya sama-sama berkurang menjadi seperenam nilai di Bumi"
+      },
+      "answer": "C",
+      "explanation": "Massa (satuan kg) adalah ukuran kelembaman atau banyaknya materi dalam suatu benda sehingga nilainya tetap di mana pun benda berada, yaitu tetap 12 kg.<br>Berat <i>w</i> = <i>mg</i> (satuan N) adalah besar gaya tarik gravitasi pada benda sehingga nilainya sebanding dengan percepatan gravitasi setempat <i>g</i>. Karena <i>g</i> di Bulan adalah seperenam <i>g</i> di Bumi, berat instrumen di Bulan menjadi seperenam beratnya di Bumi."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Segumpal plastisin dilempar mendatar lalu menumbuk sebuah balok kayu yang diam di atas lantai licin. Setelah tumbukan, plastisin menempel pada balok kayu dan keduanya bergerak bersama-sama. Nilai koefisien restitusi (<i>e</i>) serta sifat kekekalan momentum dan energi kinetik pada tumbukan tersebut adalah ....",
+      "options": {
+        "A": "e = 0; momentum total dan energi kinetik total sistem sama-sama berkurang",
+        "B": "e = 0; momentum total sistem kekal, tetapi energi kinetik total berkurang",
+        "C": "0 < e < 1; energi kinetik total sistem kekal, tetapi momentum total berkurang",
+        "D": "e = 1; momentum total dan energi kinetik total sistem sama-sama kekal"
+      },
+      "answer": "B",
+      "explanation": "Ketika dua benda yang bertumbukan menyatu dan bergerak dengan kecepatan akhir yang sama (<i>v</i><sub>1</sub>′ = <i>v</i><sub>2</sub>′), tumbukan tersebut disebut tumbukan tidak lenting sama sekali dengan koefisien restitusi <i>e</i> = −(<i>v</i><sub>1</sub>′ − <i>v</i><sub>2</sub>′)/(<i>v</i><sub>1</sub> − <i>v</i><sub>2</sub>) = 0.<br>Selama tidak ada gaya luar mendatar, momentum total sistem selalu kekal pada semua jenis tumbukan, sedangkan sebagian energi kinetik berubah menjadi energi panas, bunyi, dan perubahan bentuk (deformasi) plastisin."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Seorang teknisi hendak memutar baut yang keras menggunakan sebuah kunci pas sepanjang <i>L</i> dengan memberikan gaya dorong tangan sebesar <i>F</i>. Berdasarkan konsep momen gaya (<i>τ</i> = <i>rF</i> sin <i>θ</i>), cara yang menghasilkan momen gaya paling besar adalah ....",
+      "options": {
+        "A": "memegang ujung paling jauh dari baut (r = L) dan menarik sejajar batang kunci (θ = 0°)",
+        "B": "memegang ujung paling jauh dari baut (r = L) dan mendorong miring dengan sudut θ = 30°",
+        "C": "memegang bagian tengah kunci pas (r = ½L) dan mendorong tegak lurus batang kunci (θ = 90°)",
+        "D": "memegang ujung paling jauh dari baut (r = L) dan mendorong tegak lurus batang kunci (θ = 90°)"
+      },
+      "answer": "D",
+      "explanation": "Besar momen gaya (torsi) dirumuskan sebagai <i>τ</i> = <i>rF</i> sin <i>θ</i>, dengan <i>r</i> jarak titik tangkap gaya ke poros baut dan <i>θ</i> sudut antara arah gaya dan lengan kunci.<br>Untuk besar gaya <i>F</i> yang sama, nilai <i>τ</i> maksimum diperoleh ketika lengan <i>r</i> paling panjang (<i>r</i> = <i>L</i> di ujung kunci) dan sin <i>θ</i> bernilai maksimum (sin 90° = 1, yaitu gaya tegak lurus batang kunci). Jika <i>θ</i> = 0°, nilai sin 0° = 0 sehingga baut tidak berputar sama sekali."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Dua kotak logistik, kotak P (4 kg) di sebelah kiri dan kotak Q (6 kg) di sebelah kanan, diletakkan bersentuhan di atas lantai mendatar kasar dengan koefisien gesek kinetis 0,2 (<i>g</i> = 10 m/s<sup>2</sup>). Sebuah gaya mendatar 50 N mendorong kotak P ke arah kanan sehingga kedua kotak bergerak bersama. Besar gaya kontak (gaya dorong) yang dikerjakan kotak P pada kotak Q adalah ....",
+      "options": {
+        "A": "18 N",
+        "B": "20 N",
+        "C": "30 N",
+        "D": "50 N"
+      },
+      "answer": "C",
+      "explanation": "Gaya gesek kinetis pada masing-masing kotak: <i>f</i><sub>P</sub> = 0,2 × 4 × 10 = 8 N dan <i>f</i><sub>Q</sub> = 0,2 × 6 × 10 = 12 N (total <i>f</i><sub>k</sub> = 20 N).<br>Percepatan sistem gabungan: <i>a</i> = (<i>F</i> − <i>f</i><sub>k,total</sub>) / (<i>m</i><sub>P</sub> + <i>m</i><sub>Q</sub>) = (50 − 20) / (4 + 6) = 3 m/s<sup>2</sup>.<br>Tinjau diagram benda bebas kotak Q saja: kotak Q didorong gaya kontak <i>N</i><sub>PQ</sub> ke kanan dan ditahan gaya gesek <i>f</i><sub>Q</sub> = 12 N ke kiri.<br>Σ<i>F</i><sub>Q</sub> = <i>m</i><sub>Q</sub><i>a</i> → <i>N</i><sub>PQ</sub> − 12 = 6 × 3 → <i>N</i><sub>PQ</sub> = 18 + 12 = 30 N.<br>18 N muncul jika lupa menambahkan gaya gesek <i>f</i><sub>Q</sub> saat meninjau kotak Q, sedangkan 20 N memakai massa kotak P."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "image": "p3-sistem.svg",
+      "question": "Perhatikan gambar pesawat Atwood dengan katrol ringan yang licin. Beban A bermassa 3 kg dan beban B bermassa 7 kg dihubungkan dengan seutas tali ringan (<i>g</i> = 10 m/s<sup>2</sup>). Mula-mula kedua beban ditahan diam pada ketinggian yang sama, lalu dilepas. Besar tegangan tali <i>T</i> dan jarak vertikal antara kedua beban setelah bergerak selama 1 s berturut-turut adalah ....",
+      "options": {
+        "A": "42 N dan 2 m",
+        "B": "42 N dan 4 m",
+        "C": "18 N dan 2 m",
+        "D": "50 N dan 4 m"
+      },
+      "answer": "B",
+      "explanation": "Percepatan pesawat Atwood: <i>a</i> = (<i>m</i><sub>B</sub> − <i>m</i><sub>A</sub>)<i>g</i> / (<i>m</i><sub>A</sub> + <i>m</i><sub>B</sub>) = (7 − 3) × 10 / (3 + 7) = 40 / 10 = 4 m/s<sup>2</sup>.<br>Tinjau beban A yang bergerak naik: <i>T</i> − <i>m</i><sub>A</sub><i>g</i> = <i>m</i><sub>A</sub><i>a</i> → <i>T</i> = 3 × (10 + 4) = 42 N.<br>Dalam waktu <i>t</i> = 1 s dari keadaan diam, beban A naik sejauh <i>s</i><sub>A</sub> = ½<i>at</i><sup>2</sup> = ½ × 4 × 1<sup>2</sup> = 2 m, sedangkan beban B turun sejauh <i>s</i><sub>B</sub> = 2 m dari posisi awal yang sejajar.<br>Dengan demikian, selisih ketinggian (jarak vertikal) antara kedua beban setelah 1 s adalah 2 + 2 = 4 m.<br>42 N dan 2 m lupa bahwa kedua beban bergerak berlawanan arah, sedangkan 50 N merata-ratakan berat kedua beban."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Seorang teknisi bermassa 60 kg menggendong kotak perkakas bermassa 15 kg sambil berdiri di atas timbangan lantai di dalam sebuah lift barang (<i>g</i> = 10 m/s<sup>2</sup>). Sesaat setelah lift mulai bergerak dari keadaan diam, timbangan menunjukkan angka 600 N. Keadaan gerak lift pada saat itu adalah ....",
+      "options": {
+        "A": "bergerak naik dengan percepatan 2 m/s<sup>2</sup>",
+        "B": "bergerak turun dengan percepatan 2,5 m/s<sup>2</sup>",
+        "C": "bergerak turun dengan percepatan 2 m/s<sup>2</sup>",
+        "D": "bergerak dengan kelajuan tetap karena bacaan timbangan sama dengan berat teknisi"
+      },
+      "answer": "C",
+      "explanation": "Massa total yang ditumpu timbangan adalah massa teknisi ditambah massa kotak perkakas: <i>m</i><sub>total</sub> = 60 + 15 = 75 kg (berat sebenarnya <i>w</i> = 750 N).<br>Gunakan persamaan gaya normal di dalam lift (ke atas positif): <i>N</i> = <i>m</i><sub>total</sub>(<i>g</i> + <i>a</i>).<br>600 = 75 × (10 + <i>a</i>) → 10 + <i>a</i> = 8 → <i>a</i> = −2 m/s<sup>2</sup> (percepatan 2 m/s<sup>2</sup> berarah ke bawah).<br>Karena lift baru mulai bergerak dari keadaan diam, percepatan ke bawah berarti lift sedang bergerak turun sambil dipercepat 2 m/s<sup>2</sup>.<br>Pilihan kelajuan tetap terjebak karena melihat angka 600 N sama dengan berat teknisi saja (lupa menjumlahkan kotak 15 kg), sedangkan 2,5 m/s<sup>2</sup> membagi selisih 150 N dengan 60 kg."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Sebuah sepeda motor melintasi tikungan jalan mendatar yang berjari-jari 40 m. Saat cuaca cerah, koefisien gesek statis antara ban dan aspal kering adalah 0,64, tetapi saat hujan deras koefisien gesek statisnya turun menjadi 0,25 (<i>g</i> = 10 m/s<sup>2</sup>). Penurunan kelajuan maksimum yang diizinkan agar sepeda motor tidak tergelincir saat hujan deras dibandingkan saat cuaca cerah adalah ....",
+      "options": {
+        "A": "16 m/s",
+        "B": "12 m/s",
+        "C": "10 m/s",
+        "D": "6 m/s"
+      },
+      "answer": "D",
+      "explanation": "Kelajuan maksimum di tikungan mendatar kasar adalah <i>v</i><sub>maks</sub> = √(<i>μ</i><sub>s</sub><i>gR</i>), dengan <i>gR</i> = 10 × 40 = 400 m<sup>2</sup>/s<sup>2</sup>.<br>• Saat cuaca cerah: <i>v</i><sub>1</sub> = √(0,64 × 400) = 0,8 × 20 = 16 m/s.<br>• Saat hujan deras: <i>v</i><sub>2</sub> = √(0,25 × 400) = 0,5 × 20 = 10 m/s.<br>Maka kelajuan maksimum harus diturunkan sebesar Δ<i>v</i> = 16 − 10 = 6 m/s.<br>10 m/s adalah kelajuan maksimum saat hujan, dan 16 m/s adalah kelajuan maksimum saat cerah."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Dua satelit pemantau cuaca, Satelit X dan Satelit Y, mengorbit sebuah planet dalam lintasan melingkar. Satelit X mengorbit pada jarak <i>r</i> dari pusat planet dengan periode revolusi 3 jam, sedangkan Satelit Y mengorbit pada jarak 4<i>r</i> dari pusat planet. Berdasarkan Hukum III Kepler, periode revolusi Satelit Y adalah ....",
+      "options": {
+        "A": "12 jam",
+        "B": "24 jam",
+        "C": "48 jam",
+        "D": "192 jam"
+      },
+      "answer": "B",
+      "explanation": "Menurut Hukum III Kepler, kuadrat periode revolusi berbanding lurus dengan pangkat tiga jari-jari orbit terhadap pusat planet:<br>(<i>T</i><sub>Y</sub> / <i>T</i><sub>X</sub>)<sup>2</sup> = (<i>r</i><sub>Y</sub> / <i>r</i><sub>X</sub>)<sup>3</sup> = (4<i>r</i> / <i>r</i>)<sup>3</sup> = 64.<br><i>T</i><sub>Y</sub> / <i>T</i><sub>X</sub> = √64 = 8 → <i>T</i><sub>Y</sub> = 8 × 3 = 24 jam.<br>12 jam menganggap periode berbanding lurus dengan jari-jari, 48 jam memakai pangkat dua (4<sup>2</sup> × 3), dan 192 jam lupa menarik akar kuadrat (64 × 3)."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sebuah bola kasti dijatuhkan bebas tanpa kecepatan awal dari ketinggian <i>h</i><sub>0</sub> di atas lantai keramik yang keras. Pada pantulan pertama bola mencapai tinggi maksimum 1,44 m, dan pada pantulan kedua mencapai tinggi maksimum 0,81 m. Nilai koefisien restitusi (<i>e</i>) antara bola dan lantai beserta ketinggian awal <i>h</i><sub>0</sub> berturut-turut adalah ....",
+      "options": {
+        "A": "0,75 dan 2,56 m",
+        "B": "0,75 dan 1,92 m",
+        "C": "0,5625 dan 2,56 m",
+        "D": "0,5625 dan 2,07 m"
+      },
+      "answer": "A",
+      "explanation": "Untuk bola yang memantul berulang di lantai mendatar, berlaku <i>e</i> = √(<i>h</i><sub>1</sub>/<i>h</i><sub>0</sub>) = √(<i>h</i><sub>2</sub>/<i>h</i><sub>1</sub>).<br>Dari tinggi pantulan pertama dan kedua: <i>e</i> = √(0,81 / 1,44) = 0,9 / 1,2 = 3/4 = 0,75.<br>Karena <i>h</i><sub>1</sub> / <i>h</i><sub>0</sub> = <i>e</i><sup>2</sup> = (3/4)<sup>2</sup> = 9/16, ketinggian awal bola adalah:<br><i>h</i><sub>0</sub> = 1,44 × (16/9) = 0,16 × 16 = 2,56 m.<br>0,5625 muncul jika lupa menarik akar kuadrat saat menghitung <i>e</i>, sedangkan 1,92 m muncul jika hanya membagi 1,44 dengan 0,75 tanpa mengkuadratkan <i>e</i>."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "image": "p3-rotasi.svg",
+      "question": "Perhatikan gambar empat bola kecil (dianggap partikel) yang dipasang pada sebuah batang ringan sepanjang 1,2 m: bola A (2 kg) di ujung kiri, bola B (4 kg) berjarak 0,4 m dari A, bola C (4 kg) berjarak 0,8 m dari A, dan bola D (2 kg) di ujung kanan. Jika sistem diputar terhadap sumbu putar yang tegak lurus batang dan melalui <b>titik tengah batang O</b>, momen inersia sistem keempat bola tersebut adalah ....",
+      "options": {
+        "A": "6,08 kg·m<sup>2</sup>",
+        "B": "1,76 kg·m<sup>2</sup>",
+        "C": "4,00 kg·m<sup>2</sup>",
+        "D": "0,88 kg·m<sup>2</sup>"
+      },
+      "answer": "B",
+      "explanation": "Momen inersia sistem partikel adalah <i>I</i> = Σ<i>m<sub>i</sub>r<sub>i</sub></i><sup>2</sup>, dengan <i>r<sub>i</sub></i> diukur dari <b>sumbu putar O</b> (di tengah batang, 0,6 m dari A):<br>• <i>r</i><sub>A</sub> = 0,6 m dan <i>r</i><sub>D</sub> = 0,6 m (masing-masing bermassa 2 kg).<br>• <i>r</i><sub>B</sub> = 0,6 − 0,4 = 0,2 m dan <i>r</i><sub>C</sub> = 0,8 − 0,6 = 0,2 m (masing-masing bermassa 4 kg).<br><i>I</i> = 2(0,6)<sup>2</sup> + 4(0,2)<sup>2</sup> + 4(0,2)<sup>2</sup> + 2(0,6)<sup>2</sup> = 0,72 + 0,16 + 0,16 + 0,72 = 1,76 kg·m<sup>2</sup>.<br>0,88 kg·m<sup>2</sup> hanya menghitung separuh batang, 4,00 kg·m<sup>2</sup> lupa mengkuadratkan jarak, dan 6,08 kg·m<sup>2</sup> adalah momen inersia jika sumbu putar berada di ujung A."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah katrol berbentuk silinder pejal homogen bermassa 4 kg dan berjari-jari 0,2 m (<i>I</i> = ½<i>mR</i><sup>2</sup>) dapat berputar bebas tanpa gesekan pada poros tetap di pusatnya. Seutas tali ringan dililitkan pada tepi luar katrol, lalu ujung tali ditarik dengan gaya tetap 12 N selama 2 s dari keadaan diam. Besar percepatan sudut katrol dan kecepatan sudutnya setelah 2 s berturut-turut adalah ....",
+      "options": {
+        "A": "30 rad/s<sup>2</sup> dan 30 rad/s",
+        "B": "15 rad/s<sup>2</sup> dan 30 rad/s",
+        "C": "30 rad/s<sup>2</sup> dan 60 rad/s",
+        "D": "6 rad/s<sup>2</sup> dan 12 rad/s"
+      },
+      "answer": "C",
+      "explanation": "Momen inersia silinder pejal: <i>I</i> = ½<i>mR</i><sup>2</sup> = ½ × 4 × (0,2)<sup>2</sup> = 0,08 kg·m<sup>2</sup>.<br>Torsi oleh tarikan tali yang menyinggung tepi katrol: <i>τ</i> = <i>RF</i> = 0,2 × 12 = 2,4 N·m.<br>Dari Hukum II Newton untuk rotasi: <i>α</i> = <i>τ</i> / <i>I</i> = 2,4 / 0,08 = 30 rad/s<sup>2</sup>.<br>Kecepatan sudut setelah <i>t</i> = 2 s dari keadaan diam: <i>ω</i> = <i>αt</i> = 30 × 2 = 60 rad/s.<br>15 rad/s<sup>2</sup> dan 30 rad/s lupa faktor ½ pada momen inersia silinder pejal, sedangkan 6 rad/s<sup>2</sup> dan 12 rad/s lupa mengkuadratkan jari-jari pada momen inersia."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Sebuah peti bermassa 5 kg ditarik <b>ke atas</b> sepanjang bidang miring kasar yang bersudut kemiringan 37° terhadap horizontal (sin 37° = 0,6; cos 37° = 0,8; <i>g</i> = 10 m/s<sup>2</sup>) menggunakan tali yang sejajar bidang miring. Koefisien gesek kinetis antara peti dan bidang miring adalah 0,25. Agar peti bergerak naik sepanjang bidang miring dengan percepatan tetap 2 m/s<sup>2</sup>, besar gaya tarik pada tali haruslah ....",
+      "options": {
+        "A": "50 N",
+        "B": "40 N",
+        "C": "30 N",
+        "D": "20 N"
+      },
+      "answer": "A",
+      "explanation": "Saat peti bergerak <b>naik</b> sepanjang bidang miring, baik komponen berat sejajar bidang (<i>w</i><sub>∥</sub>) maupun gaya gesek kinetis (<i>f</i><sub>k</sub>) sama-sama berarah <b>menuruni bidang miring</b> (melawan arah gerak).<br>• Komponen berat sejajar bidang: <i>w</i><sub>∥</sub> = <i>mg</i> sin 37° = 5 × 10 × 0,6 = 30 N.<br>• Gaya normal: <i>N</i> = <i>mg</i> cos 37° = 5 × 10 × 0,8 = 40 N → <i>f</i><sub>k</sub> = <i>μ</i><sub>k</sub><i>N</i> = 0,25 × 40 = 10 N.<br>Dari Hukum II Newton sejajar bidang miring (arah naik positif):<br><i>F</i> − <i>w</i><sub>∥</sub> − <i>f</i><sub>k</sub> = <i>ma</i> → <i>F</i> = 30 + 10 + (5 × 2) = 50 N.<br>40 N hanya membuat peti bergerak naik dengan kelajuan tetap (<i>a</i> = 0), sedangkan 30 N keliru memberi tanda berlawanan antara <i>w</i><sub>∥</sub> dan <i>f</i><sub>k</sub> seperti pada gerak meluncur turun."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Para astronom menemukan sebuah eksoplanet bernama Planet Z yang memiliki massa 9 kali massa Bumi dan jari-jari 2 kali jari-jari Bumi. Jika percepatan gravitasi di permukaan Bumi adalah 10 m/s<sup>2</sup>, maka percepatan gravitasi pada ketinggian yang setara dengan <b>satu kali jari-jari Bumi</b> (<i>h</i> = <i>R</i><sub>Bumi</sub>) di atas permukaan Planet Z adalah ....",
+      "options": {
+        "A": "22,5 m/s<sup>2</sup>",
+        "B": "90 m/s<sup>2</sup>",
+        "C": "5,625 m/s<sup>2</sup>",
+        "D": "10 m/s<sup>2</sup>"
+      },
+      "answer": "D",
+      "explanation": "Percepatan gravitasi pada jarak <i>r</i> dari <b>pusat planet</b> adalah <i>g</i> = <i>GM</i> / <i>r</i><sup>2</sup>.<br>Jari-jari Planet Z adalah <i>R</i><sub>Z</sub> = 2<i>R</i><sub>Bumi</sub>. Pada ketinggian <i>h</i> = <i>R</i><sub>Bumi</sub> di atas permukaan Planet Z, jarak titik tersebut dari <b>pusat Planet Z</b> adalah:<br><i>r</i><sub>Z</sub> = <i>R</i><sub>Z</sub> + <i>h</i> = 2<i>R</i><sub>Bumi</sub> + <i>R</i><sub>Bumi</sub> = 3<i>R</i><sub>Bumi</sub>.<br>Bandingkan dengan percepatan gravitasi di permukaan Bumi (<i>r</i> = <i>R</i><sub>Bumi</sub>):<br><i>g</i><sub>Z</sub> / <i>g</i><sub>Bumi</sub> = (<i>M</i><sub>Z</sub> / <i>M</i><sub>Bumi</sub>) × (<i>R</i><sub>Bumi</sub> / <i>r</i><sub>Z</sub>)<sup>2</sup> = 9 × (1 / 3)<sup>2</sup> = 9 / 9 = 1.<br>Maka <i>g</i><sub>Z</sub> = 1 × 10 = 10 m/s<sup>2</sup>.<br>22,5 m/s<sup>2</sup> adalah percepatan gravitasi di permukaan Planet Z (lupa menambah ketinggian <i>h</i>), sedangkan 5,625 m/s<sup>2</sup> keliru menganggap <i>h</i> = <i>R</i><sub>Z</sub> sehingga <i>r</i> = 4<i>R</i><sub>Bumi</sub>."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, kelajuan gabungan balok sasaran dan proyektil sesaat setelah tumbukan (ketika baru mulai meluncur bersama di atas meja) adalah ....",
+      "options": {
+        "A": "9 m/s",
+        "B": "6 m/s",
+        "C": "4,5 m/s",
+        "D": "3 m/s"
+      },
+      "answer": "D",
+      "explanation": "Setelah tumbukan, balok dan proyektil meluncur bersama di atas meja kasar dan diperlambat oleh gaya gesek kinetis:<br><i>a</i> = <i>μ</i><sub>k</sub><i>g</i> = 0,25 × 10 = 2,5 m/s<sup>2</sup> (perlambatan).<br>Gunakan persamaan GLBB hingga berhenti (<i>v<sub>t</sub></i> = 0) setelah menempuh jarak <i>s</i> = 1,8 m:<br><i>v<sub>t</sub></i><sup>2</sup> = (<i>v</i>′)<sup>2</sup> − 2<i>as</i> → 0 = (<i>v</i>′)<sup>2</sup> − 2 × 2,5 × 1,8 → (<i>v</i>′)<sup>2</sup> = 9 → <i>v</i>′ = 3 m/s.<br>9 m/s lupa menarik akar kuadrat, sedangkan 4,5 m/s lupa mengalikan faktor 2 pada rumus 2<i>as</i>."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, kelajuan proyektil sesaat sebelum menumbuk balok sasaran dan besar impuls yang dikerjakan balok sasaran pada proyektil selama tumbukan berturut-turut adalah ....",
+      "options": {
+        "A": "60 m/s dan 2,85 N·s",
+        "B": "57 m/s dan 2,85 N·s",
+        "C": "60 m/s dan 3,00 N·s",
+        "D": "30 m/s dan 1,50 N·s"
+      },
+      "answer": "A",
+      "explanation": "Dari perhitungan gerak meluncur diperoleh kelajuan gabungan sesaat setelah tumbukan <i>v</i>′ = 3 m/s, dengan massa total <i>m</i><sub>1</sub> + <i>m</i><sub>2</sub> = 0,05 + 0,95 = 1,00 kg.<br>Selama tumbukan singkat berlaku hukum kekekalan momentum:<br><i>m</i><sub>1</sub><i>v</i><sub>1</sub> + 0 = (<i>m</i><sub>1</sub> + <i>m</i><sub>2</sub>)<i>v</i>′ → 0,05 × <i>v</i><sub>1</sub> = 1,00 × 3 → <i>v</i><sub>1</sub> = 60 m/s.<br>Besar impuls yang diterima proyektil sama dengan besar perubahan momentum proyektil dari 60 m/s menjadi 3 m/s:<br>|<i>I</i>| = |Δ<i>p</i><sub>1</sub>| = <i>m</i><sub>1</sub>|<i>v</i>′ − <i>v</i><sub>1</sub>| = 0,05 × |3 − 60| = 0,05 × 57 = 2,85 N·s (sama besar dengan pertambahan momentum balok sasaran: 0,95 × 3 = 2,85 N·s).<br>3,00 N·s muncul jika menganggap proyektil berhenti total (0,05 × 60), padahal proyektil masih bergerak bersama balok dengan kelajuan 3 m/s."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, kecepatan sudut gabungan kedua piringan sesaat setelah piringan B menempel pada piringan A adalah ....",
+      "options": {
+        "A": "10 rad/s",
+        "B": "12 rad/s",
+        "C": "15 rad/s",
+        "D": "20 rad/s"
+      },
+      "answer": "B",
+      "explanation": "Momen inersia piringan A (silinder pejal): <i>I</i><sub>A</sub> = ½<i>m</i><sub>A</sub><i>R</i><sup>2</sup> = ½ × 12 × (0,5)<sup>2</sup> = 1,5 kg·m<sup>2</sup>, sedangkan <i>I</i><sub>B</sub> = 1,0 kg·m<sup>2</sup>.<br>Saat kedua piringan menyatu tanpa torsi luar, berlaku hukum kekekalan momentum sudut:<br><i>I</i><sub>A</sub><i>ω</i><sub>A</sub> + <i>I</i><sub>B</sub><i>ω</i><sub>B</sub> = (<i>I</i><sub>A</sub> + <i>I</i><sub>B</sub>)<i>ω</i>′.<br>1,5 × 20 + 1,0 × 0 = (1,5 + 1,0)<i>ω</i>′ → 30 = 2,5<i>ω</i>′ → <i>ω</i>′ = 12 rad/s.<br>15 rad/s muncul jika lupa faktor ½ pada momen inersia piringan A (<i>I</i><sub>A</sub> = 3,0 kg·m<sup>2</sup>), sedangkan 10 rad/s sekadar membagi dua kecepatan sudut awal."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Setelah kedua piringan pada teks berputar bersama, mekanik menekan kampas rem pada tepi luar piringan A (jari-jari 0,5 m) sehingga menghasilkan gaya gesek kinetis yang menyinggung tepi piringan. Jika sistem kedua piringan berhenti tepat setelah 4 s sejak rem ditekan, besar gaya gesek kinetis yang dikerjakan kampas rem tersebut adalah ....",
+      "options": {
+        "A": "15 N",
+        "B": "9 N",
+        "C": "7,5 N",
+        "D": "3,75 N"
+      },
+      "answer": "A",
+      "explanation": "Kecepatan sudut gabungan sebelum direm adalah <i>ω</i>′ = 12 rad/s dan momen inersia gabungan kedua piringan adalah <i>I</i><sub>total</sub> = <i>I</i><sub>A</sub> + <i>I</i><sub>B</sub> = 1,5 + 1,0 = 2,5 kg·m<sup>2</sup>.<br>Besar perlambatan sudut hingga berhenti dalam <i>t</i> = 4 s: <i>α</i> = Δ<i>ω</i> / Δ<i>t</i> = 12 / 4 = 3 rad/s<sup>2</sup>.<br>Momen gaya (torsi) pengereman yang dibutuhkan: <i>τ</i> = <i>I</i><sub>total</sub><i>α</i> = 2,5 × 3 = 7,5 N·m.<br>Karena gaya gesek kinetis <i>f</i><sub>k</sub> bekerja menyinggung tepi piringan A pada jarak <i>R</i> = 0,5 m dari poros (<i>τ</i> = <i>Rf</i><sub>k</sub>), maka:<br><i>f</i><sub>k</sub> = <i>τ</i> / <i>R</i> = 7,5 / 0,5 = 15 N.<br>7,5 N adalah nilai torsi pengereman (lupa membagi dengan jari-jari 0,5 m), 3,75 N keliru mengalikan torsi dengan jari-jari, dan 9 N lupa menyertakan momen inersia piringan B saat menghitung torsi."
+    }
+  ]
+}

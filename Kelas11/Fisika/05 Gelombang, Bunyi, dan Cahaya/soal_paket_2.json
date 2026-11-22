@@ -1,0 +1,292 @@
+{
+  "title": "Fisika Kelas XI - Gelombang, Bunyi, dan Cahaya (Paket 2)",
+  "topic": "Gelombang, Gelombang Bunyi, dan Gelombang Cahaya",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Sirene Kereta Inspeksi di Jalur Lurus",
+      "text": [
+        "Sebuah kereta inspeksi rel melaju lurus dengan kelajuan tetap 20 m/s sambil membunyikan sirene peringatan berfrekuensi 960 Hz. Sirene tersebut memancarkan gelombang bunyi ke segala arah secara merata (sebagai sumber titik) dengan daya akustik 4π W. Di depan kereta, seorang petugas penjaga perlintasan berdiri diam di pos pantau tepi rel.",
+        "Pada saat yang sama, seorang teknisi bersepeda di jalan inspeksi di belakang kereta sedang bergerak searah dengan kereta (mendekati kereta yang sedang menjauhinya) dengan kelajuan 5 m/s. Cepat rambat bunyi di udara 340 m/s dan pengaruh angin diabaikan."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Uji Celah Tunggal dan Filter Polaroid di Meja Optik",
+      "text": [
+        "Dalam praktikum optika fisis, sekelompok siswa menyinari sebuah celah tunggal yang lebarnya 0,15 mm secara tegak lurus menggunakan berkas cahaya monokromatik berpanjang gelombang 600 nm. Pola difraksi yang terbentuk diamati pada layar datar yang berjarak 1,5 m di belakang celah.",
+        "Pada percobaan berikutnya di meja optik yang sama, sumber cahaya alami (tak terpolarisasi) berintensitas I<sub>0</sub> dilewatkan melalui dua keping polaroid berurutan, yaitu polarisator P dan analisator A, sebelum ditangkap oleh sensor pengukur intensitas cahaya."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Alat pencitraan medis kehamilan (USG) dan perangkat sonar pengukur kedalaman laut pada kapal riset sama-sama memancarkan gelombang bunyi berfrekuensi di atas 20.000 Hz. Berdasarkan arah getar dan daerah frekuensinya, gelombang yang digunakan kedua alat tersebut termasuk gelombang ....",
+      "options": {
+        "A": "elektromagnetik dan audiosonik",
+        "B": "transversal dan ultrasonik",
+        "C": "longitudinal dan infrasonik",
+        "D": "longitudinal dan ultrasonik"
+      },
+      "answer": "D",
+      "explanation": "Bunyi merupakan gelombang mekanik longitudinal karena arah getar partikel mediumnya sejajar dengan arah rambat gelombang (berupa rapatan dan renggangan).<br>Berdasarkan frekuensinya, bunyi dibagi menjadi infrasonik (&lt; 20 Hz), audiosonik (20–20.000 Hz), dan ultrasonik (&gt; 20.000 Hz). Karena frekuensinya di atas 20.000 Hz, gelombang pada USG dan sonar adalah gelombang longitudinal dan ultrasonik.<br>Gelombang bunyi bukan gelombang transversal ataupun gelombang elektromagnetik, sedangkan infrasonik adalah bunyi berfrekuensi di bawah 20 Hz."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Sebuah gelombang berjalan pada seutas tali dinyatakan oleh persamaan simpangan y = −0,06 sin(16πt + 4πx), dengan x dan y dalam meter serta t dalam sekon. Pernyataan yang benar mengenai arah getar awal sumber (x = 0) dan arah rambat gelombang tersebut adalah ....",
+      "options": {
+        "A": "arah getar awal ke bawah dan gelombang merambat ke arah sumbu-x negatif (kiri)",
+        "B": "arah getar awal ke bawah dan gelombang merambat ke arah sumbu-x positif (kanan)",
+        "C": "arah getar awal ke atas dan gelombang merambat ke arah sumbu-x negatif (kiri)",
+        "D": "arah getar awal ke atas dan gelombang merambat ke arah sumbu-x positif (kanan)"
+      },
+      "answer": "A",
+      "explanation": "Bentuk umum persamaan gelombang berjalan adalah y = ±A sin(ωt ∓ kx).<br>Tanda di depan amplitudo A menunjukkan arah getar pertama sumber di x = 0: tanda negatif (−0,06) berarti sumber mula-mula bergetar ke bawah. Tanda di depan kx menunjukkan arah rambat: tanda positif (+4πx) berarti gelombang merambat ke arah sumbu-x negatif (ke kiri).<br>Tanda minus di depan kx baru menyatakan rambatan ke kanan, sedangkan tanda positif di depan A menyatakan getaran awal ke atas."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Pada seutas tali terbentuk pola gelombang stasioner dengan jarak antara dua titik perut yang berdekatan sebesar 24 cm. Panjang gelombang dan jarak antara sebuah simpul ke perut terdekatnya berturut-turut adalah ....",
+      "options": {
+        "A": "48 cm dan 24 cm",
+        "B": "24 cm dan 12 cm",
+        "C": "96 cm dan 24 cm",
+        "D": "48 cm dan 12 cm"
+      },
+      "answer": "D",
+      "explanation": "Pada gelombang stasioner, jarak antara dua perut (atau dua simpul) yang berdekatan adalah setengah panjang gelombang:<br>½λ = 24 cm → λ = 2 × 24 cm = 48 cm.<br>Jarak antara sebuah titik simpul dan titik perut terdekatnya adalah seperempat panjang gelombang:<br>Δx = ¼λ = ¼ × 48 cm = 12 cm.<br>Nilai 24 cm adalah jarak dua simpul berdekatan (½λ), sedangkan 96 cm muncul jika keliru menganggap jarak dua perut berdekatan sebagai ¼λ."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Seorang teknisi perkeretaapian menempelkan sensor getar pada batang rel baja untuk mendeteksi kedatangan kereta api yang masih berada beberapa kilometer jauhnya. Getaran bunyi kereta terdeteksi jauh lebih cepat melalui rel baja dibandingkan melalui udara karena ....",
+      "options": {
+        "A": "modulus elastisitas (kekakuan) baja sangat besar sehingga cepat rambat bunyi di zat padat jauh lebih tinggi daripada di gas",
+        "B": "gelombang bunyi berubah menjadi gelombang elektromagnetik ketika merambat melalui logam",
+        "C": "frekuensi gelombang bunyi kereta meningkat tajam ketika merambat di dalam batang rel baja",
+        "D": "kerapatan molekul udara lebih tinggi daripada baja sehingga udara menahan laju gelombang bunyi"
+      },
+      "answer": "A",
+      "explanation": "Cepat rambat gelombang bunyi ditentukan oleh sifat elastisitas (kekakuan) dan kerapatan medium. Pada zat padat berlaku v = √(E/ρ), dengan E adalah modulus Young.<br>Baja memiliki modulus elastisitas E yang sangat besar dan jarak antarpartikel yang sangat rapat, sehingga cepat rambat bunyi di dalam baja (±5.000 m/s) jauh lebih besar daripada di udara (±340 m/s).<br>Frekuensi bunyi tidak berubah ketika berpindah medium, bunyi tetap merupakan gelombang mekanik (bukan elektromagnetik), dan kerapatan udara jauh lebih kecil daripada baja."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Dua buah garpu tala masing-masing berfrekuensi 384 Hz dan 390 Hz dibunyikan secara bersamaan di ruang laboratorium. Banyaknya layangan bunyi yang terdengar selama 5 sekon adalah ....",
+      "options": {
+        "A": "6 layangan",
+        "B": "15 layangan",
+        "C": "30 layangan",
+        "D": "60 layangan"
+      },
+      "answer": "C",
+      "explanation": "Frekuensi pelayangan (banyaknya layangan tiap sekon) adalah selisih frekuensi kedua sumber bunyi:<br>f<sub>p</sub> = |f<sub>2</sub> − f<sub>1</sub>| = |390 − 384| = 6 Hz.<br>Banyaknya layangan yang terdengar selama t = 5 s adalah:<br>N = f<sub>p</sub> × t = 6 × 5 = 30 layangan.<br>Nilai 6 layangan hanya untuk waktu 1 sekon, sedangkan 15 dan 60 layangan muncul jika hasil dibagi atau dikali dua."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Ketika permukaan bawah keping cakram padat (CD) terkena cahaya lampu putih, tampak kilau warna-warni pelangi yang berubah mengikuti sudut pandang. Peristiwa optika fisis yang menjadi penyebab utama munculnya spektrum warna tersebut adalah ....",
+      "options": {
+        "A": "pergeseran frekuensi Doppler akibat gerak cahaya putih terhadap mata pengamat",
+        "B": "polarisasi penyerapan selektif oleh lapisan pelindung plastik bening pada keping CD",
+        "C": "pembiasan cahaya oleh permukaan keping CD yang bekerja layaknya lensa cembung",
+        "D": "difraksi dan interferensi cahaya oleh alur-alur sejajar sangat rapat pada CD yang berfungsi seperti kisi difraksi"
+      },
+      "answer": "D",
+      "explanation": "Permukaan CD memiliki ribuan alur melingkar yang sangat rapat dan teratur (berjarak sekitar 1,6 μm), sehingga bekerja sebagai kisi difraksi pantul.<br>Ketika cahaya putih mengenai alur-alur tersebut, gelombang cahaya mengalami difraksi dan berinterferensi konstruktif pada sudut yang berbeda-beda sesuai panjang gelombangnya (d sin θ = nλ), sehingga terurai menjadi warna-warni pelangi.<br>Polarisasi hanya menyaring arah getar tanpa menguraikan warna, efek Doppler memerlukan gerak relatif kecepatan tinggi, dan permukaan CD datar bukanlah lensa cembung."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "image": "p2-gelombang.svg",
+      "question": "Perhatikan grafik simpangan gelombang transversal pada tali terhadap posisi x berikut. Jika gelombang memerlukan waktu 0,75 s untuk merambat dari titik x = 0 sampai x = 6 m, cepat rambat dan frekuensi gelombang tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "8 m/s dan 2 Hz",
+        "B": "4 m/s dan 2 Hz",
+        "C": "6 m/s dan 1,5 Hz",
+        "D": "8 m/s dan 4 Hz"
+      },
+      "answer": "A",
+      "explanation": "Dari grafik, sepanjang x = 0 sampai x = 6 m terdapat 1,5 gelombang penuh (satu bukit, satu lembah, dan satu bukit lagi), sehingga panjang gelombangnya:<br>1,5λ = 6 m → λ = 6 / 1,5 = 4 m.<br>Cepat rambat gelombang:<br>v = x / t = 6 m / 0,75 s = 8 m/s.<br>Frekuensi gelombang:<br>f = v / λ = 8 / 4 = 2 Hz (atau f = n / t = 1,5 getaran / 0,75 s = 2 Hz).<br>Nilai 4 Hz muncul jika panjang gelombang dianggap 2 m (jarak puncak ke lembah), sedangkan 4 m/s adalah nilai panjang gelombang, bukan cepat rambat."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah gelombang berjalan pada tali memenuhi persamaan simpangan y = 0,04 sin(20πt − 0,5πx), dengan x dan y dalam meter serta t dalam sekon. Beda fase antara dua titik pada tali yang terpisah sejauh 3 m pada saat yang sama adalah ....",
+      "options": {
+        "A": "0,25",
+        "B": "0,75",
+        "C": "1,33",
+        "D": "1,50"
+      },
+      "answer": "B",
+      "explanation": "Dari persamaan y = 0,04 sin(20πt − 0,5πx), diperoleh bilangan gelombang k = 0,5π rad/m.<br>Panjang gelombang:<br>λ = 2π / k = 2π / (0,5π) = 4 m.<br>Beda fase antara dua titik yang berjarak Δx = 3 m adalah:<br>Δφ = Δx / λ = 3 / 4 = 0,75.<br>Nilai 1,50 adalah beda sudut fase dibagi π (0,5π × 3 = 1,5π rad), sedangkan 1,33 muncul jika membalik rumus menjadi λ / Δx = 4/3."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Seutas tali yang salah satu ujungnya diikat mati pada tiang digetarkan dari ujung lainnya dengan frekuensi 10 Hz. Jika gelombang merambat pada tali dengan kelajuan 5 m/s, letak perut ketiga dan simpul keempat diukur dari ujung terikat berturut-turut adalah ....",
+      "options": {
+        "A": "75 cm dan 62,5 cm",
+        "B": "62,5 cm dan 75 cm",
+        "C": "50 cm dan 75 cm",
+        "D": "62,5 cm dan 100 cm"
+      },
+      "answer": "B",
+      "explanation": "Panjang gelombang pada tali:<br>λ = v / f = 5 / 10 = 0,5 m = 50 cm.<br>Pada ujung terikat, titik ujung pantul (x = 0) merupakan simpul pertama (S<sub>1</sub>).<br>Letak perut ke-(n + 1) adalah x<sub>P</sub> = (2n + 1) × ¼λ. Untuk perut ketiga (n = 2):<br>x<sub>P3</sub> = (5/4) × 50 cm = 62,5 cm.<br>Letak simpul ke-(n + 1) adalah x<sub>S</sub> = n × ½λ. Untuk simpul keempat (n = 3):<br>x<sub>S4</sub> = 3 × ½ × 50 cm = 75 cm.<br>Nilai 50 cm muncul jika memakai rumus perut ketiga ujung bebas (2 × ½λ), sedangkan 100 cm muncul jika lupa bahwa simpul pertama berada di x = 0 (memakai n = 4)."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Sebuah kapal survei hidrografi memancarkan pulsa sonar vertikal ke dasar laut. Di titik A gema pantulan diterima 1,2 s setelah dipancarkan, sedangkan di titik B gema pantulan diterima 2,0 s setelah dipancarkan. Jika cepat rambat bunyi di air laut 1.500 m/s, selisih kedalaman dasar laut antara titik A dan titik B adalah ....",
+      "options": {
+        "A": "1.500 m",
+        "B": "1.200 m",
+        "C": "900 m",
+        "D": "600 m"
+      },
+      "answer": "D",
+      "explanation": "Pulsa sonar menempuh lintasan pergi dan pulang (2d = v × t), sehingga kedalaman laut adalah d = ½ × v × t.<br>Kedalaman di titik A: d<sub>A</sub> = ½ × 1.500 × 1,2 = 900 m.<br>Kedalaman di titik B: d<sub>B</sub> = ½ × 1.500 × 2,0 = 1.500 m.<br>Selisih kedalaman antara titik A dan B:<br>Δd = 1.500 m − 900 m = 600 m.<br>Nilai 1.200 m muncul jika lupa membagi dua waktu tempuh pergi-pulang, sedangkan 900 m dan 1.500 m adalah kedalaman masing-masing titik."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Seutas dawai sepanjang 50 cm yang bermassa 2 g ditegangkan dengan gaya 360 N. Ketika dipetik, nada dasar dawai tersebut beresonansi (memiliki frekuensi yang sama) dengan nada atas pertama sebuah pipa organa tertutup. Jika cepat rambat bunyi di udara 340 m/s, panjang pipa organa tertutup tersebut adalah ....",
+      "options": {
+        "A": "28,3 cm",
+        "B": "56,7 cm",
+        "C": "85 cm",
+        "D": "113,3 cm"
+      },
+      "answer": "C",
+      "explanation": "Cepat rambat gelombang pada dawai (Hukum Melde):<br>v<sub>d</sub> = √(F × L / m) = √(360 × 0,5 / 0,002) = √90.000 = 300 m/s.<br>Frekuensi nada dasar dawai:<br>f<sub>0</sub> = v<sub>d</sub> / (2L) = 300 / (2 × 0,5) = 300 Hz.<br>Frekuensi nada atas pertama pipa organa tertutup adalah harmonik ketiga: f<sub>1</sub> = 3v<sub>u</sub> / (4L<sub>p</sub>). Karena beresonansi (f<sub>1</sub> = 300 Hz):<br>300 = (3 × 340) / (4L<sub>p</sub>) → L<sub>p</sub> = 1.020 / 1.200 = 0,85 m = 85 cm.<br>Nilai 28,3 cm muncul jika memakai rumus nada dasar pipa tertutup (v/4L), 56,7 cm jika memakai nada dasar pipa terbuka (v/2L), dan 113,3 cm jika memakai nada atas pertama pipa terbuka (v/L)."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Taraf intensitas bunyi sebuah mesin tekstil pada jarak 3 m adalah 70 dB. Di dalam ruang produksi, 10 mesin tekstil identik dinyalakan bersamaan dan diamati oleh seorang pengawas dari jarak 30 m. Taraf intensitas bunyi total yang terukur pada posisi pengawas tersebut adalah ....",
+      "options": {
+        "A": "60 dB",
+        "B": "70 dB",
+        "C": "80 dB",
+        "D": "90 dB"
+      },
+      "answer": "A",
+      "explanation": "Penambahan jumlah sumber identik menjadi n = 10 mesin menaikkan taraf intensitas sebesar 10 log n:<br>TI<sub>10 mesin (3 m)</sub> = 70 + 10 log 10 = 70 + 10 = 80 dB.<br>Perubahan jarak dari r<sub>1</sub> = 3 m menjadi r<sub>2</sub> = 30 m (10 kali lebih jauh) menurunkan taraf intensitas sebesar 20 log(r<sub>2</sub>/r<sub>1</sub>):<br>TI<sub>akhir</sub> = 80 − 20 log(30/3) = 80 − 20(1) = 60 dB.<br>Nilai 70 dB muncul jika lupa faktor 20 pada perubahan jarak (mengira +10 dB dan −10 dB saling meniadakan), sedangkan 80 dB belum memperhitungkan perubahan jarak."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Pada percobaan celah ganda Young, dua celah sempit yang berjarak 0,4 mm disinari cahaya monokromatik berpanjang gelombang 500 nm. Jika layar ditempatkan sejauh 1,6 m dari celah, jarak antara garis gelap pertama dan garis terang ketiga yang berada pada sisi yang sama dari terang pusat adalah ....",
+      "options": {
+        "A": "6 mm",
+        "B": "5 mm",
+        "C": "4 mm",
+        "D": "3 mm"
+      },
+      "answer": "B",
+      "explanation": "Jarak antara dua pita terang berdekatan pada celah ganda Young adalah:<br>Δy = λL / d = (500 × 10<sup>−9</sup> × 1,6) / (0,4 × 10<sup>−3</sup>) = 2 × 10<sup>−3</sup> m = 2 mm.<br>Posisi garis terang ketiga dari terang pusat: y<sub>T3</sub> = 3 × Δy = 3 × 2 mm = 6 mm.<br>Posisi garis gelap pertama dari terang pusat: y<sub>G1</sub> = (1 − ½) × Δy = 0,5 × 2 mm = 1 mm.<br>Jarak antara garis gelap pertama dan terang ketiga pada sisi yang sama:<br>Δy<sub>G1–T3</sub> = 6 mm − 1 mm = 5 mm.<br>Nilai 6 mm adalah jarak terang ketiga dari terang pusat, sedangkan 4 mm muncul jika menganggap garis gelap pertama berada pada 1 × Δy."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Seberkas cahaya alami (tak terpolarisasi) dengan intensitas 160 W/m<sup>2</sup> dilewatkan secara berurutan melalui sebuah polarisator dan sebuah analisator. Jika sumbu transmisi analisator membentuk sudut 60° terhadap sumbu polarisator, intensitas cahaya yang keluar dari analisator adalah ....",
+      "options": {
+        "A": "60 W/m<sup>2</sup>",
+        "B": "20 W/m<sup>2</sup>",
+        "C": "80 W/m<sup>2</sup>",
+        "D": "40 W/m<sup>2</sup>"
+      },
+      "answer": "B",
+      "explanation": "Ketika cahaya tak terpolarisasi melewati polarisator pertama, intensitasnya selalu berkurang menjadi setengahnya:<br>I<sub>1</sub> = ½I<sub>0</sub> = ½ × 160 = 80 W/m<sup>2</sup>.<br>Ketika melewati analisator dengan sudut θ = 60°, berlaku Hukum Malus:<br>I<sub>2</sub> = I<sub>1</sub> cos<sup>2</sup> 60° = 80 × (½)<sup>2</sup> = 80 × ¼ = 20 W/m<sup>2</sup>.<br>Nilai 40 W/m<sup>2</sup> muncul jika lupa faktor ½ pada polarisator pertama (atau lupa mengkuadratkan cos 60°), 60 W/m<sup>2</sup> jika memakai sin<sup>2</sup> 60°, dan 80 W/m<sup>2</sup> adalah intensitas sebelum masuk analisator."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Seberkas cahaya monokromatik dijatuhkan tegak lurus pada sebuah kisi difraksi yang memiliki 4.000 garis/cm. Garis terang orde pertama teramati pada sudut deviasi θ dengan sin θ = 0,25. Panjang gelombang cahaya tersebut dan orde terang tertinggi yang masih dapat teramati pada layar di belakang kisi berturut-turut adalah ....",
+      "options": {
+        "A": "625 nm dan orde ke-4",
+        "B": "500 nm dan orde ke-4",
+        "C": "500 nm dan orde ke-3",
+        "D": "625 nm dan orde ke-3"
+      },
+      "answer": "D",
+      "explanation": "Tetapan kisi (jarak antarcelah):<br>d = 1 / 4.000 cm = 2,5 × 10<sup>−4</sup> cm = 2,5 × 10<sup>−6</sup> m = 2.500 nm.<br>Dari syarat terang orde pertama (n = 1), d sin θ<sub>1</sub> = 1 × λ:<br>λ = 2.500 nm × 0,25 = 625 nm.<br>Agar garis terang dapat ditangkap pada layar di belakang kisi, sudut deviasi harus kurang dari 90° (sin θ<sub>n</sub> &lt; 1):<br>nλ / d &lt; 1 → n &lt; d / λ = 2.500 / 625 = 4.<br>Untuk n = 4 diperoleh sin θ = 1 (θ = 90°, sinar merambat sejajar bidang kisi sehingga tidak pernah mengenai layar). Oleh karena itu, orde terang tertinggi yang masih dapat teramati pada layar adalah orde ke-3.<br>Menjawab orde ke-4 keliru karena menyertakan sudut 90° yang tidak mengenai layar."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Dua utas dawai baja identik A dan B memiliki panjang dan massa yang sama. Mula-mula kedua dawai diberi tegangan yang sama sebesar 100 N sehingga keduanya menghasilkan nada dasar 200 Hz. Tegangan dawai B kemudian dinaikkan menjadi 104,04 N, sedangkan tegangan dawai A tetap 100 N. Ketika kedua dawai dipetik bersamaan pada nada dasarnya, banyaknya layangan bunyi yang terdengar selama 5 sekon adalah ....",
+      "options": {
+        "A": "40 layangan",
+        "B": "20 layangan",
+        "C": "10 layangan",
+        "D": "4 layangan"
+      },
+      "answer": "B",
+      "explanation": "Menurut Hukum Melde, pada dawai dengan panjang dan massa tetap, frekuensi nada dasar sebanding dengan akar kuadrat gaya tegangannya (f ∝ √F):<br>f<sub>B</sub> / f<sub>A</sub> = √(F<sub>B</sub> / F<sub>A</sub>) = √(104,04 / 100) = √1,0404 = 1,02.<br>Frekuensi nada dasar dawai B menjadi:<br>f<sub>B</sub> = 1,02 × 200 Hz = 204 Hz.<br>Frekuensi pelayangan bunyi yang timbul:<br>f<sub>p</sub> = |f<sub>B</sub> − f<sub>A</sub>| = |204 − 200| = 4 Hz.<br>Banyaknya layangan dalam waktu t = 5 s adalah:<br>N = 4 Hz × 5 s = 20 layangan.<br>Nilai 4 layangan adalah jumlah layangan dalam 1 sekon, sedangkan 40 layangan muncul jika lupa menarik akar kuadrat pada perbandingan tegangan."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, frekuensi sirene yang didengar oleh petugas penjaga perlintasan saat kereta mendekati pos pantau serta intensitas bunyi sirene ketika kereta berjarak 100 m dari pos pantau berturut-turut adalah ....",
+      "options": {
+        "A": "1.020 Hz dan 10<sup>−2</sup> W/m<sup>2</sup>",
+        "B": "960 Hz dan 10<sup>−4</sup> W/m<sup>2</sup>",
+        "C": "1.020 Hz dan 10<sup>−4</sup> W/m<sup>2</sup>",
+        "D": "907 Hz dan 10<sup>−4</sup> W/m<sup>2</sup>"
+      },
+      "answer": "C",
+      "explanation": "Untuk petugas yang diam di pos pantau (v<sub>p</sub> = 0) saat kereta mendekat (−v<sub>s</sub> = −20 m/s), berlaku persamaan Efek Doppler:<br>f<sub>p1</sub> = [v / (v − v<sub>s</sub>)] × f<sub>s</sub> = [340 / (340 − 20)] × 960 = (340 / 320) × 960 = 1.020 Hz.<br>Intensitas bunyi pada jarak r = 100 m dari sumber titik berdaya P = 4π W adalah:<br>I = P / (4πr<sup>2</sup>) = 4π / (4π × 100<sup>2</sup>) = 1 / 10.000 = 10<sup>−4</sup> W/m<sup>2</sup>.<br>Nilai 907 Hz muncul jika salah memakai tanda +v<sub>s</sub> pada penyebut, sedangkan 10<sup>−2</sup> W/m<sup>2</sup> lupa mengkuadratkan jarak r."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, selisih antara frekuensi sirene yang didengar oleh petugas penjaga perlintasan (di depan kereta) dan frekuensi sirene yang didengar oleh teknisi bersepeda (di belakang kereta) adalah ....",
+      "options": {
+        "A": "40 Hz",
+        "B": "60 Hz",
+        "C": "100 Hz",
+        "D": "126 Hz"
+      },
+      "answer": "C",
+      "explanation": "Frekuensi yang didengar petugas di depan kereta (kereta mendekat, v<sub>p</sub> = 0):<br>f<sub>p1</sub> = [340 / (340 − 20)] × 960 = 1.020 Hz.<br>Untuk teknisi bersepeda di belakang kereta, teknisi bergerak mendekati kereta (+v<sub>p</sub> = +5 m/s), sedangkan kereta bergerak menjauhi teknisi (+v<sub>s</sub> = +20 m/s):<br>f<sub>p2</sub> = [(v + v<sub>p</sub>) / (v + v<sub>s</sub>)] × f<sub>s</sub> = [(340 + 5) / (340 + 20)] × 960 = (345 / 360) × 960 = 920 Hz.<br>Selisih frekuensi yang didengar keduanya adalah:<br>Δf = f<sub>p1</sub> − f<sub>p2</sub> = 1.020 Hz − 920 Hz = 100 Hz.<br>Nilai 60 Hz hanya membandingkan f<sub>p1</sub> dengan frekuensi sumber (1.020 − 960), 40 Hz hanya membandingkan frekuensi sumber dengan f<sub>p2</sub> (960 − 920), dan 126 Hz muncul jika salah memberi tanda −v<sub>p</sub> pada teknisi."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, lebar pita terang pusat yang terbentuk pada layar dalam percobaan difraksi celah tunggal tersebut adalah ....",
+      "options": {
+        "A": "3 mm",
+        "B": "6 mm",
+        "C": "12 mm",
+        "D": "24 mm"
+      },
+      "answer": "C",
+      "explanation": "Pada difraksi celah tunggal selebar a, garis gelap pertama (n = 1) memenuhi a sin θ = λ. Untuk sudut kecil (sin θ ≈ y/L), jarak gelap pertama dari titik tengah terang pusat adalah:<br>y<sub>1</sub> = λL / a = (600 × 10<sup>−9</sup> × 1,5) / (0,15 × 10<sup>−3</sup>) = 6 × 10<sup>−3</sup> m = 6 mm.<br>Pita terang pusat dibatasi oleh garis gelap pertama di sebelah kiri dan garis gelap pertama di sebelah kanan, sehingga lebar terang pusat adalah:<br>w = 2y<sub>1</sub> = 2 × 6 mm = 12 mm.<br>Nilai 6 mm baru merupakan jarak dari pusat ke gelap pertama di satu sisi, 3 mm keliru memakai rumus gelap pertama celah ganda (½λL/a), dan 24 mm adalah jarak antara gelap kedua kiri dan kanan."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Pada percobaan kedua di dalam teks, mula-mula sumbu transmisi analisator A membentuk sudut 30° terhadap sumbu polarisator P. Jika analisator A kemudian diputar sehingga sudut antara sumbu P dan A menjadi 60°, perbandingan intensitas cahaya yang terukur sensor sesudah analisator diputar terhadap sebelum diputar adalah ....",
+      "options": {
+        "A": "1 : 3",
+        "B": "1 : √3",
+        "C": "1 : 2",
+        "D": "3 : 1"
+      },
+      "answer": "A",
+      "explanation": "Setelah melewati polarisator P, intensitas cahaya tak terpolarisasi menjadi I<sub>1</sub> = ½I<sub>0</sub>.<br>Menurut Hukum Malus, intensitas yang keluar dari analisator A adalah I<sub>2</sub> = I<sub>1</sub> cos<sup>2</sup> θ = ½I<sub>0</sub> cos<sup>2</sup> θ.<br>Sebelum diputar (θ<sub>1</sub> = 30°, cos 30° = ½√3):<br>I<sub>awal</sub> = ½I<sub>0</sub> × (½√3)<sup>2</sup> = ⅜I<sub>0</sub>.<br>Sesudah diputar (θ<sub>2</sub> = 60°, cos 60° = ½):<br>I<sub>akhir</sub> = ½I<sub>0</sub> × (½)<sup>2</sup> = ⅛I<sub>0</sub>.<br>Perbandingan intensitas sesudah diputar terhadap sebelum diputar adalah:<br>I<sub>akhir</sub> : I<sub>awal</sub> = (⅛I<sub>0</sub>) : (⅜I<sub>0</sub>) = 1 : 3.<br>Perbandingan 3 : 1 terbalik urutannya, 1 : √3 muncul jika lupa mengkuadratkan cos θ pada Hukum Malus, dan 1 : 2 keliru membandingkan langsung sudut 30° dengan 60°."
+    }
+  ]
+}

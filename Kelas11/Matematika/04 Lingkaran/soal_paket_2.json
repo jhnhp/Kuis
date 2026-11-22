@@ -1,0 +1,293 @@
+{
+  "title": "Matematika Kelas XI - Lingkaran (Paket 2)",
+  "topic": "Sudut Lingkaran, Persamaan Lingkaran, Garis Singgung, dan Dua Lingkaran",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Jangkauan Radar Pelabuhan Tanjung Perak",
+      "text": [
+        "Menara radar di Pelabuhan Tanjung Perak dipasang pada titik pusat koordinat M(2, −1) (satuan dalam kilometer) dengan radius deteksi 10 km. Semua kapal yang berada di dalam atau tepat pada batas lingkaran jangkauan akan terdeteksi di layar radar.",
+        "Pada suatu malam, sebuah kapal patroli sedang berlabuh di koordinat K(8, 7), sementara sebuah kapal barang melaju lurus mengikuti lintasan garis 3x + 4y − 42 = 0."
+      ],
+      "image": "p2-radar.svg"
+    },
+    {
+      "id": "teks2",
+      "title": "Desain Taman Bundaran Kota",
+      "text": [
+        "Pemerintah kota merancang sebuah taman bundar berjari-jari 14 meter berpusat di O. Di sekeliling tepi taman dibangun empat jalur pejalan kaki lurus berbentuk segi empat ABCD sehingga keempat sisinya menyinggung tepi taman, dengan panjang AB = 32 m, BC = 28 m, dan CD = 30 m.",
+        "Di dalam taman dibuat panggung berbentuk juring OEF. Seorang pengamat di titik G pada busur besar EF melihat kedua ujung panggung dengan sudut pandang ∠EGF = 67,5°. Seluruh tepi panggung juring OEF (dua ruas jari-jari lurus dan satu busur melengkung) akan dipasangi pagar hias. (Gunakan π = 22/7)"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Titik A, B, dan C terletak pada lingkaran berpusat di O. Jika besar sudut keliling ∠ACB = 54°, besar sudut pusat ∠AOB yang menghadap busur kecil AB adalah ....",
+      "options": {
+        "A": "126°",
+        "B": "108°",
+        "C": "54°",
+        "D": "27°"
+      },
+      "answer": "B",
+      "explanation": "Sudut pusat besarnya dua kali sudut keliling yang menghadap busur yang sama:<br>∠AOB = 2 × ∠ACB = 2 × 54° = 108°.<br>Pengecoh 27° muncul jika hubungan dibalik (membagi dua), sedangkan 126° keliru menghitung pelurus 180° − 54°."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Persamaan lingkaran yang berpusat di titik asal O(0, 0) dan melalui titik (−8, 15) adalah ....",
+      "options": {
+        "A": "x<sup>2</sup> + y<sup>2</sup> = 289",
+        "B": "x<sup>2</sup> + y<sup>2</sup> = 161",
+        "C": "x<sup>2</sup> + y<sup>2</sup> = 17",
+        "D": "x<sup>2</sup> + y<sup>2</sup> = 23"
+      },
+      "answer": "A",
+      "explanation": "Lingkaran berpusat di O(0, 0) memiliki persamaan x<sup>2</sup> + y<sup>2</sup> = r<sup>2</sup>.<br>Karena melalui (−8, 15): r<sup>2</sup> = (−8)<sup>2</sup> + 15<sup>2</sup> = 64 + 225 = 289.<br>Jadi persamaannya x<sup>2</sup> + y<sup>2</sup> = 289.<br>Pengecoh x<sup>2</sup> + y<sup>2</sup> = 17 lupa mengkuadratkan jari-jari r = 17."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Persamaan lingkaran yang berpusat di titik A(−3, 5) dan berjari-jari 6 adalah ....",
+      "options": {
+        "A": "(x + 3)<sup>2</sup> + (y − 5)<sup>2</sup> = 36",
+        "B": "(x − 5)<sup>2</sup> + (y + 3)<sup>2</sup> = 36",
+        "C": "(x + 3)<sup>2</sup> + (y − 5)<sup>2</sup> = 6",
+        "D": "(x − 3)<sup>2</sup> + (y + 5)<sup>2</sup> = 36"
+      },
+      "answer": "A",
+      "explanation": "Gunakan bentuk baku (x − a)<sup>2</sup> + (y − b)<sup>2</sup> = r<sup>2</sup> dengan a = −3, b = 5, dan r = 6:<br>(x − (−3))<sup>2</sup> + (y − 5)<sup>2</sup> = 6<sup>2</sup> ⇔ (x + 3)<sup>2</sup> + (y − 5)<sup>2</sup> = 36.<br>Pengecoh (x − 3)<sup>2</sup> + (y + 5)<sup>2</sup> = 36 keliru tanda pusat, sedangkan = 6 lupa mengkuadratkan jari-jari."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Titik pusat dan jari-jari lingkaran x<sup>2</sup> + y<sup>2</sup> − 10x + 4y + 20 = 0 berturut-turut adalah ....",
+      "options": {
+        "A": "(5, −2) dan r = 9",
+        "B": "(10, −4) dan r = 3",
+        "C": "(−5, 2) dan r = 3",
+        "D": "(5, −2) dan r = 3"
+      },
+      "answer": "D",
+      "explanation": "Identifikasi A = −10, B = 4, dan C = 20.<br>Pusat = (−A/2, −B/2) = (−(−10)/2, −4/2) = (5, −2).<br>Jari-jari r = √(5<sup>2</sup> + (−2)<sup>2</sup> − 20) = √(25 + 4 − 20) = √9 = 3.<br>Pengecoh (−5, 2) terbalik tanda pusatnya, sedangkan r = 9 lupa menarik akar dari r<sup>2</sup>."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Kedudukan titik P(−2, 3) terhadap lingkaran (x − 1)<sup>2</sup> + (y + 1)<sup>2</sup> = 25 adalah ....",
+      "options": {
+        "A": "tepat di pusat lingkaran",
+        "B": "di luar lingkaran",
+        "C": "tepat pada lingkaran",
+        "D": "di dalam lingkaran"
+      },
+      "answer": "C",
+      "explanation": "Substitusikan P(−2, 3) ke ruas kiri persamaan lingkaran:<br>(−2 − 1)<sup>2</sup> + (3 + 1)<sup>2</sup> = (−3)<sup>2</sup> + 4<sup>2</sup> = 9 + 16 = 25.<br>Karena hasilnya tepat sama dengan r<sup>2</sup> = 25 (kuasa titik K = 0), titik P terletak tepat pada lingkaran."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Dua lingkaran memiliki jari-jari R = 9 cm dan r = 4 cm. Jika jarak kedua pusatnya 13 cm, kedudukan kedua lingkaran tersebut adalah ....",
+      "options": {
+        "A": "saling lepas",
+        "B": "bersinggungan di luar",
+        "C": "berpotongan di dua titik",
+        "D": "bersinggungan di dalam"
+      },
+      "answer": "B",
+      "explanation": "Bandingkan jarak pusat d = 13 cm dengan R + r = 9 + 4 = 13 cm dan R − r = 5 cm.<br>Karena d = R + r, kedua lingkaran saling bersinggungan di luar tepat pada satu titik.<br>Kedua lingkaran saling lepas jika d &gt; 13 cm dan berpotongan jika 5 cm &lt; d &lt; 13 cm."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "image": "p2-lingkaran.svg",
+      "question": "Pada gambar, AB adalah diameter lingkaran berpusat di O, titik C dan D terletak pada lingkaran, serta ∠BAC = 34°. Besar ∠ADC adalah ....",
+      "options": {
+        "A": "56°",
+        "B": "112°",
+        "C": "124°",
+        "D": "146°"
+      },
+      "answer": "C",
+      "explanation": "Karena AB adalah diameter, sudut keliling ∠ACB = 90° (Teorema Thales).<br>Pada segitiga ABC: ∠ABC = 180° − 90° − 34° = 56°.<br>Keempat titik A, D, C, dan B terletak pada lingkaran sehingga ADCB adalah segi empat tali busur; sudut yang berhadapan berjumlah 180°:<br>∠ADC = 180° − ∠ABC = 180° − 56° = 124°.<br>Pengecoh 146° keliru mengurangkan 180° − 34° (∠BAC tidak berhadapan dengan ∠ADC), sedangkan 56° baru sampai menghitung ∠ABC."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah juring lingkaran berjari-jari 21 cm memiliki panjang busur 44 cm. Luas juring tersebut adalah .... (gunakan π = 22/7)",
+      "options": {
+        "A": "462 cm<sup>2</sup>",
+        "B": "693 cm<sup>2</sup>",
+        "C": "231 cm<sup>2</sup>",
+        "D": "924 cm<sup>2</sup>"
+      },
+      "answer": "A",
+      "explanation": "Keliling lingkaran = 2 × 22/7 × 21 = 132 cm, sehingga bagian lingkaran = 44/132 = ⅓.<br>Luas lingkaran = 22/7 × 21<sup>2</sup> = 1.386 cm<sup>2</sup>.<br>Luas juring = ⅓ × 1.386 = 462 cm<sup>2</sup> (atau cara cepat: ½ × panjang busur × r = ½ × 44 × 21 = 462 cm<sup>2</sup>).<br>Pengecoh 924 cm<sup>2</sup> lupa faktor ½ saat mengalikan panjang busur dan jari-jari."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Lingkaran dengan persamaan 2x<sup>2</sup> + 2y<sup>2</sup> − 8x + 12y + k = 0 memiliki jari-jari 5. Nilai k yang memenuhi adalah ....",
+      "options": {
+        "A": "−24",
+        "B": "−12",
+        "C": "16",
+        "D": "27"
+      },
+      "answer": "A",
+      "explanation": "Bagi seluruh persamaan dengan 2 terlebih dahulu agar koefisien x<sup>2</sup> dan y<sup>2</sup> sama dengan 1:<br>x<sup>2</sup> + y<sup>2</sup> − 4x + 6y + k/2 = 0.<br>Pusatnya (2, −3) dan r<sup>2</sup> = 2<sup>2</sup> + (−3)<sup>2</sup> − k/2 = 13 − k/2.<br>Karena r = 5, maka 13 − k/2 = 25 ⇔ k/2 = −12 ⇔ k = −24.<br>Pengecoh −12 lupa mengalikan kembali dengan 2, sedangkan 27 muncul jika lupa membagi persamaan dengan 2 di awal."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Garis 3x + 4y − 15 = 0 memotong lingkaran x<sup>2</sup> + y<sup>2</sup> = 25 di titik A dan B. Panjang tali busur AB adalah ....",
+      "options": {
+        "A": "3 satuan",
+        "B": "4 satuan",
+        "C": "8 satuan",
+        "D": "10 satuan"
+      },
+      "answer": "C",
+      "explanation": "Lingkaran berpusat di O(0, 0) dengan jari-jari r = 5.<br>Jarak pusat O(0, 0) ke garis 3x + 4y − 15 = 0 adalah d = |3(0) + 4(0) − 15| / √(3<sup>2</sup> + 4<sup>2</sup>) = 15/5 = 3.<br>Garis dari pusat yang tegak lurus tali busur membagi AB sama panjang, sehingga ½AB = √(r<sup>2</sup> − d<sup>2</sup>) = √(25 − 9) = 4.<br>Jadi panjang tali busur AB = 2 × 4 = 8 satuan. Pengecoh 4 satuan baru merupakan setengah panjang tali busur, sedangkan 3 satuan adalah jarak pusat ke garis."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Persamaan garis singgung lingkaran (x + 2)<sup>2</sup> + (y − 3)<sup>2</sup> = 25 yang melalui titik P(2, 6) adalah ....",
+      "options": {
+        "A": "2x + 6y = 25",
+        "B": "4x − 3y = −10",
+        "C": "3x + 4y = 30",
+        "D": "4x + 3y = 26"
+      },
+      "answer": "D",
+      "explanation": "Cek posisi titik P(2, 6): (2 + 2)<sup>2</sup> + (6 − 3)<sup>2</sup> = 16 + 9 = 25, berarti P tepat <b>pada</b> lingkaran.<br>Gunakan aturan bagi adil (x<sub>1</sub> − a)(x − a) + (y<sub>1</sub> − b)(y − b) = r<sup>2</sup>:<br>(2 + 2)(x + 2) + (6 − 3)(y − 3) = 25<br>4(x + 2) + 3(y − 3) = 25 ⇔ 4x + 8 + 3y − 9 = 25 ⇔ 4x + 3y = 26.<br>Pengecoh 2x + 6y = 25 keliru memakai rumus pusat O(0, 0), sedangkan 3x + 4y = 30 menukar koefisien x dan y."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Salah satu persamaan garis singgung lingkaran x<sup>2</sup> + y<sup>2</sup> = 16 yang sejajar dengan garis 3x − 4y + 5 = 0 adalah ....",
+      "options": {
+        "A": "3x − 4y + 20 = 0",
+        "B": "3x − 4y + 80 = 0",
+        "C": "3x − 4y + 16 = 0",
+        "D": "4x + 3y − 20 = 0"
+      },
+      "answer": "A",
+      "explanation": "Lingkaran x<sup>2</sup> + y<sup>2</sup> = 16 berpusat di O(0, 0) dengan r = 4.<br>Garis 3x − 4y + 5 = 0 memiliki gradien m = 3/4. Karena sejajar, gradien garis singgung juga m = 3/4.<br>Substitusikan ke y = mx ± r√(1 + m<sup>2</sup>):<br>y = (3/4)x ± 4√(1 + 9/16) = (3/4)x ± 4 · (5/4) = (3/4)x ± 5.<br>Kalikan kedua ruas dengan 4: 4y = 3x ± 20 ⇔ 3x − 4y + 20 = 0 atau 3x − 4y − 20 = 0.<br>Pengecoh 3x − 4y + 80 = 0 keliru memakai r<sup>2</sup> = 16 alih-alih r = 4, sedangkan 4x + 3y − 20 = 0 memakai gradien tegak lurus."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Panjang ruas garis singgung yang ditarik dari titik P(7, 11) ke lingkaran x<sup>2</sup> + y<sup>2</sup> − 4x + 2y − 20 = 0 adalah ....",
+      "options": {
+        "A": "8 satuan",
+        "B": "12 satuan",
+        "C": "13 satuan",
+        "D": "18 satuan"
+      },
+      "answer": "B",
+      "explanation": "Substitusikan P(7, 11) ke ruas kiri bentuk umum untuk mencari kuasa titik K:<br>K = 7<sup>2</sup> + 11<sup>2</sup> − 4(7) + 2(11) − 20 = 49 + 121 − 28 + 22 − 20 = 144.<br>Panjang garis singgung = √K = √144 = 12 satuan.<br>(Cara alternatif: pusat (2, −1), r = 5, jarak ke pusat d = √(5<sup>2</sup> + 12<sup>2</sup>) = 13, sehingga panjang singgung = √(13<sup>2</sup> − 5<sup>2</sup>) = 12.)<br>Pengecoh 13 satuan adalah jarak P ke pusat lingkaran, sedangkan 8 satuan adalah jarak terdekat P ke tepi lingkaran (13 − 5)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Dua lingkaran berpusat di A dan B dengan jarak AB = 20 cm. Jika panjang garis singgung persekutuan dalamnya 16 cm dan jari-jari lingkaran A adalah 7 cm, jari-jari lingkaran B adalah ....",
+      "options": {
+        "A": "19 cm",
+        "B": "12 cm",
+        "C": "5 cm",
+        "D": "4 cm"
+      },
+      "answer": "C",
+      "explanation": "Rumus garis singgung persekutuan dalam: ℓ<sub>dalam</sub> = √(d<sup>2</sup> − (R + r)<sup>2</sup>).<br>16<sup>2</sup> = 20<sup>2</sup> − (7 + r)<sup>2</sup> ⇔ 256 = 400 − (7 + r)<sup>2</sup> ⇔ (7 + r)<sup>2</sup> = 144.<br>Diperoleh 7 + r = 12 ⇔ r = 5 cm.<br>Pengecoh 12 cm baru merupakan jumlah R + r (lupa mengurangkan 7), sedangkan 19 cm muncul jika tertukar memakai rumus persekutuan luar (r − 7 = 12)."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Dari titik P(4, −2) di luar lingkaran x<sup>2</sup> + y<sup>2</sup> = 10 ditarik dua garis singgung ke lingkaran tersebut. Persamaan kedua garis singgung itu adalah ....",
+      "options": {
+        "A": "3x − y = 10 dan x + 3y = 10",
+        "B": "3x + y = 10 dan x + 3y = −2",
+        "C": "4x − 2y = 10 dan 2x + 4y = 10",
+        "D": "3x + y = 10 dan x − 3y = 10"
+      },
+      "answer": "D",
+      "explanation": "Uji posisi P(4, −2): 4<sup>2</sup> + (−2)<sup>2</sup> = 20 &gt; 10, jadi P di <b>luar</b> lingkaran.<br>1) Tulis garis kutub (polar): 4x − 2y = 10 ⇔ 2x − y = 5 ⇔ y = 2x − 5.<br>2) Potongkan dengan lingkaran: x<sup>2</sup> + (2x − 5)<sup>2</sup> = 10 ⇔ 5x<sup>2</sup> − 20x + 15 = 0 ⇔ x<sup>2</sup> − 4x + 3 = 0 ⇔ (x − 1)(x − 3) = 0.<br>Diperoleh titik singgung (3, 1) dan (1, −3).<br>3) Terapkan bagi adil di tiap titik singgung: 3x + y = 10 dan x − 3y = 10 (keduanya melalui P(4, −2) ✓).<br>Pengecoh 4x − 2y = 10 keliru menganggap garis kutub langsung sebagai garis singgung."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Persamaan garis singgung lingkaran (x − 3)<sup>2</sup> + (y + 2)<sup>2</sup> = 10 yang tegak lurus dengan garis x + 3y − 7 = 0 adalah ....",
+      "options": {
+        "A": "y = −3x + 17 dan y = −3x − 3",
+        "B": "y = 3x + 21 dan y = 3x + 1",
+        "C": "y = 3x − 1 dan y = 3x − 21",
+        "D": "y = 3x + 3 dan y = 3x − 17"
+      },
+      "answer": "C",
+      "explanation": "Lingkaran berpusat di (3, −2) dengan r = √10.<br>Garis x + 3y − 7 = 0 memiliki gradien m<sub>1</sub> = −⅓, sehingga garis yang tegak lurus dengannya bergradien m = −1/m<sub>1</sub> = 3.<br>Gunakan rumus y − b = m(x − a) ± r√(1 + m<sup>2</sup>):<br>y + 2 = 3(x − 3) ± √10 · √(1 + 3<sup>2</sup>) = 3x − 9 ± 10.<br>Jadi y = 3x − 11 ± 10, yaitu y = 3x − 1 dan y = 3x − 21.<br>Pengecoh y = 3x + 3 dan y = 3x − 17 keliru tanda b (menulis y − 2 alih-alih y + 2), sedangkan y = 3x + 21 dan y = 3x + 1 terbalik tanda kedua koordinat pusat."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, persamaan umum batas jangkauan radar dan posisi kapal patroli K(8, 7) berturut-turut adalah ....",
+      "options": {
+        "A": "x<sup>2</sup> + y<sup>2</sup> + 4x − 2y − 95 = 0 dan di luar jangkauan",
+        "B": "x<sup>2</sup> + y<sup>2</sup> − 4x + 2y − 95 = 0 dan tepat pada batas jangkauan",
+        "C": "x<sup>2</sup> + y<sup>2</sup> − 4x + 2y − 5 = 0 dan di luar jangkauan",
+        "D": "x<sup>2</sup> + y<sup>2</sup> − 4x + 2y − 95 = 0 dan di dalam jangkauan"
+      },
+      "answer": "B",
+      "explanation": "Bentuk baku lingkaran pusat M(2, −1) berjari-jari 10: (x − 2)<sup>2</sup> + (y + 1)<sup>2</sup> = 100.<br>Jabarkan menjadi bentuk umum: x<sup>2</sup> − 4x + 4 + y<sup>2</sup> + 2y + 1 − 100 = 0 ⇔ x<sup>2</sup> + y<sup>2</sup> − 4x + 2y − 95 = 0.<br>Cek posisi K(8, 7): (8 − 2)<sup>2</sup> + (7 + 1)<sup>2</sup> = 36 + 64 = 100 = r<sup>2</sup>, sehingga kapal patroli berada tepat pada batas jangkauan radar.<br>Pengecoh konstanta −5 lupa mengkuadratkan radius 10 menjadi 100."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, panjang lintasan kapal barang (garis 3x + 4y − 42 = 0) yang berada di dalam area deteksi radar adalah ....",
+      "options": {
+        "A": "16 km",
+        "B": "12 km",
+        "C": "8 km",
+        "D": "6 km"
+      },
+      "answer": "B",
+      "explanation": "Hitung jarak pusat radar M(2, −1) ke garis lintasan 3x + 4y − 42 = 0:<br>d = |3(2) + 4(−1) − 42| / √(3<sup>2</sup> + 4<sup>2</sup>) = |6 − 4 − 42| / 5 = 40/5 = 8 km.<br>Karena d = 8 km &lt; r = 10 km, lintasan kapal memotong lingkaran radar dan membentuk tali busur.<br>Setengah panjang tali busur = √(r<sup>2</sup> − d<sup>2</sup>) = √(10<sup>2</sup> − 8<sup>2</sup>) = √36 = 6 km, sehingga panjang total lintasan di dalam area deteksi adalah 2 × 6 = 12 km.<br>Pengecoh 8 km adalah jarak terdekat lintasan ke menara radar, sedangkan 6 km baru setengah panjang lintasan."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, keliling seluruh jalur pejalan kaki berbentuk segi empat ABCD tersebut adalah ....",
+      "options": {
+        "A": "90 m",
+        "B": "116 m",
+        "C": "120 m",
+        "D": "124 m"
+      },
+      "answer": "D",
+      "explanation": "Karena keempat sisi segi empat ABCD menyinggung lingkaran taman, berlaku Teorema Pitot:<br>AB + CD = BC + DA ⇔ 32 + 30 = 28 + DA ⇔ 62 = 28 + DA ⇔ DA = 34 m.<br>Keliling jalur ABCD = 32 + 28 + 30 + 34 = 124 m (atau langsung 2 × (AB + CD) = 2 × 62 = 124 m).<br>Pengecoh 90 m hanya menjumlahkan tiga sisi yang diketahui, sedangkan 116 m keliru menghitung 2 × (30 + 28)."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, total panjang pagar hias yang dibutuhkan untuk mengelilingi seluruh tepi panggung juring OEF adalah ....",
+      "options": {
+        "A": "16,5 m",
+        "B": "33 m",
+        "C": "44,5 m",
+        "D": "61 m"
+      },
+      "answer": "D",
+      "explanation": "Sudut keliling ∠EGF = 67,5° menghadap busur kecil EF, sehingga sudut pusat ∠EOF = 2 × 67,5° = 135°.<br>Panjang busur EF = (135°/360°) × 2 × 22/7 × 14 = ⅜ × 88 = 33 m.<br>Tepi juring OEF terdiri atas dua jari-jari dan satu busur: total pagar = OE + OF + busur EF = 14 + 14 + 33 = 61 m.<br>Pengecoh 33 m hanya menghitung panjang busur (lupa dua sisi jari-jari), sedangkan 44,5 m keliru memakai sudut 67,5° secara langsung tanpa mengalikannya dengan 2 (16,5 + 28)."
+    }
+  ]
+}

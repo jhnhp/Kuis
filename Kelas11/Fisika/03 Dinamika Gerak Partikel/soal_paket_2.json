@@ -1,0 +1,293 @@
+{
+  "title": "Fisika Kelas XI - Dinamika Gerak Partikel (Paket 2)",
+  "topic": "Dinamika Gerak Partikel: Hukum Newton, Jenis-Jenis Gaya, Momentum dan Impuls, serta Gerak Rotasi",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Uji Tabrak Troli di Laboratorium Keselamatan",
+      "text": [
+        "Di sebuah laboratorium uji keselamatan transportasi di Serpong, para insinyur menguji redaman bemper menggunakan dua troli uji di atas lintasan lurus mendatar yang licin. Troli P bermassa 4 kg diluncurkan ke arah kanan dengan kelajuan 6 m/s, sedangkan troli Q bermassa 2 kg diluncurkan dari arah berlawanan (ke arah kiri) dengan kelajuan 3 m/s.",
+        "Kedua troli bertumbukan secara sentral di tengah lintasan. Pada pengujian tersebut, bemper pegas meredam sebagian benturan sehingga sesaat setelah tumbukan troli P masih bergerak ke arah kanan dengan kelajuan 2 m/s."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Penyangga Papan Nama Toko Kerajinan",
+      "text": [
+        "Sebuah toko kerajinan di Yogyakarta memasang papan nama menggunakan batang besi homogen AB sepanjang 2,0 m yang bermassa 6 kg. Batang tersebut ditumpu secara mendatar oleh dua tiang penyangga vertikal: tiang kiri terletak tepat di ujung A dan tiang kanan terletak di titik C yang berjarak 1,5 m dari ujung A (0,5 m dari ujung B).",
+        "Pada jarak 0,5 m dari ujung A digantungkan sebuah lampion hias bermassa 12 kg, sedangkan tepat di ujung B digantungkan papan nama kayu bermassa 3 kg. Seluruh sistem berada dalam keadaan setimbang statis dengan g = 10 m/s<sup>2</sup>."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Sebuah buku fisika terletak diam di atas permukaan meja belajar yang mendatar. Bumi menarik buku ke bawah dengan gaya gravitasi (gaya berat) sebesar <b>w</b>, dan permukaan meja menahan buku ke atas dengan gaya normal sebesar <b>N</b>. Berdasarkan Hukum III Newton, pasangan gaya reaksi dari gaya berat <b>w</b> tersebut adalah ....",
+      "options": {
+        "A": "gaya tekan yang dikerjakan buku pada permukaan meja ke bawah",
+        "B": "gaya gravitasi yang dikerjakan buku untuk menarik Bumi ke atas",
+        "C": "gaya gesek statis antara sampul buku dan permukaan meja",
+        "D": "gaya normal N yang dikerjakan permukaan meja pada buku ke atas"
+      },
+      "answer": "B",
+      "explanation": "Pasangan gaya aksi–reaksi selalu melibatkan dua benda yang sama dengan peran saling dipertukarkan dan jenis gaya yang sama.<br>Karena gaya aksi <b>w</b> adalah gaya gravitasi Bumi yang menarik buku ke bawah, maka gaya reaksinya adalah gaya gravitasi buku yang menarik Bumi ke atas dengan besar yang sama.<br>Gaya normal <b>N</b> dan berat <b>w</b> memang sama besar dan berlawanan arah saat buku diam, tetapi keduanya bekerja pada satu benda yang sama (buku) sehingga bukan pasangan aksi–reaksi. Gaya tekan buku pada meja adalah pasangan aksi–reaksi dari gaya normal meja pada buku."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Seorang kurir berdiri di dalam lift gedung perkantoran sambil memegang kotak paket. Dalam perjalanan dari lantai atas menuju lobi di lantai dasar, kurir tersebut akan merasakan tubuh dan paketnya menekan lantai lift <b>lebih berat</b> daripada berat sebenarnya (<i>N</i> &gt; <i>mg</i>) ketika lift sedang ....",
+      "options": {
+        "A": "bergerak turun sambil melambat menjelang berhenti di lobi",
+        "B": "bergerak turun dengan kelajuan tetap di pertengahan gedung",
+        "C": "bergerak turun sambil dipercepat sesaat setelah meninggalkan lantai atas",
+        "D": "bergerak naik sambil melambat menjelang berhenti di lantai atas"
+      },
+      "answer": "A",
+      "explanation": "Dengan memilih arah ke atas sebagai arah positif, Hukum II Newton pada kurir di dalam lift memberikan <i>N</i> − <i>mg</i> = <i>ma</i> atau <i>N</i> = <i>m</i>(<i>g</i> + <i>a</i>).<br>Agar <i>N</i> &gt; <i>mg</i>, percepatan <i>a</i> harus berarah ke atas (<i>a</i> &gt; 0). Percepatan berarah ke atas terjadi dalam dua keadaan: saat lift bergerak naik sambil dipercepat, atau saat lift bergerak turun sambil diperlambat (melambat menjelang berhenti).<br>Saat kelajuan tetap nilai <i>a</i> = 0 (<i>N</i> = <i>mg</i>), sedangkan saat turun dipercepat atau naik melambat percepatannya berarah ke bawah sehingga <i>N</i> &lt; <i>mg</i>."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah batu kecil diikat pada ujung seutas tali lalu diputar mendatar di atas meja licin dengan arah putaran searah jarum jam (dilihat dari atas). Ketika batu tepat melintas di titik paling utara pada lintasan lingkarannya, tali tiba-tiba putus. Sesaat setelah tali putus, batu akan bergerak ....",
+      "options": {
+        "A": "melengkung ke arah tenggara karena masih menyimpan gaya sentripetal",
+        "B": "lurus ke arah utara, menjauhi pusat lingkaran secara radial",
+        "C": "lurus ke arah timur, menyinggung lintasan lingkaran di titik putusnya tali",
+        "D": "lurus ke arah selatan menuju pusat lingkaran"
+      },
+      "answer": "C",
+      "explanation": "Tegangan tali berperan sebagai gaya sentripetal yang membelokkan arah kecepatan batu menuju pusat lingkaran.<br>Pada gerak melingkar searah jarum jam, saat batu berada di titik paling utara, vektor kecepatan sesaatnya berarah menyinggung lingkaran ke arah timur. Ketika tali putus, resultan gaya mendatar pada batu menjadi nol.<br>Sesuai Hukum I Newton (kelembaman), batu mempertahankan kecepatan sesaat terakhirnya dan bergerak lurus beraturan ke arah timur, bukan terlempar radial ke utara."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Menurut Hukum I dan II Kepler, lintasan planet mengelilingi Matahari berbentuk elips dengan Matahari di salah satu titik fokusnya, dan garis hubung Matahari–planet menyapu luas daerah yang sama dalam selang waktu yang sama. Pernyataan yang tepat saat planet bergerak dari titik terjauh (aphelion) menuju titik terdekat (perihelion) adalah ....",
+      "options": {
+        "A": "kelajuan orbit planet selalu tetap di sepanjang lintasan elips",
+        "B": "kelajuan orbit planet makin kecil karena jarak ke Matahari makin pendek",
+        "C": "gaya tarik gravitasi Matahari pada planet makin kecil saat mendekati perihelion",
+        "D": "kelajuan orbit planet makin besar dan mencapai nilai maksimum di perihelion"
+      },
+      "answer": "D",
+      "explanation": "Agar juring yang disapu garis hubung Matahari–planet dalam selang waktu Δ<i>t</i> yang sama memiliki luas yang sama, busur lintasan yang ditempuh planet saat dekat Matahari (jari-jari pendek) harus lebih panjang daripada saat jauh dari Matahari.<br>Akibatnya, kelajuan orbit planet makin bertambah ketika mendekati Matahari dan mencapai nilai terbesar di titik terdekat (perihelion), serta nilai terkecil di titik terjauh (aphelion)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Pada perlombaan lompat tinggi, atlet jatuh dari ketinggian tertentu dan mendarat hingga berhenti di atas matras busa yang tebal. Dibandingkan jika mendarat di atas lantai keras dari ketinggian yang sama, matras busa melindungi atlet dari cedera karena ....",
+      "options": {
+        "A": "memperpanjang selang waktu kontak saat berhenti sehingga gaya rata-rata pada tubuh atlet menjadi jauh lebih kecil",
+        "B": "mempersingkat waktu pengereman tubuh atlet sehingga impuls berlangsung sangat cepat",
+        "C": "menghilangkan gaya gravitasi Bumi yang bekerja pada tubuh atlet saat menekan busa",
+        "D": "memperkecil perubahan momentum tubuh atlet hingga menjadi nol sebelum menyentuh matras"
+      },
+      "answer": "A",
+      "explanation": "Dari ketinggian jatuh yang sama, kelajuan atlet sesaat sebelum menyentuh permukaan hingga akhirnya berhenti (<i>v</i> = 0) menghasilkan perubahan momentum Δ<i>p</i> (impuls <i>I</i>) yang sama besar.<br>Berdasarkan hubungan <i>I</i> = <i>F</i> Δ<i>t</i> = Δ<i>p</i>, untuk nilai Δ<i>p</i> yang tetap, matras busa yang empuk memperpanjang selang waktu tumbukan Δ<i>t</i>, sehingga gaya rata-rata <i>F</i> = Δ<i>p</i>/Δ<i>t</i> yang menekan tubuh atlet menjadi jauh lebih kecil."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Seorang atlet loncat indah melompat dari papan tumpu dan berputar di udara. Mula-mula tubuhnya lurus terentang dengan momen inersia 12 kg·m<sup>2</sup> dan kecepatan sudut 3 rad/s. Di udara, ia menekuk tubuhnya sehingga momen inersianya menyusut menjadi 4 kg·m<sup>2</sup>. Jika torsi luar dari hambatan udara diabaikan, kecepatan sudut atlet saat tubuhnya menekuk adalah ....",
+      "options": {
+        "A": "1 rad/s",
+        "B": "3 rad/s",
+        "C": "9 rad/s",
+        "D": "16 rad/s"
+      },
+      "answer": "C",
+      "explanation": "Karena tidak ada torsi luar yang bekerja pada atlet di udara, berlaku hukum kekekalan momentum sudut: <i>I</i><sub>1</sub><i>ω</i><sub>1</sub> = <i>I</i><sub>2</sub><i>ω</i><sub>2</sub>.<br>12 × 3 = 4 × <i>ω</i><sub>2</sub> → <i>ω</i><sub>2</sub> = 36 / 4 = 9 rad/s.<br>Ketika momen inersia menyusut menjadi sepertiga semula, kecepatan sudutnya melonjak menjadi 3 kali semula. Nilai 1 rad/s keliru membalik perbandingan, sedangkan 3 rad/s menganggap kecepatan sudut tidak berubah."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah koper bermassa 8 kg berada di atas lantai bandara yang licin. Koper tersebut ditarik menggunakan tali dengan gaya 50 N yang membentuk sudut 37° ke atas terhadap arah mendatar (sin 37° = 0,6; cos 37° = 0,8; <i>g</i> = 10 m/s<sup>2</sup>). Besar gaya normal yang dikerjakan lantai pada koper dan percepatan mendatar koper berturut-turut adalah ....",
+      "options": {
+        "A": "50 N dan 3,75 m/s<sup>2</sup>",
+        "B": "80 N dan 5 m/s<sup>2</sup>",
+        "C": "50 N dan 5 m/s<sup>2</sup>",
+        "D": "110 N dan 5 m/s<sup>2</sup>"
+      },
+      "answer": "C",
+      "explanation": "Uraikan gaya tarik <i>F</i> = 50 N ke sumbu mendatar dan vertikal:<br><i>F<sub>x</sub></i> = <i>F</i> cos 37° = 50 × 0,8 = 40 N dan <i>F<sub>y</sub></i> = <i>F</i> sin 37° = 50 × 0,6 = 30 N (ke atas).<br>Pada sumbu vertikal koper tidak terangkat (Σ<i>F<sub>y</sub></i> = 0): <i>N</i> + <i>F<sub>y</sub></i> − <i>mg</i> = 0 → <i>N</i> = 80 − 30 = 50 N.<br>Pada sumbu mendatar (lantai licin): <i>a</i> = <i>F<sub>x</sub></i> / <i>m</i> = 40 / 8 = 5 m/s<sup>2</sup>.<br>80 N muncul jika langsung menulis <i>N</i> = <i>mg</i>, 110 N keliru menjumlahkan <i>mg</i> + <i>F<sub>y</sub></i> seperti pada gaya dorong ke bawah, dan 3,75 m/s<sup>2</sup> keliru membagi <i>F<sub>y</sub></i> dengan massa."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah peti kayu bermassa 10 kg mula-mula diam di atas lantai gudang yang mendatar. Koefisien gesek statis antara peti dan lantai adalah 0,5, sedangkan koefisien gesek kinetisnya 0,3 (<i>g</i> = 10 m/s<sup>2</sup>). Seorang pekerja menarik peti tersebut dengan gaya mendatar sebesar 42 N. Besar gaya gesek yang bekerja pada peti dan percepatan peti saat itu berturut-turut adalah ....",
+      "options": {
+        "A": "50 N dan 0 m/s<sup>2</sup>",
+        "B": "42 N dan 0 m/s<sup>2</sup>",
+        "C": "30 N dan 1,2 m/s<sup>2</sup>",
+        "D": "50 N dan 0,8 m/s<sup>2</sup>"
+      },
+      "answer": "B",
+      "explanation": "Langkah pertama pada soal gaya gesek adalah membandingkan gaya tarik dengan gaya gesek statis maksimum.<br>Gaya normal <i>N</i> = <i>mg</i> = 10 × 10 = 100 N, sehingga batas gaya gesek statis maksimum adalah <i>f</i><sub>s,maks</sub> = <i>μ</i><sub>s</sub><i>N</i> = 0,5 × 100 = 50 N.<br>Karena gaya tarik mendatar <i>F</i> = 42 N masih lebih kecil daripada <i>f</i><sub>s,maks</sub> (50 N), peti <b>tetap diam</b> (<i>a</i> = 0 m/s<sup>2</sup>). Selama benda diam, besar gaya gesek statis tepat menyesuaikan besar gaya tarik yang bekerja, yaitu <i>f</i><sub>s</sub> = 42 N.<br>Nilai 50 N hanya muncul tepat saat peti akan bergerak, sedangkan 30 N dan 1,2 m/s<sup>2</sup> keliru langsung memakai rumus gesek kinetis <i>f</i><sub>k</sub> = <i>μ</i><sub>k</sub><i>N</i> tanpa memeriksa apakah peti sudah bergerak."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebuah balok bermassa 4 kg dilepas dari keadaan diam di puncak papan peluncur yang miring dengan sudut 37° terhadap horizontal (sin 37° = 0,6; cos 37° = 0,8; <i>g</i> = 10 m/s<sup>2</sup>). Jika koefisien gesek kinetis antara balok dan papan adalah 0,25, jarak yang ditempuh balok sepanjang papan selama 2 s pertama adalah ....",
+      "options": {
+        "A": "4 m",
+        "B": "8 m",
+        "C": "12 m",
+        "D": "16 m"
+      },
+      "answer": "B",
+      "explanation": "Percepatan balok yang meluncur turun di bidang miring kasar adalah:<br><i>a</i> = <i>g</i>(sin 37° − <i>μ</i><sub>k</sub> cos 37°) = 10 × (0,6 − 0,25 × 0,8) = 10 × (0,6 − 0,2) = 4 m/s<sup>2</sup>.<br>Karena balok mulai dari keadaan diam (<i>v</i><sub>0</sub> = 0), jarak tempuh selama <i>t</i> = 2 s adalah:<br><i>s</i> = ½<i>at</i><sup>2</sup> = ½ × 4 × 2<sup>2</sup> = 8 m.<br>12 m mengabaikan gaya gesek (<i>a</i> = 6 m/s<sup>2</sup>), 16 m lupa mengalikan faktor ½ pada rumus GLBB, dan 4 m adalah nilai percepatannya."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "image": "p2-sistem.svg",
+      "question": "Perhatikan gambar sistem dua balok yang dihubungkan dengan tali ringan melalui katrol licin di tepi meja mendatar. Balok A bermassa 3 kg berada di atas permukaan meja kasar dengan koefisien gesek kinetis <i>μ</i><sub>k</sub> = 0,2, sedangkan balok B bermassa 2 kg tergantung bebas (<i>g</i> = 10 m/s<sup>2</sup>). Jika sistem dilepas dari keadaan diam, besar tegangan tali <i>T</i> yang menghubungkan kedua balok adalah ....",
+      "options": {
+        "A": "20,0 N",
+        "B": "16,8 N",
+        "C": "14,4 N",
+        "D": "12,0 N"
+      },
+      "answer": "C",
+      "explanation": "Gaya penggerak sistem adalah berat balok B: <i>w</i><sub>B</sub> = 2 × 10 = 20 N.<br>Gaya penghambat adalah gaya gesek kinetis pada balok A: <i>f</i><sub>k</sub> = <i>μ</i><sub>k</sub><i>m</i><sub>A</sub><i>g</i> = 0,2 × 3 × 10 = 6 N.<br>Percepatan sistem gabungan: <i>a</i> = (<i>w</i><sub>B</sub> − <i>f</i><sub>k</sub>) / (<i>m</i><sub>A</sub> + <i>m</i><sub>B</sub>) = (20 − 6) / (3 + 2) = 14 / 5 = 2,8 m/s<sup>2</sup>.<br>Tinjau balok B yang bergerak turun: <i>w</i><sub>B</sub> − <i>T</i> = <i>m</i><sub>B</sub><i>a</i> → <i>T</i> = 20 − 2 × 2,8 = 14,4 N (sama jika dihitung dari balok A: <i>T</i> = <i>f</i><sub>k</sub> + <i>m</i><sub>A</sub><i>a</i> = 6 + 3 × 2,8 = 14,4 N).<br>12,0 N mengabaikan gaya gesek meja, 16,8 N keliru mengurangi gaya gesek hanya pada ruas balok B, dan 20,0 N menyamakan tegangan tali dengan berat balok B."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Sinta yang bermassa 45 kg berdiri di atas timbangan badan bersatuan newton di dalam sebuah lift (<i>g</i> = 10 m/s<sup>2</sup>). Ketika lift sedang bergerak <b>naik</b>, menjelang lantai tujuan lift mengalami <b>perlambatan</b> tetap sebesar 1,6 m/s<sup>2</sup>. Bacaan gaya normal pada timbangan saat lift melambat tersebut adalah ....",
+      "options": {
+        "A": "72 N",
+        "B": "378 N",
+        "C": "450 N",
+        "D": "522 N"
+      },
+      "answer": "B",
+      "explanation": "Lift bergerak naik tetapi sedang <b>diperlambat</b>, artinya vektor percepatan lift berarah ke bawah (<i>a</i> = −1,6 m/s<sup>2</sup> jika arah ke atas diambil positif).<br>Dari Hukum II Newton: <i>N</i> − <i>mg</i> = <i>ma</i> → <i>N</i> = <i>m</i>(<i>g</i> + <i>a</i>) = 45 × (10 − 1,6) = 45 × 8,4 = 378 N.<br>522 N muncul jika salah mengira gerak naik selalu memakai tanda tambah (+1,6 m/s<sup>2</sup>), 450 N adalah berat saat lift diam atau berkecepatan tetap, dan 72 N hanya menghitung <i>m</i>|<i>a</i>|."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sebuah tikungan sirkuit balap dirancang miring dengan sudut kemiringan <i>θ</i> terhadap bidang mendatar dan jari-jari kelengkungan 75 m. Diketahui tan <i>θ</i> = 0,3 dan <i>g</i> = 10 m/s<sup>2</sup>. Agar sebuah mobil dapat melintasi tikungan tersebut dengan aman tanpa bergantung pada gaya gesek ban sama sekali (misalnya saat lintasan sangat licin), kelajuan ideal mobil tersebut adalah ....",
+      "options": {
+        "A": "30 m/s",
+        "B": "25 m/s",
+        "C": "22,5 m/s",
+        "D": "15 m/s"
+      },
+      "answer": "D",
+      "explanation": "Pada tikungan miring licin, komponen vertikal gaya normal mengimbangi berat (<i>N</i> cos <i>θ</i> = <i>mg</i>) dan komponen mendatarnya menjadi gaya sentripetal (<i>N</i> sin <i>θ</i> = <i>mv</i><sup>2</sup>/<i>R</i>).<br>Pembagian kedua persamaan menghasilkan: tan <i>θ</i> = <i>v</i><sup>2</sup> / (<i>gR</i>).<br><i>v</i><sup>2</sup> = <i>gR</i> tan <i>θ</i> = 10 × 75 × 0,3 = 225 → <i>v</i> = √225 = 15 m/s.<br>22,5 m/s lupa mengalikan dengan <i>g</i> dan tidak menarik akar, sedangkan 25 m/s dan 30 m/s berasal dari kesalahan aljabar saat mengakarkan."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah satelit memiliki berat 900 N ketika diukur di permukaan Bumi (jari-jari Bumi = <i>R</i>). Satelit tersebut kemudian diluncurkan hingga mengorbit pada ketinggian 2<i>R</i> <b>di atas permukaan Bumi</b>. Berat satelit pada ketinggian orbit tersebut adalah ....",
+      "options": {
+        "A": "100 N",
+        "B": "225 N",
+        "C": "300 N",
+        "D": "450 N"
+      },
+      "answer": "A",
+      "explanation": "Menurut Hukum Gravitasi Universal Newton, gaya gravitasi (berat) berbanding terbalik dengan kuadrat jarak dari <b>pusat Bumi</b>.<br>Pada ketinggian <i>h</i> = 2<i>R</i> di atas permukaan, jarak satelit dari pusat Bumi adalah <i>r</i> = <i>R</i> + 2<i>R</i> = 3<i>R</i>.<br>Maka berat satelit di orbit menjadi: <i>w</i>′ = <i>w</i> × (<i>R</i> / 3<i>R</i>)<sup>2</sup> = 900 × (1/9) = 100 N.<br>225 N muncul jika memakai jarak dari permukaan (<i>r</i> = 2<i>R</i>) tanpa menambahkan jari-jari Bumi, sedangkan 300 N lupa mengkuadratkan perbandingan jarak."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Dalam latihan tenis, sebuah bola bermassa 0,06 kg datang mendatar ke arah kanan dengan kelajuan 20 m/s, lalu dipukul raket sehingga memantul berbalik arah ke kiri dengan kelajuan 30 m/s. Jika raket bersentuhan dengan bola selama 0,02 s, besar gaya rata-rata yang dikerjakan raket pada bola adalah ....",
+      "options": {
+        "A": "30 N",
+        "B": "60 N",
+        "C": "90 N",
+        "D": "150 N"
+      },
+      "answer": "D",
+      "explanation": "Momentum adalah besaran vektor, sehingga tanda arah harus ditetapkan lebih dulu. Ambil arah ke kanan positif: <i>v</i><sub>0</sub> = +20 m/s dan <i>v<sub>t</sub></i> = −30 m/s.<br>Impuls sama dengan perubahan momentum: <i>I</i> = Δ<i>p</i> = <i>m</i>(<i>v<sub>t</sub></i> − <i>v</i><sub>0</sub>) = 0,06 × (−30 − 20) = 0,06 × (−50) = −3,0 N·s (besarnya 3,0 N·s ke kiri).<br>Besar gaya rata-rata: <i>F</i> = |Δ<i>p</i>| / Δ<i>t</i> = 3,0 / 0,02 = 150 N.<br>30 N muncul jika lupa tanda minus pada kecepatan pantul (menghitung 30 − 20 = 10 m/s), sedangkan 60 N dan 90 N hanya memakai salah satu kecepatan."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Sebuah bandul logam bermassa 0,5 kg diikat pada ujung tali sepanjang 0,8 m lalu diputar membentuk lingkaran vertikal dengan kelajuan tetap 4 m/s (<i>g</i> = 10 m/s<sup>2</sup>). Besar tegangan tali saat bandul berada di titik terendah dan saat berada di titik tertinggi lintasan berturut-turut adalah ....",
+      "options": {
+        "A": "15 N dan 5 N",
+        "B": "5 N dan 15 N",
+        "C": "10 N dan 10 N",
+        "D": "15 N dan 10 N"
+      },
+      "answer": "A",
+      "explanation": "Besar gaya sentripetal yang diperlukan bandul: <i>F</i><sub>s</sub> = <i>mv</i><sup>2</sup>/<i>r</i> = 0,5 × 4<sup>2</sup> / 0,8 = 10 N, dan berat bandul <i>w</i> = <i>mg</i> = 0,5 × 10 = 5 N.<br>Di titik terendah, pusat lingkaran berada di atas bandul sehingga tegangan tali ke atas dan berat ke bawah: <i>T</i><sub>bawah</sub> − <i>mg</i> = <i>mv</i><sup>2</sup>/<i>r</i> → <i>T</i><sub>bawah</sub> = 10 + 5 = 15 N.<br>Di titik tertinggi, pusat lingkaran berada di bawah bandul sehingga tegangan tali dan berat searah ke bawah: <i>T</i><sub>atas</sub> + <i>mg</i> = <i>mv</i><sup>2</sup>/<i>r</i> → <i>T</i><sub>atas</sub> = 10 − 5 = 5 N.<br>5 N dan 15 N menukar posisi puncak dan dasar, sedangkan 10 N mengabaikan pengaruh gaya berat."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "image": "p2-rotasi.svg",
+      "question": "Perhatikan gambar batang homogen sepanjang 1,2 m yang dapat berputar bebas pada poros tetap O di ujung kirinya. Momen inersia batang terhadap poros O adalah 0,6 kg·m<sup>2</sup>. Pada batang bekerja dua gaya sebidang: <i>F</i><sub>1</sub> = 15 N di titik tengah batang (0,6 m dari O) tegak lurus batang, dan <i>F</i><sub>2</sub> = 20 N di ujung kanan batang (1,2 m dari O) membentuk sudut 30° terhadap batang (sin 30° = 0,5). Besar dan arah percepatan sudut batang tersebut adalah ....",
+      "options": {
+        "A": "5 rad/s<sup>2</sup> searah jarum jam",
+        "B": "5 rad/s<sup>2</sup> berlawanan arah jarum jam",
+        "C": "25 rad/s<sup>2</sup> berlawanan arah jarum jam",
+        "D": "35 rad/s<sup>2</sup> berlawanan arah jarum jam"
+      },
+      "answer": "B",
+      "explanation": "Hitung momen gaya (torsi) tiap gaya terhadap poros O dengan <i>τ</i> = <i>rF</i> sin <i>θ</i>:<br>Gaya <i>F</i><sub>1</sub> memutar searah jarum jam: <i>τ</i><sub>1</sub> = 0,6 × 15 × sin 90° = 9,0 N·m.<br>Gaya <i>F</i><sub>2</sub> memutar berlawanan arah jarum jam: <i>τ</i><sub>2</sub> = 1,2 × 20 × sin 30° = 1,2 × 20 × 0,5 = 12,0 N·m.<br>Karena <i>τ</i><sub>2</sub> &gt; <i>τ</i><sub>1</sub>, resultan torsi sebesar Σ<i>τ</i> = 12,0 − 9,0 = 3,0 N·m berlawanan arah jarum jam.<br>Percepatan sudut: <i>α</i> = Σ<i>τ</i> / <i>I</i> = 3,0 / 0,6 = 5 rad/s<sup>2</sup> berlawanan arah jarum jam.<br>25 rad/s<sup>2</sup> muncul jika lupa mengalikan sin 30° pada <i>F</i><sub>2</sub>, sedangkan 35 rad/s<sup>2</sup> menjumlahkan kedua torsi tanpa memperhatikan arah putarnya."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, kecepatan troli Q sesaat setelah tumbukan adalah ....",
+      "options": {
+        "A": "3 m/s ke arah kanan",
+        "B": "11 m/s ke arah kanan",
+        "C": "5 m/s ke arah kiri",
+        "D": "5 m/s ke arah kanan"
+      },
+      "answer": "D",
+      "explanation": "Tetapkan arah ke kanan sebagai arah positif (+), sehingga kecepatan awal <i>v</i><sub>P</sub> = +6 m/s dan <i>v</i><sub>Q</sub> = −3 m/s.<br>Momentum total sebelum tumbukan: <i>p</i><sub>awal</sub> = <i>m</i><sub>P</sub><i>v</i><sub>P</sub> + <i>m</i><sub>Q</sub><i>v</i><sub>Q</sub> = 4(+6) + 2(−3) = 24 − 6 = +18 kg·m/s.<br>Setelah tumbukan, <i>v</i><sub>P</sub>′ = +2 m/s. Dari hukum kekekalan momentum:<br>4(+2) + 2<i>v</i><sub>Q</sub>′ = 18 → 8 + 2<i>v</i><sub>Q</sub>′ = 18 → <i>v</i><sub>Q</sub>′ = +5 m/s (5 m/s ke arah kanan).<br>11 m/s ke arah kanan muncul jika lupa memberi tanda negatif pada kecepatan awal troli Q yang bergerak ke kiri (24 + 6 = 30 kg·m/s)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan data pengujian pada teks, nilai koefisien restitusi (<i>e</i>) bemper pegas dan jenis tumbukan yang terjadi antara kedua troli adalah ....",
+      "options": {
+        "A": "1 (tumbukan lenting sempurna)",
+        "B": "0 (tumbukan tidak lenting sama sekali)",
+        "C": "1/3 (tumbukan lenting sebagian)",
+        "D": "7/9 (tumbukan lenting sebagian)"
+      },
+      "answer": "C",
+      "explanation": "Dari kekekalan momentum diperoleh kecepatan sesudah tumbukan <i>v</i><sub>P</sub>′ = +2 m/s dan <i>v</i><sub>Q</sub>′ = +5 m/s, dengan kecepatan sebelum tumbukan <i>v</i><sub>P</sub> = +6 m/s dan <i>v</i><sub>Q</sub> = −3 m/s.<br>Koefisien restitusi dihitung dengan memperhatikan tanda arah kecepatan:<br><i>e</i> = −(<i>v</i><sub>P</sub>′ − <i>v</i><sub>Q</sub>′) / (<i>v</i><sub>P</sub> − <i>v</i><sub>Q</sub>) = −(2 − 5) / (6 − (−3)) = 3 / 9 = 1/3.<br>Karena 0 &lt; <i>e</i> &lt; 1, tumbukan tersebut merupakan tumbukan lenting sebagian.<br>Nilai 1 (lenting sempurna) muncul jika keliru menulis penyebut sebagai 6 − 3 = 3 tanpa tanda minus pada <i>v</i><sub>Q</sub>, sedangkan 7/9 keliru menjumlahkan <i>v</i><sub>P</sub>′ + <i>v</i><sub>Q</sub>′ pada pembilang."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, besar gaya tumpu ke atas (gaya normal) yang diberikan oleh tiang penyangga C untuk menahan batang besi adalah ....",
+      "options": {
+        "A": "120 N",
+        "B": "105 N",
+        "C": "90 N",
+        "D": "80 N"
+      },
+      "answer": "A",
+      "explanation": "Karena batang besi homogen, berat batang <i>w</i><sub>b</sub> = 6 × 10 = 60 N bekerja tepat di titik tengah batang (1,0 m dari ujung A).<br>Berat lampion <i>w</i><sub>1</sub> = 12 × 10 = 120 N bekerja pada jarak 0,5 m dari A, dan berat papan nama <i>w</i><sub>2</sub> = 3 × 10 = 30 N bekerja di ujung B (2,0 m dari A).<br>Pilih ujung A sebagai poros dan gunakan syarat keseimbangan rotasi (Σ<i>τ</i><sub>A</sub> = 0):<br><i>N</i><sub>C</sub> × 1,5 = (120 × 0,5) + (60 × 1,0) + (30 × 2,0) = 60 + 60 + 60 = 180 N·m.<br><i>N</i><sub>C</sub> = 180 / 1,5 = 120 N.<br>80 N muncul jika lupa memperhitungkan berat batang besi sendiri, 90 N adalah gaya tumpu pada tiang A (210 − 120 = 90 N), dan 105 N membagi rata berat total ke dua tiang."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Pemilik toko ingin mengganti papan nama di ujung B dengan papan nama baru yang lebih berat tanpa menggeser letak lampion maupun kedua tiang penyangga. Berdasarkan teks, massa maksimum papan nama baru yang boleh digantung di ujung B agar batang <b>tepat belum terjungkit</b> (ujung A tepat belum terangkat dari tiang penyangga kiri) adalah ....",
+      "options": {
+        "A": "15 kg",
+        "B": "18 kg",
+        "C": "24 kg",
+        "D": "30 kg"
+      },
+      "answer": "D",
+      "explanation": "Ketika batang tepat akan terjungkit dengan tiang C sebagai titik tumpu, ujung A tepat hampir terangkat sehingga gaya normal di tiang A menjadi nol (<i>N</i><sub>A</sub> = 0).<br>Ambil titik C (1,5 m dari A) sebagai poros putar:<br>• Lengan lampion (120 N) terhadap C adalah 1,5 − 0,5 = 1,0 m (memutar berlawanan jarum jam).<br>• Lengan berat batang (60 N di titik tengah 1,0 m) terhadap C adalah 1,5 − 1,0 = 0,5 m (memutar berlawanan jarum jam).<br>• Lengan papan nama baru di B terhadap C adalah 2,0 − 1,5 = 0,5 m (memutar searah jarum jam).<br>Syarat Σ<i>τ</i><sub>C</sub> = 0: <i>w</i><sub>B,maks</sub> × 0,5 = (120 × 1,0) + (60 × 0,5) = 120 + 30 = 150 N·m → <i>w</i><sub>B,maks</sub> = 300 N.<br>Maka massa maksimum papan nama baru adalah <i>m</i><sub>B,maks</sub> = 300 / 10 = 30 kg.<br>24 kg mengabaikan momen gaya dari berat batang sendiri, sedangkan 15 kg lupa membagi dengan lengan 0,5 m."
+    }
+  ]
+}

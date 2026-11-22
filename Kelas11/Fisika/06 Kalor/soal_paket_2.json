@@ -1,0 +1,292 @@
+{
+  "title": "Fisika Kelas XI - Kalor (Paket 2)",
+  "topic": "Suhu, Kalor, Perubahan Wujud, Pemuaian, dan Perpindahan Kalor",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Jendela Kaca dan Pendingin Ruang Kantor di Surabaya",
+      "text": [
+        "Sebuah ruang kerja di Surabaya memiliki jendela kaca menghadap ke luar dengan luas total 3 m<sup>2</sup> dan ketebalan kaca 6 mm. Pada siang hari yang terik, suhu permukaan luar kaca mencapai 34 °C, sedangkan suhu permukaan dalam kaca terjaga pada 26 °C. Konduktivitas termal kaca jendela tersebut adalah 0,8 W/(m·K).",
+        "Selain konduksi melalui jendela kaca, permukaan dalam dinding beton ruang kerja yang memiliki luas 12 m<sup>2</sup> dan suhu permukaan 28 °C juga melepaskan kalor secara konveksi ke udara ruangan yang bersuhu 23 °C. Koefisien konveksi udara di dalam ruangan adalah 5 W/(m<sup>2</sup>·K)."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Peleburan dan Radiasi Perak di Kotagede",
+      "text": [
+        "Seorang pengrajin perak di Kotagede, Yogyakarta, memanaskan 0,5 kg perak padat dari suhu awal 27 °C hingga mencapai titik leburnya pada 962 °C, lalu meleburkan seluruh perak tersebut pada suhu tetap. Kalor jenis perak padat adalah 240 J/(kg·°C) dan kalor lebur perak adalah 105.000 J/kg.",
+        "Setelah dilebur dan dicetak menjadi pelat datar dengan luas permukaan pancar total 0,02 m<sup>2</sup>, pelat perak panas tersebut dibiarkan berpijar pada suhu 727 °C. Pada kondisi pijar itu, permukaan perak memiliki emisivitas 0,20 dan konstanta Stefan–Boltzmann σ = 5,67 × 10<sup>−8</sup> W/(m<sup>2</sup>·K<sup>4</sup>)."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Saat praktikum kimia, termometer Reamur yang dicelupkan ke dalam larutan garam hangat menunjukkan angka 48 °R. Suhu larutan tersebut jika dinyatakan dalam satuan internasional kelvin (dengan 0 °C = 273 K) adalah ....",
+      "options": {
+        "A": "311,4 K",
+        "B": "321 K",
+        "C": "333 K",
+        "D": "381 K"
+      },
+      "answer": "C",
+      "explanation": "Perbandingan skala Reamur dan Celsius adalah T<sub>R</sub> : T<sub>C</sub> = 4 : 5.<br>T<sub>C</sub> = (5/4) × 48 = 60 °C.<br>Konversi ke skala kelvin: T = 60 + 273 = 333 K.<br>321 K langsung menjumlahkan 48 + 273 tanpa mengubah ke Celsius, 311,4 K memakai perbandingan terbalik 4/5, dan 381 K memakai faktor 9/4 milik skala Fahrenheit."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Dua balok logam P dan Q yang bermassa sama dipanaskan menggunakan pemanas identik dalam selang waktu yang sama tanpa mengalami perubahan wujud. Ternyata kenaikan suhu balok P tiga kali kenaikan suhu balok Q. Pernyataan yang tepat mengenai kedua balok tersebut adalah ....",
+      "options": {
+        "A": "kapasitas kalor balok P tiga kali kapasitas kalor balok Q",
+        "B": "kalor jenis balok P tiga kali kalor jenis balok Q",
+        "C": "balok P menyerap kalor tiga kali lebih banyak daripada balok Q",
+        "D": "kalor jenis balok P sepertiga kalor jenis balok Q"
+      },
+      "answer": "D",
+      "explanation": "Karena pemanas dan waktu pemanasan sama, kalor Q yang diserap kedua balok sama besar. Dari rumus Q = m·c·ΔT dengan massa m yang sama, kalor jenis c berbanding terbalik dengan kenaikan suhu ΔT (c = Q/(m·ΔT)).<br>Karena ΔT<sub>P</sub> = 3ΔT<sub>Q</sub>, maka c<sub>P</sub> = (1/3)c<sub>Q</sub> dan kapasitas kalor C<sub>P</sub> = (1/3)C<sub>Q</sub>.<br>Pengecoh yang menyebut kalor jenis atau kapasitas kalor P tiga kali Q keliru menganggap c sebanding dengan ΔT."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah sakelar termostat tersusun atas keping bimetal dari logam perunggu (α = 18 × 10<sup>−6</sup> /°C) dan logam invar (α = 1,2 × 10<sup>−6</sup> /°C) yang dikeling menjadi satu. Ketika bimetal tersebut dimasukkan ke dalam ruang pendingin sehingga suhunya turun jauh di bawah suhu ruang, keping bimetal akan ....",
+      "options": {
+        "A": "melengkung ke arah logam perunggu karena perunggu menyusut lebih banyak daripada invar",
+        "B": "melengkung ke arah logam perunggu karena perunggu memuai lebih panjang daripada invar",
+        "C": "melengkung ke arah logam invar karena invar memiliki koefisien muai panjang lebih kecil",
+        "D": "tetap lurus karena penyusutan hanya terjadi saat logam dipanaskan"
+      },
+      "answer": "A",
+      "explanation": "Logam dengan koefisien muai panjang (α) lebih besar akan memuai paling panjang saat dipanaskan dan menyusut paling pendek saat didinginkan.<br>Ketika didinginkan, perunggu (α lebih besar) menyusut lebih banyak daripada invar, sehingga sisi perunggu menjadi lebih pendek (berada di sisi dalam lengkungan) dan bimetal melengkung ke arah perunggu.<br>Bimetal hanya melengkung ke arah invar ketika dipanaskan."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Nelayan tradisional memanfaatkan angin darat yang bertiup dari daratan menuju lautan pada malam hari untuk berangkat melaut. Peristiwa bertiupnya angin darat pada malam hari terjadi karena ....",
+      "options": {
+        "A": "daratan lebih cepat mendingin daripada laut sehingga udara hangat di atas laut naik dan udara sejuk dari darat mengalir menggantikannya",
+        "B": "udara dingin di atas laut memuai lalu naik ke atmosfer dan menarik udara hangat dari daratan",
+        "C": "kalor berpindah dari permukaan laut ke daratan secara konduksi melalui lapisan udara di atas pantai",
+        "D": "daratan memiliki kalor jenis lebih besar daripada air laut sehingga menyimpan panas lebih lama pada malam hari"
+      },
+      "answer": "A",
+      "explanation": "Daratan memiliki kalor jenis jauh lebih kecil daripada air laut, sehingga pada malam hari daratan melepas panas dan mendingin lebih cepat, sedangkan air laut masih relatif hangat.<br>Udara di atas laut yang lebih hangat memuai, massa jenisnya mengecil, lalu bergerak naik. Ruang kosong yang ditinggalkannya diisi oleh aliran udara yang lebih dingin dari daratan menuju laut (konveksi alamiah).<br>Kalor jenis air laut justru lebih besar daripada daratan, dan angin merupakan peristiwa konveksi, bukan konduksi."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Dalam pengamatan astronomi, bintang X tampak berwarna merah jingga, bintang Y tampak berwarna kuning keputihan, dan bintang Z tampak berwarna biru. Berdasarkan Hukum Pergeseran Wien, urutan bintang dari yang memiliki suhu permukaan paling rendah ke paling tinggi adalah ....",
+      "options": {
+        "A": "bintang X, bintang Z, bintang Y",
+        "B": "bintang Y, bintang X, bintang Z",
+        "C": "bintang Z, bintang Y, bintang X",
+        "D": "bintang X, bintang Y, bintang Z"
+      },
+      "answer": "D",
+      "explanation": "Menurut Hukum Pergeseran Wien (λ<sub>maks</sub> · T = b), panjang gelombang puncak radiasi berbanding terbalik dengan suhu mutlak permukaan bintang.<br>Pada spektrum cahaya tampak, cahaya merah jingga memiliki panjang gelombang paling besar (sekitar 650–700 nm), disusul kuning (sekitar 550–580 nm), dan biru memiliki panjang gelombang paling pendek (sekitar 450 nm).<br>Dengan demikian, bintang merah jingga (X) bersuhu paling rendah, kemudian bintang kuning (Y), dan bintang biru (Z) bersuhu paling tinggi."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Tabung kaca bagian dalam pada termos air panas (tabung Dewar) dilapisi perak mengilap dan dipisahkan oleh ruang hampa dari dinding luarnya. Fungsi utama lapisan perak mengilap dan ruang hampa tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "menghambat konduksi kalor serta memantulkan gelombang radiasi inframerah",
+        "B": "menahan aliran konveksi uap air serta menurunkan kalor jenis dinding kaca",
+        "C": "menyerap radiasi kalor agar tersimpan di dinding kaca serta mempercepat konveksi udara",
+        "D": "memantulkan radiasi inframerah serta menghambat konduksi dan konveksi"
+      },
+      "answer": "D",
+      "explanation": "Lapisan perak yang mengilap memiliki emisivitas sangat rendah sehingga memantulkan kembali radiasi termal (inframerah) ke dalam termos.<br>Ruang hampa tidak mengandung partikel udara sehingga memutus rambatan kalor secara konduksi maupun aliran konveksi.<br>Pengecoh pertama menukar urutan fungsi lapisan perak dan ruang hampa."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah termometer skala Y dikalibrasi pada tekanan 1 atm sehingga titik beku air berada pada −15 °Y dan titik didih air berada pada 135 °Y. Ketika sebuah benda diukur dengan termometer Fahrenheit menunjukkan suhu 140 °F, suhu benda tersebut jika diukur dengan termometer Y adalah ....",
+      "options": {
+        "A": "66 °Y",
+        "B": "75 °Y",
+        "C": "90 °Y",
+        "D": "105 °Y"
+      },
+      "answer": "B",
+      "explanation": "Ubah terlebih dahulu suhu 140 °F ke skala Celsius:<br>T<sub>C</sub> = (5/9) × (140 − 32) = (5/9) × 108 = 60 °C.<br>Rentang skala Y dari titik beku ke titik didih adalah 135 − (−15) = 150 skala, sehingga:<br>(Y − (−15))/150 = 60/100 → (Y + 15)/150 = 0,6 → Y + 15 = 90 → Y = 75 °Y.<br>90 °Y lupa mengurangkan 15, 105 °Y justru menjumlahkan 90 + 15, dan 66 °Y keliru memakai 135 sebagai rentang skala Y."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah ketel listrik berdaya 600 W digunakan untuk memanaskan 1,5 kg cairan dari suhu 25 °C menjadi 75 °C dalam waktu 4 menit. Jika kapasitas kalor ketel 300 J/°C dan seluruh energi listrik berubah menjadi kalor yang diserap ketel beserta cairan, kalor jenis cairan tersebut adalah ....",
+      "options": {
+        "A": "1.720 J/(kg·°C)",
+        "B": "1.920 J/(kg·°C)",
+        "C": "2.120 J/(kg·°C)",
+        "D": "2.580 J/(kg·°C)"
+      },
+      "answer": "A",
+      "explanation": "Energi kalor yang dihasilkan ketel selama t = 4 menit = 240 s:<br>Q = P × t = 600 × 240 = 144.000 J.<br>Kenaikan suhu ΔT = 75 − 25 = 50 °C. Kalor diserap oleh ketel dan cairan:<br>Q = (C<sub>ketel</sub> + m·c)ΔT → 144.000 = (300 + 1,5c) × 50 → 300 + 1,5c = 2.880.<br>1,5c = 2.580 → c = 2.580/1,5 = 1.720 J/(kg·°C).<br>1.920 J/(kg·°C) mengabaikan kapasitas kalor ketel, 2.120 J/(kg·°C) keliru menjumlahkan kapasitas kalor ketel, dan 2.580 J/(kg·°C) lupa membagi dengan massa cairan 1,5 kg."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sepotong logam bermassa 500 g dengan kalor jenis 380 J/(kg·°C) dipanaskan hingga suhu 180 °C, lalu dimasukkan ke dalam kalorimeter yang berisi 300 g air bersuhu 20 °C (c<sub>air</sub> = 4.200 J/(kg·°C)). Jika kapasitas kalor wadah kalorimeter sebesar 70 J/°C, suhu akhir kesetimbangan termal campuran tersebut adalah ....",
+      "options": {
+        "A": "20 °C",
+        "B": "40 °C",
+        "C": "45 °C",
+        "D": "100 °C"
+      },
+      "answer": "B",
+      "explanation": "Kapasitas kalor logam: C<sub>logam</sub> = m<sub>L</sub>c<sub>L</sub> = 0,5 × 380 = 190 J/°C.<br>Kapasitas kalor penerima (air + kalorimeter): C<sub>terima</sub> = m<sub>a</sub>c<sub>a</sub> + C<sub>w</sub> = (0,3 × 4.200) + 70 = 1.260 + 70 = 1.330 J/°C.<br>Berdasarkan Asas Black (Q<sub>lepas</sub> = Q<sub>terima</sub>):<br>190(180 − T<sub>c</sub>) = 1.330(T<sub>c</sub> − 20) → bagi kedua ruas dengan 190:<br>180 − T<sub>c</sub> = 7(T<sub>c</sub> − 20) → 180 − T<sub>c</sub> = 7T<sub>c</sub> − 140 → 8T<sub>c</sub> = 320 → T<sub>c</sub> = 40 °C.<br>20 °C hanya menghitung kenaikan suhu (40 − 20), 45 °C salah mengurangi kapasitas kalor wadah, dan 100 °C sekadar merata-ratakan suhu awal."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "image": "p2-kalor.svg",
+      "question": "Perhatikan grafik perubahan suhu (<i>T</i>) terhadap kalor (<i>Q</i>) pada pemanasan 200 g es dari titik A (−10 °C) hingga menjadi air di titik D (50 °C) seperti pada gambar. Jika kalor jenis es 2.100 J/(kg·°C), kalor lebur es 336.000 J/kg, dan kalor jenis air 4.200 J/(kg·°C), besar kalor total (Q<sub>total</sub>) yang diserap dari titik A sampai titik D adalah ....",
+      "options": {
+        "A": "46,2 kJ",
+        "B": "71,4 kJ",
+        "C": "109,2 kJ",
+        "D": "113,4 kJ"
+      },
+      "answer": "D",
+      "explanation": "Massa es m = 200 g = 0,2 kg. Kalor total terdiri atas tiga tahap:<br>1) Proses A → B (menaikkan suhu es dari −10 °C ke 0 °C): Q<sub>AB</sub> = m·c<sub>es</sub>·ΔT = 0,2 × 2.100 × 10 = 4.200 J = 4,2 kJ.<br>2) Proses B → C (meleburkan es pada 0 °C): Q<sub>BC</sub> = m·L<sub>f</sub> = 0,2 × 336.000 = 67.200 J = 67,2 kJ.<br>3) Proses C → D (menaikkan suhu air dari 0 °C ke 50 °C): Q<sub>CD</sub> = m·c<sub>air</sub>·ΔT = 0,2 × 4.200 × 50 = 42.000 J = 42,0 kJ.<br>Kalor total: Q<sub>total</sub> = 4,2 + 67,2 + 42,0 = 113,4 kJ.<br>46,2 kJ mengabaikan kalor lebur B → C, 71,4 kJ hanya menghitung sampai titik C, dan 109,2 kJ lupa menghitung proses A → B."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Sebuah pelat aluminium tipis memiliki lubang berbentuk lingkaran dengan luas tepat 100 cm<sup>2</sup> pada suhu 25 °C. Jika koefisien muai panjang aluminium 24 × 10<sup>−6</sup> /°C, luas lubang lingkaran tersebut ketika pelat dipanaskan secara merata hingga suhu 175 °C adalah ....",
+      "options": {
+        "A": "100,36 cm<sup>2</sup>",
+        "B": "101,08 cm<sup>2</sup>",
+        "C": "100,72 cm<sup>2</sup>",
+        "D": "99,28 cm<sup>2</sup>"
+      },
+      "answer": "C",
+      "explanation": "Lubang pada pelat logam memuai sama seperti bahan logam itu sendiri, dengan koefisien muai luas β = 2α = 2 × 24 × 10<sup>−6</sup> = 48 × 10<sup>−6</sup> /°C.<br>Kenaikan suhu ΔT = 175 − 25 = 150 °C.<br>Pertambahan luas lubang: ΔA = A<sub>0</sub>βΔT = 100 × 48 × 10<sup>−6</sup> × 150 = 0,72 cm<sup>2</sup>.<br>Luas lubang akhir: A = 100 + 0,72 = 100,72 cm<sup>2</sup>.<br>99,28 cm<sup>2</sup> keliru mengira lubang menyempit, 100,36 cm<sup>2</sup> memakai α (bukan 2α), dan 101,08 cm<sup>2</sup> memakai 3α."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Dua batang logam P dan Q yang memiliki luas penampang sama disambungkan secara seri. Panjang batang P adalah dua kali panjang batang Q (L<sub>P</sub> = 2L<sub>Q</sub>), sedangkan konduktivitas termal batang P adalah empat kali konduktivitas termal batang Q (k<sub>P</sub> = 4k<sub>Q</sub>). Jika ujung bebas batang P dijaga pada suhu 110 °C dan ujung bebas batang Q dijaga pada suhu 20 °C, suhu tepat pada sambungan kedua batang adalah ....",
+      "options": {
+        "A": "50 °C",
+        "B": "65 °C",
+        "C": "80 °C",
+        "D": "92 °C"
+      },
+      "answer": "C",
+      "explanation": "Pada keadaan tunak, laju konduksi kalor pada kedua batang sama besar (H<sub>P</sub> = H<sub>Q</sub>):<br>k<sub>P</sub>A(110 − T<sub>s</sub>)/L<sub>P</sub> = k<sub>Q</sub>A(T<sub>s</sub> − 20)/L<sub>Q</sub>.<br>Substitusikan k<sub>P</sub> = 4k<sub>Q</sub> dan L<sub>P</sub> = 2L<sub>Q</sub>:<br>(4k<sub>Q</sub> / 2L<sub>Q</sub>)(110 − T<sub>s</sub>) = (k<sub>Q</sub> / L<sub>Q</sub>)(T<sub>s</sub> − 20) → 2(110 − T<sub>s</sub>) = T<sub>s</sub> − 20.<br>220 − 2T<sub>s</sub> = T<sub>s</sub> − 20 → 3T<sub>s</sub> = 240 → T<sub>s</sub> = 80 °C.<br>50 °C membalik rasio konduktansi menjadi 1 : 2, 65 °C sekadar merata-ratakan kedua suhu ujung, dan 92 °C lupa memperhitungkan L<sub>P</sub> = 2L<sub>Q</sub>."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah elemen pemanas yang dianggap sebagai benda hitam sempurna mula-mula bersuhu 127 °C dan memancarkan radiasi termal dengan daya 30 W. Jika suhu elemen pemanas dinaikkan menjadi 527 °C (dengan 0 °C = 273 K), daya radiasi yang dipancarkannya menjadi ....",
+      "options": {
+        "A": "480 W",
+        "B": "240 W",
+        "C": "120 W",
+        "D": "60 W"
+      },
+      "answer": "A",
+      "explanation": "Pada Hukum Stefan–Boltzmann (P = eσAT<sup>4</sup>), suhu wajib diubah ke skala kelvin:<br>T<sub>1</sub> = 127 + 273 = 400 K dan T<sub>2</sub> = 527 + 273 = 800 K.<br>Perbandingan suhu mutlak: T<sub>2</sub>/T<sub>1</sub> = 800/400 = 2.<br>Karena P sebanding dengan T<sup>4</sup>, maka P<sub>2</sub> = (T<sub>2</sub>/T<sub>1</sub>)<sup>4</sup> × P<sub>1</sub> = 2<sup>4</sup> × 30 = 16 × 30 = 480 W.<br>60 W, 120 W, dan 240 W berturut-turut keliru menggunakan pangkat satu (T), pangkat dua (T<sup>2</sup>), dan pangkat tiga (T<sup>3</sup>)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah bintang memancarkan spektrum radiasi termal dengan intensitas puncak pada panjang gelombang 400 nm (1 nm = 10<sup>−9</sup> m). Jika konstanta pergeseran Wien b = 2,9 × 10<sup>−3</sup> m·K, suhu mutlak permukaan bintang tersebut adalah ....",
+      "options": {
+        "A": "72.500 K",
+        "B": "7.250 K",
+        "C": "5.800 K",
+        "D": "1.160 K"
+      },
+      "answer": "B",
+      "explanation": "Berdasarkan Hukum Pergeseran Wien: λ<sub>maks</sub> · T = b.<br>T = b / λ<sub>maks</sub> = (2,9 × 10<sup>−3</sup> m·K) / (400 × 10<sup>−9</sup> m) = (2,9 × 10<sup>−3</sup>) / (4 × 10<sup>−7</sup>) = 7.250 K.<br>1.160 K keliru mengalikan b dengan λ<sub>maks</sub>, 5.800 K menggunakan panjang gelombang 500 nm, dan 72.500 K salah mengonversi nanometer ke meter."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Sebongkah es bermassa 200 g bersuhu −10 °C dimasukkan ke dalam bejana terisolasi yang berisi 200 g air bersuhu 25 °C. Diketahui kalor jenis es 2.100 J/(kg·°C), kalor jenis air 4.200 J/(kg·°C), dan kalor lebur es 336.000 J/kg. Setelah tercapai kesetimbangan termal, keadaan akhir campuran di dalam bejana adalah ....",
+      "options": {
+        "A": "suhu akhir 0 °C dan seluruh es tepat habis melebur",
+        "B": "suhu akhir 0 °C dengan sisa es 150 g yang belum melebur",
+        "C": "suhu akhir 0 °C dengan sisa es 50 g yang belum melebur",
+        "D": "seluruh es melebur dan suhu akhir campuran mencapai 7,5 °C"
+      },
+      "answer": "B",
+      "explanation": "Cek terlebih dahulu kalor maksimum yang dapat dilepas 200 g (0,2 kg) air jika suhunya turun dari 25 °C ke 0 °C:<br>Q<sub>air</sub> = m<sub>a</sub>c<sub>a</sub>ΔT = 0,2 × 4.200 × 25 = 21.000 J.<br>Kalor yang dibutuhkan 200 g (0,2 kg) es untuk naik dari −10 °C ke titik lebur 0 °C:<br>Q<sub>1</sub> = m<sub>es</sub>c<sub>es</sub>ΔT = 0,2 × 2.100 × 10 = 4.200 J.<br>Sisa kalor yang tersedia untuk meleburkan es pada 0 °C adalah ΔQ = 21.000 − 4.200 = 16.800 J.<br>Massa es yang dapat melebur: m<sub>lebur</sub> = ΔQ / L<sub>f</sub> = 16.800 / 336.000 = 0,05 kg = 50 g.<br>Karena es mula-mula 200 g dan yang melebur hanya 50 g, maka suhu akhir campuran tertahan di 0 °C dengan sisa es yang belum melebur sebanyak 200 − 50 = 150 g.<br>Pengecoh 50 g keliru menyebutkan massa es yang melebur sebagai sisa es, sedangkan 7,5 °C mengabaikan kalor lebur es."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Sebuah bejana kaca (α<sub>kaca</sub> = 9 × 10<sup>−6</sup> /°C) pada suhu 20 °C terisi penuh hingga bibir bejana dengan 2.000 cm<sup>3</sup> gliserin (γ<sub>gliserin</sub> = 5,07 × 10<sup>−4</sup> /°C). Jika bejana beserta isinya dipanaskan secara merata hingga suhunya mencapai 100 °C, volume gliserin yang tumpah dari bejana adalah ....",
+      "options": {
+        "A": "76,8 cm<sup>3</sup>",
+        "B": "81,12 cm<sup>3</sup>",
+        "C": "96,00 cm<sup>3</sup>",
+        "D": "79,68 cm<sup>3</sup>"
+      },
+      "answer": "A",
+      "explanation": "Ketika dipanaskan, baik gliserin maupun bejana kaca ikut memuai. Koefisien muai volume kaca adalah γ<sub>kaca</sub> = 3α<sub>kaca</sub> = 3 × 9 × 10<sup>−6</sup> = 0,27 × 10<sup>−4</sup> /°C.<br>Kenaikan suhu ΔT = 100 − 20 = 80 °C.<br>Volume gliserin yang tumpah adalah selisih pertambahan volume gliserin dan pertambahan volume bejana kaca:<br>ΔV<sub>tumpah</sub> = V<sub>0</sub>(γ<sub>gliserin</sub> − 3α<sub>kaca</sub>)ΔT = 2.000 × (5,07 − 0,27) × 10<sup>−4</sup> × 80 = 2.000 × 4,80 × 10<sup>−4</sup> × 80 = 76,8 cm<sup>3</sup>.<br>81,12 cm<sup>3</sup> mengabaikan pemuaian bejana kaca, 79,68 cm<sup>3</sup> memakai α<sub>kaca</sub> (bukan 3α<sub>kaca</sub>), dan 96,00 cm<sup>3</sup> memakai suhu akhir 100 °C sebagai ΔT."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, jumlah kalor yang merambat masuk secara konduksi melalui jendela kaca selama 5 menit adalah ....",
+      "options": {
+        "A": "16 kJ",
+        "B": "96 kJ",
+        "C": "320 kJ",
+        "D": "960 kJ"
+      },
+      "answer": "D",
+      "explanation": "Laju konduksi kalor melalui jendela kaca (tebal L = 6 mm = 0,006 m, ΔT = 34 − 26 = 8 K):<br>H<sub>kaca</sub> = k·A·ΔT / L = (0,8 × 3 × 8) / 0,006 = 19,2 / 0,006 = 3.200 W.<br>Jumlah kalor selama t = 5 menit = 300 s:<br>Q = H<sub>kaca</sub> × t = 3.200 × 300 = 960.000 J = 960 kJ.<br>16 kJ lupa mengubah waktu 5 menit ke sekon, 96 kJ salah mengubah 6 mm menjadi 0,06 m, dan 320 kJ lupa mengalikan luas kaca 3 m<sup>2</sup>."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Untuk menjaga suhu udara ruang kerja tetap stabil, mesin penyejuk udara (AC) harus membuang seluruh kalor yang masuk dari jendela kaca (secara konduksi) sekaligus dari permukaan dalam dinding beton (secara konveksi). Jika pengelola gedung mengganti kaca jendela dengan kaca ganda berinsulasi yang memiliki laju konduksi hanya seperempat dari kaca semula, total laju kalor (konduksi kaca ditambah konveksi dinding) yang harus ditangani AC menjadi ....",
+      "options": {
+        "A": "800 W",
+        "B": "875 W",
+        "C": "1.100 W",
+        "D": "3.500 W"
+      },
+      "answer": "C",
+      "explanation": "Laju konduksi kaca semula adalah H<sub>kaca</sub> = 3.200 W. Setelah diganti kaca ganda, laju konduksinya menjadi:<br>H'<sub>kaca</sub> = (1/4) × 3.200 = 800 W.<br>Laju kalor konveksi dari dinding beton ke udara ruangan:<br>H<sub>dinding</sub> = h·A·ΔT = 5 × 12 × (28 − 23) = 60 × 5 = 300 W.<br>Total laju kalor yang harus ditangani AC: H<sub>total</sub> = 800 + 300 = 1.100 W.<br>800 W hanya menghitung konduksi kaca baru tanpa konveksi dinding, 875 W membagi empat jumlah keduanya, dan 3.500 W adalah total laju kalor sebelum kaca diganti."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, kalor total yang dibutuhkan pengrajin untuk memanaskan 0,5 kg perak dari suhu 27 °C hingga seluruhnya tepat melebur pada suhu 962 °C adalah ....",
+      "options": {
+        "A": "52,5 kJ",
+        "B": "112,2 kJ",
+        "C": "164,7 kJ",
+        "D": "217,2 kJ"
+      },
+      "answer": "C",
+      "explanation": "Proses terdiri atas kenaikan suhu perak padat (27 °C ke 962 °C, ΔT = 935 °C) dan peleburan pada 962 °C:<br>1) Q<sub>1</sub> = m·c·ΔT = 0,5 × 240 × (962 − 27) = 120 × 935 = 112.200 J = 112,2 kJ.<br>2) Q<sub>2</sub> = m·L = 0,5 × 105.000 = 52.500 J = 52,5 kJ.<br>Kalor total: Q = 112,2 + 52,5 = 164,7 kJ.<br>52,5 kJ hanya menghitung kalor lebur, 112,2 kJ hanya menghitung kalor kenaikan suhu, dan 217,2 kJ lupa mengalikan kalor lebur dengan massa 0,5 kg."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, daya radiasi termal yang dipancarkan oleh pelat perak ketika berpijar pada suhu 727 °C (dengan 0 °C = 273 K) adalah ....",
+      "options": {
+        "A": "1.134 W",
+        "B": "226,8 W",
+        "C": "63,3 W",
+        "D": "22,68 W"
+      },
+      "answer": "B",
+      "explanation": "Ubah suhu pelat perak ke satuan kelvin: T = 727 + 273 = 1.000 K = 10<sup>3</sup> K.<br>Daya radiasi menurut Hukum Stefan–Boltzmann:<br>P = e·σ·A·T<sup>4</sup> = 0,20 × (5,67 × 10<sup>−8</sup>) × 0,02 × (10<sup>3</sup>)<sup>4</sup><br>P = 0,004 × 5,67 × 10<sup>−8</sup> × 10<sup>12</sup> = 40 × 5,67 = 226,8 W.<br>1.134 W lupa mengalikan emisivitas e = 0,20, 63,3 W memasukkan suhu 727 °C langsung tanpa diubah ke kelvin, dan 22,68 W keliru pangkat sepuluh saat mengalikan luas."
+    }
+  ]
+}

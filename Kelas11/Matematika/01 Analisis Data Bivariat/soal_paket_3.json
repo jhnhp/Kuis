@@ -1,0 +1,293 @@
+{
+  "title": "Matematika Kelas XI - Analisis Data Bivariat (Paket 3)",
+  "topic": "Tabel Silang, Frekuensi Relatif Bersyarat, Korelasi, dan Garis Best-Fit",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Pelatihan Literasi Digital UMKM",
+      "text": [
+        "Dinas koperasi mendata perkembangan omzet 250 pelaku UMKM berdasarkan keikutsertaan dalam pelatihan pemasaran digital.",
+        "Dari 150 pelaku UMKM yang ikut pelatihan, 105 mengalami kenaikan omzet, 30 omzetnya tetap, dan 15 mengalami penurunan omzet. Dari 100 pelaku UMKM yang tidak ikut pelatihan, 40 mengalami kenaikan omzet, 35 omzetnya tetap, dan 25 mengalami penurunan omzet."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Durasi Pengisian Daya dan Kapasitas Baterai",
+      "text": [
+        "Seorang teknisi menguji pengisian cepat ponsel dari kondisi baterai 10%. Ia mencatat lama pengisian x (menit) dan persentase baterai y (%) pada lima pengamatan: (10, 28), (20, 44), (30, 62), (40, 78), dan (50, 93).",
+        "Garis regresi linear data tersebut adalah ŷ = 11,8 + 1,64x dengan koefisien korelasi r = 0,999 pada rentang pengamatan 10 hingga 50 menit."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Di antara pasangan variabel berikut, yang keduanya merupakan data numerikal adalah ....",
+      "options": {
+        "A": "nomor induk siswa dan nilai rata-rata rapor",
+        "B": "jenis kendaraan dan lama waktu tempuh",
+        "C": "luas lahan sawah (hektare) dan produksi gabah (ton)",
+        "D": "kode pos rumah dan jarak rumah ke sekolah"
+      },
+      "answer": "C",
+      "explanation": "Luas lahan sawah dan produksi gabah sama-sama merupakan hasil pengukuran yang bermakna jika dijumlahkan atau dirata-rata, sehingga keduanya numerikal.<br>Kode pos dan nomor induk siswa berupa angka, tetapi hanya berfungsi sebagai label pengenal sehingga termasuk data kategorikal."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Survei jenis kendaraan (sepeda, motor, mobil, bus) dan waktu kedatangan (pagi, siang, malam) diringkas dalam tabel silang dengan jenis kendaraan sebagai baris dan waktu kedatangan sebagai kolom. Tanpa baris dan kolom jumlah, matriks yang mewakili tabel tersebut berordo ....",
+      "options": {
+        "A": "3 × 4",
+        "B": "4 × 3",
+        "C": "12 × 1",
+        "D": "7 × 1"
+      },
+      "answer": "B",
+      "explanation": "Ordo matriks dinyatakan sebagai (banyak baris) × (banyak kolom).<br>Ada 4 kategori baris (jenis kendaraan) dan 3 kategori kolom (waktu kedatangan), sehingga ordonya 4 × 3.<br>Pengecoh 3 × 4 menukar urutan baris dan kolom."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Dua cabang kedai kopi mencatat penjualan harian dalam matriks 2 × 2 (baris 1: kopi panas, baris 2: kopi dingin; kolom 1: gelas kecil, kolom 2: gelas besar). Cabang Timur memiliki baris pertama [34  46] dan baris kedua [28  62], sedangkan Cabang Barat memiliki baris pertama [26  34] dan baris kedua [32  48]. Total penjualan kopi dingin gelas besar di kedua cabang adalah ....",
+      "options": {
+        "A": "120 gelas",
+        "B": "110 gelas",
+        "C": "80 gelas",
+        "D": "60 gelas"
+      },
+      "answer": "B",
+      "explanation": "Kopi dingin gelas besar terletak pada baris 2 kolom 2.<br>Jumlahkan elemen seletak dari kedua cabang: 62 + 48 = 110 gelas.<br>Pengecoh 80 gelas adalah total kopi panas gelas besar (46 + 34), dan 60 gelas adalah total kopi dingin gelas kecil (28 + 32)."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "image": "p3-pencar.svg",
+      "question": "Diagram pencar pada gambar menunjukkan hubungan ketinggian permukaan air waduk (m) dan energi listrik yang dihasilkan turbin (MWh). Jenis korelasi yang tampak pada diagram tersebut adalah ....",
+      "options": {
+        "A": "korelasi negatif kuat",
+        "B": "tidak ada korelasi",
+        "C": "korelasi positif lemah",
+        "D": "korelasi positif kuat"
+      },
+      "answer": "D",
+      "explanation": "Titik-titik data menanjak teratur dari kiri bawah ke kanan atas (arah positif) dan tersusun sangat rapat mendekati sebuah garis lurus (kuat).<br>Pengecoh korelasi negatif kuat keliru arah karena grafik justru naik ke kanan."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Nilai berikut yang <b>tidak mungkin</b> merupakan koefisien korelasi Pearson r dari suatu data bivariat adalah ....",
+      "options": {
+        "A": "r = −1,25",
+        "B": "r = −1,00",
+        "C": "r = 0,00",
+        "D": "r = 0,98"
+      },
+      "answer": "A",
+      "explanation": "Nilai koefisien korelasi Pearson selalu berada pada selang −1 ≤ r ≤ 1.<br>Nilai r = −1,00 (korelasi negatif sempurna), r = 0,00 (tidak ada korelasi linear), dan r = 0,98 semuanya sah, sedangkan r = −1,25 berada di luar selang tersebut sehingga mustahil."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Sebuah jasa ekspedisi menyusun garis regresi dari data berat paket 1 kg hingga 10 kg terhadap biaya kirimnya. Penggunaan garis tersebut untuk memperkirakan biaya kirim paket seberat 6,5 kg disebut ....",
+      "options": {
+        "A": "ekstrapolasi",
+        "B": "residual",
+        "C": "interpolasi",
+        "D": "kovarians"
+      },
+      "answer": "C",
+      "explanation": "Berat 6,5 kg terletak di dalam jangkauan data pengamatan (1–10 kg), sehingga proses prediksinya disebut interpolasi.<br>Ekstrapolasi adalah prediksi untuk nilai di luar jangkauan data, misalnya 18 kg."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Survei metode pembayaran di dua cabang minimarket mencatat hasil berikut: di Cabang Melati terdapat 48 transaksi tunai dan 32 nontunai, sedangkan di Cabang Anggrek terdapat 72 transaksi tunai dan 48 nontunai. Kesimpulan yang tepat mengenai hubungan cabang minimarket dan metode pembayaran adalah ....",
+      "options": {
+        "A": "tidak ada asosiasi karena distribusi frekuensi relatif bersyarat kedua cabang sama (60% tunai dan 40% nontunai)",
+        "B": "ada asosiasi sedang karena total transaksi Cabang Anggrek 1,5 kali Cabang Melati",
+        "C": "ada asosiasi kuat karena transaksi tunai di Cabang Anggrek 24 lebih banyak daripada di Cabang Melati",
+        "D": "pelanggan Cabang Melati cenderung lebih sering membayar nontunai daripada Cabang Anggrek"
+      },
+      "answer": "A",
+      "explanation": "Cabang Melati (80 transaksi): tunai 48/80 = 60% dan nontunai 32/80 = 40%.<br>Cabang Anggrek (120 transaksi): tunai 72/120 = 60% dan nontunai 48/120 = 40%.<br>Karena distribusi bersyarat kedua cabang tepat sama, tidak ada asosiasi antara cabang dan metode pembayaran. Frekuensi Cabang Anggrek lebih besar semata-mata karena total transaksinya lebih banyak."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Kovarians Cov(X, Y) dari data (2, 3), (4, 5), (6, 5), (8, 8), dan (10, 9) adalah ....",
+      "options": {
+        "A": "−6",
+        "B": "3",
+        "C": "6",
+        "D": "30"
+      },
+      "answer": "C",
+      "explanation": "Rata-rata: x̄ = (2 + 4 + 6 + 8 + 10)/5 = 6 dan ȳ = (3 + 5 + 5 + 8 + 9)/5 = 6.<br>Hasil kali simpangan (x<sub>i</sub> − x̄)(y<sub>i</sub> − ȳ): (−4)(−3) = 12; (−2)(−1) = 2; (0)(−1) = 0; (2)(2) = 4; (4)(3) = 12.<br>Jumlahnya 12 + 2 + 0 + 4 + 12 = 30, sehingga Cov(X, Y) = 30/5 = 6.<br>Pengecoh 30 lupa membagi jumlah hasil kali simpangan dengan n = 5."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Dari penelitian tentang lama promosi daring (X) dan jumlah pesanan harian (Y), diperoleh Cov(X, Y) = 17, σ<sub>x</sub> = 4, dan σ<sub>y</sub> = 5. Nilai koefisien korelasi Pearson r beserta kategori kekuatannya adalah ....",
+      "options": {
+        "A": "r = 0,85 (korelasi positif kuat)",
+        "B": "r = 1,89 (korelasi positif sangat kuat)",
+        "C": "r = 0,85 (korelasi positif sedang)",
+        "D": "r = 0,425 (korelasi positif sedang)"
+      },
+      "answer": "A",
+      "explanation": "r = Cov(X, Y)/(σ<sub>x</sub> · σ<sub>y</sub>) = 17/(4 × 5) = 17/20 = 0,85.<br>Karena tanda positif dan |r| = 0,85 ≥ 0,7, hubungan linear tersebut tergolong korelasi positif kuat.<br>Pengecoh 1,89 keliru membagi dengan 4 + 5 = 9 dan melampaui batas maksimum r = 1."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Garis regresi linear suatu data memiliki gradien b = 2,4 dengan titik rata-rata (x̄, ȳ) = (15, 42). Persamaan garis regresi linear tersebut adalah ....",
+      "options": {
+        "A": "ŷ = 2,4 + 6x",
+        "B": "ŷ = −85,8 + 2,4x",
+        "C": "ŷ = 78 + 2,4x",
+        "D": "ŷ = 6 + 2,4x"
+      },
+      "answer": "D",
+      "explanation": "Intersep dihitung dengan a = ȳ − bx̄ = 42 − 2,4 × 15 = 42 − 36 = 6.<br>Jadi persamaan garis regresinya ŷ = 6 + 2,4x.<br>Pengecoh ŷ = 78 + 2,4x keliru menjumlahkan 42 + 36, ŷ = −85,8 + 2,4x menukar x̄ dengan ȳ, dan ŷ = 2,4 + 6x menukar posisi a dan b."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Model regresi antara bobot pakan harian x (gram) dan pertambahan bobot ayam y (gram) adalah ŷ = 18 + 0,4x. Jika seekor ayam diberi 120 gram pakan dan pertambahan bobot nyatanya 71 gram, maka nilai residual beserta letak titik datanya terhadap garis regresi adalah ....",
+      "options": {
+        "A": "+66 gram; titik berada tepat pada garis regresi",
+        "B": "+5 gram; titik berada di atas garis regresi",
+        "C": "+5 gram; titik berada di bawah garis regresi",
+        "D": "−5 gram; titik berada di bawah garis regresi"
+      },
+      "answer": "B",
+      "explanation": "Prediksi saat x = 120 adalah ŷ = 18 + 0,4 × 120 = 18 + 48 = 66 gram.<br>Residual e = y − ŷ = 71 − 66 = +5 gram. Karena e &gt; 0 (nilai nyata melampaui prediksi), titik data berada di atas garis regresi.<br>Pengecoh −5 gram terbalik menghitung ŷ − y, sedangkan 66 gram adalah nilai prediksinya."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Garis regresi hubungan lama pemakaian baterai (x) dan sisa kapasitas daya (y) memiliki gradien negatif dengan koefisien determinasi r<sup>2</sup> = 0,81. Koefisien korelasi Pearson r data tersebut adalah ....",
+      "options": {
+        "A": "0,90",
+        "B": "0,405",
+        "C": "−0,81",
+        "D": "−0,90"
+      },
+      "answer": "D",
+      "explanation": "Karena r<sup>2</sup> = 0,81, diperoleh |r| = √0,81 = 0,90.<br>Tanda koefisien korelasi selalu sama dengan tanda gradien garis regresi; karena gradiennya negatif, maka r = −0,90.<br>Pengecoh 0,90 lupa memperhatikan arah hubungan yang negatif, sedangkan 0,405 keliru membagi 0,81 dengan 2."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah laporan daerah menemukan korelasi positif kuat antara jumlah pos pemadam kebakaran di suatu kecamatan dan total kerugian akibat kebakaran per tahun. Penjelasan yang paling tepat mengenai temuan tersebut adalah ....",
+      "options": {
+        "A": "mengurangi jumlah pos pemadam kebakaran pasti akan menurunkan kerugian kebakaran",
+        "B": "keberadaan pos pemadam kebakaran menyebabkan kebakaran makin sering terjadi",
+        "C": "ada variabel ketiga, yaitu kepadatan penduduk dan jumlah bangunan di kecamatan tersebut, yang membuat keduanya sama-sama tinggi",
+        "D": "koefisien korelasi pasti salah hitung karena seharusnya bernilai negatif"
+      },
+      "answer": "C",
+      "explanation": "Korelasi kuat tidak membuktikan hubungan sebab-akibat.<br>Kecamatan yang padat penduduk dan padat bangunan cenderung memiliki lebih banyak pos pemadam sekaligus potensi kerugian kebakaran yang lebih besar; kepadatan wilayah berperan sebagai variabel ketiga."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "image": "p3-regresi.svg",
+      "question": "Pada gambar, delapan titik biru menyebar hampir tanpa pola linear, lalu satu titik P ditambahkan jauh di kanan bawah. Peran titik P pada analisis regresi tersebut adalah ....",
+      "options": {
+        "A": "titik interpolasi yang selalu meningkatkan keakuratan prediksi",
+        "B": "titik berpengaruh (leverage) yang menarik garis regresi miring ke bawah dan menciptakan korelasi negatif semu",
+        "C": "titik rata-rata (x̄, ȳ) yang wajib dilalui setiap garis lurus",
+        "D": "titik biasa yang tidak mengubah gradien garis karena delapan titik lainnya lebih banyak"
+      },
+      "answer": "B",
+      "explanation": "Satu titik yang letaknya jauh pada arah x disebut titik berpengaruh (leverage).<br>Seperti tampak pada gambar, penambahan titik P di kanan bawah menarik kemiringan garis regresi dari hampir mendatar menjadi menurun tajam dan memunculkan korelasi negatif semu.<br>Karena itu, diagram pencar wajib diperiksa sebelum menyimpulkan korelasi."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Koefisien korelasi Pearson r dari lima pasang data (1, 2), (2, 6), (3, 4), (4, 8), dan (5, 10) adalah ....",
+      "options": {
+        "A": "0,45",
+        "B": "0,72",
+        "C": "0,81",
+        "D": "0,90"
+      },
+      "answer": "D",
+      "explanation": "Rata-rata: x̄ = 3 dan ȳ = 30/5 = 6.<br>Simpangan x − x̄: −2, −1, 0, 1, 2 → Σ(x − x̄)<sup>2</sup> = 4 + 1 + 0 + 1 + 4 = 10.<br>Simpangan y − ȳ: −4, 0, −2, 2, 4 → Σ(y − ȳ)<sup>2</sup> = 16 + 0 + 4 + 4 + 16 = 40.<br>Σ(x − x̄)(y − ȳ) = 8 + 0 + 0 + 2 + 8 = 18.<br>Jadi r = 18 / √(10 × 40) = 18 / √400 = 18/20 = 0,90.<br>Pengecoh 0,81 adalah r<sup>2</sup>, sedangkan 0,45 muncul jika lupa menarik akar dan membagi 18 dengan 40."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Dari 8 pasangan data biaya perawatan mesin x (ratusan ribu rupiah) dan usia pakai mesin y (tahun), diperoleh Σx = 40, Σy = 64, Σx<sup>2</sup> = 250, dan Σxy = 380. Persamaan garis regresi linear kuadrat terkecil data tersebut adalah ....",
+      "options": {
+        "A": "ŷ = 2 + 1,2x",
+        "B": "ŷ = −4,6 + 1,2x",
+        "C": "ŷ = 1,2 + 2x",
+        "D": "ŷ = 14 + 1,2x"
+      },
+      "answer": "A",
+      "explanation": "Hitung gradien: b = (nΣxy − ΣxΣy)/(nΣx<sup>2</sup> − (Σx)<sup>2</sup>) = (8 × 380 − 40 × 64)/(8 × 250 − 40<sup>2</sup>) = (3.040 − 2.560)/(2.000 − 1.600) = 480/400 = 1,2.<br>Rata-rata: x̄ = 40/8 = 5 dan ȳ = 64/8 = 8.<br>Intersep: a = ȳ − bx̄ = 8 − 1,2 × 5 = 8 − 6 = 2. Jadi ŷ = 2 + 1,2x.<br>Pengecoh ŷ = 14 + 1,2x keliru menambahkan 8 + 6, sedangkan ŷ = −4,6 + 1,2x menukar x̄ dan ȳ."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, frekuensi relatif (terhadap seluruh responden) pelaku UMKM yang tidak ikut pelatihan dan mengalami penurunan omzet adalah ....",
+      "options": {
+        "A": "10%",
+        "B": "16%",
+        "C": "25%",
+        "D": "62,5%"
+      },
+      "answer": "A",
+      "explanation": "Frekuensi relatif terhadap total membagi frekuensi sel dengan seluruh responden (250):<br>25/250 × 100% = 10%.<br>Pengecoh 25% adalah 25/100 (frekuensi relatif bersyarat baris tidak ikut pelatihan), 62,5% adalah 25/40 (bersyarat kolom penurunan omzet), dan 16% adalah persentase seluruh UMKM yang omzetnya menurun (40/250)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, analisis asosiasi yang paling tepat adalah ....",
+      "options": {
+        "A": "terdapat asosiasi karena banyak pelaku UMKM yang ikut pelatihan lebih besar 50 orang daripada yang tidak ikut",
+        "B": "tidak ada asosiasi karena pada kedua kelompok kategori kenaikan omzet sama-sama memiliki frekuensi terbesar",
+        "C": "pelatihan terbukti secara mutlak menjadi satu-satunya penyebab kenaikan omzet karena 105 dari 145 UMKM yang naik omzet ikut pelatihan",
+        "D": "terdapat asosiasi antara keikutsertaan pelatihan dan perkembangan omzet karena proporsi kenaikan omzet berbeda jauh (70% berbanding 40%) dan proporsi penurunan lebih kecil pada peserta pelatihan (10% berbanding 25%)"
+      },
+      "answer": "D",
+      "explanation": "Ikut pelatihan (150): naik 105/150 = 70%, tetap 20%, turun 15/150 = 10%.<br>Tidak ikut (100): naik 40/100 = 40%, tetap 35%, turun 25/100 = 25%.<br>Perbedaan distribusi bersyarat sangat mencolok sehingga terdapat asosiasi. Namun, data survei ini tidak membuktikan penyebab tunggal, dan ukuran kelompok yang berbeda tidak menjadi bukti asosiasi."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, nilai residual pengamatan pada menit ke-20 adalah ....",
+      "options": {
+        "A": "−1,6%",
+        "B": "−0,6%",
+        "C": "0,6%",
+        "D": "44,6%"
+      },
+      "answer": "B",
+      "explanation": "Nilai prediksi pada x = 20 menit adalah ŷ = 11,8 + 1,64 × 20 = 11,8 + 32,8 = 44,6%.<br>Nilai pengamatan nyata pada menit ke-20 adalah y = 44%, sehingga residualnya e = y − ŷ = 44 − 44,6 = −0,6%.<br>Pengecoh 0,6% terbalik menghitung ŷ − y, sedangkan 44,6% adalah nilai prediksinya."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Jika persamaan garis pada teks dipakai untuk memprediksi persentase baterai pada menit ke-70, diperoleh ŷ = 126,6%. Kesimpulan yang paling tepat mengenai hasil tersebut adalah ....",
+      "options": {
+        "A": "prediksi hanya meleset kecil sehingga garis regresi cukup digeser turun sebesar 26,6%",
+        "B": "prediksi tetap valid karena koefisien korelasi r = 0,999 hampir sempurna",
+        "C": "prediksi tidak valid karena merupakan ekstrapolasi di luar rentang 10–50 menit; kapasitas baterai maksimum 100% dan laju pengisian melambat menjelang penuh",
+        "D": "model regresi pada teks sama sekali tidak dapat dipakai bahkan untuk menit ke-25"
+      },
+      "answer": "C",
+      "explanation": "Menit ke-70 berada di luar jangkauan pengamatan (10–50 menit), sehingga prediksinya adalah ekstrapolasi.<br>Meskipun r = 0,999 sangat kuat di dalam rentang data, pola linear tidak berlaku lagi mendekati penuh (persentase baterai mustahil melebihi 100%).<br>Sebaliknya, model tetap baik untuk interpolasi di rentang 10–50 menit, misalnya menit ke-25."
+    }
+  ]
+}

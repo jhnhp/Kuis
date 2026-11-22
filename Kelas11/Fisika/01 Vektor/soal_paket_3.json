@@ -1,0 +1,293 @@
+{
+  "title": "Fisika Kelas XI - Vektor (Paket 3)",
+  "topic": "Vektor",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Rute Kapal Patroli Kepulauan",
+      "text": [
+        "Sebuah kapal patroli berangkat dari dermaga D untuk memeriksa wilayah perairan. Mula-mula kapal berlayar lurus sejauh 5 km dengan arah 37° dari timur ke utara menuju pos pantau A. Dari pos A, kapal berlayar 5 km lurus ke utara menuju pulau B, kemudian berbelok dan berlayar 10 km lurus ke barat hingga tiba di titik penyelamatan C seperti pada gambar.",
+        "Gunakan sin 37° = 0,6, cos 37° = 0,8, sin 53° = 0,8, dan cos 53° = 0,6."
+      ],
+      "image": "p3-teks.svg"
+    },
+    {
+      "id": "teks2",
+      "title": "Kunci Torsi pada Perakitan Turbin Angin",
+      "text": [
+        "Dalam perakitan bilah turbin angin, seorang teknisi mengencangkan baut pengunci yang berporos di titik O(0, 0, 0) menggunakan kunci pas pada bidang xy. Vektor posisi titik tangkap tangan teknisi pada gagang kunci relatif terhadap poros baut dinyatakan oleh <b>r</b> = (0,3<b>i</b> + 0,4<b>j</b>) m.",
+        "Pada titik tangkap tersebut, teknisi memberikan gaya dorong <b>F</b> = (−40<b>i</b> + 30<b>j</b>) N yang sebidang dengan gagang kunci."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Perhatikan lima besaran fisika berikut:<br>(1) momentum linear<br>(2) energi kinetik<br>(3) induksi magnetik<br>(4) daya mekanik<br>(5) momen gaya (torsi)<br>Kelompok yang seluruhnya merupakan besaran vektor adalah ....",
+      "options": {
+        "A": "(2), (4), dan (5)",
+        "B": "(1), (2), dan (3)",
+        "C": "(1), (4), dan (5)",
+        "D": "(1), (3), dan (5)"
+      },
+      "answer": "D",
+      "explanation": "Besaran vektor memiliki nilai dan arah, sedangkan besaran skalar hanya memiliki nilai.<br>Momentum linear (<b>p</b> = m<b>v</b>), induksi magnetik (<b>B</b>), dan momen gaya (<b>τ</b> = <b>r</b> × <b>F</b>) semuanya memiliki arah tertentu di ruang, sehingga ketiganya termasuk besaran vektor.<br>Energi kinetik (2) dan daya mekanik (4) merupakan besaran skalar yang tidak memiliki arah."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Vektor <b>P</b> memiliki besar 12 satuan dengan arah ke tenggara (315° diukur dari sumbu x positif berlawanan arah jarum jam). Jika vektor <b>Q</b> = −(1/4)<b>P</b>, maka besar dan arah vektor <b>Q</b> adalah ....",
+      "options": {
+        "A": "3 satuan dengan arah 225° (barat daya)",
+        "B": "−3 satuan dengan arah 315° (tenggara)",
+        "C": "3 satuan dengan arah 45° (timur laut)",
+        "D": "3 satuan dengan arah 135° (barat laut)"
+      },
+      "answer": "D",
+      "explanation": "Perkalian vektor <b>P</b> dengan skalar k = −1/4 mengubah besar vektor menjadi |k| × |<b>P</b>| = (1/4) × 12 = 3 satuan.<br>Karena skalar pengalinya bernilai negatif, arah vektor <b>Q</b> berlawanan 180° terhadap arah <b>P</b>: 315° − 180° = 135° (arah barat laut, berlawanan dengan tenggara).<br>Besar vektor tidak mungkin bernilai negatif (−3 satuan), sedangkan arah 45° (timur laut) dan 225° (barat daya) tegak lurus terhadap garis kerja vektor <b>P</b>."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah vektor kecepatan <b>v</b> yang besarnya 30 m/s berada di kuadran I dan membentuk sudut 30° terhadap <b>sumbu y positif</b>. Komponen kecepatan tersebut pada sumbu x (v<sub>x</sub>) dan sumbu y (v<sub>y</sub>) berturut-turut adalah ....",
+      "options": {
+        "A": "v<sub>x</sub> = 15 m/s dan v<sub>y</sub> = 15√3 m/s",
+        "B": "v<sub>x</sub> = 30 m/s dan v<sub>y</sub> = 15√3 m/s",
+        "C": "v<sub>x</sub> = 15 m/s dan v<sub>y</sub> = 15 m/s",
+        "D": "v<sub>x</sub> = 15√3 m/s dan v<sub>y</sub> = 15 m/s"
+      },
+      "answer": "A",
+      "explanation": "Perhatikan bahwa sudut 30° diukur terhadap sumbu y positif (bukan sumbu x). Sisi di samping sudut 30° adalah sumbu y dan sisi di depan sudut 30° adalah sumbu x.<br>Oleh karena itu: v<sub>x</sub> = v sin 30° = 30 × ½ = 15 m/s dan v<sub>y</sub> = v cos 30° = 30 × ½√3 = 15√3 m/s.<br>Hasil v<sub>x</sub> = 15√3 m/s dan v<sub>y</sub> = 15 m/s merupakan jebakan umum karena langsung memakai rumus v cos θ untuk sumbu x tanpa memperhatikan sumbu acuan sudutnya."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Pada penjumlahan vektor secara grafis dengan metode poligon untuk empat vektor sebidang <b>A</b>, <b>B</b>, <b>C</b>, dan <b>D</b>, ujung <b>A</b> bertemu pangkal <b>B</b> dan ujung <b>B</b> bertemu pangkal <b>C</b>. Sementara itu, pangkal <b>D</b> berimpit dengan pangkal <b>A</b> dan ujung <b>D</b> tepat berimpit dengan ujung <b>C</b>. Hubungan keempat vektor tersebut yang benar adalah ....",
+      "options": {
+        "A": "<b>D</b> = <b>A</b> + <b>B</b> + <b>C</b>",
+        "B": "<b>A</b> = <b>B</b> + <b>C</b> + <b>D</b>",
+        "C": "<b>A</b> + <b>B</b> + <b>C</b> + <b>D</b> = <b>0</b>",
+        "D": "<b>C</b> = <b>A</b> + <b>B</b> + <b>D</b>"
+      },
+      "answer": "A",
+      "explanation": "Dalam metode poligon, vektor-vektor yang dijumlahkan disambungkan secara berantai dari ujung ke pangkal: <b>A</b> → <b>B</b> → <b>C</b>.<br>Vektor resultannya ditarik dari pangkal vektor pertama (pangkal <b>A</b>) menuju ujung vektor terakhir (ujung <b>C</b>). Karena vektor <b>D</b> berpangkal di pangkal <b>A</b> dan berujung di ujung <b>C</b>, maka <b>D</b> adalah resultan ketiganya: <b>D</b> = <b>A</b> + <b>B</b> + <b>C</b>.<br>Persamaan <b>A</b> + <b>B</b> + <b>C</b> + <b>D</b> = <b>0</b> hanya berlaku apabila pangkal <b>D</b> berada di ujung <b>C</b> dan ujung <b>D</b> kembali ke pangkal <b>A</b>."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Sebuah vektor gaya dalam ruang tiga dimensi dinyatakan sebagai <b>F</b> = (6<b>i</b> − 2<b>j</b> + p<b>k</b>) N dengan p &gt; 0. Jika besar gaya <b>F</b> adalah 11 N, maka nilai p adalah ....",
+      "options": {
+        "A": "15",
+        "B": "9",
+        "C": "7",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "Besar vektor dalam ruang tiga dimensi memenuhi |<b>F</b>| = √(F<sub>x</sub><sup>2</sup> + F<sub>y</sub><sup>2</sup> + F<sub>z</sub><sup>2</sup>).<br>Kuadratkan kedua ruas: 11<sup>2</sup> = 6<sup>2</sup> + (−2)<sup>2</sup> + p<sup>2</sup> → 121 = 36 + 4 + p<sup>2</sup> → p<sup>2</sup> = 81.<br>Karena p &gt; 0, diperoleh p = √81 = 9.<br>Nilai 3 muncul jika mengakarkan 9 sekali lagi, sedangkan 7 muncul jika menghitung selisih linear 11 − (6 − 2)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Tiga gaya sebidang yang bekerja pada satu titik materi dapat menghasilkan resultan sama dengan nol (setimbang) apabila besar dua gaya pertama mampu menutup segitiga vektor dengan gaya ketiga (|F<sub>1</sub> − F<sub>2</sub>| ≤ F<sub>3</sub> ≤ F<sub>1</sub> + F<sub>2</sub>). Kombinasi besar tiga gaya berikut yang <b>dapat</b> menghasilkan resultan nol adalah ....",
+      "options": {
+        "A": "4 N, 6 N, dan 12 N",
+        "B": "3 N, 10 N, dan 14 N",
+        "C": "5 N, 8 N, dan 15 N",
+        "D": "7 N, 9 N, dan 14 N"
+      },
+      "answer": "D",
+      "explanation": "Agar tiga gaya dapat saling meniadakan (Σ<b>F</b> = <b>0</b>), gaya terbesar tidak boleh melebihi jumlah dua gaya lainnya.<br>Untuk 7 N, 9 N, dan 14 N: rentang resultan dua gaya pertama adalah |9 − 7| = 2 N hingga 9 + 7 = 16 N. Karena 14 N berada di dalam rentang [2 N, 16 N], ketiga gaya ini dapat membentuk segitiga tertutup dan menghasilkan resultan nol.<br>Pada tiga pilihan lainnya, jumlah dua gaya yang lebih kecil selalu kurang dari gaya terbesar (4 + 6 &lt; 12; 5 + 8 &lt; 15; 3 + 10 &lt; 14), sehingga mustahil menghasilkan resultan nol."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Dua gaya F<sub>1</sub> = 7 N dan F<sub>2</sub> = 8 N bekerja pada satu titik tangkap dan membentuk sudut apit 60°. Besar resultan kedua gaya tersebut adalah ....",
+      "options": {
+        "A": "√113 N",
+        "B": "15 N",
+        "C": "13 N",
+        "D": "√57 N"
+      },
+      "answer": "C",
+      "explanation": "Gunakan rumus kosinus: R = √(F<sub>1</sub><sup>2</sup> + F<sub>2</sub><sup>2</sup> + 2F<sub>1</sub>F<sub>2</sub> cos 60°).<br>Karena cos 60° = ½, diperoleh:<br>R = √(7<sup>2</sup> + 8<sup>2</sup> + 2 × 7 × 8 × ½) = √(49 + 64 + 56) = √169 = 13 N.<br>Nilai √57 N keliru memakai tanda kurang pada suku kosinus, √113 N menganggap kedua gaya saling tegak lurus (√(49 + 64)), dan 15 N menjumlahkan kedua gaya seolah-olah searah."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Dua vektor perpindahan <b>p</b> dan <b>q</b> masing-masing memiliki besar 10 m dan 6 m serta membentuk sudut apit 120°. Besar vektor selisih |<b>p</b> − <b>q</b>| adalah ....",
+      "options": {
+        "A": "16 m",
+        "B": "14 m",
+        "C": "4 m",
+        "D": "2√19 m"
+      },
+      "answer": "B",
+      "explanation": "Besar selisih dua vektor dihitung dengan rumus kosinus: |<b>p</b> − <b>q</b>| = √(p<sup>2</sup> + q<sup>2</sup> − 2pq cos α).<br>Karena cos 120° = −½, tanda minus pada rumus bertemu dengan nilai kosinus negatif sehingga menjadi positif:<br>|<b>p</b> − <b>q</b>| = √(10<sup>2</sup> + 6<sup>2</sup> − 2 × 10 × 6 × (−½)) = √(100 + 36 + 60) = √196 = 14 m.<br>Nilai 2√19 m (√76) adalah besar penjumlahan |<b>p</b> + <b>q</b>|, sedangkan 4 m dan 16 m hanya berlaku jika kedua vektor segaris."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Tiga gaya sebidang bekerja pada satu titik: F<sub>1</sub> = 25 N membentuk sudut 37° terhadap sumbu x positif di kuadran I, F<sub>2</sub> = 20 N membentuk sudut 53° terhadap sumbu x negatif di kuadran II, dan F<sub>3</sub> = 25 N searah sumbu y negatif. Jika sin 37° = 0,6 dan cos 37° = 0,8, besar resultan ketiga gaya tersebut adalah ....",
+      "options": {
+        "A": "10 N",
+        "B": "14 N",
+        "C": "32 N",
+        "D": "70 N"
+      },
+      "answer": "A",
+      "explanation": "Uraikan setiap gaya ke dalam komponen x dan y:<br><b>F</b><sub>1</sub> (kuadran I): F<sub>1x</sub> = 25 cos 37° = 20 N dan F<sub>1y</sub> = 25 sin 37° = 15 N.<br><b>F</b><sub>2</sub> (kuadran II): F<sub>2x</sub> = −20 cos 53° = −12 N dan F<sub>2y</sub> = 20 sin 53° = 16 N.<br><b>F</b><sub>3</sub> (sumbu y negatif): F<sub>3x</sub> = 0 N dan F<sub>3y</sub> = −25 N.<br>Jumlahkan komponen: ΣF<sub>x</sub> = 20 − 12 + 0 = 8 N dan ΣF<sub>y</sub> = 15 + 16 − 25 = 6 N.<br>Besar resultan: R = √(8<sup>2</sup> + 6<sup>2</sup>) = √100 = 10 N. Nilai 14 N menjumlahkan 8 + 6, sedangkan 70 N menjumlahkan besar ketiga gaya secara skalar."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Sebuah partikel bergerak pada bidang xy dari posisi awal <b>r</b><sub>1</sub> = (4<b>i</b> − 7<b>j</b>) m ke posisi akhir <b>r</b><sub>2</sub> = (−8<b>i</b> + 9<b>j</b>) m dalam selang waktu 4 s. Vektor kecepatan rata-rata dan besar kecepatan rata-rata partikel tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "(−12<b>i</b> + 16<b>j</b>) m/s dan 20 m/s",
+        "B": "(−3<b>i</b> + 4<b>j</b>) m/s dan 5 m/s",
+        "C": "(−<b>i</b> + 0,5<b>j</b>) m/s dan 5 m/s",
+        "D": "(3<b>i</b> − 4<b>j</b>) m/s dan 5 m/s"
+      },
+      "answer": "B",
+      "explanation": "Vektor perpindahan adalah selisih posisi akhir dan posisi awal:<br>Δ<b>r</b> = <b>r</b><sub>2</sub> − <b>r</b><sub>1</sub> = (−8 − 4)<b>i</b> + (9 − (−7))<b>j</b> = (−12<b>i</b> + 16<b>j</b>) m.<br>Vektor kecepatan rata-rata: <b>v̄</b> = Δ<b>r</b>/Δt = (−12<b>i</b> + 16<b>j</b>)/4 = (−3<b>i</b> + 4<b>j</b>) m/s.<br>Besar kecepatan rata-rata: |<b>v̄</b>| = √((−3)<sup>2</sup> + 4<sup>2</sup>) = 5 m/s.<br>Vektor (3<b>i</b> − 4<b>j</b>) m/s terbalik menghitung <b>r</b><sub>1</sub> − <b>r</b><sub>2</sub>, (−<b>i</b> + 0,5<b>j</b>) m/s keliru menjumlahkan <b>r</b><sub>1</sub> + <b>r</b><sub>2</sub>, dan (−12<b>i</b> + 16<b>j</b>) m/s belum dibagi dengan waktu tempuh."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Sebuah gaya konstan <b>F</b> = (15<b>i</b> − 8<b>j</b> + 6<b>k</b>) N memindahkan sebuah benda dari titik A(1, 2, 0) ke titik B(5, −1, 3) dengan koordinat dalam satuan meter. Usaha yang dilakukan oleh gaya <b>F</b> adalah ....",
+      "options": {
+        "A": "54 J",
+        "B": "84 J",
+        "C": "102 J",
+        "D": "120 J"
+      },
+      "answer": "C",
+      "explanation": "Tentukan lebih dulu vektor perpindahan benda dari titik A ke titik B:<br>Δ<b>r</b> = <b>r</b><sub>B</sub> − <b>r</b><sub>A</sub> = (5 − 1)<b>i</b> + (−1 − 2)<b>j</b> + (3 − 0)<b>k</b> = (4<b>i</b> − 3<b>j</b> + 3<b>k</b>) m.<br>Usaha adalah perkalian titik antara gaya dan perpindahan:<br>W = <b>F</b> • Δ<b>r</b> = (15)(4) + (−8)(−3) + (6)(3) = 60 + 24 + 18 = 102 J.<br>Nilai 54 J muncul jika perkalian (−8)(−3) ditulis −24, sedangkan 84 J lupa menjumlahkan kontribusi komponen sumbu z."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Diketahui vektor <b>A</b> = 3<b>i</b> + 4<b>j</b> dan vektor <b>B</b> = 3<b>i</b> + 4<b>j</b> + 5<b>k</b>. Besar sudut apit yang dibentuk oleh vektor <b>A</b> dan vektor <b>B</b> adalah ....",
+      "options": {
+        "A": "90°",
+        "B": "60°",
+        "C": "45°",
+        "D": "30°"
+      },
+      "answer": "C",
+      "explanation": "Gunakan definisi perkalian titik: <b>A</b> • <b>B</b> = |<b>A</b>| |<b>B</b>| cos θ.<br>Hitung nilai perkalian titik: <b>A</b> • <b>B</b> = (3)(3) + (4)(4) + (0)(5) = 9 + 16 + 0 = 25.<br>Hitung panjang masing-masing vektor: |<b>A</b>| = √(3<sup>2</sup> + 4<sup>2</sup>) = 5 dan |<b>B</b>| = √(3<sup>2</sup> + 4<sup>2</sup> + 5<sup>2</sup>) = √50 = 5√2.<br>Maka cos θ = 25 / (5 × 5√2) = 1/√2 = ½√2, sehingga sudut apit kedua vektor adalah θ = 45°.<br>Sudut 90° hanya terjadi jika <b>A</b> • <b>B</b> = 0, sedangkan 60° diperoleh jika cos θ = ½."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "image": "p3-grid.svg",
+      "question": "Tiga vektor perpindahan <b>A</b>, <b>B</b>, dan <b>C</b> digambarkan pada kertas berpetak seperti pada gambar. Setiap sisi petak mewakili 1 m. Besar vektor <b>D</b> = <b>A</b> + <b>B</b> − <b>C</b> adalah ....",
+      "options": {
+        "A": "17 m",
+        "B": "13 m",
+        "C": "12 m",
+        "D": "5 m"
+      },
+      "answer": "B",
+      "explanation": "Baca komponen setiap vektor dari pangkal ke ujung panahnya:<br><b>A</b> = (5; 2) m, <b>B</b> = (4; −3) m, dan <b>C</b> = (−3; 4) m.<br>Hitung komponen vektor <b>D</b> = <b>A</b> + <b>B</b> − <b>C</b>:<br>D<sub>x</sub> = 5 + 4 − (−3) = 12 m dan D<sub>y</sub> = 2 + (−3) − 4 = −5 m.<br>Besar vektor <b>D</b> adalah |<b>D</b>| = √(12<sup>2</sup> + (−5)<sup>2</sup>) = √(144 + 25) = √169 = 13 m.<br>Nilai 12 m dan 5 m hanya merupakan besar salah satu komponennya, sedangkan 17 m menjumlahkan |12| + |−5|."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Gaya resultan yang bekerja pada sebuah perahu layar dinyatakan oleh <b>F</b> = (12<b>i</b> − 16<b>j</b>) N. Jika sin 37° = 0,6 dan cos 37° = 0,8, maka besar gaya tersebut dan arahnya (diukur dari sumbu x positif berlawanan arah jarum jam) berturut-turut adalah ....",
+      "options": {
+        "A": "20 N dan 233°",
+        "B": "20 N dan 53°",
+        "C": "20 N dan 323°",
+        "D": "20 N dan 307°"
+      },
+      "answer": "D",
+      "explanation": "Besar gaya: |<b>F</b>| = √(12<sup>2</sup> + (−16)<sup>2</sup>) = √(144 + 256) = √400 = 20 N.<br>Sudut lancip α terhadap sumbu x positif memenuhi tan α = |F<sub>y</sub>/F<sub>x</sub>| = 16/12 = 4/3, sehingga α = 53°.<br>Karena F<sub>x</sub> &gt; 0 dan F<sub>y</sub> &lt; 0, vektor berada di kuadran IV (53° di bawah sumbu x positif), sehingga sudutnya diukur berlawanan arah jarum jam adalah θ = 360° − 53° = 307°.<br>Sudut 53° berada di kuadran I, 233° berada di kuadran III (180° + 53°), dan 323° muncul jika sudut lancipnya keliru diambil 37° (360° − 37°)."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Sebuah beban bermassa 6 kg (g = 10 m/s<sup>2</sup>) digantung pada simpul O menggunakan dua tali ringan. Tali pertama (T<sub>1</sub>) terikat mendatar ke dinding vertikal di sebelah kiri, sedangkan tali kedua (T<sub>2</sub>) terikat ke langit-langit di kanan atas dengan sudut 53° terhadap arah mendatar. Jika sistem dalam keadaan setimbang serta sin 53° = 0,8 dan cos 53° = 0,6, besar tegangan tali T<sub>1</sub> dan T<sub>2</sub> berturut-turut adalah ....",
+      "options": {
+        "A": "75 N dan 45 N",
+        "B": "36 N dan 48 N",
+        "C": "45 N dan 75 N",
+        "D": "80 N dan 100 N"
+      },
+      "answer": "C",
+      "explanation": "Berat beban adalah W = m × g = 6 × 10 = 60 N ke bawah. Karena tali T<sub>1</sub> mendatar ke kiri, seluruh beban vertikal 60 N ditahan oleh komponen vertikal tali T<sub>2</sub>:<br>ΣF<sub>y</sub> = 0 → T<sub>2</sub> sin 53° = W → 0,8T<sub>2</sub> = 60 → T<sub>2</sub> = 60 / 0,8 = 75 N.<br>Pada arah mendatar, tegangan tali T<sub>1</sub> menyeimbangkan komponen mendatar tali T<sub>2</sub>:<br>ΣF<sub>x</sub> = 0 → T<sub>1</sub> = T<sub>2</sub> cos 53° = 75 × 0,6 = 45 N.<br>Jadi, T<sub>1</sub> = 45 N dan T<sub>2</sub> = 75 N. Pasangan 80 N dan 100 N muncul jika sin 53° dan cos 53° tertukar, sedangkan 36 N dan 48 N keliru mengalikan 60 N dengan 0,6 dan 0,8."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Diketahui dua vektor dalam ruang tiga dimensi <b>P</b> = <b>i</b> − 2<b>j</b> + 2<b>k</b> dan <b>Q</b> = 2<b>i</b> − <b>j</b> − 2<b>k</b>. Vektor hasil perkalian silang <b>P</b> × <b>Q</b> dan besarnya |<b>P</b> × <b>Q</b>| berturut-turut adalah ....",
+      "options": {
+        "A": "6<b>i</b> + 6<b>j</b> + 3<b>k</b> dan 9",
+        "B": "−6<b>i</b> − 6<b>j</b> − 3<b>k</b> dan 9",
+        "C": "6<b>i</b> + 6<b>j</b> + 3<b>k</b> dan 15",
+        "D": "6<b>i</b> − 6<b>j</b> + 3<b>k</b> dan 9"
+      },
+      "answer": "A",
+      "explanation": "Hitung komponen perkalian silang <b>P</b> × <b>Q</b> dengan determinan matriks komponen:<br>(<b>P</b> × <b>Q</b>)<sub>x</sub> = P<sub>y</sub>Q<sub>z</sub> − P<sub>z</sub>Q<sub>y</sub> = (−2)(−2) − (2)(−1) = 4 + 2 = 6.<br>(<b>P</b> × <b>Q</b>)<sub>y</sub> = P<sub>z</sub>Q<sub>x</sub> − P<sub>x</sub>Q<sub>z</sub> = (2)(2) − (1)(−2) = 4 + 2 = 6.<br>(<b>P</b> × <b>Q</b>)<sub>z</sub> = P<sub>x</sub>Q<sub>y</sub> − P<sub>y</sub>Q<sub>x</sub> = (1)(−1) − (−2)(2) = −1 + 4 = 3.<br>Diperoleh <b>P</b> × <b>Q</b> = 6<b>i</b> + 6<b>j</b> + 3<b>k</b> dengan besar |<b>P</b> × <b>Q</b>| = √(6<sup>2</sup> + 6<sup>2</sup> + 3<sup>2</sup>) = √(36 + 36 + 9) = √81 = 9.<br>Vektor 6<b>i</b> − 6<b>j</b> + 3<b>k</b> salah tanda pada komponen <b>j</b>, −6<b>i</b> − 6<b>j</b> − 3<b>k</b> adalah <b>Q</b> × <b>P</b>, dan 15 keliru menjumlahkan 6 + 6 + 3."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks dan gambar, jarak tempuh total dan besar perpindahan kapal patroli dari dermaga D hingga titik penyelamatan C berturut-turut adalah ....",
+      "options": {
+        "A": "20 km dan 14 km",
+        "B": "20 km dan 2√41 km",
+        "C": "10 km dan 20 km",
+        "D": "20 km dan 10 km"
+      },
+      "answer": "D",
+      "explanation": "Jarak tempuh total adalah panjang seluruh lintasan yang dilalui kapal: s = 5 + 5 + 10 = 20 km.<br>Untuk mencari perpindahan, tetapkan dermaga D sebagai titik asal (0, 0) dengan timur sebagai sumbu x positif dan utara sebagai sumbu y positif:<br>Δx = 5 cos 37° + 0 − 10 = 4 − 10 = −6 km (6 km di barat D).<br>Δy = 5 sin 37° + 5 + 0 = 3 + 5 = 8 km (8 km di utara D).<br>Besar perpindahan dari D ke C adalah |Δ<b>r</b>| = √((−6)<sup>2</sup> + 8<sup>2</sup>) = √(36 + 64) = 10 km.<br>Pasangan 10 km dan 20 km menukar jarak dengan perpindahan, sedangkan 14 km menjumlahkan besar kedua komponen (6 + 8)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Sebuah mercusuar M terletak tepat 2 km di sebelah timur dermaga D seperti pada gambar. Jika dari titik penyelamatan C kapal patroli harus berlayar lurus menuju mercusuar M, besar dan arah perpindahan kapal dari titik C ke mercusuar M adalah ....",
+      "options": {
+        "A": "8√2 km dengan arah 45° dari timur ke selatan",
+        "B": "10 km dengan arah 53° dari timur ke selatan",
+        "C": "8√2 km dengan arah 45° dari barat ke utara",
+        "D": "4√5 km dengan arah 63° dari timur ke selatan"
+      },
+      "answer": "A",
+      "explanation": "Dengan dermaga D(0, 0) sebagai acuan, posisi titik C adalah <b>r</b><sub>C</sub> = (−6<b>i</b> + 8<b>j</b>) km dan posisi mercusuar M adalah <b>r</b><sub>M</sub> = (2<b>i</b> + 0<b>j</b>) km.<br>Vektor perpindahan kapal dari titik C menuju mercusuar M adalah:<br>Δ<b>r</b><sub>CM</sub> = <b>r</b><sub>M</sub> − <b>r</b><sub>C</sub> = (2 − (−6))<b>i</b> + (0 − 8)<b>j</b> = (8<b>i</b> − 8<b>j</b>) km.<br>Besar perpindahannya: |Δ<b>r</b><sub>CM</sub>| = √(8<sup>2</sup> + (−8)<sup>2</sup>) = 8√2 km.<br>Karena kapal berpindah 8 km ke timur (+<b>i</b>) dan 8 km ke selatan (−<b>j</b>), tan θ = 8/8 = 1 sehingga arahnya 45° dari timur ke selatan (tenggara). Nilai 10 km dengan arah 53° adalah perpindahan kembali ke dermaga D, bukan ke mercusuar M."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, nilai perkalian titik <b>r</b> • <b>F</b> dan besar sudut apit antara vektor posisi gagang kunci <b>r</b> dengan vektor gaya dorong <b>F</b> berturut-turut adalah ....",
+      "options": {
+        "A": "25 N·m dan 90°",
+        "B": "24 N·m dan 53°",
+        "C": "0 N·m dan 90°",
+        "D": "−24 N·m dan 180°"
+      },
+      "answer": "C",
+      "explanation": "Hitung perkalian titik antara <b>r</b> = (0,3<b>i</b> + 0,4<b>j</b>) m dan <b>F</b> = (−40<b>i</b> + 30<b>j</b>) N:<br><b>r</b> • <b>F</b> = r<sub>x</sub>F<sub>x</sub> + r<sub>y</sub>F<sub>y</sub> = (0,3)(−40) + (0,4)(30) = −12 + 12 = 0 N·m.<br>Karena kedua vektor tidak bernilai nol dan <b>r</b> • <b>F</b> = |<b>r</b>| |<b>F</b>| cos θ = 0, maka cos θ = 0 sehingga sudut apit antara gagang kunci dan gaya dorong adalah θ = 90° (gaya diberikan tegak lurus terhadap gagang kunci).<br>Nilai 24 N·m muncul jika tanda negatif pada −12 diabaikan, sedangkan 25 N·m adalah besar momen gaya |<b>r</b> × <b>F</b>|."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Momen gaya (torsi) yang memutar baut didefinisikan sebagai perkalian silang antara vektor posisi titik tangkap dan vektor gaya: <b>τ</b> = <b>r</b> × <b>F</b>. Berdasarkan teks, vektor momen gaya <b>τ</b> yang bekerja pada baut adalah ....",
+      "options": {
+        "A": "−25<b>k</b> N·m",
+        "B": "25<b>k</b> N·m",
+        "C": "−7<b>k</b> N·m",
+        "D": "0 N·m"
+      },
+      "answer": "B",
+      "explanation": "Untuk dua vektor pada bidang xy, perkalian silangnya menghasilkan vektor yang tegak lurus bidang xy (searah sumbu z atau vektor satuan <b>k</b>):<br><b>τ</b> = <b>r</b> × <b>F</b> = (0,3<b>i</b> + 0,4<b>j</b>) × (−40<b>i</b> + 30<b>j</b>) = (r<sub>x</sub>F<sub>y</sub> − r<sub>y</sub>F<sub>x</sub>)<b>k</b>.<br>Substitusikan komponennya: <b>τ</b> = ((0,3)(30) − (0,4)(−40))<b>k</b> = (9 − (−16))<b>k</b> = 25<b>k</b> N·m.<br>Vektor −25<b>k</b> N·m muncul jika urutan perkalian silang dibalik menjadi <b>F</b> × <b>r</b>, −7<b>k</b> N·m muncul jika menghitung 9 − 16 tanpa memperhatikan tanda minus pada −40, dan 0 N·m tertukar dengan hasil perkalian titik <b>r</b> • <b>F</b>."
+    }
+  ]
+}

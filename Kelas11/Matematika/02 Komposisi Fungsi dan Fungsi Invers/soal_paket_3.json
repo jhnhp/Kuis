@@ -1,0 +1,293 @@
+{
+  "title": "Matematika Kelas XI - Komposisi Fungsi dan Fungsi Invers (Paket 3)",
+  "topic": "Operasi Fungsi, Komposisi Fungsi, dan Fungsi Invers",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Konversi Mata Uang dan Biaya Transfer",
+      "text": [
+        "Seorang desainer lepas di Yogyakarta menerima bayaran dari klien di Singapura dalam dolar Singapura (SGD). Bank mengonversi x SGD ke rupiah menggunakan kurs tetap k(x) = 12.000x.",
+        "Sebelum dana masuk ke rekening, bank memotong biaya layanan sebesar 2% dari nilai rupiah tersebut ditambah biaya administrasi tetap Rp30.000,00, sehingga dana bersih yang diterima dinyatakan oleh b(r) = 0,98r − 30.000."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Produksi dan Pengemasan Madu Hutan",
+      "text": [
+        "Sebuah kelompok tani madu di Sumbawa memanen madu mentah sebanyak x liter (x ≥ 4). Pada tahap penyaringan, volume madu murni yang dihasilkan memenuhi s(x) = 0,8x − 1 liter.",
+        "Madu murni dikemas untuk dijual dengan total pendapatan p(m) = 160.000m rupiah untuk m liter madu murni. Biaya tetap operasional per panen sebesar Rp320.000,00, sehingga keuntungan bersih dari pendapatan r rupiah adalah u(r) = r − 320.000."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Domain alami fungsi f(x) = (2x − 1)/(x<sup>2</sup> − 16) adalah ....",
+      "options": {
+        "A": "x ≠ 1/2",
+        "B": "x ≠ 4",
+        "C": "x ≠ 16",
+        "D": "x ≠ −4 dan x ≠ 4"
+      },
+      "answer": "D",
+      "explanation": "Fungsi pecahan terdefinisi selama penyebutnya tidak nol: x<sup>2</sup> − 16 ≠ 0 ⇔ (x − 4)(x + 4) ≠ 0.<br>Jadi x ≠ −4 dan x ≠ 4.<br>Pengecoh x ≠ 4 melupakan akar negatif −4, sedangkan x ≠ 1/2 keliru mengambil pembuat nol pembilang."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Diketahui f(x) = 3x + 2 dan g(x) = x − 4. Rumus fungsi (f · g)(x) adalah ....",
+      "options": {
+        "A": "3x<sup>2</sup> − 8",
+        "B": "4x − 2",
+        "C": "3x<sup>2</sup> + 10x − 8",
+        "D": "3x<sup>2</sup> − 10x − 8"
+      },
+      "answer": "D",
+      "explanation": "(f · g)(x) = (3x + 2)(x − 4) = 3x<sup>2</sup> − 12x + 2x − 8 = 3x<sup>2</sup> − 10x − 8.<br>Pengecoh 3x<sup>2</sup> − 8 lupa mengalikan suku silang (−12x + 2x), sedangkan 4x − 2 adalah (f + g)(x)."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Jika f(x) = 2x + 3 dan g(x) = 5 − x<sup>2</sup>, maka nilai (f ∘ g)(−2) adalah ....",
+      "options": {
+        "A": "21",
+        "B": "5",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "Kerjakan fungsi dalam g lebih dulu: g(−2) = 5 − (−2)<sup>2</sup> = 5 − 4 = 1.<br>Kemudian masukkan ke f: f(1) = 2(1) + 3 = 5.<br>Pengecoh 4 adalah hasil urutan terbalik (g ∘ f)(−2), 1 baru menghitung g(−2), dan 21 keliru menghitung (−2)<sup>2</sup> = −4 sehingga g(−2) dianggap 9."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Diketahui fungsi f(x) = 4x − 7 dan fungsi identitas I(x) = x. Nilai (I ∘ f)(5) adalah ....",
+      "options": {
+        "A": "27",
+        "B": "20",
+        "C": "13",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "Fungsi identitas I(x) = x tidak mengubah masukan: (I ∘ f)(x) = I(f(x)) = f(x).<br>Jadi (I ∘ f)(5) = f(5) = 4(5) − 7 = 13.<br>Pengecoh 5 menganggap (I ∘ f)(5) = I(5) tanpa menjalankan f, sedangkan 27 keliru menambahkan 7."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "image": "p3-panah.svg",
+      "question": "Perhatikan diagram panah fungsi f : P → Q pada gambar. Pernyataan yang benar tentang fungsi f adalah ....",
+      "options": {
+        "A": "f bersifat bijektif sehingga mempunyai fungsi invers dengan f<sup>−1</sup>(3) = b",
+        "B": "f bersifat injektif tetapi tidak surjektif sehingga tidak mempunyai fungsi invers",
+        "C": "f bersifat bijektif sehingga mempunyai fungsi invers dengan f<sup>−1</sup>(3) = c",
+        "D": "f bersifat surjektif tetapi tidak injektif sehingga tidak mempunyai fungsi invers"
+      },
+      "answer": "A",
+      "explanation": "Setiap anggota P (a, b, c) memiliki bayangan berbeda di Q dan setiap anggota Q (1, 2, 3) tepat mendapat satu pasangan panah, sehingga f bijektif dan pasti mempunyai invers.<br>Karena b dipetakan ke 3 (f(b) = 3), maka f<sup>−1</sup>(3) = b.<br>Pengecoh f<sup>−1</sup>(3) = c keliru membaca panah c yang sebenarnya menuju 1."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Diketahui f(x) = 4x − 11. Nilai f<sup>−1</sup>(17) adalah ....",
+      "options": {
+        "A": "1,5",
+        "B": "7",
+        "C": "17",
+        "D": "57"
+      },
+      "answer": "B",
+      "explanation": "Cari bilangan a sehingga f(a) = 17: 4a − 11 = 17 ⇔ 4a = 28 ⇔ a = 7.<br>Jadi f<sup>−1</sup>(17) = 7.<br>Pengecoh 57 adalah f(17), sedangkan 1,5 keliru mengurangkan 17 − 11 bukannya menjumlahkan."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Diketahui f(x) = √(x + 3) dan g(x) = 1/(x − 2). Domain fungsi (f + g)(x) adalah ....",
+      "options": {
+        "A": "x &gt; 2",
+        "B": "x ≥ −3 dan x ≠ 2",
+        "C": "x ≥ −3",
+        "D": "x ≠ 2"
+      },
+      "answer": "B",
+      "explanation": "Domain f adalah x + 3 ≥ 0 ⇔ x ≥ −3, sedangkan domain g adalah x − 2 ≠ 0 ⇔ x ≠ 2.<br>Domain (f + g) adalah irisan D<sub>f</sub> ∩ D<sub>g</sub>, yaitu semua bilangan real x ≥ −3 dengan pengecualian x = 2.<br>Pengecoh x ≥ −3 lupa membuang x = 2 yang membuat penyebut g(x) nol."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Diketahui f(x) = √(x − 5) dan g(x) = −x<sup>2</sup> + 2 untuk x ∈ ℝ. Pernyataan yang paling tepat mengenai fungsi komposisi (f ∘ g)(x) pada himpunan bilangan real adalah ....",
+      "options": {
+        "A": "terdefinisi untuk semua bilangan real x",
+        "B": "terdefinisi untuk x ≤ 2 karena daerah hasil g adalah y ≤ 2",
+        "C": "tidak terdefinisi pada bilangan real karena R<sub>g</sub> ∩ D<sub>f</sub> = ∅",
+        "D": "terdefinisi untuk x ≥ 5 karena domain f adalah x ≥ 5"
+      },
+      "answer": "C",
+      "explanation": "Daerah hasil g(x) = −x<sup>2</sup> + 2 adalah R<sub>g</sub> = {y | y ≤ 2}, sedangkan domain f(x) = √(x − 5) adalah D<sub>f</sub> = {x | x ≥ 5}.<br>Karena tidak ada bilangan yang sekaligus ≤ 2 dan ≥ 5, maka R<sub>g</sub> ∩ D<sub>f</sub> = ∅.<br>Secara aljabar, (f ∘ g)(x) = √(−x<sup>2</sup> − 3) selalu memuat bilangan negatif di dalam akar, sehingga tidak terdefinisi pada ℝ."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Diketahui f(x) = x − 5, g(x) = 3x, dan h(x) = x + 2. Rumus fungsi komposisi (f ∘ g ∘ h)(x) adalah ....",
+      "options": {
+        "A": "3x + 1",
+        "B": "3x − 9",
+        "C": "3x − 3",
+        "D": "3x − 13"
+      },
+      "answer": "A",
+      "explanation": "Kerjakan dari kanan ke kiri: h(x) = x + 2 → g(h(x)) = 3(x + 2) = 3x + 6 → f(g(h(x))) = (3x + 6) − 5 = 3x + 1.<br>Pengecoh 3x − 3 lupa mengalikan 2 dengan 3, 3x − 9 adalah (g ∘ f ∘ h)(x), dan 3x − 13 adalah urutan terbalik (h ∘ g ∘ f)(x)."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Diketahui f(x) = 3x + 4 dan (f ∘ g)(x) = 6x<sup>2</sup> − 3x + 10. Rumus fungsi g(x) adalah ....",
+      "options": {
+        "A": "2x<sup>2</sup> − x + 6",
+        "B": "2x<sup>2</sup> − x + 2",
+        "C": "2x<sup>2</sup> − x + 14/3",
+        "D": "2x<sup>2</sup> − 3x + 2"
+      },
+      "answer": "B",
+      "explanation": "f(g(x)) = 3g(x) + 4 = 6x<sup>2</sup> − 3x + 10.<br>3g(x) = 6x<sup>2</sup> − 3x + 6 ⇔ g(x) = 2x<sup>2</sup> − x + 2.<br>Pengecoh 2x<sup>2</sup> − x + 6 lupa membagi konstanta 6 dengan 3, sedangkan 2x<sup>2</sup> − x + 14/3 keliru menjumlahkan 10 + 4."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "image": "p3-grafik.svg",
+      "question": "Grafik fungsi kuadrat f(x) = (x − 2)<sup>2</sup> − 1 pada gambar dipotong garis mendatar y = 3 di dua titik. Agar f bersifat satu-satu dan memiliki fungsi invers, pembatasan domain yang paling tepat adalah ....",
+      "options": {
+        "A": "x ≥ −1",
+        "B": "x ≥ 3",
+        "C": "x ≥ 0",
+        "D": "x ≥ 2 (atau x ≤ 2)"
+      },
+      "answer": "D",
+      "explanation": "Parabola f(x) = (x − 2)<sup>2</sup> − 1 memiliki sumbu simetri di x = 2 dan titik puncak di (2, −1).<br>Agar setiap garis mendatar memotong grafik paling banyak satu kali, domain dibatasi pada satu sisi sumbu simetri saja, yaitu x ≥ 2 atau x ≤ 2.<br>Pengecoh x ≥ 0 belum satu-satu karena f(1) = f(3) = 0, dan x ≥ −1 keliru memakai koordinat y puncak."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Fungsi rasional f(x) = (ax + 6)/(2x + 3) dengan x ≠ −3/2 <b>tidak</b> mempunyai fungsi invers apabila nilai a sama dengan ....",
+      "options": {
+        "A": "−4",
+        "B": "0",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "Fungsi pecahan linear f(x) = (ax + b)/(cx + d) mempunyai invers jika dan hanya jika ad − bc ≠ 0.<br>Fungsi tidak memiliki invers saat ad − bc = 0: a(3) − 6(2) = 0 ⇔ 3a = 12 ⇔ a = 4.<br>Saat a = 4, f(x) = (4x + 6)/(2x + 3) = 2 (fungsi konstan) sehingga tidak satu-satu dan tidak dapat dibalik."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Diketahui f(x) = 3x + 2 dan g(x) = 2x − 5. Rumus invers fungsi komposisi (f ∘ g)<sup>−1</sup>(x) adalah ....",
+      "options": {
+        "A": "(x + 3)/6",
+        "B": "(x − 13)/6",
+        "C": "(x + 13)/6",
+        "D": "(x + 1)/6"
+      },
+      "answer": "C",
+      "explanation": "Cara 1: (f ∘ g)(x) = 3(2x − 5) + 2 = 6x − 13, sehingga inversnya (f ∘ g)<sup>−1</sup>(x) = (x + 13)/6.<br>Cara 2: f<sup>−1</sup>(x) = (x − 2)/3 dan g<sup>−1</sup>(x) = (x + 5)/2, maka (g<sup>−1</sup> ∘ f<sup>−1</sup>)(x) = ((x − 2)/3 + 5)/2 = (x + 13)/6.<br>Pengecoh (x + 1)/6 adalah invers dari (g ∘ f)(x) = 6x − 1, sedangkan (x + 3)/6 lupa mengalikan −5 dengan 3."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Diketahui f(x) = 5x − 7 dan g(x) = (x + 2)/3. Nilai (f ∘ g)<sup>−1</sup>(13) adalah ....",
+      "options": {
+        "A": "18",
+        "B": "14",
+        "C": "10",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Gunakan cara cepat (f ∘ g)<sup>−1</sup>(13) = a ⇔ f(g(a)) = 13.<br>5g(a) − 7 = 13 ⇔ 5g(a) = 20 ⇔ g(a) = 4.<br>Kemudian (a + 2)/3 = 4 ⇔ a + 2 = 12 ⇔ a = 10.<br>Pengecoh 4 berhenti pada nilai g(a), 14 keliru menghitung 12 + 2, dan 18 adalah nilai (f ∘ g)(13)."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Diketahui f(2x + 1) = (5x − 2)/(x + 2) untuk x ≠ −2. Nilai f<sup>−1</sup>(4) adalah ....",
+      "options": {
+        "A": "21",
+        "B": "19",
+        "C": "10",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": "Cari nilai x agar ruas kanan bernilai 4: (5x − 2)/(x + 2) = 4 ⇔ 5x − 2 = 4x + 8 ⇔ x = 10.<br>Substitusikan x = 10 ke masukan f: f(2(10) + 1) = 4 ⇒ f(21) = 4, sehingga f<sup>−1</sup>(4) = 21.<br>Pengecoh 10 berhenti di nilai x dan lupa menghitung 2x + 1, 19 keliru menghitung 2x − 1, sedangkan 3 langsung memasukkan x = 4 ke ruas kanan."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Diketahui f(x) = (3x − 2)/(x + 1) dengan x ≠ −1 dan g(x) = x − 3. Rumus invers fungsi komposisi (f ∘ g)<sup>−1</sup>(x) adalah ....",
+      "options": {
+        "A": "(−4x + 7)/(x − 3), x ≠ 3",
+        "B": "(−x − 5)/x, x ≠ 0",
+        "C": "(−2x − 11)/(x − 3), x ≠ 3",
+        "D": "(2x − 11)/(x − 3), x ≠ 3"
+      },
+      "answer": "D",
+      "explanation": "Susun (f ∘ g)(x) = f(x − 3) = (3(x − 3) − 2)/((x − 3) + 1) = (3x − 11)/(x − 2), x ≠ 2.<br>Gunakan rumus invers pecahan linear (tukar a = 3 dan d = −2 beserta tandanya): (f ∘ g)<sup>−1</sup>(x) = (2x − 11)/(x − 3), x ≠ 3.<br>Hasil yang sama diperoleh lewat (g<sup>−1</sup> ∘ f<sup>−1</sup>)(x) = (−x − 2)/(x − 3) + 3 = (2x − 11)/(x − 3).<br>Pengecoh (−x − 5)/x keliru membalik urutan menjadi f<sup>−1</sup> ∘ g<sup>−1</sup>, dan (−4x + 7)/(x − 3) keliru mengambil g<sup>−1</sup>(x) = x − 3."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, fungsi komposisi yang menyatakan dana bersih (rupiah) sebagai fungsi dari bayaran x (SGD) adalah ....",
+      "options": {
+        "A": "(b ∘ k)(x) = 11.760x − 30.000",
+        "B": "(b ∘ k)(x) = 12.240x − 30.000",
+        "C": "(b ∘ k)(x) = 11.760x − 29.400",
+        "D": "(b ∘ k)(x) = 12.000x − 30.000"
+      },
+      "answer": "A",
+      "explanation": "Konversi kurs k bekerja lebih dulu, lalu potongan bank b: (b ∘ k)(x) = b(k(x)) = 0,98(12.000x) − 30.000 = 11.760x − 30.000.<br>Pengecoh 11.760x − 29.400 keliru ikut mengalikan 30.000 dengan 0,98, sedangkan 12.240x − 30.000 menambahkan 2% bukannya memotong."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, jika dana bersih yang masuk ke rekening desainer tersebut adalah Rp5.850.000,00, besar bayaran klien dalam dolar Singapura adalah ....",
+      "options": {
+        "A": "485 SGD",
+        "B": "490 SGD",
+        "C": "500 SGD",
+        "D": "510 SGD"
+      },
+      "answer": "C",
+      "explanation": "Gunakan invers dari 11.760x − 30.000 = 5.850.000:<br>11.760x = 5.850.000 + 30.000 = 5.880.000 ⇔ x = 5.880.000 / 11.760 = 500 SGD.<br>Cek: k(500) = Rp6.000.000,00 → b(6.000.000) = 0,98 × 6.000.000 − 30.000 = Rp5.850.000,00.<br>Pengecoh 490 SGD lupa memperhitungkan potongan 2% (5.880.000/12.000), dan 485 SGD keliru mengurangkan 30.000 lalu membagi 12.000."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, rumus fungsi keuntungan bersih (u ∘ p ∘ s)(x) sebagai fungsi volume madu mentah x (liter) adalah ....",
+      "options": {
+        "A": "128.000x − 320.000",
+        "B": "128.000x − 480.000",
+        "C": "128.000x − 160.000",
+        "D": "160.000x − 480.000"
+      },
+      "answer": "B",
+      "explanation": "Susun berurutan dari kanan ke kiri:<br>(p ∘ s)(x) = 160.000(0,8x − 1) = 128.000x − 160.000.<br>(u ∘ p ∘ s)(x) = (128.000x − 160.000) − 320.000 = 128.000x − 480.000.<br>Pengecoh 128.000x − 160.000 baru menghitung pendapatan (p ∘ s)(x), sedangkan 128.000x − 320.000 lupa mengalikan −1 dengan 160.000."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks, volume madu mentah yang harus dipanen agar kelompok tani memperoleh keuntungan bersih Rp2.080.000,00 adalah ....",
+      "options": {
+        "A": "20 liter",
+        "B": "18,75 liter",
+        "C": "15 liter",
+        "D": "12,5 liter"
+      },
+      "answer": "A",
+      "explanation": "Cari nilai x dengan menyelesaikan 128.000x − 480.000 = 2.080.000:<br>128.000x = 2.560.000 ⇔ x = 2.560.000 / 128.000 = 20 liter.<br>Cek 3 tahap: s(20) = 15 liter → p(15) = Rp2.400.000,00 → u(2.400.000) = Rp2.080.000,00.<br>Pengecoh 15 liter adalah volume madu murni (belum membalik s), 18,75 liter lupa mengembalikan suku −160.000, dan 12,5 liter keliru mengurangkan 480.000."
+    }
+  ]
+}

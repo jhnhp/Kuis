@@ -1,0 +1,294 @@
+{
+  "title": "Fisika Kelas XI - Dinamika, Rotasi, Momentum, dan Tumbukan",
+  "topic": "Hukum-Hukum Newton, Dinamika Gerak, Dinamika Rotasi, Momentum dan Impuls, serta Tumbukan Lenting dan Tidak Lenting",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Uji Tumbukan Dua Troli di Rel Udara",
+      "text": [
+        "Di laboratorium fisika, seorang siswa melakukan percobaan tumbukan satu dimensi menggunakan dua troli di atas rel udara mendatar yang gesekannya dapat diabaikan.",
+        "Troli A bermassa 2 kg bergerak ke kanan dengan kelajuan 6 m/s menuju Troli B bermassa 4 kg yang mula-mula diam. Siswa menguji dua jenis pengait bemper: bemper perekat (yang membuat kedua troli menempel) dan bemper pegas ideal (yang menghasilkan tumbukan lenting sempurna)."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Uji Pantulan Bola dan Balapan Benda Menggelinding",
+      "text": [
+        "Pada percobaan pertama, sebuah bola dijatuhkan bebas tanpa kecepatan awal dari ketinggian <i>h</i><sub>0</sub> = 1,6 m di atas lantai keras. Setelah menumbuk lantai untuk pertama kalinya, bola memantul vertikal hingga mencapai ketinggian maksimum <i>h</i><sub>1</sub> = 0,9 m.",
+        "Pada percobaan kedua, sebuah bola pejal (<i>I</i> = (2/5)<i>mR</i><sup>2</sup>) dan sebuah silinder pejal (<i>I</i> = (1/2)<i>mR</i><sup>2</sup>) yang bermassa dan berjari-jari sama dilepas bersamaan dari keadaan diam di puncak bidang miring kasar sehingga keduanya menggelinding murni tanpa slip."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Ketika sebuah bus yang sedang melaju kencang tiba-tiba direm mendadak, tubuh penumpang yang berdiri di dalamnya terdorong ke arah depan. Penjelasan fisika yang paling tepat mengenai peristiwa tersebut adalah ....",
+      "options": {
+        "A": "mesin bus memberikan gaya dorong ke depan kepada penumpang saat pedal rem diinjak",
+        "B": "gaya gesek lantai bus mendorong tubuh bagian atas penumpang ke arah depan",
+        "C": "gaya normal dari lantai bus berubah arah menjadi ke depan saat bus melambat",
+        "D": "tubuh penumpang mempertahankan keadaan gerak majunya akibat sifat kelembaman (inersia)"
+      },
+      "answer": "D",
+      "explanation": "Menurut Hukum I Newton (kelembaman/inersia), benda yang sedang bergerak cenderung mempertahankan keadaan geraknya. Saat bus direm, lantai bus menahan kaki penumpang, sedangkan tubuh bagian atas tetap bergerak maju dengan kelajuan semula."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Sebuah buku terletak diam di atas meja belajar yang mendatar. Bumi menarik buku ke bawah dengan gaya berat <i>w</i>, sedangkan permukaan meja menahan buku ke atas dengan gaya normal <i>N</i>. Pasangan gaya aksi–reaksi menurut Hukum III Newton yang benar terkait peristiwa tersebut adalah ....",
+      "options": {
+        "A": "gaya berat buku <i>w</i> ke bawah dengan gaya normal meja <i>N</i> ke atas karena bekerja pada buku yang sama",
+        "B": "gaya tarik gravitasi Bumi pada buku ke bawah dengan gaya tarik gravitasi buku pada Bumi ke atas",
+        "C": "gaya berat buku <i>w</i> ke bawah dengan gaya gesek statis meja pada buku",
+        "D": "gaya normal meja pada buku ke atas dengan gaya gravitasi Bumi pada meja ke bawah"
+      },
+      "answer": "B",
+      "explanation": "Pasangan aksi–reaksi wajib bekerja pada <b>dua benda yang berbeda</b> dan berasal dari interaksi yang sama. Aksi: Bumi menarik buku ke bawah (<i>w</i>); Reaksi: buku menarik Bumi ke atas (<i>w'</i>). Sementara itu, <i>N</i> dan <i>w</i> keduanya bekerja pada satu benda yang sama (buku), sehingga merupakan pasangan keseimbangan (Σ<i>F</i> = 0), bukan aksi–reaksi."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah peti bermassa 10 kg mula-mula diam di atas lantai mendatar kasar dengan koefisien gesek statis <i>μ</i><sub>s</sub> = 0,4 dan koefisien gesek kinetis <i>μ</i><sub>k</sub> = 0,25 (<i>g</i> = 10 m/s<sup>2</sup>). Jika peti tersebut ditarik mendatar dengan gaya <i>F</i> = 28 N, maka keadaan peti dan besar gaya gesek yang bekerja pada peti adalah ....",
+      "options": {
+        "A": "peti tetap diam dan gaya gesek yang bekerja sebesar 28 N",
+        "B": "peti tetap diam dan gaya gesek yang bekerja sebesar 40 N",
+        "C": "peti bergerak meluncur dan gaya gesek yang bekerja sebesar 25 N",
+        "D": "peti bergerak meluncur dan gaya gesek yang bekerja sebesar 28 N"
+      },
+      "answer": "A",
+      "explanation": "Gaya normal <i>N</i> = <i>mg</i> = 10 × 10 = 100 N. Batas maksimum gaya gesek statis adalah <i>f</i><sub>s,maks</sub> = <i>μ</i><sub>s</sub><i>N</i> = 0,4 × 100 = 40 N. Karena gaya tarik <i>F</i> = 28 N masih lebih kecil daripada <i>f</i><sub>s,maks</sub> (28 N &lt; 40 N), peti <b>tetap diam</b> dan gaya gesek statis menyesuaikan besar gaya tarik: <i>f</i><sub>s</sub> = <i>F</i> = 28 N."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Seorang mekanik membuka baut roda menggunakan kunci inggris sepanjang <i>r</i> dengan memberikan gaya tangan sebesar <i>F</i>. Agar diperoleh momen gaya (torsi) putar yang paling besar, tindakan yang harus dilakukan mekanik adalah ....",
+      "options": {
+        "A": "memegang gagang kunci di bagian tengah dan mendorong sejajar batang kunci (<i>θ</i> = 0°)",
+        "B": "memegang gagang kunci sedekat mungkin dengan baut dan menarik miring 30°",
+        "C": "memegang ujung terjauh gagang kunci dan memberikan gaya tegak lurus batang kunci (<i>θ</i> = 90°)",
+        "D": "memegang ujung terjauh gagang kunci dan menarik searah batang kunci menjauhi baut (<i>θ</i> = 180°)"
+      },
+      "answer": "C",
+      "explanation": "Besar momen gaya (torsi) memenuhi rumus <i>τ</i> = <i>r F</i> sin <i>θ</i>. Nilai <i>τ</i> mencapai maksimum apabila jarak titik tangkap gaya ke poros (<i>r</i>) paling besar (di ujung gagang) dan arah gaya tegak lurus lengan kunci (<i>θ</i> = 90°, sehingga sin 90° = 1)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Mobil modern dilengkapi kantong udara (<i>airbag</i>) yang mengembang saat terjadi tabrakan. Prinsip fisika dari penggunaan <i>airbag</i> berdasarkan teorema impuls dan momentum (<i>F</i> · Δ<i>t</i> = Δ<i>p</i>) adalah ....",
+      "options": {
+        "A": "memperkecil perubahan momentum pengendara agar waktu kontak makin singkat",
+        "B": "memperpanjang selang waktu kontak (Δ<i>t</i>) sehingga gaya benturan rata-rata (<i>F</i>) yang diterima kepala berkurang",
+        "C": "memperbesar gaya rata-rata benturan agar momentum pengendara tetap kekal",
+        "D": "menghilangkan seluruh momentum awal mobil sebelum terjadi benturan"
+      },
+      "answer": "B",
+      "explanation": "Dari persamaan <i>F</i> = Δ<i>p</i> / Δ<i>t</i>, untuk perubahan momentum Δ<i>p</i> yang sama (dari kelajuan <i>v</i> hingga berhenti), memperpanjang waktu kontak Δ<i>t</i> akan menurunkan gaya rata-rata <i>F</i> secara drastis sehingga mencegah cedera."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Dua benda bertumbukan satu dimensi di atas lantai licin tanpa gaya luar. Jika tumbukan tersebut bersifat <b>lenting sebagian</b> (0 &lt; <i>e</i> &lt; 1), pernyataan yang benar mengenai momentum total dan energi kinetik total sistem adalah ....",
+      "options": {
+        "A": "momentum total dan energi kinetik total keduanya kekal",
+        "B": "momentum total tidak kekal, tetapi energi kinetik total kekal",
+        "C": "momentum total maupun energi kinetik total keduanya tidak kekal",
+        "D": "momentum total kekal, tetapi energi kinetik total berkurang karena sebagian berubah menjadi panas dan bunyi"
+      },
+      "answer": "D",
+      "explanation": "Hukum Kekekalan Momentum berlaku pada <b>semua</b> jenis tumbukan selama tidak ada gaya luar bersih (Σ<i>F</i><sub>luar</sub> = 0). Namun, pada tumbukan lenting sebagian (0 &lt; <i>e</i> &lt; 1), sebagian energi kinetik berubah menjadi energi panas, bunyi, atau deformasi sehingga energi kinetik total berkurang."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah balok bermassa 5 kg berada di atas lantai mendatar yang licin. Balok tersebut ditarik oleh gaya <i>F</i> = 20 N yang membentuk sudut 37° miring ke atas terhadap bidang mendatar (<i>g</i> = 10 m/s<sup>2</sup>, sin 37° = 0,6, cos 37° = 0,8). Besar gaya normal <i>N</i> dari lantai dan percepatan mendatar <i>a</i> yang dialami balok berturut-turut adalah ....",
+      "options": {
+        "A": "<i>N</i> = 38 N dan <i>a</i> = 3,2 m/s<sup>2</sup>",
+        "B": "<i>N</i> = 50 N dan <i>a</i> = 3,2 m/s<sup>2</sup>",
+        "C": "<i>N</i> = 38 N dan <i>a</i> = 4,0 m/s<sup>2</sup>",
+        "D": "<i>N</i> = 62 N dan <i>a</i> = 2,4 m/s<sup>2</sup>"
+      },
+      "answer": "A",
+      "explanation": "Komponen gaya tarik: <i>F</i><sub>x</sub> = 20 cos 37° = 20 × 0,8 = 16 N dan <i>F</i><sub>y</sub> = 20 sin 37° = 20 × 0,6 = 12 N (ke atas).<br>• Sumbu vertikal (Σ<i>F</i><sub>y</sub> = 0): <i>N</i> + <i>F</i><sub>y</sub> − <i>mg</i> = 0 → <i>N</i> = 50 − 12 = 38 N.<br>• Sumbu mendatar (Σ<i>F</i><sub>x</sub> = <i>ma</i>): <i>a</i> = <i>F</i><sub>x</sub> / <i>m</i> = 16 / 5 = 3,2 m/s<sup>2</sup>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "image": "p1-katrol.svg",
+      "question": "Perhatikan gambar sistem dua balok yang dihubungkan dengan tali ringan melalui katrol licin di tepi meja. Balok <i>m</i><sub>1</sub> = 3 kg berada di atas meja mendatar kasar dengan koefisien gesek kinetis <i>μ</i><sub>k</sub> = 0,2, sedangkan balok <i>m</i><sub>2</sub> = 2 kg tergantung bebas (<i>g</i> = 10 m/s<sup>2</sup>). Besar percepatan sistem dan tegangan tali <i>T</i> setelah sistem dilepas berturut-turut adalah ....",
+      "options": {
+        "A": "<i>a</i> = 2,0 m/s<sup>2</sup> dan <i>T</i> = 16,0 N",
+        "B": "<i>a</i> = 4,0 m/s<sup>2</sup> dan <i>T</i> = 12,0 N",
+        "C": "<i>a</i> = 2,8 m/s<sup>2</sup> dan <i>T</i> = 14,4 N",
+        "D": "<i>a</i> = 2,8 m/s<sup>2</sup> dan <i>T</i> = 8,4 N"
+      },
+      "answer": "C",
+      "explanation": "Gaya gesek kinetis pada <i>m</i><sub>1</sub>: <i>f</i><sub>k</sub> = <i>μ</i><sub>k</sub> <i>m</i><sub>1</sub> <i>g</i> = 0,2 × 30 = 6 N.<br>• Tinjau sistem: <i>a</i> = (<i>w</i><sub>2</sub> − <i>f</i><sub>k</sub>) / (<i>m</i><sub>1</sub> + <i>m</i><sub>2</sub>) = (20 − 6) / (3 + 2) = 14 / 5 = 2,8 m/s<sup>2</sup>.<br>• Tinjau balok <i>m</i><sub>2</sub> yang bergerak turun: <i>w</i><sub>2</sub> − <i>T</i> = <i>m</i><sub>2</sub> <i>a</i> → <i>T</i> = 20 − 2(2,8) = 14,4 N."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebuah balok bermassa 4 kg meluncur turun dari keadaan diam pada bidang miring kasar yang membentuk sudut 37° terhadap horizontal (<i>g</i> = 10 m/s<sup>2</sup>, sin 37° = 0,6, cos 37° = 0,8). Jika koefisien gesek kinetis antara balok dan bidang miring adalah <i>μ</i><sub>k</sub> = 0,25, maka percepatan balok menuruni bidang miring adalah ....",
+      "options": {
+        "A": "2,0 m/s<sup>2</sup>",
+        "B": "4,0 m/s<sup>2</sup>",
+        "C": "4,8 m/s<sup>2</sup>",
+        "D": "6,0 m/s<sup>2</sup>"
+      },
+      "answer": "B",
+      "explanation": "Percepatan benda meluncur turun pada bidang miring kasar adalah:<br><i>a</i> = <i>g</i>(sin 37° − <i>μ</i><sub>k</sub> cos 37°) = 10 × (0,6 − 0,25 × 0,8) = 10 × (0,6 − 0,2) = 4,0 m/s<sup>2</sup>."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Seseorang bermassa 60 kg berdiri di atas timbangan badan bersatuan newton di dalam sebuah lift (<i>g</i> = 10 m/s<sup>2</sup>). Ketika lift sedang bergerak <b>naik</b> tetapi mengalami <b>perlambatan</b> (mengerem) sebesar 2 m/s<sup>2</sup> menjelang berhenti di lantai tujuan, angka yang ditunjukkan oleh timbangan adalah ....",
+      "options": {
+        "A": "720 N",
+        "B": "600 N",
+        "C": "540 N",
+        "D": "480 N"
+      },
+      "answer": "D",
+      "explanation": "Lift bergerak naik tetapi diperlambat, sehingga vektor percepatannya berarah ke bawah (<i>a</i> = −2 m/s<sup>2</sup>).<br>Dari Hukum II Newton vertikal: Σ<i>F</i><sub>y</sub> = <i>ma</i> → <i>N</i> − <i>mg</i> = <i>m</i>(−2) → <i>N</i> = 60 × (10 − 2) = 480 N."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "image": "p1-rotasi.svg",
+      "question": "Tiga partikel A (2 kg), B (1 kg), dan C (4 kg) dipasang pada sebatang tongkat ringan yang massanya dapat diabaikan seperti pada gambar. Jika sistem diputar terhadap poros O yang tepat melewati partikel B, maka momen inersia sistem tersebut adalah ....",
+      "options": {
+        "A": "1,18 kg·m<sup>2</sup>",
+        "B": "1,28 kg·m<sup>2</sup>",
+        "C": "2,60 kg·m<sup>2</sup>",
+        "D": "3,20 kg·m<sup>2</sup>"
+      },
+      "answer": "A",
+      "explanation": "Jarak partikel ke poros O: <i>r</i><sub>A</sub> = 30 cm = 0,3 m, <i>r</i><sub>B</sub> = 0 m (tepat di poros), dan <i>r</i><sub>C</sub> = 50 cm = 0,5 m.<br><i>I</i> = <i>m</i><sub>A</sub><i>r</i><sub>A</sub><sup>2</sup> + <i>m</i><sub>B</sub><i>r</i><sub>B</sub><sup>2</sup> + <i>m</i><sub>C</sub><i>r</i><sub>C</sub><sup>2</sup> = 2(0,3)<sup>2</sup> + 1(0)<sup>2</sup> + 4(0,5)<sup>2</sup> = 2(0,09) + 0 + 4(0,25) = 0,18 + 1,00 = 1,18 kg·m<sup>2</sup>."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sebuah katrol berbentuk silinder pejal homogen (<i>I</i> = (1/2)<i>mR</i><sup>2</sup>) bermassa 6 kg dan berjari-jari 0,2 m dapat berputar bebas tanpa gesekan pada porosnya. Seutas tali dililitkan pada tepi katrol lalu ditarik dengan gaya tetap <i>F</i> = 15 N. Besar percepatan sudut (<i>α</i>) yang dialami katrol adalah ....",
+      "options": {
+        "A": "12,5 rad/s<sup>2</sup>",
+        "B": "20,0 rad/s<sup>2</sup>",
+        "C": "25,0 rad/s<sup>2</sup>",
+        "D": "50,0 rad/s<sup>2</sup>"
+      },
+      "answer": "C",
+      "explanation": "Momen inersia silinder pejal: <i>I</i> = (1/2)<i>mR</i><sup>2</sup> = (1/2)(6)(0,2)<sup>2</sup> = 0,12 kg·m<sup>2</sup>.<br>Torsi oleh tarikan tali: <i>τ</i> = <i>R F</i> = 0,2 × 15 = 3,0 N·m.<br>Dari Hukum II Newton rotasi (<i>τ</i> = <i>Iα</i>): <i>α</i> = 3,0 / 0,12 = 25,0 rad/s<sup>2</sup>."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Seorang atlet seluncur indah berputar di atas permukaan es yang licin. Saat kedua tangannya direntangkan, momen inersia tubuhnya adalah 4,8 kg·m<sup>2</sup> dan ia berputar dengan kecepatan sudut 3 rad/s. Ketika ia melipat kedua tangannya rapat ke dada, momen inersianya menyusut menjadi 1,6 kg·m<sup>2</sup>. Kecepatan sudut putaran atlet tersebut sekarang menjadi ....",
+      "options": {
+        "A": "6,0 rad/s",
+        "B": "9,0 rad/s",
+        "C": "12,0 rad/s",
+        "D": "14,4 rad/s"
+      },
+      "answer": "B",
+      "explanation": "Karena tidak ada torsi luar (Σ<i>τ</i> = 0), berlaku Hukum Kekekalan Momentum Sudut:<br><i>I</i><sub>1</sub><i>ω</i><sub>1</sub> = <i>I</i><sub>2</sub><i>ω</i><sub>2</sub> → 4,8 × 3 = 1,6 × <i>ω</i><sub>2</sub> → <i>ω</i><sub>2</sub> = 14,4 / 1,6 = 9,0 rad/s."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah bola sepak bermassa 0,5 kg bergerak mendatar ke arah kiri dengan kelajuan 20 m/s. Seorang pemain menendang bola tersebut hingga berbalik arah ke kanan dengan kelajuan 30 m/s. Jika kaki pemain menyentuh bola selama 0,05 s, maka besar impuls dan gaya rata-rata tendangan pemain berturut-turut adalah ....",
+      "options": {
+        "A": "5 N·s dan 100 N",
+        "B": "15 N·s dan 300 N",
+        "C": "25 N·s dan 250 N",
+        "D": "25 N·s dan 500 N"
+      },
+      "answer": "D",
+      "explanation": "Tetapkan arah ke kanan sebagai positif (+) dan arah ke kiri sebagai negatif (−): <i>v</i> = −20 m/s dan <i>v'</i> = +30 m/s.<br>• Impuls: <i>I</i> = Δ<i>p</i> = <i>m</i>(<i>v'</i> − <i>v</i>) = 0,5 × (30 − (−20)) = 0,5 × 50 = 25 N·s.<br>• Gaya rata-rata: <i>F</i> = <i>I</i> / Δ<i>t</i> = 25 / 0,05 = 500 N."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "image": "p1-impuls.svg",
+      "question": "Sebuah benda bermassa 2 kg yang mula-mula bergerak lurus dengan kelajuan 3 m/s dikenai gaya searah geraknya yang berubah terhadap waktu seperti ditunjukkan pada grafik <i>F</i>–<i>t</i> di atas. Kelajuan benda pada saat <i>t</i> = 0,4 s adalah ....",
+      "options": {
+        "A": "10,5 m/s",
+        "B": "7,5 m/s",
+        "C": "13,0 m/s",
+        "D": "15,0 m/s"
+      },
+      "answer": "A",
+      "explanation": "Impuls sama dengan luas trapesium di bawah grafik <i>F</i>–<i>t</i>:<br>• Sisi sejajar bawah = 0,4 s; sisi sejajar atas = 0,3 − 0,1 = 0,2 s; tinggi = 50 N.<br>• <i>I</i> = (1/2) × (0,4 + 0,2) × 50 = (1/2) × 0,6 × 50 = 15 N·s.<br>• Dari <i>I</i> = <i>m</i>(<i>v'</i> − <i>v</i>): 15 = 2(<i>v'</i> − 3) → <i>v'</i> − 3 = 7,5 → <i>v'</i> = 10,5 m/s."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Bola A bermassa 2 kg bergerak ke kanan dengan kelajuan 5 m/s menumbuk sentral bola B bermassa 3 kg yang sedang bergerak ke kiri dengan kelajuan 5 m/s. Jika koefisien restitusi tumbukan kedua bola adalah <i>e</i> = 0,5, maka kecepatan bola A dan bola B sesaat setelah tumbukan adalah ....",
+      "options": {
+        "A": "<i>v</i><sub>A</sub>' = 2,0 m/s ke kiri dan <i>v</i><sub>B</sub>' = 3,0 m/s ke kanan",
+        "B": "<i>v</i><sub>A</sub>' = 3,5 m/s ke kiri dan <i>v</i><sub>B</sub>' = 1,5 m/s ke kanan",
+        "C": "<i>v</i><sub>A</sub>' = 4,0 m/s ke kiri dan <i>v</i><sub>B</sub>' = 1,0 m/s ke kanan",
+        "D": "<i>v</i><sub>A</sub>' = 5,0 m/s ke kiri dan <i>v</i><sub>B</sub>' = 5,0 m/s ke kanan"
+      },
+      "answer": "C",
+      "explanation": "Ambil arah ke kanan positif: <i>v</i><sub>A</sub> = +5 m/s, <i>v</i><sub>B</sub> = −5 m/s.<br>① Kekekalan momentum: 2(+5) + 3(−5) = 2<i>v</i><sub>A</sub>' + 3<i>v</i><sub>B</sub>' → 2<i>v</i><sub>A</sub>' + 3<i>v</i><sub>B</sub>' = −5.<br>② Koefisien restitusi (<i>e</i> = 0,5): <i>v</i><sub>B</sub>' − <i>v</i><sub>A</sub>' = 0,5 × (5 − (−5)) = 5 → <i>v</i><sub>B</sub>' = <i>v</i><sub>A</sub>' + 5.<br>③ Substitusi ke persamaan ①: 2<i>v</i><sub>A</sub>' + 3(<i>v</i><sub>A</sub>' + 5) = −5 → 5<i>v</i><sub>A</sub>' = −20 → <i>v</i><sub>A</sub>' = −4,0 m/s (4,0 m/s ke kiri) dan <i>v</i><sub>B</sub>' = −4 + 5 = +1,0 m/s (1,0 m/s ke kanan)."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage_id": "teks1",
+      "question": "Berdasarkan teks, apabila siswa memasang <b>bemper perekat</b> sehingga Troli A dan Troli B menempel sesudah tumbukan (<i>e</i> = 0), maka kelajuan gabungan kedua troli dan besar energi kinetik yang hilang selama tumbukan berturut-turut adalah ....",
+      "options": {
+        "A": "<i>v'</i> = 2,0 m/s dan Δ<i>E</i><sub>k</sub> = 12 J",
+        "B": "<i>v'</i> = 2,0 m/s dan Δ<i>E</i><sub>k</sub> = 24 J",
+        "C": "<i>v'</i> = 3,0 m/s dan Δ<i>E</i><sub>k</sub> = 18 J",
+        "D": "<i>v'</i> = 3,0 m/s dan Δ<i>E</i><sub>k</sub> = 24 J"
+      },
+      "answer": "B",
+      "explanation": "• Kekekalan momentum saat menempel (<i>e</i> = 0): (<i>m</i><sub>A</sub> + <i>m</i><sub>B</sub>)<i>v'</i> = <i>m</i><sub>A</sub><i>v</i><sub>A</sub> + 0 → (2 + 4)<i>v'</i> = 2 × 6 = 12 → <i>v'</i> = 2,0 m/s.<br>• Energi kinetik awal: <i>E</i><sub>k,awal</sub> = (1/2)(2)(6<sup>2</sup>) = 36 J.<br>• Energi kinetik akhir: <i>E</i><sub>k,akhir</sub> = (1/2)(2 + 4)(2<sup>2</sup>) = 12 J.<br>• Energi kinetik yang hilang: Δ<i>E</i><sub>k</sub> = 36 − 12 = 24 J."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage_id": "teks1",
+      "question": "Berdasarkan teks, apabila siswa memasang <b>bemper pegas ideal</b> sehingga tumbukan antara Troli A dan Troli B berlangsung <b>lenting sempurna</b> (<i>e</i> = 1), maka kecepatan Troli A dan Troli B sesaat setelah tumbukan adalah ....",
+      "options": {
+        "A": "<i>v</i><sub>A</sub>' = 0 m/s dan <i>v</i><sub>B</sub>' = 3,0 m/s ke kanan",
+        "B": "<i>v</i><sub>A</sub>' = 2,0 m/s ke kanan dan <i>v</i><sub>B</sub>' = 2,0 m/s ke kanan",
+        "C": "<i>v</i><sub>A</sub>' = 4,0 m/s ke kiri dan <i>v</i><sub>B</sub>' = 2,0 m/s ke kanan",
+        "D": "<i>v</i><sub>A</sub>' = 2,0 m/s ke kiri dan <i>v</i><sub>B</sub>' = 4,0 m/s ke kanan"
+      },
+      "answer": "D",
+      "explanation": "① Kekekalan momentum: 2(6) + 4(0) = 2<i>v</i><sub>A</sub>' + 4<i>v</i><sub>B</sub>' → <i>v</i><sub>A</sub>' + 2<i>v</i><sub>B</sub>' = 6.<br>② Restitusi lenting sempurna (<i>e</i> = 1): <i>v</i><sub>B</sub>' − <i>v</i><sub>A</sub>' = 1 × (6 − 0) = 6.<br>③ Jumlahkan kedua persamaan: 3<i>v</i><sub>B</sub>' = 12 → <i>v</i><sub>B</sub>' = +4,0 m/s (ke kanan) dan <i>v</i><sub>A</sub>' = 4 − 6 = −2,0 m/s (2,0 m/s ke kiri)."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage_id": "teks2",
+      "question": "Berdasarkan data percobaan pertama pada teks, nilai koefisien restitusi (<i>e</i>) antara bola dan lantai serta tinggi maksimum pantulan kedua (<i>h</i><sub>2</sub>) berturut-turut adalah ....",
+      "options": {
+        "A": "<i>e</i> = 0,75 dan <i>h</i><sub>2</sub> = 0,50625 m (≈ 0,51 m)",
+        "B": "<i>e</i> = 0,75 dan <i>h</i><sub>2</sub> = 0,675 m",
+        "C": "<i>e</i> = 0,5625 dan <i>h</i><sub>2</sub> = 0,50625 m",
+        "D": "<i>e</i> = 0,80 dan <i>h</i><sub>2</sub> = 0,576 m"
+      },
+      "answer": "A",
+      "explanation": "• Koefisien restitusi pantulan lantai: <i>e</i> = √(<i>h</i><sub>1</sub> / <i>h</i><sub>0</sub>) = √(0,9 / 1,6) = √(9/16) = 3/4 = 0,75.<br>• Tinggi pantulan kedua: <i>h</i><sub>2</sub> = <i>e</i><sup>2</sup> · <i>h</i><sub>1</sub> = (9/16) × 0,9 = 0,50625 m ≈ 0,51 m."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage_id": "teks2",
+      "question": "Berdasarkan percobaan kedua pada teks, perbandingan percepatan pusat massa bola pejal terhadap silinder pejal (<i>a</i><sub>bola</sub> : <i>a</i><sub>silinder</sub>) saat menggelinding menuruni bidang miring adalah ....",
+      "options": {
+        "A": "5 : 7",
+        "B": "7 : 5",
+        "C": "15 : 14",
+        "D": "14 : 15"
+      },
+      "answer": "C",
+      "explanation": "Percepatan benda menggelinding tanpa slip di bidang miring adalah <i>a</i> = (<i>g</i> sin <i>θ</i>) / (1 + <i>k</i>):<br>• Bola pejal (<i>k</i> = 2/5): <i>a</i><sub>bola</sub> = (<i>g</i> sin <i>θ</i>) / (1 + 2/5) = (5/7) <i>g</i> sin <i>θ</i>.<br>• Silinder pejal (<i>k</i> = 1/2): <i>a</i><sub>silinder</sub> = (<i>g</i> sin <i>θ</i>) / (1 + 1/2) = (2/3) <i>g</i> sin <i>θ</i>.<br>• Perbandingan <i>a</i><sub>bola</sub> : <i>a</i><sub>silinder</sub> = (5/7) : (2/3) = 15 : 14 (bola pejal lebih cepat)."
+    }
+  ]
+}

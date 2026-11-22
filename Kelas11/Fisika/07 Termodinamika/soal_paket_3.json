@@ -1,0 +1,293 @@
+{
+  "title": "Fisika Kelas XI - Termodinamika (Paket 3)",
+  "topic": "Gas Ideal, Proses dan Hukum-Hukum Termodinamika, Mesin Kalor, dan Pompa Kalor",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks1",
+      "title": "Pembangkit Listrik Tenaga Panas Bumi (PLTP)",
+      "text": [
+        "Sebuah unit pembangkit listrik tenaga panas bumi (PLTP) di Jawa Barat memanfaatkan uap panas bumi bersuhu 227 °C sebagai reservoir suhu tinggi dan melepaskan sisa kalor ke menara pendingin bersuhu 77 °C sebagai reservoir suhu rendah.",
+        "Setiap sekon, turbin uap menyerap kalor sebesar 200 MJ dari sumur panas bumi. Karena gesekan mekanis dan kebocoran kalor, efisiensi nyata pembangkit tersebut hanya mencapai 50% dari efisiensi maksimum mesin Carnot pada rentang suhu yang sama."
+      ]
+    },
+    {
+      "id": "teks2",
+      "title": "Siklus Gas pada Silinder Penguji Tekanan",
+      "text": [
+        "Dalam praktikum termodinamika, sejumlah gas ideal monoatomik di dalam silinder transparan menjalani siklus tertutup A → B → C → D → A seperti ditunjukkan pada diagram tekanan (P) terhadap volume (V).",
+        "Pada lintasan A → B dan B → C, gas menyerap kalor total sebesar 6.000 J. Pada lintasan C → D dan D → A, gas melepaskan kalor ke lingkungan hingga kembali ke keadaan awal A."
+      ],
+      "image": "p3-pv.svg"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Tekanan udara di dalam sebuah ban mobil sebelum perjalanan adalah 2,0 × 10<sup>5</sup> Pa pada suhu 27 °C. Setelah menempuh perjalanan jauh, suhu udara di dalam ban naik menjadi 57 °C dengan volume ban dianggap tetap. Tekanan udara di dalam ban tersebut menjadi ....",
+      "options": {
+        "A": "4,2 × 10<sup>5</sup> Pa",
+        "B": "2,2 × 10<sup>5</sup> Pa",
+        "C": "2,0 × 10<sup>5</sup> Pa",
+        "D": "1,8 × 10<sup>5</sup> Pa"
+      },
+      "answer": "B",
+      "explanation": "Pada volume tetap berlaku Hukum Gay-Lussac: P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub> dengan suhu dalam kelvin.<br>T<sub>1</sub> = 27 + 273 = 300 K dan T<sub>2</sub> = 57 + 273 = 330 K.<br>P<sub>2</sub> = 2,0 × 10<sup>5</sup> × (330 / 300) = 2,2 × 10<sup>5</sup> Pa.<br>Nilai sekitar 4,2 × 10<sup>5</sup> Pa muncul jika nekat memakai suhu dalam °C (2,0 × 57/27), sedangkan 1,8 × 10<sup>5</sup> Pa membalik perbandingan suhu."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Berikut ini yang <b>bukan</b> merupakan asumsi model gas ideal dalam teori kinetik gas adalah ....",
+      "options": {
+        "A": "ukuran molekul gas sangat kecil dibandingkan jarak rata-rata antarmolekul",
+        "B": "molekul-molekul gas bergerak secara acak ke segala arah",
+        "C": "tumbukan antarmolekul maupun antara molekul dan dinding wadah bersifat lenting sempurna",
+        "D": "gaya tarik-menarik antarmolekul gas sangat kuat sehingga molekul saling menempel"
+      },
+      "answer": "D",
+      "explanation": "Dalam model gas ideal, gaya tarik-menarik maupun tolak-menolak antarmolekul diabaikan kecuali saat terjadi tumbukan.<br>Molekul gas ideal juga dianggap berukuran sangat kecil dibanding jaraknya, bergerak acak ke segala arah, dan mengalami tumbukan lenting sempurna."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sejumlah gas di dalam silinder berpiston menyerap kalor sebesar 900 J dan memuai dengan melakukan usaha sebesar 350 J terhadap lingkungannya. Perubahan energi dalam gas tersebut adalah ....",
+      "options": {
+        "A": "bertambah 550 J",
+        "B": "bertambah 1.250 J",
+        "C": "berkurang 1.250 J",
+        "D": "berkurang 550 J"
+      },
+      "answer": "A",
+      "explanation": "Gunakan Hukum I Termodinamika (konvensi Fisika): ΔU = Q − W.<br>Gas menyerap kalor (Q = +900 J) dan melakukan usaha saat memuai (W = +350 J).<br>ΔU = 900 − 350 = +550 J, artinya energi dalam gas bertambah 550 J.<br>Hasil bertambah 1.250 J keliru menjumlahkan Q + W, padahal usaha yang dilakukan gas mengurangi energi dalamnya."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Dalam setiap siklus, sebuah mesin pembakaran dalam menyerap kalor sebesar 4.000 J dari pembakaran bahan bakar dan membuang kalor sebesar 3.200 J ke lingkungan melalui knalpot dan radiator. Efisiensi mesin tersebut adalah ....",
+      "options": {
+        "A": "80%",
+        "B": "60%",
+        "C": "25%",
+        "D": "20%"
+      },
+      "answer": "D",
+      "explanation": "Usaha yang dihasilkan tiap siklus: W = Q<sub>1</sub> − Q<sub>2</sub> = 4.000 − 3.200 = 800 J.<br>Efisiensi mesin: η = (W / Q<sub>1</sub>) × 100% = (800 / 4.000) × 100% = 20%.<br>Nilai 80% adalah persentase kalor yang terbuang (Q<sub>2</sub>/Q<sub>1</sub>), sedangkan 25% keliru membagi usaha dengan kalor buang (W/Q<sub>2</sub>)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Ketika kita menyentuh bagian belakang lemari es yang sedang menyala, permukaannya terasa hangat meskipun bagian dalamnya dingin. Penjelasan fisika yang paling tepat mengenai gejala ini adalah ....",
+      "options": {
+        "A": "kompresor memakai usaha listrik untuk memompa kalor dari dalam lemari es, lalu membuang kalor tersebut beserta energi usaha ke udara dapur",
+        "B": "kalor mengalir secara spontan dari ruang dingin di dalam lemari es ke udara dapur yang lebih hangat",
+        "C": "kalor yang dibuang ke udara dapur selalu lebih kecil daripada kalor yang diserap dari dalam lemari es",
+        "D": "energi listrik kompresor seluruhnya diubah menjadi udara dingin di bagian dalam tanpa membuang panas"
+      },
+      "answer": "A",
+      "explanation": "Lemari es bekerja melawan arah aliran kalor alami: dengan usaha listrik W dari kompresor, lemari es mengambil kalor Q<sub>2</sub> dari ruang dingin dan membuang kalor total Q<sub>1</sub> = Q<sub>2</sub> + W ke udara dapur melalui pipa kondensor di bagian belakang.<br>Karena Q<sub>1</sub> selalu lebih besar dari Q<sub>2</sub>, bagian belakang lemari es terasa hangat. Kalor tidak mungkin mengalir spontan dari tempat dingin ke tempat panas (Hukum II Clausius)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Secangkir kopi panas diletakkan di atas meja di ruangan ber-AC hingga akhirnya suhunya sama dengan suhu ruangan. Pernyataan yang tepat mengenai proses pendinginan alami tersebut adalah ....",
+      "options": {
+        "A": "proses berlangsung reversibel dan entropi total tidak berubah",
+        "B": "proses berlangsung ireversibel dan entropi total (kopi serta udara ruangan) bertambah",
+        "C": "proses melanggar Hukum I Termodinamika karena energi dalam kopi berkurang",
+        "D": "proses berlangsung ireversibel dan entropi total berkurang karena kopi menjadi dingin"
+      },
+      "answer": "B",
+      "explanation": "Pendinginan kopi panas berlangsung spontan satu arah (kopi dingin tidak pernah memanas sendiri), sehingga termasuk proses ireversibel.<br>Meskipun entropi kopi berkurang karena melepas kalor, udara ruangan yang lebih dingin menerima jumlah kalor yang sama sehingga kenaikan entropi ruangan lebih besar daripada penurunan entropi kopi. Akibatnya, entropi total selalu bertambah (ΔS<sub>total</sub> &gt; 0)."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah tabung oksigen medis bervolume 27 L berisi gas oksigen ideal bertekanan 8,31 × 10<sup>5</sup> Pa pada suhu 27 °C. Jika tetapan gas umum R = 8,31 J/(mol·K), banyaknya mol gas oksigen di dalam tabung tersebut adalah ....",
+      "options": {
+        "A": "9 mol",
+        "B": "100 mol",
+        "C": "900 mol",
+        "D": "9.000 mol"
+      },
+      "answer": "A",
+      "explanation": "Gunakan persamaan gas ideal PV = nRT, sehingga n = PV / (RT).<br>Ubah satuan ke SI: V = 27 L = 27 × 10<sup>−3</sup> m<sup>3</sup> dan T = 27 + 273 = 300 K.<br>n = (8,31 × 10<sup>5</sup> × 27 × 10<sup>−3</sup>) / (8,31 × 300) = 2.700 / 300 = 9 mol.<br>Nilai 100 mol muncul jika lupa mengubah suhu ke kelvin (memakai 27 °C), sedangkan 9.000 mol muncul jika lupa mengubah liter ke m<sup>3</sup>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Suatu gas ideal di dalam wadah tertutup memiliki massa jenis 1,2 kg/m<sup>3</sup> dan kelajuan efektif (v<sub>rms</sub>) molekul-molekulnya sebesar 500 m/s. Berdasarkan teori kinetik gas, tekanan gas tersebut adalah ....",
+      "options": {
+        "A": "1,0 × 10<sup>5</sup> Pa",
+        "B": "1,5 × 10<sup>5</sup> Pa",
+        "C": "2,0 × 10<sup>5</sup> Pa",
+        "D": "3,0 × 10<sup>5</sup> Pa"
+      },
+      "answer": "A",
+      "explanation": "Dari teori kinetik gas, P = (1/3)(N/V)m v<sub>rms</sub><sup>2</sup>. Karena massa total Nm dibagi volume V sama dengan massa jenis ρ, maka P = (1/3)ρ v<sub>rms</sub><sup>2</sup>.<br>P = (1/3) × 1,2 × 500<sup>2</sup> = 0,4 × 250.000 = 100.000 Pa = 1,0 × 10<sup>5</sup> Pa.<br>Nilai 1,5 × 10<sup>5</sup> Pa keliru memakai faktor 1/2 (seperti energi kinetik), sedangkan 3,0 × 10<sup>5</sup> Pa lupa faktor 1/3 dari tiga arah ruang (x, y, z)."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebanyak 2 mol gas ideal diatomik bersuhu tinggi (gerak translasi, rotasi, dan vibrasi aktif sehingga f = 7) dipanaskan pada volume tetap hingga suhunya naik dari 1.000 K menjadi 1.200 K. Jika R = 8,31 J/(mol·K), kalor yang diserap gas adalah ....",
+      "options": {
+        "A": "3.324 J",
+        "B": "4.986 J",
+        "C": "8.310 J",
+        "D": "11.634 J"
+      },
+      "answer": "D",
+      "explanation": "Pada volume tetap (isokhorik), W = 0 sehingga seluruh kalor mengubah energi dalam: Q = ΔU = (f/2)nRΔT.<br>Dengan f = 7 dan ΔT = 1.200 − 1.000 = 200 K:<br>Q = (7/2) × 2 × 8,31 × 200 = 7 × 1.662 = 11.634 J.<br>Nilai 8.310 J memakai f = 5 (suhu sedang tanpa vibrasi), 4.986 J memakai f = 3 (gas monoatomik), dan 3.324 J lupa faktor f/2."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "image": "p3-kurva.svg",
+      "question": "Diagram P–V berikut menunjukkan empat proses termodinamika (1), (2), (3), dan (4) untuk sejumlah gas ideal yang dimulai dari keadaan awal A yang sama. Kurva (2) dan kurva (3) berturut-turut menyatakan proses ....",
+      "options": {
+        "A": "isotermal dan adiabatik, dengan usaha proses (3) lebih besar daripada usaha proses (2)",
+        "B": "adiabatik dan isotermal, dengan usaha proses (2) lebih besar daripada usaha proses (3)",
+        "C": "isobarik dan isotermal, dengan usaha proses (2) sama dengan usaha proses (3)",
+        "D": "isotermal dan adiabatik, dengan usaha proses (2) lebih besar daripada usaha proses (3)"
+      },
+      "answer": "D",
+      "explanation": "Dari keadaan awal A yang sama: kurva (1) mendatar (P tetap) adalah isobarik, kurva (4) vertikal (V tetap) adalah isokhorik.<br>Untuk pemuaian dari V<sub>1</sub> ke V<sub>2</sub>, kurva adiabatik (PV<sup>γ</sup> = tetap, γ &gt; 1) selalu turun lebih curam daripada kurva isotermal (PV = tetap) karena suhu ikut turun pada proses adiabatik. Jadi (2) adalah isotermal dan (3) adalah adiabatik.<br>Karena usaha sama dengan luas daerah di bawah kurva, kurva (2) yang berada di atas kurva (3) menghasilkan usaha lebih besar (W<sub>isotermal</sub> &gt; W<sub>adiabatik</sub>)."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Sejumlah gas ideal dimampatkan pada tekanan tetap 3 × 10<sup>5</sup> Pa sehingga volumenya berkurang dari 9 L menjadi 5 L. Akibat pendinginan tersebut, energi dalam gas berkurang sebesar 1.800 J. Selama proses itu, gas ....",
+      "options": {
+        "A": "melepaskan kalor 3.000 J",
+        "B": "menyerap kalor 600 J",
+        "C": "melepaskan kalor 600 J",
+        "D": "menyerap kalor 3.000 J"
+      },
+      "answer": "A",
+      "explanation": "Usaha oleh gas pada pemampatan isobarik: W = PΔV = 3 × 10<sup>5</sup> × (5 − 9) × 10<sup>−3</sup> = −1.200 J (negatif karena gas dimampatkan).<br>Energi dalam berkurang 1.800 J, sehingga ΔU = −1.800 J.<br>Dari Hukum I Termodinamika: Q = ΔU + W = −1.800 + (−1.200) = −3.000 J. Tanda negatif berarti gas melepaskan kalor 3.000 J ke lingkungan.<br>Nilai 600 J muncul jika tanda usaha pemampatan keliru dianggap positif (+1.200 J)."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sejumlah gas ideal mula-mula bertekanan 1,5 × 10<sup>5</sup> Pa dan bervolume 16 L. Gas dimampatkan secara isotermal hingga volumenya menjadi 4 L. Jika diketahui ln 2 = 0,7, besar kalor yang dilepaskan gas ke lingkungan adalah ....",
+      "options": {
+        "A": "1.680 J",
+        "B": "1.800 J",
+        "C": "3.360 J",
+        "D": "7.200 J"
+      },
+      "answer": "C",
+      "explanation": "Pada proses isotermal, ΔU = 0 sehingga Q = W = P<sub>1</sub>V<sub>1</sub> ln(V<sub>2</sub>/V<sub>1</sub>).<br>P<sub>1</sub>V<sub>1</sub> = 1,5 × 10<sup>5</sup> × 16 × 10<sup>−3</sup> = 2.400 J.<br>ln(V<sub>2</sub>/V<sub>1</sub>) = ln(4/16) = ln(1/4) = −ln 4 = −2 ln 2 = −2 × 0,7 = −1,4.<br>Q = 2.400 × (−1,4) = −3.360 J, sehingga besar kalor yang dilepaskan adalah 3.360 J.<br>Nilai 1.680 J lupa faktor 2 pada ln 4 = 2 ln 2, sedangkan 1.800 J dan 7.200 J keliru memakai rumus isobarik PΔV."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah mesin Carnot direncanakan memiliki efisiensi 25% dengan membuang sisa kalor ke lingkungan bersuhu 27 °C. Suhu reservoir panas yang diperlukan mesin tersebut adalah ....",
+      "options": {
+        "A": "927 °C",
+        "B": "400 °C",
+        "C": "127 °C",
+        "D": "36 °C"
+      },
+      "answer": "C",
+      "explanation": "Ubah suhu reservoir dingin ke kelvin: T<sub>2</sub> = 27 + 273 = 300 K.<br>Dari η = 1 − T<sub>2</sub>/T<sub>1</sub>: 0,25 = 1 − 300/T<sub>1</sub> → 300/T<sub>1</sub> = 0,75 → T<sub>1</sub> = 300 / 0,75 = 400 K.<br>Ubah kembali ke derajat Celsius: 400 − 273 = 127 °C.<br>Nilai 400 °C lupa mengubah kelvin kembali ke °C, 36 °C nekat memakai 27 °C tanpa konversi kelvin, dan 927 °C keliru memakai T<sub>2</sub>/T<sub>1</sub> = 0,25."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah pendingin ruangan (AC) ideal Carnot mempertahankan suhu kamar pada 17 °C ketika suhu udara luar 37 °C. Jika kompresor AC bekerja dengan daya listrik 400 W, jumlah kalor maksimum yang dapat diserap AC dari dalam kamar setiap sekon adalah ....",
+      "options": {
+        "A": "6.200 J",
+        "B": "5.800 J",
+        "C": "740 J",
+        "D": "340 J"
+      },
+      "answer": "B",
+      "explanation": "Ubah kedua suhu ke kelvin: T<sub>2</sub> = 17 + 273 = 290 K dan T<sub>1</sub> = 37 + 273 = 310 K.<br>Koefisien kinerja pendingin Carnot: COP = T<sub>2</sub> / (T<sub>1</sub> − T<sub>2</sub>) = 290 / (310 − 290) = 290 / 20 = 14,5.<br>Kalor yang diserap tiap sekon (W = 400 J): Q<sub>2</sub> = COP × W = 14,5 × 400 = 5.800 J.<br>Nilai 6.200 J adalah kalor yang dibuang ke luar kamar (Q<sub>1</sub> = Q<sub>2</sub> + W), sedangkan 340 J dan 740 J muncul jika lupa mengubah suhu °C ke kelvin."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Kalor sebesar 3.600 J mengalir secara spontan melalui batang penghantar dari reservoir bersuhu tinggi 327 °C ke reservoir bersuhu rendah T<sub>2</sub> (suhu kedua reservoir dianggap tetap). Jika perubahan entropi total kedua reservoir adalah +3 J/K, suhu reservoir rendah T<sub>2</sub> adalah ....",
+      "options": {
+        "A": "927 °C",
+        "B": "400 °C",
+        "C": "127 °C",
+        "D": "27 °C"
+      },
+      "answer": "C",
+      "explanation": "Ubah suhu reservoir tinggi ke kelvin: T<sub>1</sub> = 327 + 273 = 600 K.<br>Perubahan entropi reservoir panas (melepas kalor): ΔS<sub>1</sub> = −3.600 / 600 = −6 J/K.<br>Karena ΔS<sub>total</sub> = ΔS<sub>1</sub> + ΔS<sub>2</sub>, maka +3 = −6 + 3.600/T<sub>2</sub> → 3.600/T<sub>2</sub> = 9 → T<sub>2</sub> = 400 K.<br>Dalam derajat Celsius: T<sub>2</sub> = 400 − 273 = 127 °C.<br>Nilai 400 °C lupa mengubah balik dari kelvin ke °C, sedangkan 927 °C (1.200 K) salah tanda pada ΔS<sub>1</sub> dan menghasilkan T<sub>2</sub> lebih panas dari T<sub>1</sub>."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Sebanyak 1 mol gas ideal monoatomik (γ = 5/3) bersuhu awal 900 K memuai secara adiabatik reversibel hingga volumenya menjadi 27 kali volume semula. Jika R = 8,31 J/(mol·K), usaha yang dilakukan gas selama pemuaian tersebut adalah ....",
+      "options": {
+        "A": "16.620 J",
+        "B": "9.972 J",
+        "C": "7.479 J",
+        "D": "−9.972 J"
+      },
+      "answer": "B",
+      "explanation": "Pada proses adiabatik berlaku T<sub>1</sub>V<sub>1</sub><sup>γ−1</sup> = T<sub>2</sub>V<sub>2</sub><sup>γ−1</sup> dengan γ − 1 = 5/3 − 1 = 2/3.<br>T<sub>2</sub> = 900 × (1/27)<sup>2/3</sup> = 900 / (27<sup>1/3</sup>)<sup>2</sup> = 900 / 3<sup>2</sup> = 100 K.<br>Karena Q = 0, Hukum I memberikan W = −ΔU = −(3/2)nR(T<sub>2</sub> − T<sub>1</sub>) = −(3/2) × 1 × 8,31 × (100 − 900) = +9.972 J.<br>Nilai −9.972 J keliru tanda (gas memuai sehingga usaha positif), 7.479 J keliru memakai pangkat 1/3 (T<sub>2</sub> = 300 K), dan 16.620 J memakai faktor 5/2 milik gas diatomik."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, efisiensi maksimum Carnot dan efisiensi nyata unit PLTP tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "66% dan 33%",
+        "B": "30% dan 15%",
+        "C": "70% dan 35%",
+        "D": "30% dan 50%"
+      },
+      "answer": "B",
+      "explanation": "Ubah kedua suhu ke kelvin: T<sub>1</sub> = 227 + 273 = 500 K dan T<sub>2</sub> = 77 + 273 = 350 K.<br>Efisiensi maksimum Carnot: η<sub>Carnot</sub> = (1 − 350/500) × 100% = (150/500) × 100% = 30%.<br>Efisiensi nyata = 50% × 30% = 15%.<br>Nilai 70% dan 35% keliru memakai T<sub>2</sub>/T<sub>1</sub> tanpa mengurangkan dari 1, sedangkan 66% dan 33% muncul jika nekat memakai suhu °C (1 − 77/227 ≈ 66%)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks1",
+      "question": "Berdasarkan teks, daya listrik yang dihasilkan dan kalor yang dibuang ke menara pendingin setiap sekon oleh unit PLTP tersebut berturut-turut adalah ....",
+      "options": {
+        "A": "30 MW dan 230 MJ",
+        "B": "100 MW dan 100 MJ",
+        "C": "60 MW dan 140 MJ",
+        "D": "30 MW dan 170 MJ"
+      },
+      "answer": "D",
+      "explanation": "Dengan efisiensi nyata 15% dan kalor masuk Q<sub>1</sub> = 200 MJ setiap sekon (200 MW):<br>Daya listrik yang dihasilkan: P = η<sub>nyata</sub> × (Q<sub>1</sub>/t) = 15% × 200 MW = 30 MW (usaha 30 MJ setiap sekon).<br>Kalor yang dibuang tiap sekon: Q<sub>2</sub> = Q<sub>1</sub> − W = 200 − 30 = 170 MJ.<br>Nilai 60 MW dan 140 MJ keliru memakai efisiensi Carnot (30%) alih-alih efisiensi nyata (15%), sedangkan 30 MW dan 230 MJ keliru menjumlahkan Q<sub>1</sub> + W."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "passage": "teks2",
+      "question": "Berdasarkan teks dan diagram, usaha total yang dilakukan gas dalam satu siklus A → B → C → D → A adalah ....",
+      "options": {
+        "A": "2.000 J",
+        "B": "1.900 J",
+        "C": "1.500 J",
+        "D": "1.000 J"
+      },
+      "answer": "C",
+      "explanation": "Usaha total dalam satu siklus tertutup sama dengan luas daerah trapesium yang dilingkupi siklus (positif karena arahnya searah jarum jam).<br>Sisi sejajar atas (BC) = 6 − 4 = 2 L, sisi sejajar bawah (AD) = 8 − 4 = 4 L, dan tinggi trapesium = (6 − 1) × 10<sup>5</sup> = 5 × 10<sup>5</sup> Pa.<br>W<sub>siklus</sub> = (1/2) × (2 + 4) × 10<sup>−3</sup> m<sup>3</sup> × 5 × 10<sup>5</sup> Pa = 3 × 500 = 1.500 J.<br>Nilai 1.000 J hanya menghitung luas persegi panjang dari 4 L ke 6 L, 2.000 J menghitung persegi panjang penuh dari 4 L ke 8 L, dan 1.900 J lupa mengurangkan usaha pemampatan D → A (400 J)."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "passage": "teks2",
+      "question": "Berdasarkan teks dan diagram, efisiensi siklus mesin dan kalor yang dilepaskan gas ke lingkungan pada lintasan C → D dan D → A berturut-turut adalah ....",
+      "options": {
+        "A": "75% dan 4.500 J",
+        "B": "25% dan 7.500 J",
+        "C": "25% dan 4.500 J",
+        "D": "33,3% dan 4.000 J"
+      },
+      "answer": "C",
+      "explanation": "Untuk satu siklus penuh, ΔU = 0 sehingga W<sub>siklus</sub> = Q<sub>masuk</sub> − Q<sub>keluar</sub>.<br>Efisiensi siklus: η = (W<sub>siklus</sub> / Q<sub>masuk</sub>) × 100% = (1.500 / 6.000) × 100% = 25%.<br>Kalor yang dilepaskan pada lintasan C → D dan D → A: Q<sub>keluar</sub> = Q<sub>masuk</sub> − W<sub>siklus</sub> = 6.000 − 1.500 = 4.500 J.<br>Nilai 75% keliru menghitung perbandingan kalor buang terhadap kalor masuk (Q<sub>keluar</sub>/Q<sub>masuk</sub>), 7.500 J keliru menjumlahkan Q<sub>masuk</sub> + W, dan 33,3% muncul jika usaha siklus keliru dihitung 2.000 J."
+    }
+  ]
+}
