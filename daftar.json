@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-22T14:13:28",
+  "generated": "2026-11-23T20:18:45",
   "kuis": [
     {
       "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah",
@@ -144,6 +144,42 @@
         "Asam Basa dan Garam"
       ],
       "path": "Kelas7/IPA/Asam Basa dan Garam/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Bagian-Bagian Sel dan Fungsinya",
+      "topic": "Teori Sel, Organel Sel, serta Perbedaan Sel Hewan dan Sel Tumbuhan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Bagian-Bagian Sel dan Fungsinya"
+      ],
+      "path": "Kelas7/IPA/Bagian-Bagian Sel dan Fungsinya/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Bagian-Bagian Sel dan Fungsinya (Paket 2)",
+      "topic": "Nukleus, Organel Sel Hewan, Plastida, serta Sel Prokariotik dan Eukariotik",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Bagian-Bagian Sel dan Fungsinya"
+      ],
+      "path": "Kelas7/IPA/Bagian-Bagian Sel dan Fungsinya/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Bagian-Bagian Sel dan Fungsinya (Paket 3)",
+      "topic": "Kerja Sama Organel, Sel Khusus, Tingkat Organisasi Kehidupan, dan Penerapan Konsep Sel",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Bagian-Bagian Sel dan Fungsinya"
+      ],
+      "path": "Kelas7/IPA/Bagian-Bagian Sel dan Fungsinya/soal_paket_3.json"
     },
     {
       "title": "IPA Kelas VII - Tabel Periodik Unsur",
