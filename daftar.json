@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T20:18:45",
+  "generated": "2026-11-30T20:53:54",
   "kuis": [
     {
       "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah",
@@ -648,6 +648,18 @@
         "Diagnostic Test"
       ],
       "path": "Kelas9/Matematika/DiagnosticTest/soal.json"
+    },
+    {
+      "title": "Matematika Kelas IX - Latihan Sumatif Akhir Semester 1",
+      "topic": "Bangun Ruang Sisi Datar, Bangun Ruang Sisi Lengkung, dan Transformasi Geometri",
+      "summary": "30 soal pilihan ganda dan 5 soal esai, mengikuti kisi-kisi Sumatif Akhir Semester 1. Alokasi waktu 120 menit. Nilai otomatis dihitung dari soal pilihan ganda; soal esai dicocokkan dengan kunci dan pedoman penskoran.",
+      "questions": 35,
+      "kelas": "Kelas 9",
+      "mapel": "Matematika",
+      "topik": [
+        "Latihan Sumatif Akhir Semester 1"
+      ],
+      "path": "Kelas9/Matematika/Latihan Sumatif Akhir Semester 1/soal.json"
     },
     {
       "title": "Matematika Kelas IX - Translasi",

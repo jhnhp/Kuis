@@ -43,6 +43,13 @@ function rich(t){
     .replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/&lt;(\/?)(b|i|u|em|strong|sub|sup|br|code|mark|small)\s*\/?&gt;/gi, '<$1$2>');
 }
+// teks ketikan siswa (jawaban esai): semua tag ditampilkan apa adanya
+const plain = t => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/* ---------- jenis soal: pilihan ganda atau esai ---------- */
+const isEssay = q => /^(esai|essay|uraian)$/i.test(q.type || '');
+const rubricOf = q => Array.isArray(q.rubric) ? q.rubric.map(r => typeof r === 'string' ? {text: r} : r) : [];
+const rubricMax = q => rubricOf(q).reduce((s, r) => s + (+r.score || 0), 0) || +q.max_score || 0;
 
 /* ---------- load ---------- */
 async function load(){
@@ -58,7 +65,8 @@ async function load(){
     document.title = (data.title || 'Kuis') + ' | Nalarin Kuis';
     $('s-title').textContent = data.topic || data.title || 'Kuis';
     $('s-sub').textContent = data.difficulty_summary || data.subtitle || 'Pastikan koneksi internet stabil sebelum mulai.';
-    $('s-count').textContent = data.total_questions + ' soal';
+    const nEsai = data.questions.filter(isEssay).length;
+    $('s-count').textContent = nEsai ? `${data.total_questions - nEsai} pilihan ganda · ${nEsai} esai` : data.total_questions + ' soal';
     setBack();
     try{ $('name').value = localStorage.getItem('nalarin:nama') || ''; }catch(e){}
     const saved = store.get();
@@ -187,6 +195,34 @@ function renderMedia(q){
   if(nx){ const b = baseOf(nx, idx + 1); if(b) loadImg(b); }
 }
 
+/* ---------- soal esai ---------- */
+function rubricHtml(q){
+  const r = rubricOf(q);
+  if(!r.length) return '';
+  const max = rubricMax(q);
+  return `<div class="rubric"><b>Pedoman penskoran${max ? ` · skor maksimal ${max}` : ''}</b><ol>${
+    r.map(x => `<li><span>${rich(x.text)}</span>${x.score != null ? `<em>${x.score}</em>` : ''}</li>`).join('')}</ol></div>`;
+}
+function renderEssay(q, box){
+  const w = document.createElement('div'); w.className = 'essay';
+  if(review){
+    const a = answers[idx];
+    w.innerHTML = `<div class="ans mine"><b>Jawabanmu</b>${a ? `<p>${plain(a)}</p>` : '<p class="none">Tidak dijawab</p>'}</div>
+      <div class="ans key"><b>Kunci jawaban</b><p>${rich(q.answer || '-')}</p></div>${rubricHtml(q)}`;
+  } else {
+    const t = document.createElement('textarea');
+    t.className = 'essay-in'; t.rows = 8; t.value = answers[idx] || '';
+    t.placeholder = 'Tulis jawabanmu di sini, lengkap dengan langkah penyelesaiannya…';
+    t.setAttribute('aria-label', 'Jawaban soal ' + (q.number || idx + 1));
+    const i = idx;
+    t.oninput = () => { answers[i] = t.value.trim() ? t.value : null; persist(); drawNav(); };
+    const s = document.createElement('small');
+    s.textContent = 'Jawaban tersimpan otomatis. Soal esai tidak dinilai otomatis; setelah mengumpulkan, cocokkan jawabanmu dengan kunci dan pedoman penskoran.';
+    w.append(t, s);
+  }
+  box.appendChild(w);
+}
+
 /* ---------- render ---------- */
 function render(){
   const q = data.questions[idx], N = data.total_questions;
@@ -198,8 +234,14 @@ function render(){
   $('qd').className = 'diff ' + (['mudah','sedang'].includes(d) ? d : 'sulit');
   $('qd').classList.toggle('hidden', !q.difficulty);
 
+  let qk = $('qk');
+  if(!qk){ qk = document.createElement('span'); qk.id = 'qk'; qk.className = 'diff kind'; $('qd').after(qk); }
+  qk.textContent = 'Esai';
+  qk.classList.toggle('hidden', !isEssay(q));
+
   const box = $('opts'); box.innerHTML = '';
-  Object.entries(q.options).forEach(([k, v]) => {
+  if(isEssay(q)) renderEssay(q, box);
+  else Object.entries(q.options || {}).forEach(([k, v]) => {
     const b = document.createElement('button');
     b.className = 'opt';
     b.innerHTML = `<span class="k">${k}</span><span class="t">${rich(v)}</span>`;
@@ -247,6 +289,7 @@ function drawNav(){
       c.setAttribute('aria-label', 'Soal ' + (i+1));
       if(review){
         if(answers[i] === null) c.classList.add('skip');
+        else if(isEssay(data.questions[i])) c.classList.add('esai');
         else c.classList.add(answers[i] === data.questions[i].answer ? 'ok' : 'no');
         if(i === idx) c.style.boxShadow = '0 0 0 2px var(--surface), 0 0 0 4px var(--brand)';
       } else {
@@ -261,7 +304,7 @@ function drawNav(){
   const nf = flags.filter(Boolean).length;
   $('cnt').textContent = $('cnt-m').textContent = `${done} / ${N}`;
   const st = review
-    ? `<span><i class="dot" style="background:var(--ok)"></i>Benar</span><span><i class="dot" style="background:var(--bad)"></i>Salah</span><span><i class="dot" style="background:var(--line-2)"></i>Kosong</span>`
+    ? `<span><i class="dot" style="background:var(--ok)"></i>Benar</span><span><i class="dot" style="background:var(--bad)"></i>Salah</span>${data.questions.some(isEssay) ? '<span><i class="dot" style="background:var(--accent)"></i>Esai</span>' : ''}<span><i class="dot" style="background:var(--line-2)"></i>Kosong</span>`
     : `<span>${N - done} belum dijawab</span>${nf ? `<span><i class="dot" style="background:var(--flag)"></i>${nf} ragu-ragu</span>` : ''}`;
   $('stats').innerHTML = $('stats-m').innerHTML = st;
   $('bar').style.width = (review ? (idx+1)/N : done/N) * 100 + '%';
@@ -305,14 +348,15 @@ $('c-yes').onclick = submit;
 
 /* keyboard (desktop) */
 document.addEventListener('keydown', e => {
-  if($('quiz').classList.contains('hidden') || e.target.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
+  if($('quiz').classList.contains('hidden') || /^(INPUT|TEXTAREA)$/.test(e.target.tagName) || e.metaKey || e.ctrlKey) return;
   if(!$('confirm').classList.contains('hidden') || !$('alert').classList.contains('hidden')) return;
   const k = e.key.toUpperCase();
   if(e.key === 'ArrowRight') go(idx + 1);
   else if(e.key === 'ArrowLeft') go(idx - 1);
   else if(k === 'F' && !review){ flags[idx] = !flags[idx]; persist(); render(); }
-  else if(!review && Object.keys(data.questions[idx].options).includes(k)) choose(k);
-  else if(!review && /^[1-9]$/.test(k)){ const keys = Object.keys(data.questions[idx].options); if(keys[+k-1]) choose(keys[+k-1]); }
+  else if(review || isEssay(data.questions[idx])) return;
+  else if(Object.keys(data.questions[idx].options || {}).includes(k)) choose(k);
+  else if(/^[1-9]$/.test(k)){ const keys = Object.keys(data.questions[idx].options || {}); if(keys[+k-1]) choose(keys[+k-1]); }
 });
 
 /* ---------- submit ---------- */
@@ -321,22 +365,31 @@ function submit(){
   clearInterval(timerId);
   const s = Math.floor((Date.now() - startedAt) / 1000);
   const durasi = `${Math.floor(s/60)} menit ${s%60} detik`;
-  let benar = 0, kosong = 0;
+  // Nilai dihitung dari soal pilihan ganda saja; soal esai dikirim apa adanya untuk dinilai terpisah.
+  let benar = 0, kosong = 0, nPG = 0, nEsai = 0, esaiIsi = 0;
   const detail = data.questions.map((q, i) => {
-    const a = answers[i], ok = a === q.answer;
-    if(ok) benar++; if(a === null) kosong++;
+    const a = answers[i];
+    if(isEssay(q)){ nEsai++; if(a !== null) esaiIsi++; return { jawaban: a || '-', benar: null, esai: true }; }
+    const ok = a === q.answer;
+    nPG++; if(ok) benar++; if(a === null) kosong++;
     return { jawaban: a || '-', benar: ok };
   });
-  const N = data.total_questions;
-  const skor = Number(((benar / N) * 100).toFixed(1));
+  const skor = nPG ? Number(((benar / nPG) * 100).toFixed(1)) : null;
   doneAt = new Date();
-  lastPayload = { nama: name, topik: data.topic || data.title || 'Nalarin Quiz', durasi, skor, benar, salah: N - benar, detailJawaban: detail };
+  lastPayload = { nama: name, topik: data.topic || data.title || 'Nalarin Quiz', durasi, skor: skor == null ? '' : skor, benar, salah: nPG - benar, detailJawaban: detail };
+  if(nEsai) Object.assign(lastPayload, { esai: nEsai, esaiDijawab: esaiIsi });
 
-  $('r-head').textContent = skor >= 85 ? 'Luar biasa!' : skor >= 70 ? 'Kerja bagus!' : skor >= 50 ? 'Lumayan, terus berlatih!' : 'Ayo pelajari lagi!';
-  $('r-score').textContent = skor;
-  $('ring').style.setProperty('--p', skor);
-  $('r-ok').textContent = benar; $('r-no').textContent = N - benar - kosong; $('r-skip').textContent = kosong;
+  $('r-head').textContent = skor == null ? 'Jawaban terkumpul!' : skor >= 85 ? 'Luar biasa!' : skor >= 70 ? 'Kerja bagus!' : skor >= 50 ? 'Lumayan, terus berlatih!' : 'Ayo pelajari lagi!';
+  $('r-score').textContent = skor == null ? '–' : skor;
+  $('ring').style.setProperty('--p', skor || 0);
+  $('r-ok').textContent = benar; $('r-no').textContent = nPG - benar - kosong; $('r-skip').textContent = kosong;
   $('r-sub').textContent = `${name} · selesai dalam ${durasi}`;
+  let note = $('r-esai');
+  if(!note){ note = document.createElement('p'); note.id = 'r-esai'; note.className = 'res-note'; $('save').before(note); }
+  note.textContent = nEsai
+    ? (nPG ? `Nilai dihitung dari ${nPG} soal pilihan ganda. ` : '') + `${nEsai} soal esai (${esaiIsi} dijawab) dinilai terpisah: buka pembahasan untuk mencocokkan jawabanmu dengan kunci dan pedoman penskoran.`
+    : '';
+  note.classList.toggle('hidden', !nEsai);
   show('result');
   $('timer').classList.add('hidden');
   save();

@@ -18,8 +18,10 @@ const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&':'&amp;
 // Satu blok = satu potongan yang tidak dipisah antarhalaman.
 async function buildReport(){
   const qs = data.questions, N = data.total_questions, P = lastPayload;
-  const st = i => answers[i] === null ? 'skip' : answers[i] === qs[i].answer ? 'ok' : 'no';
-  const kosong = answers.filter(a => a === null).length;
+  const st = i => answers[i] === null ? 'skip' : isEssay(qs[i]) ? 'esai' : answers[i] === qs[i].answer ? 'ok' : 'no';
+  const pg = qs.map((q, i) => i).filter(i => !isEssay(qs[i]));
+  const kosong = pg.filter(i => answers[i] === null).length;
+  const nEsai = N - pg.length;
   const blocks = [];
   blocks.push(`<div class="rp-head">
     <div class="rp-brand"><img src="Assets/Nalarin/web/wordmark-kuis-blue.png" alt=""><span class="k">Laporan hasil kuis</span></div>
@@ -31,12 +33,13 @@ async function buildReport(){
       <span>Durasi</span><b>${esc(P.durasi)}</b>
     </div>
     <div class="rp-sum">
-      <div class="s"><b>${P.skor}</b>Nilai</div>
+      <div class="s"><b>${P.skor === '' ? '–' : P.skor}</b>Nilai</div>
       <div class="a"><b>${P.benar}</b>Benar</div>
-      <div class="b"><b>${N - P.benar - kosong}</b>Salah</div>
+      <div class="b"><b>${pg.length - P.benar - kosong}</b>Salah</div>
       <div class="c"><b>${kosong}</b>Kosong</div>
     </div>
     <div class="rp-grid">${qs.map((q, i) => `<i class="rp-${st(i)}">${q.number || i + 1}</i>`).join('')}</div>
+    ${nEsai ? `<p class="rp-note">${pg.length ? `Nilai dihitung dari ${pg.length} soal pilihan ganda. ` : ''}${nEsai} soal esai (biru) dinilai terpisah dengan kunci dan pedoman penskoran di bawah.</p>` : ''}
   </div>`);
 
   const imgs = await Promise.all(qs.map((q, i) => { const b = baseOf(q, i); return b ? loadImg(b) : null; }));
@@ -52,15 +55,19 @@ async function buildReport(){
         ${pimg ? `<img src="${esc(pimg)}" alt="" style="max-width:100%;max-height:260px;display:block;margin:0 auto 8px">` : ''}
         ${paras.map(t => `<p>${rich(t)}</p>`).join('')}</div>`);
     }
-    const opts = Object.entries(q.options).map(([k, v]) => {
+    const opts = isEssay(q)
+      ? `<div class="rp-a"><b>Jawabanmu</b>${answers[i] ? `<p>${plain(answers[i])}</p>` : '<p class="none">Tidak dijawab</p>'}</div>
+         <div class="rp-a key"><b>Kunci jawaban</b><p>${rich(q.answer || '-')}</p></div>
+         ${rubricOf(q).length ? `<div class="rp-rub"><b>Pedoman penskoran${rubricMax(q) ? ` · skor maksimal ${rubricMax(q)}` : ''}</b><ol>${rubricOf(q).map(r => `<li>${r.score != null ? `<em>${esc(r.score)}</em>` : ''}${rich(r.text)}</li>`).join('')}</ol></div>` : ''}`
+      : Object.entries(q.options || {}).map(([k, v]) => {
       const mine = answers[i] === k, key = k === q.answer;
       const cls = key ? 'right' : mine ? 'wrong' : '';
       const tag = key ? (mine ? 'Jawabanmu · benar' : 'Kunci') : mine ? 'Jawabanmu' : '';
       return `<div class="rp-o ${cls}"><span class="l">${esc(k)}</span><span class="t">${rich(v)}</span>${tag ? `<small>${tag}</small>` : ''}</div>`;
     }).join('');
-    const label = {ok: ['Benar', '#0b9a6a'], no: ['Salah', '#e0344b'], skip: ['Tidak dijawab', '#8a91ad']}[s];
+    const label = {ok: ['Benar', '#0b9a6a'], no: ['Salah', '#e0344b'], skip: ['Tidak dijawab', '#8a91ad'], esai: ['Esai', '#2447f9']}[s];
     blocks.push(`<div class="rp-q">
-      <div class="rp-qh"><strong>Soal ${q.number || i + 1}</strong>${q.difficulty ? `<em>${esc(q.difficulty)}</em>` : ''}${p ? `<em>· ${esc(p.title || 'Teks bacaan')}</em>` : ''}
+      <div class="rp-qh"><strong>Soal ${q.number || i + 1}</strong>${isEssay(q) && s !== 'esai' ? '<em>Esai</em>' : ''}${q.difficulty ? `<em>${esc(q.difficulty)}</em>` : ''}${p ? `<em>· ${esc(p.title || 'Teks bacaan')}</em>` : ''}
         <span class="rp-st" style="background:${label[1]}">${label[0]}</span></div>
       ${imgs[i] ? `<img src="${esc(imgs[i])}" alt="">` : ''}
       <div class="rp-qt">${rich(q.question)}</div>

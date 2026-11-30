@@ -84,6 +84,7 @@ Browser tidak bisa membaca isi folder sendiri, jadi `daftar.json` perlu dibuat u
    - `SoalTeks/`: soal teks biasa
    - `SoalBergambar/`: soal dengan gambar
    - `SoalBahasa/`: teks bacaan bersama, gambar opsional
+   - `SoalEsai/`: campuran pilihan ganda dan esai (lihat bagian Soal esai)
 3. Jika ada gambar, taruh di `gambar/` di sebelah file soal, lalu tulis `"image": "nama-file.png"` pada soal yang memakainya.
 4. Perbarui daftar:
 
@@ -163,11 +164,40 @@ Folder berawalan `_` atau `.` selalu dilewati. Untuk menyembunyikan kuis yang be
 | `questions[].image` | tidak | Nama file gambar di folder `gambar/` (lihat bagian Gambar) |
 | `questions[].difficulty` | tidak | `Mudah`, `Sedang`, atau `Sulit` |
 | `questions[].question` | ya | Teks soal |
-| `questions[].options` | ya | Pilihan jawaban. Kuncinya bebas (A–D, boleh lebih) |
-| `questions[].answer` | ya | Harus sama persis dengan salah satu kunci di `options` |
+| `questions[].type` | tidak | `"esai"` (atau `"uraian"`) untuk soal esai. Kosongkan untuk pilihan ganda |
+| `questions[].options` | ya (PG) | Pilihan jawaban. Kuncinya bebas (A–D, boleh lebih). Tidak dipakai di soal esai |
+| `questions[].answer` | ya | PG: sama persis dengan salah satu kunci di `options`. Esai: teks kunci jawaban |
+| `questions[].rubric` | tidak | Esai saja: pedoman penskoran, daftar `{"text": ..., "score": angka}` |
 | `questions[].explanation` | tidak | Pembahasan di mode review |
 
 **Format teks.** Semua teks (soal, pilihan, pembahasan, teks bacaan) menerima tag dasar `<b> <i> <u> <em> <strong> <sub> <sup> <br> <code> <mark> <small>`. Tag lain ditampilkan apa adanya sebagai teks, sehingga simbol seperti `a < b` aman ditulis langsung. Entitas HTML seperti `&lt;` dan `&amp;` tetap berfungsi. Baris baru (`\n`) dihormati.
+
+## Soal esai
+
+Soal esai ditulis di `questions` seperti soal biasa, dengan `"type": "esai"` dan tanpa `options`. Satu kuis boleh mencampur pilihan ganda dan esai.
+
+```json
+{
+  "number": 31,
+  "type": "esai",
+  "difficulty": "Sedang",
+  "question": "Limas segi empat beraturan, sisi alas 16 cm, tinggi sisi tegak 17 cm.\na. Hitunglah luas alas.\nb. Tentukan luas permukaan limas.",
+  "answer": "a. 256 cm²\nb. 256 + 544 = 800 cm²",
+  "rubric": [
+    { "text": "Menghitung luas alas 16 × 16 = 256 cm²", "score": 2 },
+    { "text": "Menghitung luas sisi tegak 4 × ½ × 16 × 17 = 544 cm²", "score": 2 },
+    { "text": "Luas permukaan 800 cm²", "score": 1 }
+  ],
+  "explanation": "Pembahasan langkah demi langkah ..."
+}
+```
+
+- Siswa menjawab di kotak teks. Jawaban tersimpan otomatis dan ikut dipulihkan saat halaman dimuat ulang. Pintasan keyboard tidak aktif saat mengetik.
+- Esai **tidak dinilai otomatis**. Nilai di halaman hasil dihitung dari soal pilihan ganda saja, disertai keterangan berapa soal esai yang dijawab. Kuis yang seluruhnya esai menampilkan "–" sebagai nilai.
+- Di mode pembahasan, soal esai menampilkan jawaban siswa, kunci jawaban (`answer`), pedoman penskoran (`rubric`, skor maksimal dijumlahkan otomatis), dan pembahasan. Di panel nomor soal, esai yang dijawab berwarna biru.
+- Laporan PDF memuat jawaban esai siswa, kunci, dan pedoman penskoran. Soal PDF memisahkan "A. Pilihan Ganda" dan "B. Esai", dan soal esai mendapat kotak jawaban bergaris.
+- Ke spreadsheet, jawaban esai dikirim sebagai teks dengan `"benar": null, "esai": true`, ditambah kolom `esai` (jumlah soal esai) dan `esaiDijawab`. `benar` dan `salah` hanya menghitung pilihan ganda.
+- Kolom `type` lain (misalnya `"Hitungan"` atau `"Teori"` di kuis lama) tetap dianggap pilihan ganda.
 
 ## Gambar
 
@@ -189,6 +219,7 @@ Contoh:
 - Gambar yang sama boleh dipakai oleh beberapa soal.
 - Jika file yang disebut tidak ditemukan, muncul kotak merah berisi nama file yang dicari, supaya salah ketik mudah ketahuan.
 - Gunakan ekstensi huruf kecil, karena GitHub Pages membedakan huruf besar dan kecil.
+- Untuk SVG, tulis `width` dan `height` di tag `<svg>` (selain `viewBox`). Tanpa ukuran itu, gambar terpotong di laporan PDF dan soal PDF.
 - Gambar bisa diketuk atau diklik untuk diperbesar (tutup dengan ketuk lagi atau `Esc`).
 - Gambar soal berikutnya dimuat lebih dulu agar perpindahan soal terasa cepat.
 
@@ -245,7 +276,7 @@ Nilai dikirim ke Google Apps Script lewat konstanta `SCRIPT_URL` di baris pertam
 }
 ```
 
-Skor = jumlah benar ÷ total soal × 100. Soal kosong dicatat `"-"` dan dihitung salah. Jika pengiriman gagal, layar hasil menampilkan tombol **coba kirim lagi**.
+Skor = jumlah benar ÷ total soal pilihan ganda × 100 (soal esai tidak ikut dihitung, lihat bagian Soal esai). Soal kosong dicatat `"-"` dan dihitung salah. Jika pengiriman gagal, layar hasil menampilkan tombol **coba kirim lagi**.
 
 ## Fitur siswa
 

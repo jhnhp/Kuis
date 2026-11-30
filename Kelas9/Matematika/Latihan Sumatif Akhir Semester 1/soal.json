@@ -1,0 +1,567 @@
+{
+  "title": "Matematika Kelas IX - Latihan Sumatif Akhir Semester 1",
+  "topic": "Bangun Ruang Sisi Datar, Bangun Ruang Sisi Lengkung, dan Transformasi Geometri",
+  "subtitle": "30 Pilihan Ganda dan 5 Esai",
+  "difficulty_summary": "30 soal pilihan ganda dan 5 soal esai, mengikuti kisi-kisi Sumatif Akhir Semester 1. Alokasi waktu 120 menit. Nilai otomatis dihitung dari soal pilihan ganda; soal esai dicocokkan dengan kunci dan pedoman penskoran.",
+  "total_questions": 35,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Sebuah bangun ruang memiliki dua sisi yang sejajar dan kongruen berbentuk segi enam, sedangkan sisi-sisi tegaknya berbentuk persegi panjang. Bangun ruang tersebut adalah ....",
+      "options": {
+        "A": "Limas segi enam",
+        "B": "Prisma segi enam",
+        "C": "Balok",
+        "D": "Limas segitiga"
+      },
+      "answer": "B",
+      "explanation": "Prisma memiliki sepasang sisi (alas dan tutup) yang sejajar dan kongruen, dengan sisi tegak berbentuk persegi panjang. Karena alasnya segi enam, bangun itu adalah prisma segi enam.<br>Limas hanya punya satu alas dan sisi tegaknya segitiga, sedangkan balok beralas persegi panjang."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Banyak rusuk dan banyak titik sudut prisma segi lima berturut-turut adalah ....",
+      "options": {
+        "A": "15 dan 10",
+        "B": "10 dan 15",
+        "C": "15 dan 7",
+        "D": "10 dan 7"
+      },
+      "answer": "A",
+      "explanation": "Prisma segi-n memiliki 3n rusuk, 2n titik sudut, dan (n + 2) sisi.<br>Untuk n = 5: rusuk = 3 × 5 = 15 dan titik sudut = 2 × 5 = 10.<br>Angka 7 adalah banyak sisinya, bukan titik sudut."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "image": "03-jaring.svg",
+      "question": "Perhatikan empat rangkaian persegi berikut.\nRangkaian persegi yang merupakan jaring-jaring kubus adalah ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (4)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "B",
+      "explanation": "Rangkaian (1) dan (3) berbentuk 1–4–1: empat persegi berjajar menjadi sisi tegak, satu persegi di atas dan satu di bawah menjadi tutup dan alas.<br>Pada (2), dua persegi berada di sisi yang sama sehingga keduanya menumpuk menjadi tutup dan alas tidak ada. Pada (4), persegi panjang 2 × 3 tidak dapat dilipat menjadi kubus karena ada sisi yang bertumpuk."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Pernyataan yang benar tentang limas segi empat adalah ....",
+      "options": {
+        "A": "Memiliki 8 titik sudut",
+        "B": "Semua sisinya berbentuk segitiga",
+        "C": "Memiliki dua sisi yang sejajar",
+        "D": "Memiliki 5 sisi, 8 rusuk, dan 5 titik sudut"
+      },
+      "answer": "D",
+      "explanation": "Limas segi empat memiliki 1 alas segi empat dan 4 sisi tegak segitiga, sehingga ada 5 sisi, 4 + 4 = 8 rusuk, dan 4 + 1 = 5 titik sudut.<br>Alasnya segi empat (bukan segitiga), dan limas tidak memiliki sisi yang sejajar. Delapan titik sudut adalah ciri balok atau kubus."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Sebuah kubus memiliki panjang rusuk 9 cm. Luas permukaan kubus tersebut adalah ....",
+      "options": {
+        "A": "324 cm²",
+        "B": "486 cm²",
+        "C": "729 cm²",
+        "D": "972 cm²"
+      },
+      "answer": "B",
+      "explanation": "Luas permukaan kubus = 6s² = 6 × 9² = 6 × 81 = 486 cm².<br>324 cm² hanya 4 sisi, 729 cm³ adalah volumenya, dan 972 cm² menghitung 12 sisi."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Pak Darto akan mengecat seluruh permukaan luar sebuah peti kayu tertutup berbentuk balok berukuran 120 cm × 60 cm × 50 cm. Satu kaleng cat cukup untuk 1,5 m² permukaan. Banyak kaleng cat paling sedikit yang harus dibeli adalah ....",
+      "options": {
+        "A": "2 kaleng",
+        "B": "3 kaleng",
+        "C": "4 kaleng",
+        "D": "5 kaleng"
+      },
+      "answer": "B",
+      "explanation": "Luas permukaan = 2(pl + pt + lt) = 2(120 × 60 + 120 × 50 + 60 × 50) = 2(7.200 + 6.000 + 3.000) = 32.400 cm² = 3,24 m².<br>Banyak kaleng = 3,24 : 1,5 = 2,16. Karena cat harus cukup, dibulatkan ke atas menjadi 3 kaleng.<br>Jawaban 2 kaleng muncul jika 2,16 dibulatkan ke bawah, padahal 2 kaleng hanya cukup untuk 3 m²."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Alas sebuah prisma berbentuk segitiga siku-siku dengan panjang sisi miring 13 cm dan salah satu sisi siku-sikunya 5 cm. Jika tinggi prisma 15 cm, volume prisma tersebut adalah ....",
+      "options": {
+        "A": "450 cm³",
+        "B": "487,5 cm³",
+        "C": "900 cm³",
+        "D": "975 cm³"
+      },
+      "answer": "A",
+      "explanation": "Sisi siku-siku lainnya = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.<br>Luas alas = ½ × 5 × 12 = 30 cm², sehingga volume = 30 × 15 = 450 cm³.<br>900 cm³ lupa mengalikan ½, sedangkan 487,5 dan 975 cm³ memakai sisi miring 13 cm sebagai sisi siku-siku."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Bu Rina membuat 20 lilin aromaterapi berbentuk limas dengan alas persegi berukuran 6 cm dan tinggi 8 cm. Volume bahan lilin yang dibutuhkan seluruhnya adalah ....",
+      "options": {
+        "A": "960 cm³",
+        "B": "1.920 cm³",
+        "C": "2.880 cm³",
+        "D": "5.760 cm³"
+      },
+      "answer": "B",
+      "explanation": "Volume satu limas = ⅓ × luas alas × tinggi = ⅓ × 6² × 8 = ⅓ × 36 × 8 = 96 cm³.<br>Volume 20 lilin = 20 × 96 = 1.920 cm³.<br>5.760 cm³ lupa mengalikan ⅓, sedangkan 2.880 cm³ memakai ½ sebagai pengganti ⅓."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebuah limas persegi memiliki panjang sisi alas 10 cm dan tinggi limas 12 cm. Luas permukaan limas tersebut adalah ....",
+      "options": {
+        "A": "260 cm²",
+        "B": "340 cm²",
+        "C": "360 cm²",
+        "D": "620 cm²"
+      },
+      "answer": "C",
+      "explanation": "Tinggi sisi tegak dihitung dari tinggi limas dan setengah sisi alas: √(12² + 5²) = √169 = 13 cm.<br>Luas permukaan = luas alas + 4 × luas segitiga = 10² + 4 × (½ × 10 × 13) = 100 + 260 = 360 cm².<br>340 cm² memakai tinggi limas (12 cm) sebagai tinggi segitiga, 260 cm² lupa luas alas, dan 620 cm² lupa mengalikan ½."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Volume sebuah kubus adalah 512 cm³. Luas permukaan kubus tersebut adalah ....",
+      "options": {
+        "A": "192 cm²",
+        "B": "256 cm²",
+        "C": "384 cm²",
+        "D": "512 cm²"
+      },
+      "answer": "C",
+      "explanation": "Panjang rusuk s = ∛512 = 8 cm, karena 8 × 8 × 8 = 512.<br>Luas permukaan = 6s² = 6 × 64 = 384 cm².<br>256 cm² hanya 4 sisi dan 192 cm² hanya 3 sisi."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sulit",
+      "question": "Sebuah bak penampungan air berbentuk prisma tegak dengan alas segitiga siku-siku. Panjang kedua sisi siku-sikunya 60 cm dan 80 cm, sedangkan tinggi prisma 2 m. Bak yang kosong diisi air dengan debit 12 liter per menit. Waktu yang diperlukan hingga bak terisi penuh adalah ....",
+      "options": {
+        "A": "40 menit",
+        "B": "80 menit",
+        "C": "400 menit",
+        "D": "800 menit"
+      },
+      "answer": "A",
+      "explanation": "Samakan satuan: tinggi prisma 2 m = 200 cm.<br>Volume = ½ × 60 × 80 × 200 = 480.000 cm³. Karena 1 liter = 1.000 cm³, volumenya 480 liter.<br>Waktu = 480 : 12 = 40 menit.<br>80 menit lupa mengalikan ½, sedangkan 400 dan 800 menit muncul dari kesalahan konversi cm³ ke liter."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sulit",
+      "question": "Perbandingan panjang rusuk dua buah kubus adalah 2 : 3. Selisih volume kedua kubus adalah 152 cm³. Volume kubus yang lebih besar adalah ....",
+      "options": {
+        "A": "64 cm³",
+        "B": "216 cm³",
+        "C": "304 cm³",
+        "D": "456 cm³"
+      },
+      "answer": "B",
+      "explanation": "Jika rusuk berbanding 2 : 3, volume berbanding 2³ : 3³ = 8 : 27.<br>Misalkan volume 8k dan 27k. Selisihnya 19k = 152, jadi k = 8.<br>Volume kubus besar = 27 × 8 = 216 cm³ (rusuknya 6 cm), dan kubus kecil 64 cm³ (rusuknya 4 cm).<br>456 cm³ muncul jika perbandingan volume dianggap sama dengan perbandingan rusuk 2 : 3."
+    },
+    {
+      "number": 13,
+      "difficulty": "Mudah",
+      "image": "13-lingkaran.svg",
+      "question": "Perhatikan lingkaran berpusat di O berikut.\nDaerah yang diarsir, yaitu daerah yang dibatasi oleh tali busur AB dan busur AB, disebut ....",
+      "options": {
+        "A": "Juring",
+        "B": "Apotema",
+        "C": "Busur",
+        "D": "Tembereng"
+      },
+      "answer": "D",
+      "explanation": "Tembereng adalah daerah yang dibatasi tali busur dan busur di depannya.<br>Juring dibatasi dua jari-jari (OA dan OB) dan busur, apotema adalah ruas garis dari pusat yang tegak lurus tali busur, dan busur adalah bagian keliling lingkaran (berupa garis lengkung, bukan daerah)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Mudah",
+      "question": "Sebuah lingkaran memiliki jari-jari 35 cm. Dengan π = 22/7, keliling lingkaran tersebut adalah ....",
+      "options": {
+        "A": "220 cm",
+        "B": "440 cm",
+        "C": "1.925 cm",
+        "D": "3.850 cm"
+      },
+      "answer": "A",
+      "explanation": "Keliling = 2πr = 2 × 22/7 × 35 = 2 × 22 × 5 = 220 cm.<br>440 cm memakai 4πr, sedangkan 3.850 adalah luas lingkaran (πr²) dan 1.925 adalah setengahnya."
+    },
+    {
+      "number": 15,
+      "difficulty": "Mudah",
+      "question": "Sebuah kerucut memiliki jari-jari alas 9 cm dan tinggi 12 cm. Panjang garis pelukis kerucut tersebut adalah ....",
+      "options": {
+        "A": "3 cm",
+        "B": "√63 cm",
+        "C": "15 cm",
+        "D": "21 cm"
+      },
+      "answer": "C",
+      "explanation": "Garis pelukis s, jari-jari r, dan tinggi t membentuk segitiga siku-siku dengan s sebagai sisi miring.<br>s = √(r² + t²) = √(81 + 144) = √225 = 15 cm.<br>√63 cm muncul dari pengurangan 144 − 81, sedangkan 3 cm dan 21 cm hanya mengurangkan atau menjumlahkan r dan t."
+    },
+    {
+      "number": 16,
+      "difficulty": "Mudah",
+      "question": "Sebuah bola memiliki jari-jari 21 cm. Dengan π = 22/7, volume bola tersebut adalah ....",
+      "options": {
+        "A": "5.544 cm³",
+        "B": "9.702 cm³",
+        "C": "38.808 cm³",
+        "D": "116.424 cm³"
+      },
+      "answer": "C",
+      "explanation": "Volume bola = 4/3 πr³ = 4/3 × 22/7 × 21 × 21 × 21 = 4 × 22 × 3 × 21 × 7 = 38.808 cm³.<br>5.544 adalah luas permukaan bola (4πr²), 9.702 memakai ⅓πr³, dan 116.424 lupa membagi 3."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "question": "Sebuah lingkaran memiliki jari-jari 21 cm. Dengan π = 22/7, panjang busur di hadapan sudut pusat 120° adalah ....",
+      "options": {
+        "A": "22 cm",
+        "B": "33 cm",
+        "C": "44 cm",
+        "D": "462 cm"
+      },
+      "answer": "C",
+      "explanation": "Panjang busur = (sudut pusat/360°) × 2πr = (120/360) × 2 × 22/7 × 21 = ⅓ × 132 = 44 cm.<br>22 cm memakai πr (bukan 2πr), 33 cm memakai pecahan ¼, dan 462 adalah luas juringnya (dalam cm²)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sedang",
+      "question": "Sebuah alat penyiram rumput berputar dan menyemprotkan air sejauh 10,5 m sehingga daerah yang terkena air berbentuk juring dengan sudut pusat 240°. Dengan π = 22/7, luas rumput yang terkena air adalah ....",
+      "options": {
+        "A": "44 m²",
+        "B": "115,5 m²",
+        "C": "173,25 m²",
+        "D": "231 m²"
+      },
+      "answer": "D",
+      "explanation": "Luas juring = (240/360) × πr² = ⅔ × 22/7 × 10,5 × 10,5 = ⅔ × 346,5 = 231 m².<br>173,25 m² adalah setengah lingkaran, 115,5 m² memakai ⅓, dan 44 adalah panjang busurnya (dalam m)."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "question": "Sebuah ember berbentuk tabung tanpa tutup memiliki diameter 28 cm dan tinggi 30 cm. Dengan π = 22/7, luas bahan yang diperlukan untuk membuat ember tersebut adalah ....",
+      "options": {
+        "A": "3.256 cm²",
+        "B": "3.872 cm²",
+        "C": "5.280 cm²",
+        "D": "18.480 cm²"
+      },
+      "answer": "A",
+      "explanation": "Jari-jari r = 28 : 2 = 14 cm. Tabung tanpa tutup terdiri dari alas dan selimut.<br>Luas = πr² + 2πrt = 22/7 × 14 × 14 + 2 × 22/7 × 14 × 30 = 616 + 2.640 = 3.256 cm².<br>3.872 cm² masih menghitung tutup, 5.280 cm² memakai diameter sebagai jari-jari, dan 18.480 adalah volumenya."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sedang",
+      "question": "Sebuah cone es krim berbentuk kerucut memiliki diameter 7 cm dan tinggi 12 cm. Dengan π = 22/7, banyak es krim yang dapat mengisi penuh cone tersebut adalah ....",
+      "options": {
+        "A": "77 mL",
+        "B": "154 mL",
+        "C": "462 mL",
+        "D": "616 mL"
+      },
+      "answer": "B",
+      "explanation": "Jari-jari r = 3,5 cm. Volume = ⅓ × πr² × t = ⅓ × 22/7 × 3,5 × 3,5 × 12 = ⅓ × 38,5 × 12 = 154 cm³ = 154 mL (1 cm³ = 1 mL).<br>462 mL lupa mengalikan ⅓, sedangkan 616 mL memakai diameter 7 cm sebagai jari-jari."
+    },
+    {
+      "number": 21,
+      "difficulty": "Sulit",
+      "question": "Ani mengisi penuh sebuah wadah kerucut dengan air, lalu menuangkan seluruh airnya ke wadah tabung yang kosong. Jari-jari dan tinggi kedua wadah sama, dan tinggi tabung 24 cm. Ani melakukan hal itu sebanyak dua kali. Tinggi air di dalam tabung sekarang adalah ....",
+      "options": {
+        "A": "8 cm",
+        "B": "12 cm",
+        "C": "16 cm",
+        "D": "18 cm"
+      },
+      "answer": "C",
+      "explanation": "Jika jari-jari dan tingginya sama, volume kerucut = ⅓ volume tabung.<br>Sekali tuang, air di tabung setinggi ⅓ × 24 = 8 cm. Dua kali tuang, tingginya 2 × 8 = 16 cm.<br>8 cm hanya untuk satu kali tuang, dan 12 cm menganggap volume kerucut setengah volume tabung."
+    },
+    {
+      "number": 22,
+      "difficulty": "Mudah",
+      "image": "22-transformasi.svg",
+      "question": "Perhatikan gambar berikut. Bangun II adalah bayangan bangun I dengan titik P sebagai pusat.\nJenis transformasi yang memetakan bangun I ke bangun II adalah ....",
+      "options": {
+        "A": "Translasi",
+        "B": "Refleksi",
+        "C": "Rotasi",
+        "D": "Dilatasi"
+      },
+      "answer": "D",
+      "explanation": "Bangun II memiliki bentuk yang sama dengan bangun I, tetapi ukurannya lebih besar, dan setiap titik bayangan terletak pada garis yang melalui pusat P. Ini adalah ciri dilatasi (perbesaran).<br>Translasi, refleksi, dan rotasi tidak mengubah ukuran bangun."
+    },
+    {
+      "number": 23,
+      "difficulty": "Mudah",
+      "image": "23-translasi.svg",
+      "question": "Perhatikan gambar berikut. Segitiga A′B′C′ adalah bayangan segitiga ABC oleh suatu translasi.\nVektor translasi tersebut adalah ....",
+      "options": {
+        "A": "(5, −3)",
+        "B": "(−5, 3)",
+        "C": "(3, −5)",
+        "D": "(5, 3)"
+      },
+      "answer": "A",
+      "explanation": "Dari gambar, A(−4, 2) dipetakan ke A′(1, −1).<br>Vektor translasi = (1 − (−4), −1 − 2) = (5, −3), artinya bergeser 5 satuan ke kanan dan 3 satuan ke bawah.<br>(−5, 3) adalah arah sebaliknya (dari A′ ke A), dan (3, −5) menukar komponen x dan y."
+    },
+    {
+      "number": 24,
+      "difficulty": "Mudah",
+      "question": "Bayangan titik P(4, −7) oleh refleksi terhadap garis y = x adalah ....",
+      "options": {
+        "A": "(−4, 7)",
+        "B": "(7, −4)",
+        "C": "(4, 7)",
+        "D": "(−7, 4)"
+      },
+      "answer": "D",
+      "explanation": "Refleksi terhadap garis y = x menukar koordinat: (x, y) → (y, x).<br>P(4, −7) → P′(−7, 4).<br>(4, 7) adalah refleksi terhadap sumbu-x, dan (7, −4) adalah refleksi terhadap garis y = −x."
+    },
+    {
+      "number": 25,
+      "difficulty": "Mudah",
+      "question": "Dua bangun datar dikatakan kongruen jika ....",
+      "options": {
+        "A": "Bentuknya sama, tetapi ukurannya boleh berbeda",
+        "B": "Sisi-sisi yang bersesuaian sama panjang dan sudut-sudut yang bersesuaian sama besar",
+        "C": "Sudut-sudut yang bersesuaian sama besar, tetapi sisinya boleh berbeda",
+        "D": "Keliling kedua bangun sama"
+      },
+      "answer": "B",
+      "explanation": "Dua bangun kongruen jika bentuk dan ukurannya sama, yaitu semua sisi yang bersesuaian sama panjang dan semua sudut yang bersesuaian sama besar, sehingga satu bangun tepat menutupi bangun lainnya.<br>Bentuk sama dengan ukuran berbeda adalah syarat sebangun, bukan kongruen. Keliling yang sama juga tidak menjamin kongruen."
+    },
+    {
+      "number": 26,
+      "difficulty": "Mudah",
+      "question": "Bayangan titik Q(3, 5) oleh rotasi 90° searah jarum jam dengan pusat O(0, 0) adalah ....",
+      "options": {
+        "A": "(5, −3)",
+        "B": "(−5, 3)",
+        "C": "(−3, −5)",
+        "D": "(−5, −3)"
+      },
+      "answer": "A",
+      "explanation": "Rotasi 90° searah jarum jam (−90°) dengan pusat O: (x, y) → (y, −x).<br>Q(3, 5) → Q′(5, −3).<br>(−5, 3) adalah hasil rotasi 90° berlawanan arah jarum jam, dan (−3, −5) adalah hasil rotasi 180°."
+    },
+    {
+      "number": 27,
+      "difficulty": "Sedang",
+      "question": "Titik R(3, −1) didilatasi dengan pusat P(1, 2) dan faktor skala 3. Bayangan titik R adalah ....",
+      "options": {
+        "A": "(9, −3)",
+        "B": "(7, 11)",
+        "C": "(12, 3)",
+        "D": "(7, −7)"
+      },
+      "answer": "D",
+      "explanation": "Dilatasi dengan pusat P(a, b) dan faktor k: x′ = a + k(x − a), y′ = b + k(y − b).<br>x′ = 1 + 3(3 − 1) = 7 dan y′ = 2 + 3(−1 − 2) = 2 − 9 = −7, jadi R′(7, −7).<br>(9, −3) memakai pusat O(0, 0), dan (7, 11) salah tanda pada (−1 − 2)."
+    },
+    {
+      "number": 28,
+      "difficulty": "Sedang",
+      "question": "Titik S(−2, 5) dicerminkan terhadap garis x = 3. Bayangan titik S adalah ....",
+      "options": {
+        "A": "(−8, 5)",
+        "B": "(−2, 1)",
+        "C": "(8, 5)",
+        "D": "(8, −5)"
+      },
+      "answer": "C",
+      "explanation": "Refleksi terhadap garis x = h: (x, y) → (2h − x, y).<br>S(−2, 5) → (2 × 3 − (−2), 5) = (8, 5). Titik S berjarak 5 satuan di kiri garis x = 3, sehingga bayangannya 5 satuan di kanan garis itu.<br>(−2, 1) adalah refleksi terhadap garis y = 3, dan (−8, 5) salah tanda."
+    },
+    {
+      "number": 29,
+      "difficulty": "Sedang",
+      "image": "29-kongruen.svg",
+      "question": "Perhatikan gambar berikut. Segitiga ABC dan segitiga PQR kongruen. Sudut-sudut yang sama besar diberi tanda busur yang sama banyak.\nPasangan sisi yang sama panjang adalah ....",
+      "options": {
+        "A": "AB = PQ",
+        "B": "BC = PQ",
+        "C": "AC = QR",
+        "D": "AB = QR"
+      },
+      "answer": "D",
+      "explanation": "Dari tanda busur: ∠A = ∠Q (satu busur), ∠B = ∠R (dua busur), dan ∠C = ∠P (tiga busur). Jadi A bersesuaian dengan Q, B dengan R, dan C dengan P.<br>Sisi yang bersesuaian: AB = QR, BC = RP, dan AC = QP.<br>Pilihan lain memasangkan sisi yang titik ujungnya tidak bersesuaian."
+    },
+    {
+      "number": 30,
+      "difficulty": "Sulit",
+      "question": "Persegi panjang KLMN dengan K(1, 1), L(5, 1), M(5, 4), dan N(1, 4) ditranslasi oleh T(2, −3), kemudian didilatasi dengan pusat O(0, 0) dan faktor skala −3. Luas bayangan akhir persegi panjang tersebut adalah ....",
+      "options": {
+        "A": "108 satuan luas",
+        "B": "12 satuan luas",
+        "C": "36 satuan luas",
+        "D": "324 satuan luas"
+      },
+      "answer": "A",
+      "explanation": "Luas KLMN = 4 × 3 = 12 satuan luas.<br>Translasi tidak mengubah ukuran, jadi luasnya tetap 12. Dilatasi dengan faktor k mengalikan setiap panjang sisi dengan |k| = 3, sehingga luas dikalikan k² = 9.<br>Luas akhir = 12 × 9 = 108 satuan luas (sisi bayangan 12 dan 9).<br>36 hanya mengalikan luas dengan 3, sedangkan tanda negatif pada faktor skala hanya membalik arah bangun, tidak membuat luas negatif."
+    },
+    {
+      "number": 31,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "question": "Sebuah limas segi empat beraturan memiliki panjang sisi alas 16 cm dan tinggi sisi tegak (tinggi segitiga pada sisi tegak) 17 cm.\na. Hitunglah luas alas limas.\nb. Hitunglah luas seluruh sisi tegak limas.\nc. Tentukan luas permukaan limas.",
+      "answer": "a. Luas alas = 16 × 16 = 256 cm²\nb. Luas sisi tegak = 4 × ½ × 16 × 17 = 544 cm²\nc. Luas permukaan = 256 + 544 = 800 cm²",
+      "rubric": [
+        {
+          "text": "Menghitung luas alas: 16 × 16 = 256 cm²",
+          "score": 2
+        },
+        {
+          "text": "Menghitung luas satu sisi tegak: ½ × 16 × 17 = 136 cm²",
+          "score": 2
+        },
+        {
+          "text": "Menghitung luas seluruh sisi tegak: 4 × 136 = 544 cm²",
+          "score": 2
+        },
+        {
+          "text": "Menuliskan rumus luas permukaan limas: luas alas + jumlah luas sisi tegak",
+          "score": 2
+        },
+        {
+          "text": "Menghitung luas permukaan: 256 + 544 = 800 cm²",
+          "score": 2
+        }
+      ],
+      "explanation": "Limas segi empat beraturan memiliki alas persegi dan empat sisi tegak berupa segitiga sama kaki yang kongruen.<br>Tinggi sisi tegak sudah diketahui (17 cm), jadi tidak perlu teorema Pythagoras.<br>Luas alas = 16² = 256 cm². Luas satu segitiga = ½ × 16 × 17 = 136 cm², sehingga luas empat sisi tegak = 544 cm².<br>Luas permukaan = 256 + 544 = 800 cm²."
+    },
+    {
+      "number": 32,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Kak Raka membuat tenda kemah berbentuk prisma segitiga tanpa alas. Bagian depan dan belakang tenda berbentuk segitiga sama kaki dengan lebar alas 3 m dan tinggi 2 m. Panjang tenda 4 m. Seluruh permukaan tenda (tanpa alas) dibuat dari kain seharga Rp35.000,00 per m².\na. Tentukan panjang sisi miring segitiga pada bagian depan tenda.\nb. Hitunglah luas kain yang diperlukan.\nc. Hitunglah biaya pembelian kain.",
+      "answer": "a. Sisi miring = √(1,5² + 2²) = √6,25 = 2,5 m\nb. Luas kain = 2 × (½ × 3 × 2) + 2 × (2,5 × 4) = 6 + 20 = 26 m²\nc. Biaya = 26 × Rp35.000,00 = Rp910.000,00",
+      "rubric": [
+        {
+          "text": "Menggunakan teorema Pythagoras dengan setengah alas 1,5 m dan tinggi 2 m",
+          "score": 1
+        },
+        {
+          "text": "Mendapatkan sisi miring 2,5 m",
+          "score": 1
+        },
+        {
+          "text": "Menghitung luas dua segitiga (depan dan belakang): 2 × ½ × 3 × 2 = 6 m²",
+          "score": 2
+        },
+        {
+          "text": "Menghitung luas dua sisi miring (atap): 2 × 2,5 × 4 = 20 m²",
+          "score": 2
+        },
+        {
+          "text": "Tidak menghitung alas dan memperoleh luas kain 6 + 20 = 26 m²",
+          "score": 2
+        },
+        {
+          "text": "Menghitung biaya: 26 × Rp35.000,00 = Rp910.000,00",
+          "score": 2
+        }
+      ],
+      "explanation": "Garis tinggi segitiga sama kaki membagi alas 3 m menjadi dua bagian 1,5 m. Sisi miring = √(1,5² + 2²) = √(2,25 + 4) = √6,25 = 2,5 m.<br>Tenda tanpa alas terdiri dari 2 segitiga dan 2 persegi panjang miring berukuran 2,5 m × 4 m. Alas 3 m × 4 m (12 m²) tidak dihitung.<br>Luas = 6 + 20 = 26 m², dan biaya = 26 × Rp35.000,00 = Rp910.000,00."
+    },
+    {
+      "number": 33,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Sebuah bola lilin padat berjari-jari 6 cm dilelehkan seluruhnya, lalu dicetak menjadi lilin-lilin kecil berbentuk kerucut dengan jari-jari alas 3 cm dan tinggi 8 cm. Anggap tidak ada lilin yang terbuang.\na. Hitunglah volume bola lilin (nyatakan dalam π).\nb. Hitunglah volume satu lilin kerucut (nyatakan dalam π).\nc. Tentukan banyak lilin kerucut yang dapat dibuat.",
+      "answer": "a. Volume bola = 4/3 × π × 6³ = 288π cm³ (≈ 904,32 cm³ dengan π = 3,14)\nb. Volume kerucut = ⅓ × π × 3² × 8 = 24π cm³ (≈ 75,36 cm³)\nc. Banyak lilin = 288π : 24π = 12 buah",
+      "rubric": [
+        {
+          "text": "Menuliskan rumus volume bola 4/3 πr³ dan mensubstitusi r = 6",
+          "score": 1
+        },
+        {
+          "text": "Mendapatkan volume bola 288π cm³",
+          "score": 2
+        },
+        {
+          "text": "Menuliskan rumus volume kerucut ⅓ πr²t dan mensubstitusi r = 3, t = 8",
+          "score": 1
+        },
+        {
+          "text": "Mendapatkan volume kerucut 24π cm³",
+          "score": 2
+        },
+        {
+          "text": "Membagi volume bola dengan volume kerucut",
+          "score": 2
+        },
+        {
+          "text": "Menyimpulkan banyak lilin kerucut = 12 buah",
+          "score": 2
+        }
+      ],
+      "explanation": "Volume bola = 4/3 × π × 216 = 288π cm³.<br>Volume satu kerucut = ⅓ × π × 9 × 8 = 24π cm³.<br>Karena seluruh lilin bola dipakai, banyak kerucut = 288π : 24π = 12. Nilai π saling menghilangkan, jadi hasilnya sama dengan π = 22/7 maupun π = 3,14."
+    },
+    {
+      "number": 34,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "image": "34-segitiga.svg",
+      "question": "Perhatikan segitiga ABC pada bidang koordinat berikut. Segitiga ABC ditranslasi oleh T = (4, −5).\na. Tuliskan koordinat titik A, B, dan C.\nb. Tentukan koordinat bayangannya, yaitu A′, B′, dan C′.\nc. Di kuadran berapakah segitiga A′B′C′ terletak?",
+      "answer": "a. A(−3, 1), B(1, 2), C(−1, 4)\nb. A′(1, −4), B′(5, −3), C′(3, −1)\nc. Kuadran IV",
+      "rubric": [
+        {
+          "text": "Menuliskan koordinat A(−3, 1), B(1, 2), dan C(−1, 4) dengan benar",
+          "score": 3
+        },
+        {
+          "text": "Menggunakan aturan translasi (x, y) → (x + 4, y − 5)",
+          "score": 1
+        },
+        {
+          "text": "Menentukan A′(1, −4)",
+          "score": 2
+        },
+        {
+          "text": "Menentukan B′(5, −3)",
+          "score": 1
+        },
+        {
+          "text": "Menentukan C′(3, −1)",
+          "score": 1
+        },
+        {
+          "text": "Menyimpulkan segitiga A′B′C′ terletak di kuadran IV (x positif, y negatif)",
+          "score": 2
+        }
+      ],
+      "explanation": "Translasi T = (4, −5) menggeser setiap titik 4 satuan ke kanan dan 5 satuan ke bawah: (x, y) → (x + 4, y − 5).<br>A(−3, 1) → A′(1, −4); B(1, 2) → B′(5, −3); C(−1, 4) → C′(3, −1).<br>Ketiga titik bayangan memiliki x positif dan y negatif, jadi segitiga A′B′C′ berada di kuadran IV."
+    },
+    {
+      "number": 35,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Titik P(2, −3) dicerminkan terhadap garis y = x, kemudian hasilnya dirotasi 90° berlawanan arah jarum jam dengan pusat O(0, 0), lalu hasilnya ditranslasi oleh T = (−1, 4).\na. Tentukan bayangan titik P setelah setiap transformasi.\nb. Jika urutan refleksi dan rotasinya ditukar (rotasi dahulu, lalu refleksi, lalu translasi), apakah bayangan akhirnya sama? Jelaskan.",
+      "answer": "a. Refleksi y = x: P′(−3, 2); rotasi 90°: P″(−2, −3); translasi: P‴(−3, 1)\nb. Tidak sama. Rotasi dahulu: (3, 2), refleksi y = x: (2, 3), translasi: (1, 7). Urutan transformasi memengaruhi hasil.",
+      "rubric": [
+        {
+          "text": "Refleksi terhadap y = x: P(2, −3) → P′(−3, 2)",
+          "score": 2
+        },
+        {
+          "text": "Rotasi 90° berlawanan arah jarum jam, (x, y) → (−y, x): P′ → P″(−2, −3)",
+          "score": 2
+        },
+        {
+          "text": "Translasi T = (−1, 4): P″ → P‴(−3, 1)",
+          "score": 2
+        },
+        {
+          "text": "Menghitung urutan yang ditukar: (3, 2) → (2, 3) → (1, 7)",
+          "score": 2
+        },
+        {
+          "text": "Menyimpulkan hasilnya berbeda sehingga urutan transformasi berpengaruh",
+          "score": 2
+        }
+      ],
+      "explanation": "Refleksi terhadap y = x: (x, y) → (y, x), jadi P(2, −3) → P′(−3, 2).<br>Rotasi 90° berlawanan arah jarum jam dengan pusat O: (x, y) → (−y, x), jadi P′(−3, 2) → P″(−2, −3).<br>Translasi (−1, 4): P″(−2, −3) → P‴(−3, 1).<br>Jika rotasi dilakukan dahulu: P(2, −3) → (3, 2), lalu refleksi y = x → (2, 3), lalu translasi → (1, 7). Karena (1, 7) ≠ (−3, 1), komposisi transformasi tidak bersifat komutatif: urutannya memengaruhi hasil."
+    }
+  ]
+}

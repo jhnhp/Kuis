@@ -1,0 +1,56 @@
+{
+  "title": "Contoh Kuis Campuran Pilihan Ganda dan Esai",
+  "topic": "Bangun Ruang",
+  "difficulty_summary": "2 soal pilihan ganda dan 1 soal esai.",
+  "total_questions": 3,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Banyak rusuk kubus adalah ....",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "12",
+        "D": "24"
+      },
+      "answer": "C",
+      "explanation": "Kubus memiliki 12 rusuk."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Luas permukaan kubus dengan rusuk 5 cm adalah ....",
+      "options": {
+        "A": "25 cm²",
+        "B": "125 cm²",
+        "C": "150 cm²",
+        "D": "100 cm²"
+      },
+      "answer": "C",
+      "explanation": "6 × 5² = 150 cm²."
+    },
+    {
+      "number": 3,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "question": "Sebuah balok berukuran 8 cm × 5 cm × 4 cm.\na. Hitunglah volumenya.\nb. Hitunglah luas permukaannya.",
+      "answer": "a. 8 × 5 × 4 = 160 cm³\nb. 2(40 + 32 + 20) = 184 cm²",
+      "rubric": [
+        {
+          "text": "Menghitung volume 160 cm³",
+          "score": 2
+        },
+        {
+          "text": "Menuliskan rumus luas permukaan 2(pl + pt + lt)",
+          "score": 1
+        },
+        {
+          "text": "Menghitung luas permukaan 184 cm²",
+          "score": 2
+        }
+      ],
+      "explanation": "Volume = p × l × t = 160 cm³.<br>Luas permukaan = 2(8×5 + 8×4 + 5×4) = 2(40 + 32 + 20) = 184 cm²."
+    }
+  ]
+}

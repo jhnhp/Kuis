@@ -39,6 +39,9 @@ def natural(text):
     return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", text)]
 
 
+ESSAY_TYPES = {"esai", "essay", "uraian"}
+
+
 def validate(d):
     problems = []
     qs = d["questions"]
@@ -49,7 +52,19 @@ def validate(d):
         opts = q.get("options")
         if not q.get("question"):
             problems.append(f"soal {no}: teks soal kosong")
-        if not isinstance(opts, dict) or len(opts) < 2:
+        if str(q.get("type", "")).lower() in ESSAY_TYPES:
+            # soal esai: tanpa pilihan, "answer" berisi kunci jawaban, "rubric" opsional
+            if not str(q.get("answer") or "").strip():
+                problems.append(f"soal {no}: soal esai tanpa kunci jawaban (answer)")
+            if opts:
+                problems.append(f"soal {no}: soal esai tidak boleh punya options")
+            rub = q.get("rubric")
+            if rub is not None and not (isinstance(rub, list) and all(
+                    isinstance(r, str) or (isinstance(r, dict) and r.get("text")
+                                           and isinstance(r.get("score", 0), (int, float)))
+                    for r in rub)):
+                problems.append(f"soal {no}: rubric harus daftar {{\"text\": ..., \"score\": angka}}")
+        elif not isinstance(opts, dict) or len(opts) < 2:
             problems.append(f"soal {no}: pilihan jawaban kurang dari 2")
         elif q.get("answer") not in opts:
             problems.append(f"soal {no}: answer '{q.get('answer')}' tidak ada di options")
