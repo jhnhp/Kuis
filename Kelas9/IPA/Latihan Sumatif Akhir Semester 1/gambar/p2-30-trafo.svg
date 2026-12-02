@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="275" viewBox="0 0 580 275"><defs><style>text{font-family:Inter,Arial,sans-serif;fill:#0a0f2c;font-size:14px}.m{fill:#5a6283;font-size:12.5px}.b{font-weight:700}.s{font-size:12px}.l{font-family:"Inter Tight",Inter,Arial,sans-serif;font-weight:800;font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.w{fill:#fff;font-weight:800;font-size:15px}</style></defs><rect width="100%" height="100%" fill="#fff"/>
+<path d="M190,40 H370 V240 H190 Z M230,80 V200 H330 V80 Z" fill="#cfd3de" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round" fill-rule="evenodd"/>
+<path d="M183,105.5 L237,92.0" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M183,130.0 L237,116.5" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M183,154.5 L237,141.0" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M183,179.0 L237,165.5" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,92.0 L377,97.4" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,101.8 L377,107.2" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,111.6 L377,117.0" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,121.4 L377,126.8" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,131.2 L377,136.6" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,141.0 L377,146.4" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,150.8 L377,156.2" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,160.6 L377,166.0" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,170.4 L377,175.8" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323,180.2 L377,185.6" fill="none" stroke="#c2570c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M183,105.475 L110,105.475 L110,118" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M183,178.975 L110,178.975 L110,162" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="110" cy="140" r="22" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<path d="M98,141 C102,131 107,131 110,140 C113,149 118,149 122,139" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M377,97.39 L470,97.39 L470,116" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M377,185.58999999999997 L470,185.58999999999997 L470,164" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="461" y="116" width="18" height="48" rx="3" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<text x="470" y="220" text-anchor="middle" class="m">beban</text>
+<text x="110" y="220" text-anchor="middle" class="m">sumber AC</text>
+<text x="280" y="262" text-anchor="middle" class="m">inti besi</text>
+<text x="18" y="26" class="b">N<tspan dy="4.2" font-size="10.4px">p</tspan><tspan dy="-4.2"> = 300 lilitan</tspan></text>
+<text x="18" y="48" class="b">I<tspan dy="4.2" font-size="10.4px">p</tspan><tspan dy="-4.2"> = 4 A</tspan></text>
+<text x="18" y="70" class="b">V<tspan dy="4.2" font-size="10.4px">p</tspan><tspan dy="-4.2"> = ?</tspan></text>
+<text x="562" y="26" text-anchor="end" class="b">N<tspan dy="4.2" font-size="10.4px">s</tspan><tspan dy="-4.2"> = 1.500 lilitan</tspan></text>
+<text x="562" y="48" text-anchor="end" class="b">V<tspan dy="4.2" font-size="10.4px">s</tspan><tspan dy="-4.2"> = 600 V</tspan></text>
+<text x="562" y="70" text-anchor="end" class="b">I<tspan dy="4.2" font-size="10.4px">s</tspan><tspan dy="-4.2"> = ?</tspan></text>
+<text x="210" y="30" text-anchor="middle" class="m">primer</text>
+<text x="350" y="30" text-anchor="middle" class="m">sekunder</text>
+</svg>

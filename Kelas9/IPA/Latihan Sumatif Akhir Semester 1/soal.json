@@ -1,0 +1,512 @@
+{
+  "title": "IPA Kelas IX - Latihan Sumatif Akhir Semester 1",
+  "topic": "Listrik Statis, Listrik Dinamis, dan Kemagnetan",
+  "subtitle": "25 Pilihan Ganda dan 5 Esai",
+  "difficulty_summary": "15 soal pilihan ganda, 10 soal pilihan ganda kompleks (pilih kombinasi jawaban yang benar), dan 5 soal esai, mengikuti kisi-kisi ASAS IPA Kelas 9: listrik statis, listrik dinamis, dan kemagnetan. Nilai otomatis dihitung dari 25 soal pilihan ganda; soal esai dicocokkan dengan kunci dan pedoman penskoran.",
+  "total_questions": 30,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "image": "01-penggaris.svg",
+      "question": "Perhatikan ilustrasi berikut. Rina menggosokkan penggaris plastik pada rambutnya yang kering beberapa kali. Setelah itu, penggaris dapat menarik sobekan-sobekan kecil kertas.\nPenjelasan yang tepat tentang perpindahan muatan saat penggaris digosokkan pada rambut adalah ....",
+      "options": {
+        "A": "proton berpindah dari rambut ke penggaris sehingga penggaris bermuatan positif",
+        "B": "elektron berpindah dari penggaris ke rambut sehingga penggaris bermuatan positif",
+        "C": "proton berpindah dari penggaris ke rambut sehingga penggaris bermuatan negatif",
+        "D": "elektron berpindah dari rambut ke penggaris sehingga penggaris bermuatan negatif"
+      },
+      "answer": "D",
+      "explanation": "Saat dua benda digosokkan, partikel yang berpindah hanya <b>elektron</b>. Proton terikat kuat di inti atom sehingga tidak dapat berpindah.<br>Plastik lebih mudah menangkap elektron daripada rambut, sehingga elektron berpindah <b>dari rambut ke penggaris</b>. Penggaris kelebihan elektron sehingga bermuatan negatif, sedangkan rambut kekurangan elektron sehingga bermuatan positif.<br>Penggaris yang bermuatan dapat menarik sobekan kertas netral karena muatan pada kertas terinduksi: bagian kertas yang dekat penggaris menjadi bermuatan positif."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Perhatikan pernyataan berikut!\n(1) Benda menjadi bermuatan positif karena menerima proton dari benda lain.\n(2) Benda bermuatan positif dan benda bermuatan negatif akan tolak-menolak.\n(3) Dua benda bermuatan sejenis akan tolak-menolak.\n(4) Benda netral memiliki jumlah proton yang sama dengan jumlah elektron.\nPernyataan yang benar tentang sifat muatan listrik ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (4)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "D",
+      "explanation": "(1) Salah. Benda bermuatan positif karena <b>kehilangan elektron</b>, bukan menerima proton. Proton tidak berpindah.<br>(2) Salah. Muatan yang berbeda jenis saling <b>tarik-menarik</b>.<br>(3) Benar. Muatan sejenis (positif–positif atau negatif–negatif) saling tolak-menolak.<br>(4) Benar. Benda netral memiliki jumlah proton (+) yang sama dengan jumlah elektron (−)."
+    },
+    {
+      "number": 3,
+      "difficulty": "Sedang",
+      "question": "Empat bola konduktor bermuatan listrik, yaitu P, Q, R, dan S, digantung dengan benang. Hasil pengamatan interaksinya sebagai berikut.\n• P menolak Q\n• Q menarik R\n• R menolak S\nJika bola S bermuatan negatif, jenis muatan bola P, Q, dan R berturut-turut adalah ....",
+      "options": {
+        "A": "negatif, negatif, dan positif",
+        "B": "positif, positif, dan negatif",
+        "C": "positif, negatif, dan negatif",
+        "D": "negatif, positif, dan positif"
+      },
+      "answer": "B",
+      "explanation": "Tolak-menolak berarti muatannya sejenis, sedangkan tarik-menarik berarti berbeda jenis (semua bola bermuatan). Mulailah dari bola yang muatannya sudah diketahui.<br>• S negatif dan R menolak S → R <b>negatif</b>.<br>• Q menarik R yang negatif → Q <b>positif</b>.<br>• P menolak Q yang positif → P <b>positif</b>.<br>Jadi, P positif, Q positif, dan R negatif."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "Awan mendung yang bermuatan negatif bergerak di atas sebuah gedung tinggi. Jenis muatan yang terkumpul di puncak gedung beserta alasannya adalah ....",
+      "options": {
+        "A": "positif, karena elektron di puncak gedung ditolak oleh muatan negatif awan sehingga bergerak menjauh ke bagian bawah gedung",
+        "B": "negatif, karena elektron dari awan berpindah ke puncak gedung sebelum terjadi petir",
+        "C": "positif, karena proton dari tanah tertarik naik ke puncak gedung oleh muatan negatif awan",
+        "D": "negatif, karena muatan negatif awan menarik elektron dari tanah ke puncak gedung"
+      },
+      "answer": "A",
+      "explanation": "Peristiwa ini adalah <b>induksi listrik</b>, yaitu pemisahan muatan pada suatu benda karena didekati benda bermuatan tanpa bersentuhan.<br>Muatan negatif awan menolak elektron-elektron bebas di puncak gedung sehingga elektron bergerak menjauh ke bagian bawah gedung (menuju tanah). Puncak gedung kekurangan elektron sehingga bermuatan <b>positif</b>.<br>Proton tidak berpindah, dan muatan sejenis tidak saling menarik. Jika beda muatan antara awan dan puncak gedung sangat besar, elektron meloncat dari awan ke gedung sebagai petir."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Dua muatan listrik sejenis terpisah sejauh 3 cm sehingga saling tolak-menolak dengan gaya 48 N. Jika jarak kedua muatan diperbesar menjadi 6 cm, besar gaya tolak-menolaknya menjadi ....",
+      "options": {
+        "A": "12 N",
+        "B": "24 N",
+        "C": "96 N",
+        "D": "192 N"
+      },
+      "answer": "A",
+      "explanation": "Menurut hukum Coulomb, F = k·q<sub>1</sub>·q<sub>2</sub>/r². Gaya Coulomb berbanding terbalik dengan <b>kuadrat</b> jarak.<br>Jarak menjadi 2 kali semula (3 cm → 6 cm), sehingga gaya menjadi 1/2² = ¼ kali semula.<br>F' = ¼ × 48 N = <b>12 N</b>.<br>24 N diperoleh jika jarak lupa dikuadratkan, sedangkan 96 N dan 192 N salah karena gaya justru mengecil saat jarak diperbesar."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Perhatikan definisi berikut.\n\"Banyaknya muatan listrik yang mengalir melalui suatu penghantar dalam rangkaian tertutup setiap satuan waktu.\"\nBesaran listrik yang dimaksud adalah ....",
+      "options": {
+        "A": "beda potensial listrik",
+        "B": "hambatan listrik",
+        "C": "energi listrik",
+        "D": "kuat arus listrik"
+      },
+      "answer": "D",
+      "explanation": "Kuat arus listrik (I) adalah banyaknya muatan listrik (Q) yang mengalir melalui penghantar setiap satuan waktu (t): I = Q/t, dengan satuan ampere (A) = coulomb/sekon. Arus hanya mengalir pada rangkaian tertutup.<br>Beda potensial adalah energi untuk memindahkan setiap satuan muatan (V = W/Q), sedangkan hambatan menyatakan besarnya penghambatan terhadap arus (R = V/I)."
+    },
+    {
+      "number": 7,
+      "difficulty": "Mudah",
+      "question": "Untuk memindahkan muatan listrik sebesar 15 C dari titik A ke titik B diperlukan energi sebesar 90 J. Beda potensial listrik antara titik A dan B adalah ....",
+      "options": {
+        "A": "0,17 V",
+        "B": "6 V",
+        "C": "75 V",
+        "D": "1.350 V"
+      },
+      "answer": "B",
+      "explanation": "Beda potensial adalah energi yang diperlukan untuk memindahkan setiap 1 coulomb muatan:<br>V = W/Q = 90 J / 15 C = <b>6 V</b> (1 volt = 1 joule/coulomb).<br>0,17 V diperoleh jika rumusnya terbalik (Q/W), 75 V dari pengurangan, dan 1.350 V dari perkalian."
+    },
+    {
+      "number": 8,
+      "difficulty": "Mudah",
+      "question": "Sebuah resistor dengan hambatan 40 Ω dialiri arus listrik sebesar 0,3 A. Beda potensial pada ujung-ujung resistor tersebut adalah ....",
+      "options": {
+        "A": "0,0075 V",
+        "B": "1,2 V",
+        "C": "12 V",
+        "D": "133,3 V"
+      },
+      "answer": "C",
+      "explanation": "Hukum Ohm: V = I × R.<br>V = 0,3 A × 40 Ω = <b>12 V</b>.<br>133,3 V diperoleh dari R : I dan 0,0075 V dari I : R, keduanya bukan rumus hukum Ohm. 1,2 V terjadi karena salah menempatkan koma."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "image": "09-kirchhoff.svg",
+      "question": "Perhatikan gambar titik percabangan arus listrik P berikut. Arah panah menunjukkan arah arus.\nBesar kuat arus I<sub>5</sub> adalah ....",
+      "options": {
+        "A": "1 A",
+        "B": "3 A",
+        "C": "11 A",
+        "D": "25 A"
+      },
+      "answer": "B",
+      "explanation": "Hukum I Kirchhoff: jumlah kuat arus yang masuk titik percabangan sama dengan jumlah kuat arus yang keluar.<br>Arus masuk: I<sub>1</sub> + I<sub>2</sub> = 10 + 4 = 14 A.<br>Arus keluar: I<sub>3</sub> + I<sub>4</sub> + I<sub>5</sub> = 6 + 5 + I<sub>5</sub> = 11 + I<sub>5</sub>.<br>14 = 11 + I<sub>5</sub> → I<sub>5</sub> = <b>3 A</b>.<br>25 A diperoleh jika semua arus dijumlahkan tanpa memperhatikan arah masuk dan keluar."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "image": "10-campuran.svg",
+      "question": "Perhatikan rangkaian hambatan berikut.\nBesar hambatan pengganti antara titik A dan B adalah ....",
+      "options": {
+        "A": "4 Ω",
+        "B": "8,25 Ω",
+        "C": "12 Ω",
+        "D": "26 Ω"
+      },
+      "answer": "C",
+      "explanation": "R<sub>2</sub> dan R<sub>3</sub> tersusun paralel:<br>1/R<sub>p</sub> = 1/6 + 1/12 = 2/12 + 1/12 = 3/12 → R<sub>p</sub> = 12/3 = 4 Ω.<br>R<sub>1</sub>, R<sub>p</sub>, dan R<sub>4</sub> tersusun seri:<br>R<sub>AB</sub> = 5 + 4 + 3 = <b>12 Ω</b>.<br>26 Ω diperoleh jika semua hambatan dijumlahkan seperti seri, 8,25 Ω terjadi karena lupa membalik 3/12 (memakai R<sub>p</sub> = 0,25 Ω), dan 4 Ω baru hambatan bagian paralelnya saja."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "image": "11-seri.svg",
+      "question": "Perhatikan rangkaian listrik berikut.\nBesar kuat arus listrik yang mengalir dalam rangkaian adalah ....",
+      "options": {
+        "A": "2 A",
+        "B": "6 A",
+        "C": "8 A",
+        "D": "288 A"
+      },
+      "answer": "A",
+      "explanation": "Ketiga resistor tersusun seri sehingga R<sub>s</sub> = 3 + 4 + 5 = 12 Ω.<br>Kuat arus: I = V/R<sub>s</sub> = 24 V / 12 Ω = <b>2 A</b>. Pada rangkaian seri, kuat arus di setiap resistor sama besar.<br>8 A dan 6 A diperoleh jika hanya memakai satu resistor (24 : 3 atau 24 : 4), sedangkan 288 A dari perkalian V × R."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Sebuah lampu LED memiliki hambatan 4.840 Ω dan dipasang pada tegangan 220 V. Daya listrik yang diserap lampu tersebut adalah ....",
+      "options": {
+        "A": "0,045 W",
+        "B": "10 W",
+        "C": "22 W",
+        "D": "100 W"
+      },
+      "answer": "B",
+      "explanation": "Daya listrik dapat dihitung dengan P = V × I atau P = V²/R.<br>P = V²/R = 220² / 4.840 = 48.400 / 4.840 = <b>10 W</b>.<br>Cara lain: I = V/R = 220/4.840 ≈ 0,045 A, lalu P = V × I = 220 × 0,045 ≈ 10 W. Nilai 0,045 adalah kuat arus (dalam ampere), bukan daya, sedangkan 22 diperoleh dari R : V."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah pompa air listrik bekerja pada tegangan 220 V dan dialiri arus listrik 2 A. Jika pompa air dinyalakan selama 15 menit, energi listrik yang terpakai adalah ....",
+      "options": {
+        "A": "6.600 J",
+        "B": "26.400 J",
+        "C": "396.000 J",
+        "D": "3.960.000 J"
+      },
+      "answer": "C",
+      "explanation": "Energi listrik: W = V × I × t, dengan t dalam sekon.<br>t = 15 menit = 15 × 60 = 900 s.<br>W = 220 × 2 × 900 = <b>396.000 J</b> (= 396 kJ).<br>6.600 J diperoleh jika waktu tidak diubah ke sekon (t = 15), sedangkan 26.400 J memakai t = 60 s."
+    },
+    {
+      "number": 14,
+      "difficulty": "Mudah",
+      "image": "14-magnet-potong.svg",
+      "question": "Sebuah magnet batang memiliki kutub utara (U) di ujung kiri dan kutub selatan (S) di ujung kanan. Magnet tersebut dipotong menjadi tiga bagian seperti gambar berikut.\nKutub magnet yang terbentuk pada ujung K, L, M, dan N berturut-turut adalah ....",
+      "options": {
+        "A": "U, S, U, dan S",
+        "B": "S, S, U, dan U",
+        "C": "U, U, S, dan S",
+        "D": "S, U, S, dan U"
+      },
+      "answer": "D",
+      "explanation": "Magnet tersusun atas magnet-magnet elementer yang menghadap ke arah yang sama. Saat dipotong, susunan magnet elementer tidak berubah, sehingga <b>setiap potongan menjadi magnet baru yang lengkap dengan kutub utara dan kutub selatan</b>.<br>Arah kutub setiap potongan sama dengan magnet asal: ujung kiri setiap potongan U dan ujung kanan S.<br>Potongan 1: U–K → K = S. Potongan 2: L–M → L = U dan M = S. Potongan 3: N–S → N = U.<br>Kutub magnet tidak dapat dipisahkan menjadi satu kutub saja."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Pada percobaan induksi elektromagnetik, sebuah magnet batang digerakkan keluar-masuk kumparan yang dihubungkan dengan galvanometer. Perhatikan perlakuan berikut!\n(1) Memperbanyak jumlah lilitan kumparan.\n(2) Menggerakkan magnet lebih lambat.\n(3) Mengganti magnet dengan magnet yang lebih kuat.\n(4) Membiarkan magnet diam di dalam kumparan.\nPerlakuan yang dapat memperbesar GGL induksi ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (3)",
+        "B": "(1) dan (4)",
+        "C": "(2) dan (3)",
+        "D": "(2) dan (4)"
+      },
+      "answer": "A",
+      "explanation": "GGL induksi timbul karena adanya <b>perubahan jumlah garis gaya magnet</b> yang dilingkupi kumparan. GGL makin besar jika:<br>• jumlah lilitan makin banyak (1),<br>• magnet makin kuat (3),<br>• magnet digerakkan makin cepat.<br>Menggerakkan magnet lebih lambat (2) justru memperkecil GGL, sedangkan magnet yang diam (4) tidak menimbulkan perubahan garis gaya sehingga GGL induksinya nol."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Dua benda bermuatan listrik saling berinteraksi dengan gaya Coulomb sebesar F. Perhatikan perubahan berikut!\n(1) Memperbesar jarak antara kedua benda.\n(2) Memperbesar muatan benda pertama.\n(3) Memperkecil jarak antara kedua benda.\n(4) Memperkecil muatan benda kedua.\n(5) Memperbesar muatan kedua benda.\nPerubahan yang dapat memperbesar gaya Coulomb ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (4)",
+        "B": "(1), (3), dan (4)",
+        "C": "(2), (3), dan (5)",
+        "D": "(3), (4), dan (5)"
+      },
+      "answer": "C",
+      "explanation": "Hukum Coulomb: F = k·q<sub>1</sub>·q<sub>2</sub>/r².<br>• F sebanding dengan hasil kali muatan, jadi memperbesar muatan salah satu benda (2) atau kedua benda (5) memperbesar F.<br>• F berbanding terbalik dengan kuadrat jarak, jadi memperkecil jarak (3) memperbesar F.<br>• Memperbesar jarak (1) dan memperkecil muatan (4) justru memperkecil F."
+    },
+    {
+      "number": 17,
+      "difficulty": "Mudah",
+      "question": "Seorang siswa akan mengukur kuat arus yang melalui sebuah lampu dan tegangan pada ujung-ujung lampu tersebut. Perhatikan pernyataan berikut!\n(1) Amperemeter dipasang seri dengan lampu.\n(2) Amperemeter dipasang paralel dengan lampu.\n(3) Voltmeter dipasang paralel dengan lampu.\n(4) Voltmeter dipasang seri dengan lampu.\n(5) Terminal positif (+) alat ukur dihubungkan ke arah kutub positif sumber tegangan.\nCara pemasangan alat ukur yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (5)",
+        "B": "(1), (3), dan (5)",
+        "C": "(2), (3), dan (4)",
+        "D": "(2), (4), dan (5)"
+      },
+      "answer": "B",
+      "explanation": "• Amperemeter dipasang <b>seri</b> agar seluruh arus yang melalui lampu juga melewati amperemeter (1 benar, 2 salah). Hambatan amperemeter sangat kecil; jika dipasang paralel, arus besar akan melewatinya dan alat dapat rusak.<br>• Voltmeter dipasang <b>paralel</b> dengan lampu agar beda potensialnya sama dengan beda potensial lampu (3 benar, 4 salah). Hambatan voltmeter sangat besar; jika dipasang seri, arus dalam rangkaian hampir terputus.<br>• Pada alat ukur arus searah, terminal positif dihubungkan ke arah kutub positif sumber agar jarum menyimpang ke kanan (5 benar)."
+    },
+    {
+      "number": 18,
+      "difficulty": "Mudah",
+      "question": "Perhatikan faktor-faktor berikut!\n(1) Panjang kawat.\n(2) Luas penampang kawat.\n(3) Jenis bahan kawat (hambatan jenis).\n(4) Besar tegangan sumber yang dipasang.\n(5) Warna lapisan isolator kawat.\nFaktor yang memengaruhi besar hambatan kawat penghantar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (2), dan (4)",
+        "C": "(2), (3), dan (5)",
+        "D": "(3), (4), dan (5)"
+      },
+      "answer": "A",
+      "explanation": "Hambatan kawat penghantar dirumuskan R = ρ × L/A.<br>• L (panjang kawat): makin panjang, hambatan makin besar.<br>• A (luas penampang): makin besar, hambatan makin kecil.<br>• ρ (hambatan jenis, bergantung pada jenis bahan): misalnya tembaga kecil, nikrom besar.<br>Tegangan sumber (4) tidak mengubah hambatan kawat; jika tegangan dinaikkan, kuat arusnya ikut naik sehingga R = V/I tetap. Warna isolator (5) juga tidak berpengaruh."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "question": "Perhatikan pernyataan tentang sifat kemagnetan baja dan besi lunak berikut!\n(1) Baja lebih mudah dijadikan magnet daripada besi lunak.\n(2) Besi lunak dipakai sebagai magnet permanen karena sifat kemagnetannya tahan lama.\n(3) Magnet elementer pada baja sulit diarahkan, tetapi setelah teratur susunannya bertahan lama sehingga baja cocok dijadikan magnet tetap.\n(4) Magnet elementer pada besi lunak mudah diarahkan dan mudah kembali acak sehingga besi lunak cocok dijadikan magnet sementara.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (4)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "D",
+      "explanation": "• Baja: magnet elementernya sulit diarahkan sehingga <b>sulit dijadikan magnet</b>, tetapi setelah teratur susunannya bertahan lama. Baja cocok untuk <b>magnet tetap (permanen)</b>. Pernyataan (3) benar, (1) salah.<br>• Besi lunak: magnet elementernya mudah diarahkan sehingga <b>mudah dijadikan magnet</b>, tetapi juga mudah kembali acak. Besi lunak cocok untuk <b>magnet sementara</b>, misalnya inti elektromagnet. Pernyataan (4) benar, (2) salah."
+    },
+    {
+      "number": 20,
+      "difficulty": "Mudah",
+      "question": "Perhatikan perlakuan terhadap sebuah magnet berikut!\n(1) Digosok searah berulang kali dengan magnet lain.\n(2) Dipanaskan hingga berpijar.\n(3) Disimpan berpasangan dengan kutub-kutub berlawanan saling berdekatan.\n(4) Dipukul-pukul atau dijatuhkan berulang kali.\n(5) Dililit kawat yang dialiri arus bolak-balik (AC).\nCara yang dapat melemahkan atau menghilangkan sifat kemagnetan ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (3), dan (5)",
+        "C": "(2), (3), dan (4)",
+        "D": "(2), (4), dan (5)"
+      },
+      "answer": "D",
+      "explanation": "Sifat kemagnetan hilang jika susunan magnet elementer yang semula teratur menjadi acak. Caranya:<br>• dipanaskan atau dibakar (2),<br>• dipukul-pukul atau dijatuhkan berulang kali (4),<br>• dililit kumparan yang dialiri arus bolak-balik (AC), karena arah medan magnetnya terus berubah (5).<br>Menggosok searah (1) adalah cara <b>membuat</b> atau memperkuat magnet, sedangkan menyimpan magnet berpasangan dengan kutub berlawanan berdekatan (3) justru membuat sifat kemagnetannya awet."
+    },
+    {
+      "number": 21,
+      "difficulty": "Sedang",
+      "image": "21-paku.svg",
+      "question": "Perhatikan gambar berikut. Paku besi PQ didekatkan pada kutub S sebuah magnet batang tanpa menyentuhnya.\nPerhatikan pernyataan berikut!\n(1) Paku tidak menjadi magnet karena tidak bersentuhan dengan magnet.\n(2) Ujung P menjadi kutub utara.\n(3) Ujung Q menjadi kutub utara.\n(4) Ujung Q menjadi kutub selatan.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (4)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "C",
+      "explanation": "Membuat magnet dengan cara <b>induksi</b> tidak memerlukan sentuhan. Paku cukup didekatkan pada magnet sehingga magnet elementernya menjadi teratur. Pernyataan (1) salah.<br>Ujung paku yang dekat dengan kutub magnet menjadi kutub yang <b>berlawanan</b>. P dekat dengan kutub S, jadi P menjadi kutub <b>utara</b> (2 benar).<br>Ujung yang jauh menjadi kutub yang sama dengan kutub magnet terdekat, jadi Q menjadi kutub <b>selatan</b> (4 benar, 3 salah)."
+    },
+    {
+      "number": 22,
+      "difficulty": "Sedang",
+      "image": "22-garis-gaya.svg",
+      "question": "Perhatikan gambar garis-garis gaya magnet di sekitar magnet batang berikut.\nPerhatikan pernyataan berikut!\n(1) Di luar magnet, garis gaya magnet keluar dari kutub selatan dan masuk ke kutub utara.\n(2) Kuat medan magnet di titik P lebih besar daripada di titik Q karena garis gaya di sekitar P lebih rapat.\n(3) Makin renggang garis-garis gaya magnet, makin kuat medan magnetnya.\n(4) Medan magnet paling kuat terdapat di sekitar kutub-kutub magnet.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (4)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "C",
+      "explanation": "Kerapatan garis gaya menunjukkan kekuatan medan magnet: <b>makin rapat garis gaya, makin kuat medan magnetnya</b> (3 salah).<br>Titik P berada di dekat kutub, tempat garis gaya paling rapat, sedangkan Q jauh dari magnet dengan garis gaya yang renggang. Jadi medan di P lebih kuat daripada di Q (2 benar), dan medan paling kuat ada di sekitar kutub (4 benar).<br>Di luar magnet, garis gaya keluar dari kutub <b>utara</b> dan masuk ke kutub <b>selatan</b>, sesuai arah panah pada gambar (1 salah)."
+    },
+    {
+      "number": 23,
+      "difficulty": "Sulit",
+      "question": "Sebuah kompas diletakkan tepat di bawah kawat lurus yang membentang searah jarum kompas (utara–selatan). Ketika kawat dialiri arus listrik, jarum kompas menyimpang. Perhatikan pernyataan berikut!\n(1) Peristiwa tersebut merupakan percobaan Oersted yang menunjukkan bahwa arus listrik menimbulkan medan magnet di sekitarnya.\n(2) Peristiwa tersebut merupakan hukum Faraday karena jarum kompas menimbulkan arus induksi pada kawat.\n(3) Jika arah arus dibalik, jarum kompas menyimpang ke arah yang berlawanan.\n(4) Jika arus listrik diputus, jarum kompas tetap pada posisi menyimpang.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (4)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "B",
+      "explanation": "Penyimpangan jarum kompas di dekat kawat berarus ditemukan oleh <b>Oersted</b> (1820): arus listrik menimbulkan medan magnet di sekitarnya (1 benar).<br>Hukum Faraday membahas kebalikannya, yaitu <b>perubahan medan magnet</b> dalam kumparan yang menimbulkan arus induksi. Jarum kompas tidak menimbulkan arus pada kawat (2 salah).<br>Arah medan magnet bergantung pada arah arus, sehingga jika arus dibalik, jarum menyimpang ke arah sebaliknya (3 benar). Jika arus diputus, medan magnetnya hilang dan jarum kembali menunjuk arah utara–selatan (4 salah)."
+    },
+    {
+      "number": 24,
+      "difficulty": "Sedang",
+      "question": "Perhatikan pernyataan tentang dinamo sepeda dan generator listrik berikut!\n(1) Generator listrik mengubah energi listrik menjadi energi gerak.\n(2) Dinamo sepeda bekerja berdasarkan prinsip induksi elektromagnetik.\n(3) Pada dinamo sepeda, energi gerak putaran roda diubah menjadi energi listrik, lalu menjadi energi cahaya pada lampu.\n(4) Makin cepat roda sepeda berputar, makin redup nyala lampu sepeda.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (4)",
+        "C": "(2) dan (3)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "C",
+      "explanation": "Dinamo sepeda dan generator bekerja berdasarkan <b>induksi elektromagnetik</b>: magnet atau kumparan yang berputar menyebabkan perubahan garis gaya magnet dalam kumparan sehingga timbul arus induksi (2 benar).<br>Perubahan energinya: energi gerak (kinetik) → energi listrik. Pada sepeda, energi listrik itu diubah lagi menjadi energi cahaya oleh lampu (3 benar). Mengubah energi listrik menjadi energi gerak adalah prinsip motor listrik, bukan generator (1 salah).<br>Makin cepat roda berputar, makin cepat perubahan garis gaya, sehingga GGL induksi makin besar dan lampu makin <b>terang</b> (4 salah)."
+    },
+    {
+      "number": 25,
+      "difficulty": "Sulit",
+      "question": "Perhatikan pernyataan tentang penggunaan transformator dalam transmisi listrik jarak jauh berikut!\n(1) Di pembangkit listrik, tegangan dinaikkan dengan trafo step-up sebelum dialirkan melalui kabel transmisi.\n(2) Tegangan yang tinggi membuat arus pada kabel transmisi kecil sehingga energi listrik yang hilang menjadi panas berkurang.\n(3) Trafo step-down dipasang di gardu dekat permukiman untuk menurunkan tegangan menjadi 220 V.\n(4) Trafo step-up memiliki jumlah lilitan sekunder lebih sedikit daripada lilitan primer.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (2), dan (4)",
+        "C": "(1), (3), dan (4)",
+        "D": "(2), (3), dan (4)"
+      },
+      "answer": "A",
+      "explanation": "Pada transmisi jarak jauh:<br>• Di pembangkit, trafo <b>step-up</b> menaikkan tegangan hingga ratusan kilovolt (1 benar).<br>• Untuk daya yang sama (P = V × I), tegangan tinggi membuat arus kecil. Energi yang hilang menjadi panas di kabel sebanding dengan I²R, sehingga arus kecil membuat kerugian energi kecil (2 benar).<br>• Di gardu dekat permukiman, trafo <b>step-down</b> menurunkan tegangan menjadi 220 V untuk rumah tangga (3 benar).<br>• Trafo step-up memiliki lilitan sekunder <b>lebih banyak</b> daripada lilitan primer (N<sub>s</sub> > N<sub>p</sub>), jadi (4) salah."
+    },
+    {
+      "number": 26,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "image": "26-alat-ukur.svg",
+      "question": "Perhatikan gambar penunjukan jarum voltmeter dan amperemeter yang dipakai untuk mengukur sebuah resistor berikut.\n• Voltmeter: jarum menunjuk angka 30, skala maksimum 50, batas ukur 10 V.\n• Amperemeter: jarum menunjuk angka 40, skala maksimum 100, batas ukur 1 A.\na. Hitunglah tegangan yang terukur pada voltmeter.\nb. Hitunglah kuat arus yang terukur pada amperemeter.\nc. Hitunglah nilai hambatan resistor tersebut.",
+      "answer": "a. V = (30/50) × 10 V = 6 V\nb. I = (40/100) × 1 A = 0,4 A\nc. R = V/I = 6 V / 0,4 A = 15 Ω",
+      "rubric": [
+        {
+          "text": "Menuliskan rumus hasil pengukuran: (skala yang ditunjuk ÷ skala maksimum) × batas ukur",
+          "score": 2
+        },
+        {
+          "text": "Menghitung tegangan terukur: 30/50 × 10 V = 6 V",
+          "score": 2
+        },
+        {
+          "text": "Menghitung kuat arus terukur: 40/100 × 1 A = 0,4 A",
+          "score": 2
+        },
+        {
+          "text": "Menuliskan hukum Ohm R = V/I",
+          "score": 1
+        },
+        {
+          "text": "Menghitung hambatan: 6 / 0,4 = 15 Ω",
+          "score": 3
+        }
+      ],
+      "explanation": "Nilai yang terukur pada alat ukur analog = (skala yang ditunjuk jarum ÷ skala maksimum) × batas ukur.<br>Voltmeter: 30/50 × 10 V = 0,6 × 10 V = 6 V.<br>Amperemeter: 40/100 × 1 A = 0,4 A.<br>Hukum Ohm: R = V/I = 6 / 0,4 = 15 Ω.<br>Angka yang ditunjuk jarum (30 dan 40) belum merupakan hasil pengukuran sebelum dikalikan dengan perbandingan terhadap batas ukur."
+    },
+    {
+      "number": 27,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "image": "27-hambatan-dalam.svg",
+      "question": "Perhatikan rangkaian listrik berikut. Sumber tegangan memiliki GGL E = 12 V dan hambatan dalam r = 1 Ω. Seorang siswa menuliskan hasil perhitungannya sebagai berikut.\n(1) Hambatan pengganti paralel R<sub>2</sub> dan R<sub>3</sub> adalah R<sub>p</sub> = 2 Ω.\n(2) Hambatan total rangkaian adalah R<sub>total</sub> = 5 Ω.\n(3) Kuat arus total yang mengalir adalah I<sub>total</sub> = 2,4 A.\nAnalisislah benar atau salah setiap hasil perhitungan siswa tersebut disertai perhitungannya!",
+      "answer": "(1) Benar. 1/R<sub>p</sub> = 1/6 + 1/3 = 3/6 → R<sub>p</sub> = 2 Ω\n(2) Salah. R<sub>total</sub> = R<sub>1</sub> + R<sub>p</sub> + r = 3 + 2 + 1 = 6 Ω (hambatan dalam r belum dijumlahkan)\n(3) Salah. I<sub>total</sub> = E/R<sub>total</sub> = 12/6 = 2 A, bukan 2,4 A",
+      "rubric": [
+        {
+          "text": "Menghitung R<sub>p</sub>: 1/R<sub>p</sub> = 1/6 + 1/3 → R<sub>p</sub> = 2 Ω",
+          "score": 2
+        },
+        {
+          "text": "Menyimpulkan pernyataan (1) benar",
+          "score": 1
+        },
+        {
+          "text": "Menghitung R<sub>total</sub> = R<sub>1</sub> + R<sub>p</sub> + r = 3 + 2 + 1 = 6 Ω",
+          "score": 2
+        },
+        {
+          "text": "Menyimpulkan pernyataan (2) salah karena hambatan dalam belum dijumlahkan",
+          "score": 1
+        },
+        {
+          "text": "Menuliskan rumus I = E/(R + r) dan menghitung I<sub>total</sub> = 12/6 = 2 A",
+          "score": 3
+        },
+        {
+          "text": "Menyimpulkan pernyataan (3) salah",
+          "score": 1
+        }
+      ],
+      "explanation": "R<sub>2</sub> dan R<sub>3</sub> paralel: R<sub>p</sub> = (6 × 3)/(6 + 3) = 18/9 = 2 Ω, jadi pernyataan (1) benar.<br>Hambatan dalam r tersusun seri dengan hambatan luar, sehingga R<sub>total</sub> = R<sub>1</sub> + R<sub>p</sub> + r = 3 + 2 + 1 = 6 Ω. Siswa hanya menjumlahkan hambatan luar (5 Ω), jadi pernyataan (2) salah.<br>I<sub>total</sub> = E/(R + r) = 12/6 = 2 A. Nilai 2,4 A muncul karena siswa memakai 5 Ω (12/5), jadi pernyataan (3) juga salah."
+    },
+    {
+      "number": 28,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "image": "28-tabel-energi.svg",
+      "question": "Tabel berikut menunjukkan daya dan lama pemakaian beberapa alat listrik di rumah Pak Budi setiap hari.\na. Hitunglah energi listrik (dalam kWh) yang dipakai setiap alat dalam satu hari.\nb. Tentukan alat yang paling banyak memakai energi listrik setiap hari dan berikan alasannya.\nc. Jika tarif listrik Rp1.500,00 per kWh, hitunglah biaya rekening listrik selama 30 hari.",
+      "answer": "a. Lampu LED = 4 × 10 W × 12 jam = 480 Wh = 0,48 kWh\n   Televisi = 80 W × 5 jam = 400 Wh = 0,4 kWh\n   Kulkas = 100 W × 24 jam = 2.400 Wh = 2,4 kWh\n   Setrika listrik = 300 W × 1 jam = 300 Wh = 0,3 kWh\nb. Kulkas (2,4 kWh per hari). Dayanya hanya 100 W, tetapi menyala 24 jam, sedangkan energi bergantung pada daya dan lama pemakaian (W = P × t).\nc. Energi per hari = 0,48 + 0,4 + 2,4 + 0,3 = 3,58 kWh\n   Energi 30 hari = 3,58 × 30 = 107,4 kWh\n   Biaya = 107,4 × Rp1.500,00 = Rp161.100,00",
+      "rubric": [
+        {
+          "text": "Menghitung energi lampu LED 0,48 kWh (jumlah lampu ikut dikalikan)",
+          "score": 1
+        },
+        {
+          "text": "Menghitung energi televisi 0,4 kWh",
+          "score": 1
+        },
+        {
+          "text": "Menghitung energi kulkas 2,4 kWh",
+          "score": 1
+        },
+        {
+          "text": "Menghitung energi setrika 0,3 kWh",
+          "score": 1
+        },
+        {
+          "text": "Menentukan kulkas sebagai pemakai energi terbesar dengan alasan lama pemakaian (W = P × t)",
+          "score": 2
+        },
+        {
+          "text": "Menghitung energi per hari 3,58 kWh dan energi 30 hari 107,4 kWh",
+          "score": 2
+        },
+        {
+          "text": "Menghitung biaya 107,4 × Rp1.500,00 = Rp161.100,00",
+          "score": 2
+        }
+      ],
+      "explanation": "Energi listrik W = P × t. Agar langsung dalam kWh, gunakan daya dalam kW dan waktu dalam jam (1 kWh = 1.000 Wh). Jangan lupa mengalikan dengan jumlah alat.<br>Kulkas memiliki daya kecil (100 W), tetapi menyala 24 jam sehingga energinya paling besar (2,4 kWh). Setrika dayanya paling besar (300 W), tetapi hanya dipakai 1 jam (0,3 kWh).<br>Energi 30 hari = 3,58 × 30 = 107,4 kWh, dan biaya = 107,4 × 1.500 = Rp161.100,00."
+    },
+    {
+      "number": 29,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "image": "29-elektromagnet.svg",
+      "question": "Perhatikan gambar berikut. Batang baja CD dililiti kawat yang dihubungkan dengan baterai sehingga menjadi elektromagnet. Di sebelah kiri dan kanannya terdapat batang besi AB dan EF. Arah arus listrik ditunjukkan oleh tanda panah.\nTentukan jenis kutub magnet yang terbentuk pada ujung A, B, C, D, E, dan F, lalu jelaskan cara menentukannya!",
+      "answer": "A = utara (U), B = selatan (S), C = utara (U), D = selatan (S), E = utara (U), F = selatan (S).\nKaidah tangan kanan menggenggam: keempat jari searah arus pada lilitan (di sisi depan lilitan, arus mengalir ke atas), ibu jari menunjuk ke kiri, sehingga C kutub utara dan D kutub selatan.\nInduksi pada besi: ujung yang dekat dengan kutub magnet menjadi kutub yang berlawanan. B dekat C (U) → B = S, A = U. E dekat D (S) → E = U, F = S.",
+      "rubric": [
+        {
+          "text": "Menggunakan kaidah tangan kanan menggenggam (empat jari searah arus, ibu jari menunjuk kutub utara)",
+          "score": 2
+        },
+        {
+          "text": "Menentukan C = kutub utara dan D = kutub selatan",
+          "score": 2
+        },
+        {
+          "text": "Menjelaskan bahwa ujung besi yang dekat kutub magnet menjadi kutub berlawanan (induksi)",
+          "score": 2
+        },
+        {
+          "text": "Menentukan B = kutub selatan dan A = kutub utara",
+          "score": 2
+        },
+        {
+          "text": "Menentukan E = kutub utara dan F = kutub selatan",
+          "score": 2
+        }
+      ],
+      "explanation": "Langkah 1 – elektromagnet: genggam batang baja dengan tangan kanan sehingga keempat jari mengikuti arah arus pada lilitan (di sisi depan, arus naik dari bawah ke atas). Ibu jari menunjuk ke kiri, jadi ujung C adalah kutub utara dan D kutub selatan.<br>Langkah 2 – induksi pada besi: ujung besi yang berdekatan dengan kutub elektromagnet menjadi kutub yang berlawanan, dan ujung lainnya sebaliknya.<br>B berhadapan dengan C (U) → B = S, A = U. E berhadapan dengan D (S) → E = U, F = S.<br>Ketiga batang tersusun U–S, U–S, U–S sehingga saling tarik-menarik."
+    },
+    {
+      "number": 30,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "image": "30-trafo.svg",
+      "question": "Perhatikan skema transformator ideal berikut. Kumparan primer memiliki 1.000 lilitan dan dialiri arus 0,5 A. Kumparan sekunder memiliki 200 lilitan dan menghasilkan tegangan 44 V.\na. Tentukan jenis transformator tersebut dan berikan alasannya.\nb. Hitunglah tegangan primer (V<sub>p</sub>).\nc. Hitunglah kuat arus sekunder (I<sub>s</sub>).",
+      "answer": "a. Step-down, karena N<sub>s</sub> (200) < N<sub>p</sub> (1.000) sehingga tegangan sekunder lebih kecil daripada tegangan primer.\nb. V<sub>p</sub>/V<sub>s</sub> = N<sub>p</sub>/N<sub>s</sub> → V<sub>p</sub> = 44 × 1.000/200 = 220 V\nc. I<sub>s</sub>/I<sub>p</sub> = N<sub>p</sub>/N<sub>s</sub> → I<sub>s</sub> = 0,5 × 1.000/200 = 2,5 A",
+      "rubric": [
+        {
+          "text": "Menentukan trafo step-down",
+          "score": 1
+        },
+        {
+          "text": "Memberi alasan N<sub>s</sub> < N<sub>p</sub> (atau V<sub>s</sub> < V<sub>p</sub>)",
+          "score": 1
+        },
+        {
+          "text": "Menuliskan persamaan V<sub>p</sub>/V<sub>s</sub> = N<sub>p</sub>/N<sub>s</sub>",
+          "score": 1
+        },
+        {
+          "text": "Menghitung V<sub>p</sub> = 220 V",
+          "score": 2
+        },
+        {
+          "text": "Menuliskan persamaan trafo ideal I<sub>s</sub>/I<sub>p</sub> = N<sub>p</sub>/N<sub>s</sub> (atau V<sub>p</sub> × I<sub>p</sub> = V<sub>s</sub> × I<sub>s</sub>)",
+          "score": 2
+        },
+        {
+          "text": "Menghitung I<sub>s</sub> = 2,5 A",
+          "score": 3
+        }
+      ],
+      "explanation": "Pada trafo ideal berlaku V<sub>p</sub>/V<sub>s</sub> = N<sub>p</sub>/N<sub>s</sub> = I<sub>s</sub>/I<sub>p</sub>.<br>N<sub>s</sub> < N<sub>p</sub>, jadi trafo ini menurunkan tegangan (step-down).<br>V<sub>p</sub> = V<sub>s</sub> × N<sub>p</sub>/N<sub>s</sub> = 44 × 5 = 220 V.<br>I<sub>s</sub> = I<sub>p</sub> × N<sub>p</sub>/N<sub>s</sub> = 0,5 × 5 = 2,5 A.<br>Cek daya: P<sub>p</sub> = 220 × 0,5 = 110 W dan P<sub>s</sub> = 44 × 2,5 = 110 W (sama, karena trafo ideal). Pada trafo step-down, arus sekunder lebih besar daripada arus primer."
+    }
+  ]
+}

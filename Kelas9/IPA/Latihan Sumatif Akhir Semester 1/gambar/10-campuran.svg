@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="215" viewBox="0 0 500 215"><defs><style>text{font-family:Inter,Arial,sans-serif;fill:#0a0f2c;font-size:14px}.m{fill:#5a6283;font-size:12.5px}.b{font-weight:700}.s{font-size:12px}.l{font-family:"Inter Tight",Inter,Arial,sans-serif;font-weight:800;font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.w{fill:#fff;font-weight:800;font-size:15px}</style></defs><rect width="100%" height="100%" fill="#fff"/>
+<path d="M30,110 L176,110" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M176,50 L176,170" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M176,50 L324,50" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M176,170 L324,170" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M324,50 L324,170" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M324,110 L470,110" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="79" y="101" width="48" height="18" rx="3" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<rect x="226" y="41" width="48" height="18" rx="3" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<rect x="226" y="161" width="48" height="18" rx="3" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<rect x="373" y="101" width="48" height="18" rx="3" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<text x="103" y="92" text-anchor="middle" class="b">R<tspan dy="4.2" font-size="10.4px">1</tspan><tspan dy="-4.2"> = 5 Ω</tspan></text>
+<text x="250" y="32" text-anchor="middle" class="b">R<tspan dy="4.2" font-size="10.4px">2</tspan><tspan dy="-4.2"> = 6 Ω</tspan></text>
+<text x="250" y="199" text-anchor="middle" class="b">R<tspan dy="4.2" font-size="10.4px">3</tspan><tspan dy="-4.2"> = 12 Ω</tspan></text>
+<text x="397" y="92" text-anchor="middle" class="b">R<tspan dy="4.2" font-size="10.4px">4</tspan><tspan dy="-4.2"> = 3 Ω</tspan></text>
+<circle cx="176" cy="110" r="4" fill="#0a0f2c"/>
+<circle cx="324" cy="110" r="4" fill="#0a0f2c"/>
+<circle cx="30" cy="110" r="4.5" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<circle cx="470" cy="110" r="4.5" fill="#fff" stroke="#0a0f2c" stroke-width="2"/>
+<text x="30" y="138" text-anchor="middle" class="l">A</text>
+<text x="470" y="138" text-anchor="middle" class="l">B</text>
+</svg>
