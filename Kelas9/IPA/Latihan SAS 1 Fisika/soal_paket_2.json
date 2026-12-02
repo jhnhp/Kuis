@@ -1,0 +1,307 @@
+{
+  "title": "IPA Kelas IX - Latihan SAS 1 Fisika (Paket 2)",
+  "topic": "Listrik Statis, Listrik Dinamis, dan Tekanan",
+  "subtitle": "15 Pilihan Ganda dan 3 Uraian",
+  "difficulty_summary": "15 soal pilihan ganda dan 3 soal uraian mengikuti kisi-kisi SAS Fisika Kelas 9: muatan dan gaya Coulomb, elektroskop, penangkal petir, arus dan hukum Ohm, hukum I Kirchhoff, rangkaian listrik, energi listrik, tekanan zat padat, tekanan hidrostatis, dan hukum Pascal. Tingkat kesulitan: 5 mudah, 9 sedang, 4 sulit. Soal uraian 16–18 sesuai nomor 31–33 di kisi-kisi. Nilai otomatis dihitung dari soal pilihan ganda; soal uraian dicocokkan dengan kunci dan pedoman penskoran.",
+  "total_questions": 18,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Perhatikan pernyataan-pernyataan berikut.\n(1) Benda bermuatan negatif karena kelebihan elektron.\n(2) Dua benda yang sama-sama bermuatan positif akan tarik-menarik.\n(3) Proton dapat berpindah dari satu benda ke benda lain saat digosokkan.\n(4) Benda bermuatan listrik dapat menarik sobekan kertas yang netral.\nPernyataan yang benar tentang sifat muatan listrik ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(1) dan (4)",
+        "D": "(2) dan (3)"
+      },
+      "answer": "C",
+      "explanation": "(1) <b>Benar.</b> Kelebihan elektron membuat benda bermuatan negatif.<br>(2) <b>Salah.</b> Muatan sejenis (positif dengan positif) saling <b>tolak-menolak</b>.<br>(3) <b>Salah.</b> Proton terikat di inti atom; yang berpindah saat digosokkan hanya elektron.<br>(4) <b>Benar.</b> Benda bermuatan menginduksi kertas netral sehingga bagian kertas yang terdekat bermuatan berlawanan, lalu tertarik.<br>Jadi pernyataan yang benar adalah (1) dan (4)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Empat bola bermuatan listrik P, Q, R, dan S. Bola P menarik bola Q, bola Q menolak bola R, dan bola R menarik bola S.\nJika bola S bermuatan positif, jenis muatan bola P dan Q berturut-turut adalah ....",
+      "options": {
+        "A": "positif dan negatif",
+        "B": "negatif dan positif",
+        "C": "positif dan positif",
+        "D": "negatif dan negatif"
+      },
+      "answer": "A",
+      "explanation": "Mulai dari bola yang diketahui muatannya, yaitu S (positif).<br>R menarik S → R berlawanan dengan S → R <b>negatif</b>.<br>Q menolak R → Q sejenis dengan R → Q <b>negatif</b>.<br>P menarik Q → P berlawanan dengan Q → P <b>positif</b>.<br>Jadi muatan P dan Q berturut-turut positif dan negatif."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah penggaris plastik digosokkan pada rambut kering sehingga penggaris menjadi bermuatan negatif. Kesimpulan yang tepat tentang peristiwa tersebut adalah ....",
+      "options": {
+        "A": "proton berpindah dari penggaris ke rambut sehingga rambut bermuatan positif",
+        "B": "elektron berpindah dari penggaris ke rambut sehingga rambut bermuatan negatif",
+        "C": "rambut tetap netral karena hanya penggaris yang menjadi bermuatan",
+        "D": "elektron berpindah dari rambut ke penggaris sehingga rambut bermuatan positif"
+      },
+      "answer": "D",
+      "explanation": "Penggaris menjadi negatif berarti penggaris <b>menerima elektron</b>. Elektron itu berasal dari rambut.<br>Rambut kehilangan elektron sehingga menjadi bermuatan <b>positif</b>. Dua benda yang digosokkan selalu mendapat muatan berlawanan dengan jumlah sama besar.<br>Pilihan A salah karena proton tidak berpindah, pilihan B membalik arah perpindahan elektron, dan pilihan C salah karena rambut ikut bermuatan."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "image": "p2-04-elektroskop.svg",
+      "question": "Elektroskop mula-mula bermuatan negatif sehingga daunnya sedikit membuka. Ketika benda Y didekatkan ke kepala elektroskop (tanpa menyentuh), daun elektroskop makin membuka seperti gambar berikut.\nJenis muatan benda Y dan penjelasan yang tepat adalah ....",
+      "options": {
+        "A": "positif, karena elektron di daun tertarik ke kepala elektroskop",
+        "B": "negatif, karena elektron di kepala elektroskop terdorong ke daun",
+        "C": "netral, karena benda Y tidak menyentuh elektroskop",
+        "D": "positif, karena proton dari benda Y berpindah ke daun elektroskop"
+      },
+      "answer": "B",
+      "explanation": "Daun makin membuka berarti muatan negatif di daun <b>bertambah</b>, sehingga daun makin kuat tolak-menolak.<br>Elektron di kepala elektroskop terdorong turun ke daun. Elektron hanya terdorong (ditolak) oleh muatan sejenis, jadi benda Y bermuatan <b>negatif</b>.<br>Jika benda Y positif, elektron justru tertarik ke kepala sehingga daun menguncup (pilihan A). Proton tidak pernah berpindah (pilihan D)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Dua muatan listrik saling tolak-menolak dengan gaya 20 N. Jika jarak kedua muatan dijadikan ½ kali jarak semula, besar gaya tolak-menolaknya menjadi ....",
+      "options": {
+        "A": "5 N",
+        "B": "10 N",
+        "C": "40 N",
+        "D": "80 N"
+      },
+      "answer": "D",
+      "explanation": "Hukum Coulomb: F ∝ 1/r<sup>2</sup> (muatan tetap).<br>F<sub>2</sub>/F<sub>1</sub> = (r<sub>1</sub>/r<sub>2</sub>)<sup>2</sup> = (r/(1/2r))<sup>2</sup> = 2<sup>2</sup> = 4<br>F<sub>2</sub> = 4 × 20 N = <b>80 N</b><br>40 N diperoleh jika jarak tidak dikuadratkan. 5 N dan 10 N terjadi jika gaya dikira mengecil saat jarak diperpendek."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Perhatikan pernyataan-pernyataan berikut.\n(1) Penangkal petir dipasang di bagian paling tinggi bangunan.\n(2) Batang dan kabel penangkal petir terbuat dari konduktor yang baik, misalnya tembaga.\n(3) Ujung bawah kabel penangkal petir cukup diletakkan di atap tanpa dihubungkan ke tanah.\n(4) Penangkal petir bekerja dengan menyimpan muatan listrik petir di dalam batangnya.\nPernyataan yang benar berkaitan dengan penangkal petir adalah ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (4)",
+        "D": "(3) dan (4)"
+      },
+      "answer": "A",
+      "explanation": "(1) <b>Benar.</b> Dipasang di titik tertinggi agar muatan dari awan lebih dulu mengalir melalui penangkal petir.<br>(2) <b>Benar.</b> Konduktor yang baik dapat mengalirkan muatan listrik dengan mudah.<br>(3) <b>Salah.</b> Kabel harus dibumikan, yaitu dihubungkan ke lempeng logam yang ditanam di tanah.<br>(4) <b>Salah.</b> Penangkal petir tidak menyimpan muatan, melainkan menyalurkannya ke tanah.<br>Jadi pernyataan yang benar adalah (1) dan (2)."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah lampu dialiri arus listrik 0,25 A selama 10 menit. Banyaknya muatan listrik yang mengalir melalui lampu adalah ....",
+      "options": {
+        "A": "2,5 C",
+        "B": "150 C",
+        "C": "600 C",
+        "D": "2 400 C"
+      },
+      "answer": "B",
+      "explanation": "Q = I t, dengan waktu dalam sekon: t = 10 × 60 = 600 s.<br>Q = 0,25 A × 600 s = <b>150 C</b><br>2,5 C diperoleh jika menit tidak diubah ke sekon, 600 C adalah waktunya saja, dan 2 400 C berasal dari 600 : 0,25."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "image": "p2-08-amperemeter.svg",
+      "question": "Perhatikan gambar amperemeter berikut. Kabel dihubungkan ke terminal − dan terminal 10 A.\nKuat arus listrik yang terukur adalah ....",
+      "options": {
+        "A": "0,7 A",
+        "B": "3,5 A",
+        "C": "7 A",
+        "D": "35 A"
+      },
+      "answer": "C",
+      "explanation": "I = (skala yang ditunjuk jarum)/(skala maksimum) × batas ukur<br>Jarum menunjuk 35, skala maksimum 50, batas ukur 10 A.<br>I = 35/50 × 10 A = <b>7 A</b><br>35 A adalah angka yang ditunjuk jarum, 3,5 A berasal dari 35 : 10, dan 0,7 A diperoleh jika memakai batas ukur 1 A."
+    },
+    {
+      "number": 9,
+      "difficulty": "Mudah",
+      "question": "Sebuah setrika listrik memiliki hambatan 55 Ω dan dihubungkan ke tegangan 220 V. Kuat arus listrik yang mengalir pada setrika adalah ....",
+      "options": {
+        "A": "0,25 A",
+        "B": "4 A",
+        "C": "165 A",
+        "D": "12 100 A"
+      },
+      "answer": "B",
+      "explanation": "Hukum Ohm: I = V/R = (220 V)/(55 Ω) = <b>4 A</b><br>0,25 A berasal dari R/V (rumus terbalik), 165 A dari V − R, dan 12 100 A dari V × R."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "image": "p2-10-kirchhoff.svg",
+      "question": "Perhatikan gambar titik percabangan arus listrik P berikut. Arah panah menunjukkan arah arus.\nBesar kuat arus I<sub>4</sub> adalah ....",
+      "options": {
+        "A": "2 A",
+        "B": "5 A",
+        "C": "7 A",
+        "D": "17 A"
+      },
+      "answer": "C",
+      "explanation": "Hukum I Kirchhoff: ΣI<sub>text</sub>masuk = ΣI<sub>text</sub>keluar.<br>Arus masuk (panah menuju P): I<sub>1</sub> + I<sub>2</sub> = 7 + 5 = 12 A.<br>Arus keluar (panah menjauhi P): I<sub>3</sub> + I<sub>4</sub> + I<sub>5</sub> = 3 + I<sub>4</sub> + 2 = 5 + I<sub>4</sub>.<br>12 = 5 + I<sub>4</sub> ⇒ I<sub>4</sub> = <b>7 A</b><br>17 A diperoleh jika semua arus dijumlahkan tanpa memperhatikan arah. Perhatikan arah panah untuk menentukan arus masuk dan keluar."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "image": "p2-11-paralel.svg",
+      "question": "Perhatikan rangkaian listrik berikut. Hambatan dalam baterai diabaikan.\nKuat arus listrik I yang keluar dari baterai adalah ....",
+      "options": {
+        "A": "4 A",
+        "B": "2 A",
+        "C": "1 A",
+        "D": "0,4 A"
+      },
+      "answer": "A",
+      "explanation": "Ketiga hambatan tersusun paralel:<br>1/R<sub>p</sub> = 1/12 + 1/12 + 1/6 = 1/12 + 1/12 + 2/12 = 4/12 ⇒ R<sub>p</sub> = 3 Ω<br>I = V/R<sub>p</sub> = (12 V)/(3 Ω) = <b>4 A</b><br>Cek: arus tiap cabang 1 A, 1 A, dan 2 A; jumlahnya 4 A.<br>0,4 A diperoleh jika hambatan dianggap seri (12 : 30). 1 A dan 2 A hanyalah arus pada satu cabang."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sulit",
+      "question": "Sebuah pemanas air listrik berdaya 600 W digunakan selama 7 menit untuk memanaskan 1 kg air bersuhu 20 °C. Kalor jenis air 4 200 J/kg°C. Jika seluruh energi listrik berubah menjadi kalor, suhu akhir air adalah ....",
+      "options": {
+        "A": "21 °C",
+        "B": "60 °C",
+        "C": "80 °C",
+        "D": "100 °C"
+      },
+      "answer": "C",
+      "explanation": "Energi listrik: W = P t = 600 W × (7 × 60) s = 252 000 J.<br>Seluruhnya menjadi kalor: Q = m c ΔT = W.<br>ΔT = W/(m c) = (252 000)/(1 × 4 200) = 60\u0000°C<br>Suhu akhir: T = 20 + 60 = <b>80\u0000°C</b><br>60 °C hanyalah kenaikan suhunya. 21 °C diperoleh jika waktu 7 menit tidak diubah ke sekon."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "image": "p2-13-balok.svg",
+      "question": "Sebuah balok bermassa 12 kg berukuran 30 cm × 20 cm × 10 cm diletakkan di atas lantai seperti gambar (g = 10 m/s²).\nTekanan maksimum yang dapat diberikan balok pada lantai adalah ....",
+      "options": {
+        "A": "600 Pa",
+        "B": "2 000 Pa",
+        "C": "4 000 Pa",
+        "D": "6 000 Pa"
+      },
+      "answer": "D",
+      "explanation": "Gaya tekan = berat balok: F = m g = 12 × 10 = 120 N.<br>Tekanan maksimum terjadi pada bidang tekan terkecil, yaitu 20 cm × 10 cm.<br>A = 20 cm × 10 cm = 200 cm<sup>2</sup> = 0,02 m<sup>2</sup><br>P<sub>text</sub>maks = F/A = 120/0,02 = <b>6 000 Pa</b><br>2 000 Pa adalah tekanan minimum (alas 30 cm × 20 cm = 0,06 m²) dan 4 000 Pa tekanan pada sisi 30 cm × 10 cm."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sulit",
+      "image": "p2-14-zat-cair.svg",
+      "question": "Empat wadah berisi zat cair K, L, M, dan N dengan massa jenis dan kedalaman seperti gambar berikut (g = 10 m/s²).\nUrutan tekanan hidrostatis di dasar wadah dari yang terbesar adalah ....",
+      "options": {
+        "A": "M, L, N, K",
+        "B": "N, K, M, L",
+        "C": "K, N, L, M",
+        "D": "N, K, L, M"
+      },
+      "answer": "D",
+      "explanation": "Hitung P<sub>h</sub> = ρ g h untuk setiap wadah (kedalaman dalam meter):<br>P<sub>K</sub> = 800 · 10 · 0,5 = 4 000 Pa<br>P<sub>L</sub> = 1 000 · 10 · 0,3 = 3 000 Pa<br>P<sub>M</sub> = 1 250 · 10 · 0,2 = 2 500 Pa<br>P<sub>N</sub> = 900 · 10 · 0,6 = 5 400 Pa<br>Urutan dari terbesar: <b>N, K, L, M</b>.<br>Pilihan A hanya mengurutkan massa jenis tanpa memperhatikan kedalaman. Tekanan hidrostatis ditentukan oleh massa jenis <b>dan</b> kedalaman."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "image": "p2-15-hidrolik.svg",
+      "question": "Sebuah lift hidrolik digunakan untuk mengangkat mobil bermassa 1 500 kg (g = 10 m/s²). Pengisap kecil dan pengisap besar berbentuk lingkaran dengan jari-jari seperti gambar berikut.\nGaya minimum F<sub>1</sub> yang diperlukan untuk mengangkat mobil adalah ....",
+      "options": {
+        "A": "150 N",
+        "B": "1 500 N",
+        "C": "15 000 N",
+        "D": "1 500 000 N"
+      },
+      "answer": "A",
+      "explanation": "Berat mobil: F<sub>2</sub> = 1 500 × 10 = 15 000 N.<br>Luas lingkaran A = πr<sup>2</sup>, jadi perbandingan luasnya adalah perbandingan kuadrat jari-jari (π saling menghilangkan).<br>F<sub>1</sub> = F<sub>2</sub> × A<sub>1</sub>/A<sub>2</sub> = F<sub>2</sub> × (r<sub>1</sub>/r<sub>2</sub>)<sup>2</sup> = 15 000 × (2/20)<sup>2</sup> = 15 000 × 1/100 = <b>150 N</b><br>1 500 N diperoleh jika jari-jari tidak dikuadratkan. 1 500 000 N muncul jika perbandingannya dibalik."
+    },
+    {
+      "number": 16,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "question": "Dua muatan listrik q<sub>1</sub> = +3 μC dan q<sub>2</sub> = +5 μC terpisah pada jarak 15 cm di udara (k = 9 × 10<sup>9</sup> N·m²/C²).\na. Ubahlah besar kedua muatan dan jaraknya ke satuan SI.\nb. Hitunglah besar gaya Coulomb antara kedua muatan.\nc. Tentukan jenis interaksi kedua muatan dan jelaskan alasannya.",
+      "answer": "a. q<sub>1</sub> = 3 × 10<sup>−6</sup> C, q<sub>2</sub> = 5 × 10<sup>−6</sup> C, r = 0,15 m\nb. F = 9 × 10<sup>9</sup> · (3 × 10<sup>−6</sup>)(5 × 10<sup>−6</sup>)/(0,15)<sup>2</sup> = 6 N\nc. Tolak-menolak, karena kedua muatan sejenis (sama-sama positif).",
+      "rubric": [
+        {
+          "text": "Mengubah q<sub>1</sub> = 3 × 10<sup>−6</sup> C dan q<sub>2</sub> = 5 × 10<sup>−6</sup> C",
+          "score": 2
+        },
+        {
+          "text": "Mengubah r = 15 cm = 0,15 m",
+          "score": 1
+        },
+        {
+          "text": "Menuliskan rumus F = k q<sub>1</sub>q<sub>2</sub>/r<sup>2</sup>",
+          "score": 1
+        },
+        {
+          "text": "Substitusi nilai dengan benar",
+          "score": 2
+        },
+        {
+          "text": "Hasil F = 6 N",
+          "score": 2
+        },
+        {
+          "text": "Menyebut tolak-menolak beserta alasan muatan sejenis",
+          "score": 2
+        }
+      ],
+      "explanation": "<b>a.</b> q<sub>1</sub> = 3 μC = 3 × 10<sup>−6</sup> C, q<sub>2</sub> = 5 μC = 5 × 10<sup>−6</sup> C, r = 15 cm = 0,15 m.<br><b>b.</b> F = k q<sub>1</sub>q<sub>2</sub>/r<sup>2</sup> = 9 × 10<sup>9</sup> · (3 × 10<sup>−6</sup>)(5 × 10<sup>−6</sup>)/(0,15)<sup>2</sup><br>F = (9 × 10<sup>9</sup> × 15 × 10<sup>−12</sup>)/0,0225 = 0,135/0,0225 = <b>6 N</b><br><b>c.</b> Kedua muatan positif (sejenis), sehingga saling <b>tolak-menolak</b>.<br>Kesalahan umum: (0,15)<sup>2</sup> ditulis 0,225; yang benar 0,0225."
+    },
+    {
+      "number": 17,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "image": "p2-17-campuran.svg",
+      "question": "Perhatikan rangkaian listrik berikut.\na. Hitunglah hambatan pengganti rangkaian.\nb. Hitunglah kuat arus total yang mengalir dalam rangkaian.\nc. Hitunglah tegangan pada R<sub>1</sub>, pada bagian paralel (R<sub>2</sub> dan R<sub>3</sub>), dan pada R<sub>4</sub>.\nd. Hitunglah kuat arus yang melalui R<sub>2</sub>.",
+      "answer": "a. R<sub>p</sub> = 4 Ω, R<sub>text</sub>total = 2 + 4 + 3 = 9 Ω\nb. I = 18/9 = 2 A\nc. V<sub>1</sub> = 4 V, V<sub>p</sub> = 8 V, V<sub>4</sub> = 6 V (jumlahnya 18 V)\nd. I<sub>2</sub> = 8/8 = 1 A",
+      "rubric": [
+        {
+          "text": "Menghitung R<sub>p</sub> = (8 × 8)/(8 + 8) = 4 Ω",
+          "score": 2
+        },
+        {
+          "text": "Menghitung R<sub>text</sub>total = 9 Ω",
+          "score": 1
+        },
+        {
+          "text": "Menghitung I = 18/9 = 2 A",
+          "score": 2
+        },
+        {
+          "text": "Menghitung V<sub>1</sub> = 4 V, V<sub>p</sub> = 8 V, V<sub>4</sub> = 6 V",
+          "score": 3
+        },
+        {
+          "text": "Menghitung I<sub>2</sub> = V<sub>p</sub>/R<sub>2</sub> = 1 A",
+          "score": 2
+        }
+      ],
+      "explanation": "<b>a.</b> R<sub>2</sub> dan R<sub>3</sub> paralel: 1/R<sub>p</sub> = 1/8 + 1/8 = 2/8 ⇒ R<sub>p</sub> = 4 Ω<br>Dua hambatan paralel yang sama besar menghasilkan setengah nilainya.<br>Seri dengan R<sub>1</sub> dan R<sub>4</sub>: R<sub>text</sub>total = 2 + 4 + 3 = <b>9 Ω</b><br><b>b.</b> I = V/R<sub>text</sub>total = (18 V)/(9 Ω) = <b>2 A</b><br><b>c.</b> V<sub>1</sub> = IR<sub>1</sub> = 2 × 2 = <b>4 V</b>, V<sub>p</sub> = IR<sub>p</sub> = 2 × 4 = <b>8 V</b>, V<sub>4</sub> = IR<sub>4</sub> = 2 × 3 = <b>6 V</b><br>Cek: 4 + 8 + 6 = 18 V, sama dengan tegangan baterai.<br><b>d.</b> Tegangan pada R<sub>2</sub> sama dengan tegangan bagian paralel: I<sub>2</sub> = V<sub>p</sub>/R<sub>2</sub> = 8/8 = <b>1 A</b>. Arus 2 A terbagi rata: 1 A melalui R<sub>2</sub> dan 1 A melalui R<sub>3</sub>."
+    },
+    {
+      "number": 18,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "image": "p2-18-akuarium.svg",
+      "question": "Dua ekor ikan A dan B berada di dalam akuarium seperti gambar berikut. Massa jenis air 1 000 kg/m³ dan g = 10 m/s².\na. Tentukan kedalaman ikan A diukur dari permukaan air.\nb. Hitunglah tekanan hidrostatis yang dialami ikan A.\nc. Hitunglah tekanan hidrostatis yang dialami ikan B, lalu tentukan selisih tekanan yang dialami kedua ikan.",
+      "answer": "a. h<sub>A</sub> = 120 − 45 = 75 cm = 0,75 m\nb. P<sub>A</sub> = 1 000 × 10 × 0,75 = 7 500 Pa\nc. P<sub>B</sub> = 1 000 × 10 × 0,3 = 3 000 Pa; selisih = 4 500 Pa",
+      "rubric": [
+        {
+          "text": "Menentukan h<sub>A</sub> = 120 − 45 = 75 cm = 0,75 m",
+          "score": 2
+        },
+        {
+          "text": "Menuliskan rumus P<sub>h</sub> = ρgh",
+          "score": 1
+        },
+        {
+          "text": "Hasil P<sub>A</sub> = 7 500 Pa",
+          "score": 2
+        },
+        {
+          "text": "Menentukan h<sub>B</sub> = 0,3 m dan P<sub>B</sub> = 3 000 Pa",
+          "score": 3
+        },
+        {
+          "text": "Selisih tekanan 4 500 Pa",
+          "score": 2
+        }
+      ],
+      "explanation": "<b>a.</b> Kedalaman diukur dari permukaan air. Ikan A berada 45 cm di atas dasar, dan tinggi air 120 cm:<br>h<sub>A</sub> = 120 − 45 = 75 cm = 0,75 m<br><b>b.</b> P<sub>A</sub> = ρ g h<sub>A</sub> = 1 000 × 10 × 0,75 = <b>7 500 Pa</b><br><b>c.</b> Ikan B berada 30 cm di bawah permukaan, jadi h<sub>B</sub> = 0,3 m (sudah diukur dari permukaan).<br>P<sub>B</sub> = 1 000 × 10 × 0,3 = <b>3 000 Pa</b><br>Selisih: P<sub>A</sub> − P<sub>B</sub> = 7 500 − 3 000 = <b>4 500 Pa</b>. Ikan A mengalami tekanan lebih besar karena berada lebih dalam.<br>Kesalahan umum: memakai 45 cm sebagai kedalaman ikan A sehingga mendapat 4 500 Pa untuk P<sub>A</sub>."
+    }
+  ]
+}

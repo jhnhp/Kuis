@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T15:42:54",
+  "generated": "2026-12-02T19:21:58",
   "kuis": [
     {
       "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah",
@@ -540,6 +540,30 @@
         "Latihan ASTSI IPA Kelas IX"
       ],
       "path": "Kelas9/IPA/Latihan_ASTSI_IPA_Kelas_IX/soal.json"
+    },
+    {
+      "title": "IPA Kelas IX - Latihan SAS 1 Fisika",
+      "topic": "Listrik Statis, Listrik Dinamis, dan Tekanan",
+      "summary": "15 soal pilihan ganda dan 3 soal uraian mengikuti kisi-kisi SAS Fisika Kelas 9: muatan dan gaya Coulomb, elektroskop, penangkal petir, arus dan hukum Ohm, hukum I Kirchhoff, rangkaian listrik, energi listrik, tekanan zat padat, tekanan hidrostatis, dan hukum Pascal. Tingkat kesulitan: 5 mudah, 10 sedang, 3 sulit. Soal uraian 16–18 sesuai nomor 31–33 di kisi-kisi. Nilai otomatis dihitung dari soal pilihan ganda; soal uraian dicocokkan dengan kunci dan pedoman penskoran.",
+      "questions": 18,
+      "kelas": "Kelas 9",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan SAS 1 Fisika"
+      ],
+      "path": "Kelas9/IPA/Latihan SAS 1 Fisika/soal.json"
+    },
+    {
+      "title": "IPA Kelas IX - Latihan SAS 1 Fisika (Paket 2)",
+      "topic": "Listrik Statis, Listrik Dinamis, dan Tekanan",
+      "summary": "15 soal pilihan ganda dan 3 soal uraian mengikuti kisi-kisi SAS Fisika Kelas 9: muatan dan gaya Coulomb, elektroskop, penangkal petir, arus dan hukum Ohm, hukum I Kirchhoff, rangkaian listrik, energi listrik, tekanan zat padat, tekanan hidrostatis, dan hukum Pascal. Tingkat kesulitan: 5 mudah, 9 sedang, 4 sulit. Soal uraian 16–18 sesuai nomor 31–33 di kisi-kisi. Nilai otomatis dihitung dari soal pilihan ganda; soal uraian dicocokkan dengan kunci dan pedoman penskoran.",
+      "questions": 18,
+      "kelas": "Kelas 9",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan SAS 1 Fisika"
+      ],
+      "path": "Kelas9/IPA/Latihan SAS 1 Fisika/soal_paket_2.json"
     },
     {
       "title": "IPA Kelas IX - Latihan Sumatif Akhir Semester 1",

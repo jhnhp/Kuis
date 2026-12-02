@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280"><defs><style>text{font-family:Inter,Arial,sans-serif;fill:#0a0f2c;font-size:14px}.m{fill:#5a6283;font-size:12.5px}.b{font-weight:700}.s{font-size:12px}.l{font-family:"Inter Tight",Inter,Arial,sans-serif;font-weight:800;font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.sg{font-weight:800;font-size:20px;text-anchor:middle}</style></defs><rect width="100%" height="100%" fill="#fff"/>
+<path d="M240,140 L90,140" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="153.5,140 140.5,145.8 140.5,134.2" fill="#e0344b"/>
+<text x="147" y="126" text-anchor="middle" class="b" style="font-size:15px">I<tspan dy="4.2" font-size="10.4px">1</tspan><tspan dy="-4.2"> = 7 A</tspan></text>
+<path d="M240,140 L168.3,37.6" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="199.3,81.8 187.1,74.5 196.6,67.9" fill="#e0344b"/>
+<text x="181.5" y="76.5" text-anchor="end" class="b" style="font-size:15px">I<tspan dy="4.2" font-size="10.4px">2</tspan><tspan dy="-4.2"> = 5 A</tspan></text>
+<path d="M240,140 L390,140" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="339.5,140 326.5,145.8 326.5,134.2" fill="#e0344b"/>
+<text x="333" y="126" text-anchor="middle" class="b" style="font-size:15px">I<tspan dy="4.2" font-size="10.4px">3</tspan><tspan dy="-4.2"> = 3 A</tspan></text>
+<path d="M240,140 L311.7,37.6" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="288.2,71.2 285.5,85.2 276,78.5" fill="#e0344b"/>
+<text x="298.5" y="80.5" text-anchor="start" class="b" style="font-size:15px">I<tspan dy="4.2" font-size="10.4px">4</tspan><tspan dy="-4.2"> = ?</tspan></text>
+<path d="M240,140 L218.3,263.1" fill="none" stroke="#0a0f2c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="225.4,222.7 222,208.9 233.4,210.9" fill="#e0344b"/>
+<text x="240.5" y="222.3" text-anchor="start" class="b" style="font-size:15px">I<tspan dy="4.2" font-size="10.4px">5</tspan><tspan dy="-4.2"> = 2 A</tspan></text>
+<circle cx="240" cy="140" r="6" fill="#0a0f2c"/>
+<text x="228" y="164" text-anchor="end" class="l">P</text>
+</svg>
