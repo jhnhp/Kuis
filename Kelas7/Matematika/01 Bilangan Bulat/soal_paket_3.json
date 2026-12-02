@@ -1,0 +1,269 @@
+{
+  "title": "Matematika Kelas VII - Bilangan Bulat (Paket 3)",
+  "topic": "Operasi Bilangan Bulat, Nilai Mutlak, Faktorisasi Prima, FPB, dan KPK",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Banyak bilangan bulat di antara −4 dan 3 adalah ....",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "Bilangan bulat di antara −4 dan 3 adalah −3, −2, −1, 0, 1, dan 2. Jumlahnya 6 bilangan (−4 dan 3 tidak termasuk)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Hasil dari 23 + (−31) adalah ....",
+      "options": {
+        "A": "−54",
+        "B": "54",
+        "C": "8",
+        "D": "−8"
+      },
+      "answer": "D",
+      "explanation": "Tandanya berbeda, jadi kurangkan nilai mutlaknya: 31 − 23 = 8, dan tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar (−31). Hasilnya −8."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Hasil dari −7 × (−8) adalah ....",
+      "options": {
+        "A": "−56",
+        "B": "−15",
+        "C": "15",
+        "D": "56"
+      },
+      "answer": "D",
+      "explanation": "Negatif dikali negatif hasilnya positif: −7 × (−8) = 56."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Pernyataan berikut yang benar adalah ....",
+      "options": {
+        "A": "−5 > −8",
+        "B": "0 < −3",
+        "C": "−5 < −8",
+        "D": "−10 > −1"
+      },
+      "answer": "A",
+      "explanation": "Pada garis bilangan, −5 terletak di sebelah kanan −8, sehingga −5 > −8. Pernyataan lain salah."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "KPK dari 8 dan 12 adalah ....",
+      "options": {
+        "A": "24",
+        "B": "4",
+        "C": "48",
+        "D": "96"
+      },
+      "answer": "A",
+      "explanation": "8 = 2³ dan 12 = 2² × 3. KPK = 2³ × 3 = 24."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Sebuah kapal karam berada 200 m di bawah permukaan laut. Jika permukaan laut dianggap 0, posisi kapal itu ditulis ....",
+      "options": {
+        "A": "200 m",
+        "B": "−0,2 m",
+        "C": "0,2 m",
+        "D": "−200 m"
+      },
+      "answer": "D",
+      "explanation": "Posisi di bawah titik acuan (permukaan laut) ditulis dengan bilangan negatif, yaitu −200 m."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 36 : (−4) − (−2) × 5 adalah ....",
+      "options": {
+        "A": "−19",
+        "B": "−1",
+        "C": "19",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "Kerjakan pembagian dan perkalian dulu: 36 : (−4) = −9 dan (−2) × 5 = −10. Jadi −9 − (−10) = −9 + 10 = 1."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Nilai dari |−15 + 4| − |2 − 10| adalah ....",
+      "options": {
+        "A": "3",
+        "B": "−3",
+        "C": "−19",
+        "D": "19"
+      },
+      "answer": "A",
+      "explanation": "|−15 + 4| = |−11| = 11 dan |2 − 10| = |−8| = 8. Jadi 11 − 8 = 3."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Jumlah semua faktor prima dari 210 adalah ....",
+      "options": {
+        "A": "17",
+        "B": "15",
+        "C": "10",
+        "D": "24"
+      },
+      "answer": "A",
+      "explanation": "210 = 2 × 3 × 5 × 7. Faktor primanya 2, 3, 5, dan 7, sehingga jumlahnya 2 + 3 + 5 + 7 = 17."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Raksa membeku pada suhu −39 °C dan mendidih pada suhu 357 °C. Selisih kedua suhu tersebut adalah ....",
+      "options": {
+        "A": "318 °C",
+        "B": "357 °C",
+        "C": "406 °C",
+        "D": "396 °C"
+      },
+      "answer": "D",
+      "explanation": "Selisih = 357 − (−39) = 357 + 39 = 396 °C."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Pernyataan berikut yang benar tentang pembagian bilangan bulat adalah ....",
+      "options": {
+        "A": "(−12) : 3 = 3 : (−12), jadi pembagian bersifat komutatif",
+        "B": "(−12) : 3 ≠ 3 : (−12), jadi pembagian tidak bersifat komutatif",
+        "C": "setiap bilangan bulat dibagi 0 hasilnya 0",
+        "D": "hasil pembagian dua bilangan bulat selalu bilangan bulat"
+      },
+      "answer": "B",
+      "explanation": "(−12) : 3 = −4, sedangkan 3 : (−12) = −1/4. Hasilnya berbeda, jadi pembagian tidak komutatif. Pembagian dengan 0 tidak terdefinisi, dan hasil bagi tidak selalu bulat."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Lantai sebuah ruangan berukuran 360 cm × 480 cm akan ditutup ubin persegi yang sama besar tanpa memotong ubin. Ukuran sisi ubin terbesar yang dapat dipakai adalah ....",
+      "options": {
+        "A": "40 cm",
+        "B": "60 cm",
+        "C": "120 cm",
+        "D": "240 cm"
+      },
+      "answer": "C",
+      "explanation": "Sisi ubin harus membagi habis 360 dan 480. Sisi terbesar = FPB(360, 480) = 120 cm."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Ayah mendapat giliran ronda setiap 6 hari dan Paman setiap 8 hari. Mereka ronda bersama pada hari Senin. Mereka akan ronda bersama lagi pada hari ....",
+      "options": {
+        "A": "Rabu",
+        "B": "Kamis",
+        "C": "Jumat",
+        "D": "Sabtu"
+      },
+      "answer": "B",
+      "explanation": "KPK(6, 8) = 24 hari. 24 = 3 × 7 + 3, jadi harinya 3 hari setelah Senin, yaitu Kamis."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (−4) × 5 − 30 : (−6) + (−3)² adalah ....",
+      "options": {
+        "A": "−34",
+        "B": "−24",
+        "C": "−6",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "Pangkat dulu: (−3)² = 9. Lalu perkalian dan pembagian: (−4) × 5 = −20 dan 30 : (−6) = −5. Jadi −20 − (−5) + 9 = −20 + 5 + 9 = −6."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Suhu udara turun 1 °C setiap naik 200 m. Suhu di kaki gunung (ketinggian 0 m) 24 °C. Suhu di puncak gunung yang tingginya 5.000 m adalah ....",
+      "options": {
+        "A": "−5 °C",
+        "B": "−1 °C",
+        "C": "1 °C",
+        "D": "4 °C"
+      },
+      "answer": "B",
+      "explanation": "Penurunan suhu = 5.000 : 200 × 1 °C = 25 °C. Suhu di puncak = 24 − 25 = −1 °C."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Dalam ulangan berisi 50 soal, jawaban benar diberi skor 3, salah −1, dan tidak dijawab 0. Rina menjawab 42 soal dan memperoleh skor 102. Banyak soal yang dijawab Rina dengan benar adalah ....",
+      "options": {
+        "A": "34",
+        "B": "36",
+        "C": "38",
+        "D": "40"
+      },
+      "answer": "B",
+      "explanation": "Misalkan benar b, maka salah 42 − b. Skor 3b − (42 − b) = 102, sehingga 4b = 144 dan b = 36. Periksa: 36 × 3 − 6 = 102."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Hasil dari −1 + 2 − 3 + 4 − 5 + 6 − ... − 99 + 100 adalah ....",
+      "options": {
+        "A": "−50",
+        "B": "0",
+        "C": "50",
+        "D": "100"
+      },
+      "answer": "C",
+      "explanation": "Kelompokkan berpasangan: (−1 + 2) + (−3 + 4) + ... + (−99 + 100). Ada 50 pasang, masing-masing bernilai 1. Jumlahnya 50."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Dua bilangan bulat a dan b memenuhi a × b = −24 dan a + b = 5, dengan a > b. Nilai a − b adalah ....",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "11",
+        "D": "13"
+      },
+      "answer": "C",
+      "explanation": "Pasangan faktor −24 yang jumlahnya 5 adalah 8 dan −3. Karena a > b, a = 8 dan b = −3, sehingga a − b = 8 − (−3) = 11."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Dari sebuah terminal, bus A berangkat setiap 15 menit, bus B setiap 20 menit, dan bus C setiap 30 menit. Ketiganya berangkat bersama pukul 06.00. Banyak kali ketiga bus berangkat bersama dari pukul 06.00 sampai pukul 12.00 (termasuk kedua waktu itu) adalah ....",
+      "options": {
+        "A": "5 kali",
+        "B": "6 kali",
+        "C": "7 kali",
+        "D": "12 kali"
+      },
+      "answer": "C",
+      "explanation": "KPK(15, 20, 30) = 60 menit. Jadi mereka berangkat bersama setiap jam: 06.00, 07.00, ..., 12.00, sebanyak 7 kali."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Banyak bilangan di antara 100 dan 200 yang habis dibagi 6 sekaligus habis dibagi 8 adalah ....",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "Bilangan yang habis dibagi 6 dan 8 adalah kelipatan KPK(6, 8) = 24. Di antara 100 dan 200: 120, 144, 168, dan 192, jadi ada 4 bilangan."
+    }
+  ]
+}

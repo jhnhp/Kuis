@@ -1,0 +1,281 @@
+{
+  "title": "IPA Kelas VII - Ekologi dan Pelestarian Lingkungan (Paket 2)",
+  "topic": "Komponen Ekosistem, Rantai dan Jaring Makanan, Piramida Energi, Interaksi, Daur Biogeokimia, Populasi, Pencemaran, dan Konservasi",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "jaring",
+      "title": "Jaring-Jaring Makanan di Padang Rumput",
+      "text": [
+        "Di sebuah padang rumput, rumput dimakan oleh belalang dan kelinci. Belalang dimakan oleh katak dan burung. Katak dimakan oleh ular.",
+        "Kelinci dimakan oleh ular dan elang. Burung dan ular dimakan oleh elang. Ketika organisme-organisme tersebut mati, sisa tubuhnya diuraikan oleh bakteri dan jamur."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Sekelompok individu sejenis yang hidup di suatu daerah pada waktu tertentu disebut ....",
+      "options": {
+        "A": "individu",
+        "B": "ekosistem",
+        "C": "komunitas",
+        "D": "populasi"
+      },
+      "answer": "D",
+      "explanation": "Populasi adalah kumpulan individu sejenis, misalnya sekelompok rusa di sebuah hutan. Komunitas terdiri atas berbagai populasi."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Hewan yang makanannya hanya berupa tumbuhan disebut ....",
+      "options": {
+        "A": "karnivora",
+        "B": "pengurai",
+        "C": "omnivora",
+        "D": "herbivora"
+      },
+      "answer": "D",
+      "explanation": "Herbivora adalah pemakan tumbuhan, karnivora pemakan daging, dan omnivora pemakan keduanya."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Tingkat organisasi kehidupan yang paling luas, yaitu seluruh ekosistem di Bumi, disebut ....",
+      "options": {
+        "A": "biosfer",
+        "B": "bioma",
+        "C": "komunitas",
+        "D": "populasi"
+      },
+      "answer": "A",
+      "explanation": "Biosfer adalah lapisan Bumi tempat makhluk hidup berada, meliputi seluruh ekosistem di darat, air, dan udara."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Hubungan antara lebah dan bunga merupakan contoh simbiosis ....",
+      "options": {
+        "A": "parasitisme",
+        "B": "komensalisme",
+        "C": "predasi",
+        "D": "mutualisme"
+      },
+      "answer": "D",
+      "explanation": "Lebah mendapat nektar, sedangkan bunga terbantu penyerbukannya. Keduanya untung, jadi termasuk mutualisme."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Dalam daur air, peristiwa berubahnya air laut menjadi uap air karena panas matahari disebut ....",
+      "options": {
+        "A": "kondensasi",
+        "B": "presipitasi",
+        "C": "evaporasi",
+        "D": "infiltrasi"
+      },
+      "answer": "C",
+      "explanation": "Evaporasi adalah penguapan air dari permukaan laut, danau, atau sungai. Kondensasi adalah pengembunan uap air menjadi awan."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Memakai botol plastik bekas sebagai pot tanaman termasuk penerapan prinsip ....",
+      "options": {
+        "A": "reuse",
+        "B": "reduce",
+        "C": "recycle",
+        "D": "replace"
+      },
+      "answer": "A",
+      "explanation": "Reuse berarti memakai kembali barang tanpa mengolahnya menjadi bahan baru. Recycle berarti mendaur ulang menjadi produk baru."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Pada rantai makanan rumput → ulat → burung pipit → elang, organisme yang menempati tingkat trofik ketiga adalah ....",
+      "options": {
+        "A": "rumput",
+        "B": "ulat",
+        "C": "burung pipit",
+        "D": "elang"
+      },
+      "answer": "C",
+      "explanation": "Tingkat trofik pertama rumput (produsen), kedua ulat (konsumen I), ketiga burung pipit (konsumen II), dan keempat elang (konsumen III)."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Energi yang tersimpan pada produsen dalam suatu ekosistem 50.000 kJ. Jika hanya sekitar 10% energi berpindah ke setiap tingkat trofik berikutnya, energi yang diterima konsumen III sekitar ....",
+      "options": {
+        "A": "5.000 kJ",
+        "B": "500 kJ",
+        "C": "50 kJ",
+        "D": "5 kJ"
+      },
+      "answer": "C",
+      "explanation": "Konsumen I menerima 10% × 50.000 = 5.000 kJ, konsumen II 500 kJ, dan konsumen III 50 kJ."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Singa yang memburu dan memakan rusa merupakan contoh interaksi ....",
+      "options": {
+        "A": "predasi",
+        "B": "kompetisi",
+        "C": "komensalisme",
+        "D": "mutualisme"
+      },
+      "answer": "A",
+      "explanation": "Predasi adalah interaksi pemangsa (predator) dengan mangsanya. Singa adalah predator dan rusa adalah mangsa."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Ikan remora menempel pada tubuh ikan hiu untuk mendapat sisa makanan, sedangkan hiu tidak dirugikan. Hubungan ini disebut ....",
+      "options": {
+        "A": "mutualisme",
+        "B": "parasitisme",
+        "C": "komensalisme",
+        "D": "predasi"
+      },
+      "answer": "C",
+      "explanation": "Remora diuntungkan, sedangkan hiu tidak untung dan tidak rugi. Itulah simbiosis komensalisme."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Dalam daur karbon, proses yang melepaskan karbon dioksida (CO₂) ke udara adalah ....",
+      "options": {
+        "A": "fotosintesis",
+        "B": "pengembunan",
+        "C": "penyerapan air oleh akar",
+        "D": "respirasi makhluk hidup"
+      },
+      "answer": "D",
+      "explanation": "Respirasi (pernapasan) menghasilkan CO₂ yang dilepas ke udara. Sebaliknya, fotosintesis menyerap CO₂."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Populasi kelinci di sebuah pulau tidak dapat bertambah terus tanpa batas. Penyebab utamanya adalah ....",
+      "options": {
+        "A": "kelinci tidak dapat berkembang biak",
+        "B": "suhu di pulau itu selalu tetap",
+        "C": "kelinci tidak memerlukan makanan",
+        "D": "makanan, air, dan ruang di pulau itu terbatas (daya dukung lingkungan)"
+      },
+      "answer": "D",
+      "explanation": "Setiap lingkungan memiliki daya dukung, yaitu jumlah maksimum individu yang dapat ditopang sumber dayanya. Jika populasi mendekati batas itu, persaingan meningkat dan pertambahan populasi melambat."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Lumut kerak banyak tumbuh pada batang pohon di suatu daerah. Hal ini menunjukkan bahwa udara di daerah tersebut ....",
+      "options": {
+        "A": "relatif bersih",
+        "B": "sangat tercemar",
+        "C": "sangat panas",
+        "D": "mengandung banyak asap"
+      },
+      "answer": "A",
+      "explanation": "Lumut kerak peka terhadap pencemaran udara, terutama gas belerang dioksida. Karena itu lumut kerak dipakai sebagai indikator udara bersih."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Gas hasil pembakaran tidak sempurna pada kendaraan bermotor yang berbahaya karena mudah terikat oleh hemoglobin darah adalah ....",
+      "options": {
+        "A": "oksigen",
+        "B": "karbon monoksida",
+        "C": "nitrogen",
+        "D": "uap air"
+      },
+      "answer": "B",
+      "explanation": "Karbon monoksida (CO) lebih mudah terikat hemoglobin daripada oksigen, sehingga darah kekurangan oksigen dan dapat menyebabkan pusing hingga kematian."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Upaya yang paling tepat untuk mengurangi pencemaran tanah oleh sampah plastik adalah ....",
+      "options": {
+        "A": "membakar sampah plastik di halaman",
+        "B": "mengurangi pemakaian plastik sekali pakai, misalnya membawa tas belanja sendiri",
+        "C": "mengubur sampah plastik di kebun",
+        "D": "membuang sampah plastik ke sungai"
+      },
+      "answer": "B",
+      "explanation": "Plastik sangat sulit terurai. Mengurangi pemakaiannya (reduce) mencegah sampah muncul. Membakar plastik justru mencemari udara."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Tumbuhan kaktus di gurun memiliki daun berbentuk duri. Hal ini menunjukkan pengaruh komponen abiotik berupa ....",
+      "options": {
+        "A": "tanah yang subur",
+        "B": "air yang sangat sedikit dan suhu tinggi",
+        "C": "banyaknya hewan pemakan",
+        "D": "cahaya yang redup"
+      },
+      "answer": "B",
+      "explanation": "Daun berbentuk duri mengurangi penguapan air. Ini adalah penyesuaian terhadap lingkungan gurun yang kering dan panas (komponen abiotik)."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "passage": "jaring",
+      "question": "Berdasarkan teks, jika katak diburu sampai habis, perubahan yang paling mungkin terjadi lebih dahulu adalah ....",
+      "options": {
+        "A": "populasi belalang meningkat sehingga rumput makin berkurang",
+        "B": "populasi elang langsung punah",
+        "C": "populasi kelinci berkurang karena tidak ada makanan",
+        "D": "populasi rumput meningkat pesat"
+      },
+      "answer": "A",
+      "explanation": "Katak adalah pemangsa belalang. Tanpa katak, belalang hanya dimangsa burung sehingga populasinya cenderung meningkat dan rumput makin banyak dimakan. Elang tidak langsung punah karena masih memiliki mangsa lain."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "jaring",
+      "question": "Berdasarkan teks, banyak rantai makanan yang dimulai dari rumput dan berakhir pada elang adalah ....",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "Rantainya: rumput → belalang → katak → ular → elang; rumput → belalang → burung → elang; rumput → kelinci → ular → elang; dan rumput → kelinci → elang. Jadi ada 4 rantai."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Di sebuah pulau terdapat 200 ekor rusa. Dalam satu tahun lahir 50 ekor, mati 20 ekor, datang dari pulau lain 10 ekor, dan pergi 5 ekor. Jumlah populasi rusa pada akhir tahun adalah ....",
+      "options": {
+        "A": "225 ekor",
+        "B": "235 ekor",
+        "C": "245 ekor",
+        "D": "285 ekor"
+      },
+      "answer": "B",
+      "explanation": "Kelahiran dan imigrasi menambah populasi, sedangkan kematian dan emigrasi menguranginya: 200 + 50 − 20 + 10 − 5 = 235 ekor."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Penggundulan hutan secara besar-besaran dapat meningkatkan kadar karbon dioksida di udara. Penjelasan yang paling tepat adalah ....",
+      "options": {
+        "A": "pohon yang ditebang menghasilkan oksigen lebih banyak",
+        "B": "berkurangnya pohon menurunkan penyerapan CO₂ melalui fotosintesis, apalagi jika sisa kayu dibakar",
+        "C": "tanah gundul menyerap lebih banyak CO₂",
+        "D": "hewan di hutan berhenti bernapas"
+      },
+      "answer": "B",
+      "explanation": "Pohon menyerap CO₂ untuk fotosintesis. Jika hutan ditebang, penyerapan CO₂ berkurang, dan pembakaran atau pembusukan kayu justru melepaskan karbon ke udara."
+    }
+  ]
+}

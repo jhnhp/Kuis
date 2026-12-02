@@ -1,0 +1,269 @@
+{
+  "title": "Matematika Kelas VII - Bentuk Aljabar (Paket 2)",
+  "topic": "Unsur Bentuk Aljabar, Operasi Aljabar, Faktorisasi, Substitusi, dan Pemodelan",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Banyak suku pada bentuk aljabar 3x² − 5xy + 2y − 7 adalah ....",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "Suku-sukunya adalah 3x², −5xy, 2y, dan −7. Jadi ada 4 suku."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Konstanta pada bentuk aljabar 5a² + 3a − 9 adalah ....",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "9",
+        "D": "−9"
+      },
+      "answer": "D",
+      "explanation": "Konstanta adalah suku yang tidak memuat variabel. Pada 5a² + 3a − 9, konstantanya −9 (tandanya ikut)."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Derajat bentuk aljabar 4x³ − 2x² + x adalah ....",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "Derajat suatu bentuk aljabar satu variabel adalah pangkat tertinggi variabelnya, yaitu 3 pada suku 4x³."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Hasil dari (3x + 2) + (5x − 7) adalah ....",
+      "options": {
+        "A": "8x − 5",
+        "B": "8x + 9",
+        "C": "2x − 5",
+        "D": "8x + 5"
+      },
+      "answer": "A",
+      "explanation": "Kelompokkan suku sejenis: (3x + 5x) + (2 − 7) = 8x − 5."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Hasil dari −2a(3a − 4) adalah ....",
+      "options": {
+        "A": "−6a² − 8a",
+        "B": "−6a − 8",
+        "C": "6a² − 8a",
+        "D": "−6a² + 8a"
+      },
+      "answer": "D",
+      "explanation": "Sifat distributif: −2a × 3a = −6a² dan −2a × (−4) = +8a. Hasilnya −6a² + 8a."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Nilai a² − 3a untuk a = 4 adalah ....",
+      "options": {
+        "A": "4",
+        "B": "−4",
+        "C": "28",
+        "D": "16"
+      },
+      "answer": "A",
+      "explanation": "Substitusi a = 4: 4² − 3 × 4 = 16 − 12 = 4."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (x + 3)(x − 5) adalah ....",
+      "options": {
+        "A": "x² − 15",
+        "B": "x² + 2x − 15",
+        "C": "x² − 8x − 15",
+        "D": "x² − 2x − 15"
+      },
+      "answer": "D",
+      "explanation": "(x + 3)(x − 5) = x² − 5x + 3x − 15 = x² − 2x − 15."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (2x − 1)(x + 4) adalah ....",
+      "options": {
+        "A": "2x² + 7x − 4",
+        "B": "2x² + 9x − 4",
+        "C": "2x² − 7x − 4",
+        "D": "2x² + 8x − 4"
+      },
+      "answer": "A",
+      "explanation": "(2x − 1)(x + 4) = 2x² + 8x − x − 4 = 2x² + 7x − 4."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Bentuk faktor dengan faktor persekutuan terbesar (FPB) dari 8a²b − 12ab² adalah ....",
+      "options": {
+        "A": "4ab(2a − 3b)",
+        "B": "4a(2ab − 3b²)",
+        "C": "2ab(4a − 6)",
+        "D": "4b(2a² − 3ab)"
+      },
+      "answer": "A",
+      "explanation": "FPB dari 8a²b dan 12ab² adalah 4ab. Jadi 8a²b − 12ab² = 4ab(2a − 3b). Bentuk lain belum difaktorkan sepenuhnya atau salah."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Hasil pengurangan 3x − 2y dari 7x + y adalah ....",
+      "options": {
+        "A": "4x − y",
+        "B": "4x + 3y",
+        "C": "−4x − 3y",
+        "D": "10x − y"
+      },
+      "answer": "B",
+      "explanation": "\"Mengurangkan A dari B\" berarti B − A: (7x + y) − (3x − 2y) = 7x + y − 3x + 2y = 4x + 3y."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (12x² − 8x) : 4x adalah ....",
+      "options": {
+        "A": "3x − 8",
+        "B": "3x − 2",
+        "C": "3x² − 2x",
+        "D": "8x − 4"
+      },
+      "answer": "B",
+      "explanation": "Bagi setiap suku dengan 4x: 12x² : 4x = 3x dan 8x : 4x = 2. Hasilnya 3x − 2."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Rumus suku ke-n dari pola bilangan 3, 7, 11, 15, ... adalah ....",
+      "options": {
+        "A": "3n + 4",
+        "B": "4n − 1",
+        "C": "4n + 3",
+        "D": "n + 4"
+      },
+      "answer": "B",
+      "explanation": "Setiap suku bertambah 4, jadi rumusnya berbentuk 4n + c. Untuk n = 1: 4 + c = 3, maka c = −1. Rumusnya 4n − 1."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah persegi memiliki panjang sisi (x + 2) cm. Luas persegi tersebut adalah ....",
+      "options": {
+        "A": "(x² + 4) cm²",
+        "B": "(x² + 2x + 4) cm²",
+        "C": "(x² + 4x + 4) cm²",
+        "D": "(4x + 8) cm²"
+      },
+      "answer": "C",
+      "explanation": "Luas = (x + 2)(x + 2) = x² + 2x + 2x + 4 = x² + 4x + 4. Bentuk 4x + 8 adalah kelilingnya."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Bentuk sederhana dari 2(3x − 4) − 3(x − 2) adalah ....",
+      "options": {
+        "A": "3x − 14",
+        "B": "3x − 2",
+        "C": "3x + 2",
+        "D": "9x − 14"
+      },
+      "answer": "B",
+      "explanation": "2(3x − 4) = 6x − 8 dan −3(x − 2) = −3x + 6. Jumlahnya 6x − 3x − 8 + 6 = 3x − 2."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Harga sebuah pensil p rupiah. Harga sebuah buku Rp1.000,00 lebih mahal daripada tiga kali harga pensil. Harga 2 buku dan 4 pensil adalah ....",
+      "options": {
+        "A": "(7p + 1.000) rupiah",
+        "B": "(10p + 1.000) rupiah",
+        "C": "(10p + 2.000) rupiah",
+        "D": "(6p + 2.000) rupiah"
+      },
+      "answer": "C",
+      "explanation": "Harga buku = 3p + 1.000. Harga 2 buku dan 4 pensil = 2(3p + 1.000) + 4p = 6p + 2.000 + 4p = 10p + 2.000."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Nilai 2x² − xy + y² untuk x = −1 dan y = 3 adalah ....",
+      "options": {
+        "A": "8",
+        "B": "11",
+        "C": "14",
+        "D": "20"
+      },
+      "answer": "C",
+      "explanation": "2(−1)² − (−1)(3) + 3² = 2 + 3 + 9 = 14."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Bentuk sederhana dari x/2 + x/3 − x/4 adalah ....",
+      "options": {
+        "A": "x/12",
+        "B": "5x/12",
+        "C": "7x/12",
+        "D": "x/9"
+      },
+      "answer": "C",
+      "explanation": "Samakan penyebut menjadi 12: 6x/12 + 4x/12 − 3x/12 = 7x/12."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Sebuah persegi panjang memiliki panjang (2x + 3) cm dan lebar (x − 1) cm. Jika kelilingnya 28 cm, luas persegi panjang itu adalah ....",
+      "options": {
+        "A": "24 cm²",
+        "B": "33 cm²",
+        "C": "40 cm²",
+        "D": "45 cm²"
+      },
+      "answer": "B",
+      "explanation": "Keliling = 2[(2x + 3) + (x − 1)] = 6x + 4 = 28, sehingga x = 4. Panjang = 11 cm dan lebar = 3 cm, jadi luas = 33 cm²."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Diketahui a + b = 7 dan ab = 10. Nilai a² + b² adalah ....",
+      "options": {
+        "A": "29",
+        "B": "39",
+        "C": "49",
+        "D": "69"
+      },
+      "answer": "A",
+      "explanation": "(a + b)² = a² + 2ab + b², sehingga a² + b² = (a + b)² − 2ab = 49 − 20 = 29."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah taman berbentuk persegi dengan sisi x meter. Di sekeliling taman dibuat jalan selebar 2 m. Luas jalan tersebut adalah ....",
+      "options": {
+        "A": "(4x + 4) m²",
+        "B": "(8x + 4) m²",
+        "C": "(8x + 16) m²",
+        "D": "(x² + 16) m²"
+      },
+      "answer": "C",
+      "explanation": "Taman beserta jalan berbentuk persegi bersisi (x + 4) m. Luas jalan = (x + 4)² − x² = x² + 8x + 16 − x² = 8x + 16."
+    }
+  ]
+}

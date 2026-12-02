@@ -1,0 +1,269 @@
+{
+  "title": "IPA Kelas VII - Suhu, Kalor, dan Pemuaian (Paket 2)",
+  "topic": "Skala Suhu, Kalor dan Perubahan Suhu, Kalor Laten, Asas Black, Pemuaian, dan Perpindahan Kalor",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Termometer raksa bekerja berdasarkan prinsip ....",
+      "options": {
+        "A": "pemuaian zat gas",
+        "B": "perubahan warna zat",
+        "C": "perubahan wujud zat",
+        "D": "pemuaian zat cair"
+      },
+      "answer": "D",
+      "explanation": "Raksa di dalam pipa kapiler memuai ketika suhu naik dan menyusut ketika suhu turun, sehingga ketinggiannya menunjukkan suhu."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Pada skala Celsius, titik tetap bawah ditentukan dari suhu ....",
+      "options": {
+        "A": "air mendidih",
+        "B": "ruangan",
+        "C": "tubuh manusia",
+        "D": "es mencair"
+      },
+      "answer": "D",
+      "explanation": "Titik tetap bawah skala Celsius (0 °C) adalah suhu es murni yang sedang mencair, dan titik tetap atasnya (100 °C) adalah suhu air mendidih pada tekanan 1 atm."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Perpindahan kalor melalui zat perantara tanpa disertai perpindahan partikel zat tersebut disebut ....",
+      "options": {
+        "A": "konveksi",
+        "B": "radiasi",
+        "C": "konduksi",
+        "D": "evaporasi"
+      },
+      "answer": "C",
+      "explanation": "Pada konduksi, kalor merambat dari partikel ke partikel tetangganya, tetapi partikelnya tetap di tempat. Pada konveksi, partikel zat ikut berpindah."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Satuan kalor dalam Sistem Internasional adalah ....",
+      "options": {
+        "A": "kalori",
+        "B": "kelvin",
+        "C": "watt",
+        "D": "joule"
+      },
+      "answer": "D",
+      "explanation": "Kalor adalah bentuk energi, jadi satuan SI-nya joule (J). Kalori adalah satuan lain (1 kalori ≈ 4,2 J)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Peristiwa berikut yang merupakan contoh perpindahan kalor secara konveksi adalah ....",
+      "options": {
+        "A": "sendok terasa panas saat dipakai mengaduk teh panas",
+        "B": "badan terasa hangat di dekat api unggun",
+        "C": "terjadinya angin laut pada siang hari",
+        "D": "setrika memanaskan baju"
+      },
+      "answer": "C",
+      "explanation": "Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara dari laut. Udara (partikelnya) ikut berpindah, jadi termasuk konveksi."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Pakaian berwarna gelap lebih cepat terasa panas di bawah terik matahari karena warna gelap ....",
+      "options": {
+        "A": "memantulkan radiasi kalor",
+        "B": "tidak dapat memuai",
+        "C": "merupakan konduktor yang baik",
+        "D": "menyerap radiasi kalor lebih banyak"
+      },
+      "answer": "D",
+      "explanation": "Permukaan gelap dan kusam menyerap radiasi kalor lebih banyak, sedangkan permukaan terang dan mengilap lebih banyak memantulkannya."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Suhu 40 °C jika dinyatakan dalam skala Reamur adalah ....",
+      "options": {
+        "A": "50 °R",
+        "B": "40 °R",
+        "C": "32 °R",
+        "D": "72 °R"
+      },
+      "answer": "C",
+      "explanation": "Perbandingan C : R = 5 : 4. Jadi R = 4/5 × 40 = 32 °R."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Suhu 300 K jika dinyatakan dalam skala Celsius adalah ....",
+      "options": {
+        "A": "−27 °C",
+        "B": "573 °C",
+        "C": "273 °C",
+        "D": "27 °C"
+      },
+      "answer": "D",
+      "explanation": "C = K − 273 = 300 − 273 = 27 °C."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Suhu 68 °F jika dinyatakan dalam skala Celsius adalah ....",
+      "options": {
+        "A": "20 °C",
+        "B": "36 °C",
+        "C": "38 °C",
+        "D": "56 °C"
+      },
+      "answer": "A",
+      "explanation": "C = 5/9 × (F − 32) = 5/9 × 36 = 20 °C."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Kalor yang diperlukan untuk memanaskan 500 g air dari 30 °C menjadi 80 °C adalah .... (c air = 4.200 J/kg °C)",
+      "options": {
+        "A": "63 kJ",
+        "B": "105 kJ",
+        "C": "168 kJ",
+        "D": "210 kJ"
+      },
+      "answer": "B",
+      "explanation": "Q = m × c × ΔT = 0,5 kg × 4.200 J/kg °C × 50 °C = 105.000 J = 105 kJ."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Kalor yang diperlukan untuk meleburkan seluruh 2 kg es bersuhu 0 °C menjadi air bersuhu 0 °C adalah .... (kalor lebur es = 336.000 J/kg)",
+      "options": {
+        "A": "168 kJ",
+        "B": "336 kJ",
+        "C": "672 kJ",
+        "D": "840 kJ"
+      },
+      "answer": "C",
+      "explanation": "Saat melebur suhunya tetap, jadi Q = m × L = 2 kg × 336.000 J/kg = 672.000 J = 672 kJ."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Air memiliki sifat anomali, yaitu ....",
+      "options": {
+        "A": "volumenya terkecil dan massa jenisnya terbesar pada suhu 4 °C",
+        "B": "volumenya terbesar pada suhu 4 °C",
+        "C": "tidak memuai sama sekali ketika dipanaskan",
+        "D": "membeku pada suhu 4 °C"
+      },
+      "answer": "A",
+      "explanation": "Ketika dipanaskan dari 0 °C sampai 4 °C, air justru menyusut. Akibatnya volume air terkecil (massa jenis terbesar) pada 4 °C, sehingga dasar danau tetap 4 °C saat permukaannya membeku."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Besi (c = 450 J/kg °C) dan aluminium (c = 900 J/kg °C) bermassa sama diberi kalor yang sama besar. Pernyataan yang benar adalah ....",
+      "options": {
+        "A": "kenaikan suhu besi dua kali kenaikan suhu aluminium",
+        "B": "kenaikan suhu aluminium dua kali kenaikan suhu besi",
+        "C": "kenaikan suhu keduanya sama",
+        "D": "besi tidak mengalami kenaikan suhu"
+      },
+      "answer": "A",
+      "explanation": "Dari Q = m × c × ΔT, untuk Q dan m yang sama, ΔT berbanding terbalik dengan c. Kalor jenis besi setengah kalor jenis aluminium, sehingga kenaikan suhunya dua kali."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Kabel listrik di antara tiang dipasang agak kendur. Tujuannya adalah ....",
+      "options": {
+        "A": "agar kabel tidak putus ketika menyusut pada suhu dingin",
+        "B": "agar arus listrik mengalir lebih cepat",
+        "C": "agar kabel tidak memuai pada siang hari",
+        "D": "agar kabel lebih mudah dipasang burung"
+      },
+      "answer": "A",
+      "explanation": "Pada suhu dingin kabel menyusut. Jika dipasang tegang, kabel dapat putus. Dengan dipasang kendur, tersedia kelonggaran saat kabel menyusut."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Sebanyak 1 kg air bersuhu 80 °C dicampur dengan 1 kg air bersuhu 20 °C. Jika tidak ada kalor yang hilang, suhu akhir campuran adalah ....",
+      "options": {
+        "A": "40 °C",
+        "B": "50 °C",
+        "C": "60 °C",
+        "D": "100 °C"
+      },
+      "answer": "B",
+      "explanation": "Menurut Asas Black, Q lepas = Q terima: 1 × c × (80 − T) = 1 × c × (T − 20). Jadi 80 − T = T − 20 dan T = 50 °C."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Pipa kapiler termometer klinis (termometer badan) memiliki lekukan sempit di dekat tabung raksanya. Fungsi lekukan itu adalah ....",
+      "options": {
+        "A": "agar raksa tidak langsung turun sehingga suhu dapat dibaca setelah termometer diangkat",
+        "B": "agar raksa lebih cepat memuai",
+        "C": "agar termometer dapat mengukur suhu sampai 100 °C",
+        "D": "agar raksa tidak membeku"
+      },
+      "answer": "A",
+      "explanation": "Lekukan menahan raksa sehingga tidak langsung kembali ke tabung ketika termometer dikeluarkan dari tubuh. Suhu tubuh dapat dibaca dengan tenang, lalu termometer dikibaskan agar raksa turun."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Sebanyak 200 g air bersuhu 90 °C dicampur dengan 300 g air bersuhu 20 °C. Jika tidak ada kalor yang hilang, suhu akhir campuran adalah ....",
+      "options": {
+        "A": "40 °C",
+        "B": "48 °C",
+        "C": "55 °C",
+        "D": "62 °C"
+      },
+      "answer": "B",
+      "explanation": "Q lepas = Q terima: 200 × (90 − T) = 300 × (T − 20). Maka 18.000 − 200T = 300T − 6.000, sehingga 500T = 24.000 dan T = 48 °C."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Kalor yang diperlukan untuk mengubah 1 kg es bersuhu −10 °C menjadi air bersuhu 0 °C adalah .... (c es = 2.100 J/kg °C, kalor lebur es = 336.000 J/kg)",
+      "options": {
+        "A": "21 kJ",
+        "B": "336 kJ",
+        "C": "357 kJ",
+        "D": "378 kJ"
+      },
+      "answer": "C",
+      "explanation": "Tahap 1, menaikkan suhu es dari −10 °C ke 0 °C: Q₁ = 1 × 2.100 × 10 = 21.000 J. Tahap 2, melebur: Q₂ = 1 × 336.000 = 336.000 J. Total = 357.000 J = 357 kJ."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Batang aluminium sepanjang 2 m (α = 24 × 10⁻⁶ /°C) dipanaskan sehingga suhunya naik 50 °C. Panjang batang setelah dipanaskan adalah ....",
+      "options": {
+        "A": "2,0012 m",
+        "B": "2,0024 m",
+        "C": "2,024 m",
+        "D": "2,24 m"
+      },
+      "answer": "B",
+      "explanation": "ΔL = L₀ × α × ΔT = 2 × 24 × 10⁻⁶ × 50 = 0,0024 m. Panjang akhir = 2 + 0,0024 = 2,0024 m."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Termometer X menunjukkan −10 °X pada titik beku air dan 170 °X pada titik didih air. Jika termometer Celsius menunjukkan 30 °C, termometer X menunjukkan ....",
+      "options": {
+        "A": "30 °X",
+        "B": "44 °X",
+        "C": "54 °X",
+        "D": "64 °X"
+      },
+      "answer": "B",
+      "explanation": "Termometer X memiliki 180 skala dari titik beku ke titik didih, sedangkan Celsius 100 skala. X = −10 + 180/100 × 30 = −10 + 54 = 44 °X."
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "title": "IPA Kelas VII - Gerak dan Gaya (Paket 2)",
+  "topic": "Jarak dan Perpindahan, Kelajuan dan Kecepatan, GLB dan GLBB, Jenis Gaya, serta Hukum Newton",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Besaran yang hanya memiliki nilai (besar) tanpa arah disebut besaran skalar. Contohnya adalah ....",
+      "options": {
+        "A": "perpindahan",
+        "B": "kecepatan",
+        "C": "gaya",
+        "D": "kelajuan"
+      },
+      "answer": "D",
+      "explanation": "Kelajuan hanya menyatakan seberapa cepat benda bergerak tanpa arah, jadi termasuk skalar. Perpindahan, kecepatan, dan gaya memiliki arah (vektor)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Suatu benda dikatakan bergerak apabila ....",
+      "options": {
+        "A": "benda tersebut berwarna cerah",
+        "B": "benda tersebut berada di tempat tinggi",
+        "C": "benda tersebut memiliki massa",
+        "D": "kedudukannya berubah terhadap titik acuan"
+      },
+      "answer": "D",
+      "explanation": "Gerak bersifat relatif: benda bergerak jika kedudukannya berubah terhadap titik acuan tertentu."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Gerak lurus beraturan (GLB) adalah gerak benda pada lintasan lurus dengan ....",
+      "options": {
+        "A": "percepatan tetap",
+        "B": "kecepatan yang terus berkurang",
+        "C": "kecepatan yang terus bertambah",
+        "D": "kecepatan tetap"
+      },
+      "answer": "D",
+      "explanation": "Pada GLB kecepatannya tetap, sehingga percepatannya nol. Gerak dengan percepatan tetap disebut GLBB."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Satuan percepatan dalam SI adalah ....",
+      "options": {
+        "A": "m/s²",
+        "B": "m/s",
+        "C": "km/jam",
+        "D": "N"
+      },
+      "answer": "A",
+      "explanation": "Percepatan adalah perubahan kecepatan (m/s) setiap sekon, jadi satuannya m/s²."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Gaya berat suatu benda di permukaan Bumi selalu berarah ....",
+      "options": {
+        "A": "menuju pusat Bumi",
+        "B": "ke atas",
+        "C": "sejajar permukaan tanah",
+        "D": "searah gerak benda"
+      },
+      "answer": "A",
+      "explanation": "Gaya berat adalah gaya tarik gravitasi Bumi, sehingga selalu berarah ke pusat Bumi (tegak ke bawah)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Contoh gaya sentuh adalah ....",
+      "options": {
+        "A": "gaya magnet",
+        "B": "gaya gravitasi",
+        "C": "gaya otot",
+        "D": "gaya listrik statis"
+      },
+      "answer": "C",
+      "explanation": "Gaya otot bekerja dengan menyentuh benda, misalnya saat mendorong meja. Gaya magnet, gravitasi, dan listrik statis dapat bekerja tanpa sentuhan."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Rina berlari mengelilingi lapangan yang kelilingnya 400 m sebanyak satu putaran dan kembali ke titik awal. Jarak dan perpindahan Rina berturut-turut adalah ....",
+      "options": {
+        "A": "400 m dan 400 m",
+        "B": "200 m dan 0 m",
+        "C": "0 m dan 400 m",
+        "D": "400 m dan 0 m"
+      },
+      "answer": "D",
+      "explanation": "Jarak adalah panjang lintasan yang ditempuh, yaitu 400 m. Perpindahan adalah perubahan posisi dari awal ke akhir. Karena Rina kembali ke titik awal, perpindahannya 0 m."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah mobil bergerak lurus beraturan dengan kecepatan 15 m/s selama 2 menit. Jarak yang ditempuh mobil adalah ....",
+      "options": {
+        "A": "30 m",
+        "B": "180 m",
+        "C": "900 m",
+        "D": "1.800 m"
+      },
+      "answer": "D",
+      "explanation": "2 menit = 120 s. Jarak = kecepatan × waktu = 15 × 120 = 1.800 m."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebuah motor yang bergerak dengan kecepatan 20 m/s direm sehingga berhenti dalam waktu 4 s. Perlambatan motor adalah ....",
+      "options": {
+        "A": "4 m/s²",
+        "B": "5 m/s²",
+        "C": "16 m/s²",
+        "D": "80 m/s²"
+      },
+      "answer": "B",
+      "explanation": "a = (v akhir − v awal)/t = (0 − 20)/4 = −5 m/s². Tanda negatif menunjukkan perlambatan sebesar 5 m/s²."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Sebuah kotak ditarik ke kiri dengan gaya 25 N dan ditarik ke kanan dengan gaya 40 N. Resultan gaya pada kotak adalah ....",
+      "options": {
+        "A": "15 N ke kiri",
+        "B": "15 N ke kanan",
+        "C": "65 N ke kanan",
+        "D": "65 N ke kiri"
+      },
+      "answer": "B",
+      "explanation": "Kedua gaya berlawanan arah, jadi dikurangkan: 40 − 25 = 15 N. Arahnya mengikuti gaya yang lebih besar, yaitu ke kanan."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Seorang siswa bermassa 50 kg. Jika percepatan gravitasi 10 m/s², berat siswa tersebut adalah ....",
+      "options": {
+        "A": "5 N",
+        "B": "50 N",
+        "C": "500 N",
+        "D": "5.000 N"
+      },
+      "answer": "C",
+      "explanation": "Berat w = m × g = 50 kg × 10 m/s² = 500 N."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Gaya 30 N bekerja pada benda bermassa 6 kg di atas lantai licin. Percepatan benda tersebut adalah ....",
+      "options": {
+        "A": "0,2 m/s²",
+        "B": "5 m/s²",
+        "C": "24 m/s²",
+        "D": "180 m/s²"
+      },
+      "answer": "B",
+      "explanation": "Menurut Hukum II Newton, a = F/m = 30/6 = 5 m/s²."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Roket dapat meluncur ke atas karena menyemburkan gas panas ke bawah. Peristiwa ini merupakan penerapan ....",
+      "options": {
+        "A": "Hukum I Newton",
+        "B": "Hukum II Newton",
+        "C": "Hukum III Newton",
+        "D": "hukum kekekalan massa"
+      },
+      "answer": "C",
+      "explanation": "Roket mendorong gas ke bawah (aksi), dan gas mendorong roket ke atas dengan gaya yang sama besar (reaksi). Ini Hukum III Newton."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Contoh gaya gesek yang <b>merugikan</b> adalah ....",
+      "options": {
+        "A": "gesekan antara rem dan roda saat mengerem",
+        "B": "gesekan antara alas sepatu dan lantai saat berjalan",
+        "C": "gesekan antarbagian mesin yang membuat mesin cepat aus",
+        "D": "gesekan antara kapur dan papan tulis"
+      },
+      "answer": "C",
+      "explanation": "Gesekan antarbagian mesin menimbulkan panas dan membuat komponen cepat aus, sehingga merugikan. Gesekan lain justru membantu kegiatan."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Pada grafik kecepatan terhadap waktu (v-t), gerak lurus beraturan ditunjukkan oleh grafik yang berbentuk ....",
+      "options": {
+        "A": "garis mendatar sejajar sumbu waktu",
+        "B": "garis lurus miring ke atas",
+        "C": "garis lurus miring ke bawah",
+        "D": "garis tegak sejajar sumbu kecepatan"
+      },
+      "answer": "A",
+      "explanation": "Pada GLB kecepatannya tetap, sehingga pada grafik v-t nilainya sama di setiap waktu dan grafiknya berupa garis mendatar."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Taplak meja ditarik dengan cepat, tetapi gelas di atasnya tetap berada di meja. Peristiwa ini menunjukkan ....",
+      "options": {
+        "A": "kelembaman (Hukum I Newton)",
+        "B": "gaya aksi-reaksi (Hukum III Newton)",
+        "C": "pengaruh massa terhadap percepatan (Hukum II Newton)",
+        "D": "gaya magnet"
+      },
+      "answer": "A",
+      "explanation": "Gelas cenderung mempertahankan keadaan diamnya (kelembaman). Karena taplak ditarik sangat cepat, gaya gesek tidak sempat menggerakkan gelas."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Sebuah sepeda bergerak dari keadaan diam dengan percepatan tetap 2 m/s². Jarak yang ditempuh sepeda selama 5 s pertama adalah ....",
+      "options": {
+        "A": "10 m",
+        "B": "20 m",
+        "C": "25 m",
+        "D": "50 m"
+      },
+      "answer": "C",
+      "explanation": "Untuk GLBB dari diam, s = ½ × a × t² = ½ × 2 × 5² = 25 m. (Kecepatannya setelah 5 s adalah 10 m/s.)"
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Benda bermassa 10 kg didorong dengan gaya 50 N di atas lantai yang memberikan gaya gesek 20 N. Percepatan benda adalah ....",
+      "options": {
+        "A": "2 m/s²",
+        "B": "3 m/s²",
+        "C": "5 m/s²",
+        "D": "7 m/s²"
+      },
+      "answer": "B",
+      "explanation": "Resultan gaya = 50 − 20 = 30 N. a = ΣF/m = 30/10 = 3 m/s²."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Ali berjalan 60 m ke timur dalam 20 s, kemudian 20 m ke barat dalam 20 s. Kecepatan rata-rata Ali adalah ....",
+      "options": {
+        "A": "1 m/s ke timur",
+        "B": "2 m/s ke timur",
+        "C": "1 m/s ke barat",
+        "D": "2 m/s ke barat"
+      },
+      "answer": "A",
+      "explanation": "Perpindahan = 60 − 20 = 40 m ke timur, dan waktu total 40 s. Kecepatan rata-rata = 40/40 = 1 m/s ke timur. (Kelajuan rata-ratanya 80/40 = 2 m/s.)"
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah gaya menghasilkan percepatan 6 m/s² ketika bekerja pada benda bermassa 2 kg. Jika gaya yang sama bekerja pada benda bermassa 3 kg, percepatannya adalah ....",
+      "options": {
+        "A": "2 m/s²",
+        "B": "4 m/s²",
+        "C": "9 m/s²",
+        "D": "12 m/s²"
+      },
+      "answer": "B",
+      "explanation": "Gaya F = m × a = 2 × 6 = 12 N. Untuk benda 3 kg, a = 12/3 = 4 m/s². Makin besar massa, makin kecil percepatannya."
+    }
+  ]
+}

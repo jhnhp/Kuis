@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T19:21:58",
+  "generated": "2026-12-02T19:15:01",
   "kuis": [
     {
       "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah",
@@ -12,6 +12,30 @@
         "01 Hakikat Ilmu Sains dan Metode Ilmiah"
       ],
       "path": "Kelas7/IPA/01 Hakikat Ilmu Sains dan Metode Ilmiah/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah (Paket 2)",
+      "topic": "Cabang Sains, Keselamatan Laboratorium, Besaran dan Satuan, Alat Ukur, serta Metode Ilmiah",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "01 Hakikat Ilmu Sains dan Metode Ilmiah"
+      ],
+      "path": "Kelas7/IPA/01 Hakikat Ilmu Sains dan Metode Ilmiah/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah (Paket 3)",
+      "topic": "Cabang Sains, Keselamatan Laboratorium, Besaran dan Satuan, Alat Ukur, serta Metode Ilmiah",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "01 Hakikat Ilmu Sains dan Metode Ilmiah"
+      ],
+      "path": "Kelas7/IPA/01 Hakikat Ilmu Sains dan Metode Ilmiah/soal_paket_3.json"
     },
     {
       "title": "IPA Kelas VII - Zat dan Perubahannya",
@@ -74,6 +98,30 @@
       "path": "Kelas7/IPA/03 Suhu, Kalor, dan Pemuaian/soal.json"
     },
     {
+      "title": "IPA Kelas VII - Suhu, Kalor, dan Pemuaian (Paket 2)",
+      "topic": "Skala Suhu, Kalor dan Perubahan Suhu, Kalor Laten, Asas Black, Pemuaian, dan Perpindahan Kalor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "03 Suhu, Kalor, dan Pemuaian"
+      ],
+      "path": "Kelas7/IPA/03 Suhu, Kalor, dan Pemuaian/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Suhu, Kalor, dan Pemuaian (Paket 3)",
+      "topic": "Skala Suhu, Kalor dan Perubahan Suhu, Kalor Laten, Asas Black, Pemuaian, dan Perpindahan Kalor",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "03 Suhu, Kalor, dan Pemuaian"
+      ],
+      "path": "Kelas7/IPA/03 Suhu, Kalor, dan Pemuaian/soal_paket_3.json"
+    },
+    {
       "title": "IPA Kelas VII - Gerak dan Gaya",
       "topic": "Gerak Lurus, Kelajuan, Percepatan, Gaya, dan Hukum Newton",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -84,6 +132,30 @@
         "04 Gerak dan Gaya"
       ],
       "path": "Kelas7/IPA/04 Gerak dan Gaya/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Gerak dan Gaya (Paket 2)",
+      "topic": "Jarak dan Perpindahan, Kelajuan dan Kecepatan, GLB dan GLBB, Jenis Gaya, serta Hukum Newton",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "04 Gerak dan Gaya"
+      ],
+      "path": "Kelas7/IPA/04 Gerak dan Gaya/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Gerak dan Gaya (Paket 3)",
+      "topic": "Jarak dan Perpindahan, Kelajuan dan Kecepatan, GLB dan GLBB, Jenis Gaya, serta Hukum Newton",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "04 Gerak dan Gaya"
+      ],
+      "path": "Kelas7/IPA/04 Gerak dan Gaya/soal_paket_3.json"
     },
     {
       "title": "IPA Kelas VII - Karakteristik dan Klasifikasi Makhluk Hidup",
@@ -98,6 +170,30 @@
       "path": "Kelas7/IPA/05 Karakteristik dan Klasifikasi Makhluk Hidup/soal.json"
     },
     {
+      "title": "IPA Kelas VII - Karakteristik dan Klasifikasi Makhluk Hidup (Paket 2)",
+      "topic": "Ciri Makhluk Hidup, Mikroskop, Takson dan Tata Nama, Kunci Determinasi, serta Lima Kingdom",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "05 Karakteristik dan Klasifikasi Makhluk Hidup"
+      ],
+      "path": "Kelas7/IPA/05 Karakteristik dan Klasifikasi Makhluk Hidup/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Karakteristik dan Klasifikasi Makhluk Hidup (Paket 3)",
+      "topic": "Ciri Makhluk Hidup, Mikroskop, Takson dan Tata Nama, Kunci Determinasi, serta Lima Kingdom",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "05 Karakteristik dan Klasifikasi Makhluk Hidup"
+      ],
+      "path": "Kelas7/IPA/05 Karakteristik dan Klasifikasi Makhluk Hidup/soal_paket_3.json"
+    },
+    {
       "title": "IPA Kelas VII - Ekologi dan Pelestarian Lingkungan",
       "topic": "Ekosistem, Rantai Makanan, Interaksi, Daur Biogeokimia, dan Pelestarian",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -108,6 +204,30 @@
         "06 Ekologi dan Pelestarian Lingkungan"
       ],
       "path": "Kelas7/IPA/06 Ekologi dan Pelestarian Lingkungan/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Ekologi dan Pelestarian Lingkungan (Paket 2)",
+      "topic": "Komponen Ekosistem, Rantai dan Jaring Makanan, Piramida Energi, Interaksi, Daur Biogeokimia, Populasi, Pencemaran, dan Konservasi",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "06 Ekologi dan Pelestarian Lingkungan"
+      ],
+      "path": "Kelas7/IPA/06 Ekologi dan Pelestarian Lingkungan/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Ekologi dan Pelestarian Lingkungan (Paket 3)",
+      "topic": "Komponen Ekosistem, Rantai dan Jaring Makanan, Piramida Energi, Interaksi, Daur Biogeokimia, Populasi, Pencemaran, dan Konservasi",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "06 Ekologi dan Pelestarian Lingkungan"
+      ],
+      "path": "Kelas7/IPA/06 Ekologi dan Pelestarian Lingkungan/soal_paket_3.json"
     },
     {
       "title": "IPA Kelas VII - Bumi dan Tata Surya",
@@ -122,6 +242,30 @@
       "path": "Kelas7/IPA/07 Bumi dan Tata Surya/soal.json"
     },
     {
+      "title": "IPA Kelas VII - Bumi dan Tata Surya (Paket 2)",
+      "topic": "Model Tata Surya, Planet, Benda Langit Kecil, Rotasi dan Revolusi, Bulan dan Gerhana, Lapisan Bumi, Lempeng, dan Mitigasi Bencana",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "07 Bumi dan Tata Surya"
+      ],
+      "path": "Kelas7/IPA/07 Bumi dan Tata Surya/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Bumi dan Tata Surya (Paket 3)",
+      "topic": "Model Tata Surya, Planet, Benda Langit Kecil, Rotasi dan Revolusi, Bulan dan Gerhana, Lapisan Bumi, Lempeng, dan Mitigasi Bencana",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "07 Bumi dan Tata Surya"
+      ],
+      "path": "Kelas7/IPA/07 Bumi dan Tata Surya/soal_paket_3.json"
+    },
+    {
       "title": "Latihan IPA - Anatomi Hewan, Tumbuhan, dan Manusia",
       "topic": "Anatomi Hewan, Tumbuhan, dan Manusia",
       "summary": "25% Mudah | 50% Sedang | 25% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -134,6 +278,30 @@
       "path": "Kelas7/IPA/Anatomi/soal_anatomi.json"
     },
     {
+      "title": "Latihan IPA - Anatomi Hewan, Tumbuhan, dan Manusia (Paket 2)",
+      "topic": "Anatomi dan Fungsi Organ pada Hewan, Tumbuhan, dan Manusia",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Anatomi"
+      ],
+      "path": "Kelas7/IPA/Anatomi/soal_paket_2.json"
+    },
+    {
+      "title": "Latihan IPA - Anatomi Hewan, Tumbuhan, dan Manusia (Paket 3)",
+      "topic": "Anatomi dan Fungsi Organ pada Hewan, Tumbuhan, dan Manusia",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Anatomi"
+      ],
+      "path": "Kelas7/IPA/Anatomi/soal_paket_3.json"
+    },
+    {
       "title": "IPA Kelas VII - Asam, Basa, dan Garam",
       "topic": "Sifat Asam-Basa, Indikator, pH, Netralisasi, dan Garam",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -144,6 +312,30 @@
         "Asam Basa dan Garam"
       ],
       "path": "Kelas7/IPA/Asam Basa dan Garam/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Asam, Basa, dan Garam (Paket 2)",
+      "topic": "Sifat Asam-Basa, Indikator, pH, Netralisasi, dan Garam",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Asam Basa dan Garam"
+      ],
+      "path": "Kelas7/IPA/Asam Basa dan Garam/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Asam, Basa, dan Garam (Paket 3)",
+      "topic": "Sifat Asam-Basa, Indikator, pH, Netralisasi, dan Garam",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Asam Basa dan Garam"
+      ],
+      "path": "Kelas7/IPA/Asam Basa dan Garam/soal_paket_3.json"
     },
     {
       "title": "IPA Kelas VII - Bagian-Bagian Sel dan Fungsinya",
@@ -194,6 +386,30 @@
       "path": "Kelas7/IPA/Tabel Periodik Unsur/soal.json"
     },
     {
+      "title": "IPA Kelas VII - Tabel Periodik Unsur (Paket 2)",
+      "topic": "Lambang Unsur, Golongan dan Periode, Logam-Metaloid-Nonlogam, dan Sejarah Tabel Periodik",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Tabel Periodik Unsur"
+      ],
+      "path": "Kelas7/IPA/Tabel Periodik Unsur/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Tabel Periodik Unsur (Paket 3)",
+      "topic": "Lambang Unsur, Golongan dan Periode, Logam-Metaloid-Nonlogam, dan Sejarah Tabel Periodik",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Tabel Periodik Unsur"
+      ],
+      "path": "Kelas7/IPA/Tabel Periodik Unsur/soal_paket_3.json"
+    },
+    {
       "title": "Matematika Kelas VII - Bilangan Bulat",
       "topic": "Bilangan Bulat, Operasi Hitung, Faktorisasi Prima, FPB, dan KPK",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -204,6 +420,30 @@
         "01 Bilangan Bulat"
       ],
       "path": "Kelas7/Matematika/01 Bilangan Bulat/soal.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Bilangan Bulat (Paket 2)",
+      "topic": "Operasi Bilangan Bulat, Nilai Mutlak, Faktorisasi Prima, FPB, dan KPK",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "01 Bilangan Bulat"
+      ],
+      "path": "Kelas7/Matematika/01 Bilangan Bulat/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Bilangan Bulat (Paket 3)",
+      "topic": "Operasi Bilangan Bulat, Nilai Mutlak, Faktorisasi Prima, FPB, dan KPK",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "01 Bilangan Bulat"
+      ],
+      "path": "Kelas7/Matematika/01 Bilangan Bulat/soal_paket_3.json"
     },
     {
       "title": "Matematika Kelas VII - Bilangan Rasional",
@@ -218,6 +458,30 @@
       "path": "Kelas7/Matematika/02 Bilangan Rasional/soal.json"
     },
     {
+      "title": "Matematika Kelas VII - Bilangan Rasional (Paket 2)",
+      "topic": "Pecahan, Desimal, Persen, dan Operasi Bilangan Rasional",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "02 Bilangan Rasional"
+      ],
+      "path": "Kelas7/Matematika/02 Bilangan Rasional/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Bilangan Rasional (Paket 3)",
+      "topic": "Pecahan, Desimal, Persen, dan Operasi Bilangan Rasional",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "02 Bilangan Rasional"
+      ],
+      "path": "Kelas7/Matematika/02 Bilangan Rasional/soal_paket_3.json"
+    },
+    {
       "title": "Latihan Soal Perbandingan",
       "topic": "Perbandingan",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -228,6 +492,30 @@
         "03 Rasio dan Perbandingan"
       ],
       "path": "Kelas7/Matematika/03 Rasio dan Perbandingan/soal.json"
+    },
+    {
+      "title": "Latihan Soal Perbandingan (Paket 2)",
+      "topic": "Rasio, Laju Satuan, Perbandingan Senilai dan Berbalik Nilai, serta Skala",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "03 Rasio dan Perbandingan"
+      ],
+      "path": "Kelas7/Matematika/03 Rasio dan Perbandingan/soal_paket_2.json"
+    },
+    {
+      "title": "Latihan Soal Perbandingan (Paket 3)",
+      "topic": "Rasio, Laju Satuan, Perbandingan Senilai dan Berbalik Nilai, serta Skala",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "03 Rasio dan Perbandingan"
+      ],
+      "path": "Kelas7/Matematika/03 Rasio dan Perbandingan/soal_paket_3.json"
     },
     {
       "title": "Matematika Kelas VII - Bentuk Aljabar",
@@ -242,6 +530,30 @@
       "path": "Kelas7/Matematika/04 Bentuk Aljabar/soal.json"
     },
     {
+      "title": "Matematika Kelas VII - Bentuk Aljabar (Paket 2)",
+      "topic": "Unsur Bentuk Aljabar, Operasi Aljabar, Faktorisasi, Substitusi, dan Pemodelan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "04 Bentuk Aljabar"
+      ],
+      "path": "Kelas7/Matematika/04 Bentuk Aljabar/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Bentuk Aljabar (Paket 3)",
+      "topic": "Unsur Bentuk Aljabar, Operasi Aljabar, Faktorisasi, Substitusi, dan Pemodelan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "04 Bentuk Aljabar"
+      ],
+      "path": "Kelas7/Matematika/04 Bentuk Aljabar/soal_paket_3.json"
+    },
+    {
       "title": "Matematika Kelas VII - Kesebangunan",
       "topic": "Hubungan Antarsudut, Garis Sejajar, Bangun Sebangun, dan Segitiga Sebangun",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -252,6 +564,30 @@
         "05 Kesebangunan"
       ],
       "path": "Kelas7/Matematika/05 Kesebangunan/soal.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Kesebangunan (Paket 2)",
+      "topic": "Sudut, Garis Sejajar, Kekongruenan, dan Kesebangunan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "05 Kesebangunan"
+      ],
+      "path": "Kelas7/Matematika/05 Kesebangunan/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Kesebangunan (Paket 3)",
+      "topic": "Sudut, Garis Sejajar, Kekongruenan, dan Kesebangunan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "05 Kesebangunan"
+      ],
+      "path": "Kelas7/Matematika/05 Kesebangunan/soal_paket_3.json"
     },
     {
       "title": "Matematika Kelas VII - Data dan Diagram",
@@ -266,6 +602,30 @@
       "path": "Kelas7/Matematika/06 Data dan Diagram/soal.json"
     },
     {
+      "title": "Matematika Kelas VII - Data dan Diagram (Paket 2)",
+      "topic": "Jenis Data, Tabel Frekuensi, Diagram Batang, Garis, Lingkaran, Titik, dan Batang-Daun",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "06 Data dan Diagram"
+      ],
+      "path": "Kelas7/Matematika/06 Data dan Diagram/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Data dan Diagram (Paket 3)",
+      "topic": "Jenis Data, Tabel Frekuensi, Diagram Batang, Garis, Lingkaran, Titik, dan Batang-Daun",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "06 Data dan Diagram"
+      ],
+      "path": "Kelas7/Matematika/06 Data dan Diagram/soal_paket_3.json"
+    },
+    {
       "title": "Pendidikan Pancasila Kelas VII - Patuh Terhadap Norma",
       "topic": "Manusia sebagai Makhluk Tuhan, Individu, dan Sosial; Pengertian dan Macam-Macam Norma; Bertindak Sesuai Norma",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -276,6 +636,30 @@
         "03 Patuh Terhadap Norma"
       ],
       "path": "Kelas7/Pendidikan Pancasila/03 Patuh Terhadap Norma/soal.json"
+    },
+    {
+      "title": "Pendidikan Pancasila Kelas VII - Patuh Terhadap Norma (Paket 2)",
+      "topic": "Manusia sebagai Makhluk Tuhan, Individu, dan Sosial; Pengertian dan Macam-Macam Norma; Bertindak Sesuai Norma",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Pendidikan Pancasila",
+      "topik": [
+        "03 Patuh Terhadap Norma"
+      ],
+      "path": "Kelas7/Pendidikan Pancasila/03 Patuh Terhadap Norma/soal_paket_2.json"
+    },
+    {
+      "title": "Pendidikan Pancasila Kelas VII - Patuh Terhadap Norma (Paket 3)",
+      "topic": "Manusia sebagai Makhluk Tuhan, Individu, dan Sosial; Pengertian dan Macam-Macam Norma; Bertindak Sesuai Norma",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Pendidikan Pancasila",
+      "topik": [
+        "03 Patuh Terhadap Norma"
+      ],
+      "path": "Kelas7/Pendidikan Pancasila/03 Patuh Terhadap Norma/soal_paket_3.json"
     },
     {
       "title": "IPA Kelas VIII - Sistem Pencernaan dan Peredaran Darah",

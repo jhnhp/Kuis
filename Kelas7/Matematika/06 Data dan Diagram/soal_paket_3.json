@@ -1,0 +1,293 @@
+{
+  "title": "Matematika Kelas VII - Data dan Diagram (Paket 3)",
+  "topic": "Jenis Data, Tabel Frekuensi, Diagram Batang, Garis, Lingkaran, Titik, dan Batang-Daun",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "buah",
+      "title": "Buah Kesukaan Siswa Kelas 7C",
+      "text": [
+        "Sebanyak 40 siswa kelas 7C ditanya tentang buah kesukaannya. Setiap siswa memilih satu buah. Hasilnya sebagai berikut.",
+        "Apel: 8 siswa<br>Jeruk: 12 siswa<br>Mangga: 15 siswa<br>Pisang: 5 siswa"
+      ]
+    },
+    {
+      "id": "suhu",
+      "title": "Suhu Udara dalam Satu Hari",
+      "text": [
+        "Siswa mengukur suhu udara di halaman sekolah setiap tiga jam, lalu menggambarnya dalam diagram garis.",
+        "Pukul 06.00: 22 °C<br>Pukul 09.00: 27 °C<br>Pukul 12.00: 32 °C<br>Pukul 15.00: 30 °C<br>Pukul 18.00: 25 °C"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Data golongan darah siswa (A, B, AB, O) termasuk data ....",
+      "options": {
+        "A": "numerik diskret",
+        "B": "numerik kontinu",
+        "C": "kategorik ordinal",
+        "D": "kategorik"
+      },
+      "answer": "D",
+      "explanation": "Golongan darah berupa kelompok atau kategori, bukan angka hasil membilang atau mengukur, dan tidak memiliki urutan tingkat. Jadi termasuk data kategorik (nominal)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Siswa mencatat banyak kendaraan yang melewati depan sekolah setiap 15 menit. Cara pengumpulan data tersebut adalah ....",
+      "options": {
+        "A": "angket",
+        "B": "wawancara",
+        "C": "studi pustaka",
+        "D": "observasi (pengamatan)"
+      },
+      "answer": "D",
+      "explanation": "Data dikumpulkan dengan mengamati dan mencatat langsung kejadian di lapangan, yaitu observasi."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Diagram yang paling tepat untuk membandingkan banyak siswa di setiap kelas pada suatu sekolah adalah ....",
+      "options": {
+        "A": "diagram batang",
+        "B": "diagram garis",
+        "C": "diagram batang-daun",
+        "D": "diagram titik"
+      },
+      "answer": "A",
+      "explanation": "Banyak siswa setiap kelas adalah data per kategori yang dibandingkan, sehingga paling tepat disajikan dengan diagram batang."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Pada diagram garis yang menunjukkan perubahan berat badan bayi setiap bulan, sumbu mendatar biasanya menyatakan ....",
+      "options": {
+        "A": "berat badan",
+        "B": "waktu (bulan)",
+        "C": "banyak bayi",
+        "D": "persentase"
+      },
+      "answer": "B",
+      "explanation": "Diagram garis menunjukkan perubahan data terhadap waktu. Waktu diletakkan pada sumbu mendatar dan nilai data (berat) pada sumbu tegak."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Pada diagram lingkaran, juring yang mewakili 25% data memiliki sudut pusat sebesar ....",
+      "options": {
+        "A": "90°",
+        "B": "45°",
+        "C": "25°",
+        "D": "100°"
+      },
+      "answer": "A",
+      "explanation": "25% × 360° = 90°."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "passage": "buah",
+      "question": "Berdasarkan teks, buah yang paling sedikit disukai siswa adalah ....",
+      "options": {
+        "A": "apel",
+        "B": "jeruk",
+        "C": "mangga",
+        "D": "pisang"
+      },
+      "answer": "D",
+      "explanation": "Frekuensi terkecil adalah 5 siswa, yaitu buah pisang."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "passage": "buah",
+      "question": "Berdasarkan teks, persentase siswa yang menyukai mangga adalah ....",
+      "options": {
+        "A": "15%",
+        "B": "30%",
+        "C": "40%",
+        "D": "37,5%"
+      },
+      "answer": "D",
+      "explanation": "Persentase = 15/40 × 100% = 37,5%."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "passage": "buah",
+      "question": "Berdasarkan teks, besar sudut juring jeruk pada diagram lingkaran adalah ....",
+      "options": {
+        "A": "96°",
+        "B": "108°",
+        "C": "120°",
+        "D": "135°"
+      },
+      "answer": "B",
+      "explanation": "Sudut juring jeruk = 12/40 × 360° = 108°."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "passage": "buah",
+      "question": "Berdasarkan teks, selisih banyak siswa yang menyukai mangga dan apel adalah ....",
+      "options": {
+        "A": "7",
+        "B": "5",
+        "C": "3",
+        "D": "10"
+      },
+      "answer": "A",
+      "explanation": "15 − 8 = 7 siswa."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "passage": "suhu",
+      "question": "Berdasarkan teks, kenaikan suhu dari pukul 06.00 sampai pukul 12.00 adalah ....",
+      "options": {
+        "A": "5 °C",
+        "B": "8 °C",
+        "C": "12 °C",
+        "D": "10 °C"
+      },
+      "answer": "D",
+      "explanation": "32 °C − 22 °C = 10 °C."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "passage": "suhu",
+      "question": "Berdasarkan teks, penurunan suhu terbesar dalam selang tiga jam terjadi antara pukul ....",
+      "options": {
+        "A": "09.00 dan 12.00",
+        "B": "12.00 dan 15.00",
+        "C": "15.00 dan 18.00",
+        "D": "06.00 dan 09.00"
+      },
+      "answer": "C",
+      "explanation": "Suhu turun dari 32 °C ke 30 °C (2 °C) antara pukul 12.00 dan 15.00, lalu dari 30 °C ke 25 °C (5 °C) antara pukul 15.00 dan 18.00. Penurunan terbesar terjadi antara pukul 15.00 dan 18.00."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Diagram batang-daun berikut menunjukkan nilai tes 12 siswa.<br>6 | 5 8<br>7 | 0 2 2 5 9<br>8 | 1 4 4 4<br>9 | 0<br>Nilai yang paling sering muncul adalah ....",
+      "options": {
+        "A": "72",
+        "B": "75",
+        "C": "84",
+        "D": "90"
+      },
+      "answer": "C",
+      "explanation": "Daun 4 pada batang 8 muncul tiga kali, jadi nilai 84 paling sering muncul. Nilai 72 hanya muncul dua kali."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Berdasarkan diagram batang-daun yang sama (6 | 5 8; 7 | 0 2 2 5 9; 8 | 1 4 4 4; 9 | 0), banyak siswa yang nilainya kurang dari 75 adalah ....",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": "Nilai di bawah 75: 65, 68, 70, 72, dan 72. Jadi ada 5 siswa (75 sendiri tidak termasuk)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Diagram titik banyak anggota keluarga 20 siswa menunjukkan: 3 orang (4 titik), 4 orang (8 titik), 5 orang (6 titik), dan 6 orang (2 titik). Persentase siswa yang keluarganya beranggotakan 5 orang atau lebih adalah ....",
+      "options": {
+        "A": "30%",
+        "B": "40%",
+        "C": "50%",
+        "D": "60%"
+      },
+      "answer": "B",
+      "explanation": "Siswa dengan keluarga 5 atau 6 orang = 6 + 2 = 8. Persentase = 8/20 × 100% = 40%."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Diagram batang ganda menunjukkan banyak buku yang dipinjam kelas 7A dan 7B: Januari 20 dan 25, Februari 30 dan 28, Maret 26 dan 34, April 35 dan 30. Selisih peminjaman kedua kelas paling besar terjadi pada bulan ....",
+      "options": {
+        "A": "Januari",
+        "B": "Februari",
+        "C": "Maret",
+        "D": "April"
+      },
+      "answer": "C",
+      "explanation": "Selisih tiap bulan: Januari 5, Februari 2, Maret 8, April 5. Selisih terbesar pada bulan Maret."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Kelompok data berikut yang <b>seluruhnya</b> merupakan data numerik diskret adalah ....",
+      "options": {
+        "A": "banyak buku, banyak saudara, banyak gol",
+        "B": "tinggi badan, banyak buku, suhu",
+        "C": "berat badan, waktu tidur, panjang meja",
+        "D": "warna favorit, banyak gol, golongan darah"
+      },
+      "answer": "A",
+      "explanation": "Banyak buku, banyak saudara, dan banyak gol diperoleh dengan membilang. Tinggi, suhu, berat, waktu, dan panjang diperoleh dengan mengukur (kontinu), sedangkan warna dan golongan darah adalah data kategorik."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Diagram lingkaran menunjukkan cara 480 siswa berangkat ke sekolah: jalan kaki 25%, bersepeda 72°, naik angkutan umum 30%, dan sisanya diantar orang tua. Banyak siswa yang diantar orang tua adalah ....",
+      "options": {
+        "A": "96",
+        "B": "112",
+        "C": "120",
+        "D": "144"
+      },
+      "answer": "C",
+      "explanation": "Bersepeda 72° = 72/360 × 100% = 20%. Diantar = 100% − 25% − 20% − 30% = 25%. Banyak siswa = 25% × 480 = 120."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Pendapatan sebuah toko Rp84 juta pada tahun pertama dan Rp92 juta pada tahun kedua. Pada diagram batangnya, sumbu tegak dimulai dari Rp80 juta, sehingga batang tahun kedua tampak tiga kali lebih tinggi. Kenaikan pendapatan yang sebenarnya sekitar ....",
+      "options": {
+        "A": "9,5%",
+        "B": "25%",
+        "C": "200%",
+        "D": "300%"
+      },
+      "answer": "A",
+      "explanation": "Kenaikan = 92 − 84 = 8 juta. Persentase kenaikan = 8/84 × 100% ≈ 9,5%. Batang tampak tiga kali lebih tinggi hanya karena sumbu tegak tidak dimulai dari nol."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Diagram lingkaran pilihan ekstrakurikuler 720 siswa terdiri atas empat juring A, B, C, dan D. Juring C bersudut 120°, juring D bersudut 60°, dan sudut juring A tiga kali sudut juring B. Banyak siswa yang memilih A adalah ....",
+      "options": {
+        "A": "180",
+        "B": "240",
+        "C": "270",
+        "D": "300"
+      },
+      "answer": "C",
+      "explanation": "Sudut A + B = 360° − 120° − 60° = 180°. Karena A = 3B, maka 4B = 180°, B = 45°, dan A = 135°. Banyak siswa A = 135/360 × 720 = 270."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Seorang siswa ingin menyajikan pertumbuhan tinggi tanaman setiap minggu dan sekaligus membandingkan tanaman yang diberi pupuk A dan pupuk B. Diagram yang paling tepat adalah ....",
+      "options": {
+        "A": "diagram lingkaran",
+        "B": "diagram garis ganda",
+        "C": "diagram batang-daun",
+        "D": "diagram titik"
+      },
+      "answer": "B",
+      "explanation": "Data berubah terhadap waktu, jadi cocok dengan diagram garis. Dua garis dalam satu diagram (garis ganda) memudahkan perbandingan kedua jenis pupuk."
+    }
+  ]
+}

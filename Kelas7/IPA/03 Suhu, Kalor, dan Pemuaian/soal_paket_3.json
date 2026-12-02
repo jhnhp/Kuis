@@ -1,0 +1,269 @@
+{
+  "title": "IPA Kelas VII - Suhu, Kalor, dan Pemuaian (Paket 3)",
+  "topic": "Skala Suhu, Kalor dan Perubahan Suhu, Kalor Laten, Asas Black, Pemuaian, dan Perpindahan Kalor",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Suhu adalah besaran yang menyatakan ....",
+      "options": {
+        "A": "banyaknya kalor dalam benda",
+        "B": "kemampuan benda menghantarkan listrik",
+        "C": "massa benda per satuan volume",
+        "D": "derajat panas atau dinginnya suatu benda"
+      },
+      "answer": "D",
+      "explanation": "Suhu menyatakan derajat panas atau dingin suatu benda. Kalor adalah energi yang berpindah karena perbedaan suhu."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Pada skala Fahrenheit, air murni mendidih pada suhu ....",
+      "options": {
+        "A": "100 °F",
+        "B": "180 °F",
+        "C": "373 °F",
+        "D": "212 °F"
+      },
+      "answer": "D",
+      "explanation": "Titik tetap skala Fahrenheit: air membeku pada 32 °F dan mendidih pada 212 °F (pada tekanan 1 atm)."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Banyaknya kalor yang diperlukan untuk menaikkan suhu 1 kg zat sebesar 1 °C disebut ....",
+      "options": {
+        "A": "kalor lebur",
+        "B": "kalor uap",
+        "C": "kapasitas termometer",
+        "D": "kalor jenis"
+      },
+      "answer": "D",
+      "explanation": "Kalor jenis (c) adalah kalor yang diperlukan untuk menaikkan suhu 1 kg zat sebesar 1 °C, satuannya J/kg °C."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Perpindahan kalor yang disertai perpindahan partikel zat perantaranya disebut ....",
+      "options": {
+        "A": "konduksi",
+        "B": "isolasi",
+        "C": "radiasi",
+        "D": "konveksi"
+      },
+      "answer": "D",
+      "explanation": "Pada konveksi, partikel zat cair atau gas yang panas bergerak membawa kalor, misalnya air yang bergolak saat dimasak."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Peristiwa berikut yang merupakan contoh konduksi adalah ....",
+      "options": {
+        "A": "sendok logam terasa panas saat dicelupkan ke teh panas",
+        "B": "asap naik melalui cerobong",
+        "C": "terjadinya angin darat",
+        "D": "badan terasa hangat saat berjemur"
+      },
+      "answer": "A",
+      "explanation": "Kalor merambat melalui logam sendok dari bagian yang tercelup ke bagian pegangan tanpa perpindahan partikel logam. Itulah konduksi."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Salah satu alasan raksa dipakai sebagai pengisi termometer adalah ....",
+      "options": {
+        "A": "raksa membasahi dinding kaca",
+        "B": "raksa membeku pada suhu 0 °C",
+        "C": "raksa tidak dapat memuai",
+        "D": "raksa tidak membasahi dinding kaca dan mudah dilihat"
+      },
+      "answer": "D",
+      "explanation": "Raksa tidak membasahi dinding kaca, mengilap sehingga mudah dilihat, dan pemuaiannya teratur. Raksa membeku pada −39 °C, bukan 0 °C."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Suhu 25 °C jika dinyatakan dalam skala Fahrenheit adalah ....",
+      "options": {
+        "A": "45 °F",
+        "B": "57 °F",
+        "C": "77 °F",
+        "D": "81 °F"
+      },
+      "answer": "C",
+      "explanation": "F = 9/5 × C + 32 = 9/5 × 25 + 32 = 45 + 32 = 77 °F."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Suhu 20 °R jika dinyatakan dalam skala Celsius adalah ....",
+      "options": {
+        "A": "16 °C",
+        "B": "20 °C",
+        "C": "25 °C",
+        "D": "36 °C"
+      },
+      "answer": "C",
+      "explanation": "C : R = 5 : 4, sehingga C = 5/4 × 20 = 25 °C."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Suhu −73 °C jika dinyatakan dalam kelvin adalah ....",
+      "options": {
+        "A": "−200 K",
+        "B": "73 K",
+        "C": "200 K",
+        "D": "346 K"
+      },
+      "answer": "C",
+      "explanation": "K = C + 273 = −73 + 273 = 200 K. Skala kelvin tidak memiliki nilai negatif."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Sebanyak 0,5 kg air menerima kalor 21.000 J. Kenaikan suhu air tersebut adalah .... (c air = 4.200 J/kg °C)",
+      "options": {
+        "A": "10 °C",
+        "B": "5 °C",
+        "C": "20 °C",
+        "D": "42 °C"
+      },
+      "answer": "A",
+      "explanation": "ΔT = Q/(m × c) = 21.000/(0,5 × 4.200) = 21.000/2.100 = 10 °C."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Kalor yang diperlukan untuk menguapkan seluruh 0,5 kg air bersuhu 100 °C adalah .... (kalor uap air = 2.260.000 J/kg)",
+      "options": {
+        "A": "210 kJ",
+        "B": "1.130 kJ",
+        "C": "2.260 kJ",
+        "D": "4.520 kJ"
+      },
+      "answer": "B",
+      "explanation": "Q = m × U = 0,5 × 2.260.000 = 1.130.000 J = 1.130 kJ. Selama menguap suhunya tetap 100 °C."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Pada grafik pemanasan es hingga menjadi uap, terdapat bagian garis yang mendatar. Bagian tersebut menunjukkan ....",
+      "options": {
+        "A": "suhu naik dengan cepat",
+        "B": "zat sedang berubah wujud sehingga suhunya tetap",
+        "C": "zat tidak menerima kalor",
+        "D": "zat sedang memuai"
+      },
+      "answer": "B",
+      "explanation": "Saat melebur atau mendidih, kalor yang diterima dipakai untuk mengubah wujud, bukan menaikkan suhu. Karena itu grafiknya mendatar."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Botol kaca yang diisi penuh air lalu ditutup rapat dapat pecah ketika dimasukkan ke dalam freezer. Penyebabnya adalah ....",
+      "options": {
+        "A": "air menyusut ketika membeku",
+        "B": "volume air bertambah ketika membeku",
+        "C": "kaca memuai ketika didinginkan",
+        "D": "tekanan udara di freezer sangat besar"
+      },
+      "answer": "B",
+      "explanation": "Karena anomali air, volume air bertambah ketika berubah menjadi es. Es mendesak dinding botol sehingga botol pecah."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Balon yang ditiup lalu dijemur di bawah terik matahari menjadi lebih besar, bahkan bisa meletus. Hal ini menunjukkan bahwa ....",
+      "options": {
+        "A": "gas memuai ketika dipanaskan",
+        "B": "gas menyusut ketika dipanaskan",
+        "C": "karet balon menyerap udara",
+        "D": "udara berubah menjadi zat cair"
+      },
+      "answer": "A",
+      "explanation": "Udara di dalam balon memuai ketika suhunya naik, sehingga volume balon bertambah."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Gelas kaca yang tebal dapat retak jika tiba-tiba dituangi air mendidih. Penyebabnya adalah ....",
+      "options": {
+        "A": "bagian dalam gelas memuai lebih cepat daripada bagian luarnya",
+        "B": "air mendidih membuat kaca meleleh",
+        "C": "kaca menyusut ketika dipanaskan",
+        "D": "kaca adalah konduktor kalor yang sangat baik"
+      },
+      "answer": "A",
+      "explanation": "Kaca adalah penghantar kalor yang buruk. Bagian dalam cepat panas dan memuai, sedangkan bagian luar masih dingin. Perbedaan pemuaian ini membuat kaca retak."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Empat zat bermassa sama, masing-masing 1 kg, diberi kalor yang sama besar. Kalor jenisnya: A = 400 J/kg °C, B = 800 J/kg °C, C = 2.000 J/kg °C, dan D = 4.200 J/kg °C. Zat yang suhunya naik paling tinggi adalah ....",
+      "options": {
+        "A": "zat A",
+        "B": "zat B",
+        "C": "zat C",
+        "D": "zat D"
+      },
+      "answer": "A",
+      "explanation": "ΔT = Q/(m × c). Untuk Q dan m yang sama, zat dengan kalor jenis terkecil mengalami kenaikan suhu terbesar, yaitu zat A."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Sebanyak 3 kg air bersuhu 20 °C dicampur dengan sejumlah air bersuhu 80 °C sehingga suhu akhirnya 35 °C. Jika tidak ada kalor yang hilang, massa air panas yang dicampurkan adalah ....",
+      "options": {
+        "A": "0,5 kg",
+        "B": "1 kg",
+        "C": "1,5 kg",
+        "D": "2 kg"
+      },
+      "answer": "B",
+      "explanation": "Q lepas = Q terima: m × (80 − 35) = 3 × (35 − 20). Jadi 45m = 45 dan m = 1 kg."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Pelat besi seluas 2 m² dipanaskan sehingga suhunya naik 100 °C. Jika koefisien muai panjang besi 12 × 10⁻⁶ /°C, pertambahan luas pelat adalah ....",
+      "options": {
+        "A": "24 cm²",
+        "B": "48 cm²",
+        "C": "240 cm²",
+        "D": "480 cm²"
+      },
+      "answer": "B",
+      "explanation": "Koefisien muai luas β = 2α = 24 × 10⁻⁶ /°C. ΔA = A₀ × β × ΔT = 2 × 24 × 10⁻⁶ × 100 = 0,0048 m² = 48 cm²."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Kalor yang diperlukan untuk mengubah 2 kg air bersuhu 30 °C menjadi uap seluruhnya pada 100 °C adalah .... (c air = 4.200 J/kg °C, kalor uap = 2.260.000 J/kg)",
+      "options": {
+        "A": "588 kJ",
+        "B": "4.520 kJ",
+        "C": "5.108 kJ",
+        "D": "5.360 kJ"
+      },
+      "answer": "C",
+      "explanation": "Memanaskan sampai 100 °C: Q₁ = 2 × 4.200 × 70 = 588.000 J. Menguapkan: Q₂ = 2 × 2.260.000 = 4.520.000 J. Total = 5.108.000 J = 5.108 kJ."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah pemanas listrik memberikan kalor 500 J setiap sekon kepada 1 kg air bersuhu 20 °C. Jika semua kalor diserap air, waktu yang diperlukan agar suhu air menjadi 80 °C adalah .... (c air = 4.200 J/kg °C)",
+      "options": {
+        "A": "252 s",
+        "B": "420 s",
+        "C": "504 s",
+        "D": "840 s"
+      },
+      "answer": "C",
+      "explanation": "Kalor yang diperlukan Q = 1 × 4.200 × 60 = 252.000 J. Waktu = 252.000 : 500 = 504 s (8,4 menit)."
+    }
+  ]
+}

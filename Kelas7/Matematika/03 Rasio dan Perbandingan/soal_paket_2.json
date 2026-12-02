@@ -1,0 +1,269 @@
+{
+  "title": "Latihan Soal Perbandingan (Paket 2)",
+  "topic": "Rasio, Laju Satuan, Perbandingan Senilai dan Berbalik Nilai, serta Skala",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Rasio 45 menit terhadap 2 jam dalam bentuk paling sederhana adalah ....",
+      "options": {
+        "A": "3 : 8",
+        "B": "45 : 2",
+        "C": "8 : 3",
+        "D": "9 : 4"
+      },
+      "answer": "A",
+      "explanation": "Samakan satuan lebih dulu: 2 jam = 120 menit. Rasio 45 : 120, dibagi 15, menjadi 3 : 8."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Rasio yang ekuivalen dengan 4 : 6 adalah ....",
+      "options": {
+        "A": "8 : 10",
+        "B": "12 : 16",
+        "C": "6 : 8",
+        "D": "10 : 15"
+      },
+      "answer": "D",
+      "explanation": "Rasio ekuivalen diperoleh dengan mengalikan kedua suku dengan bilangan yang sama. 4 : 6 = 2 : 3, dan 10 : 15 juga sama dengan 2 : 3."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Sebuah kelas terdiri atas 32 siswa, 14 di antaranya laki-laki. Rasio siswa perempuan terhadap seluruh siswa adalah ....",
+      "options": {
+        "A": "7 : 16",
+        "B": "9 : 7",
+        "C": "7 : 9",
+        "D": "9 : 16"
+      },
+      "answer": "D",
+      "explanation": "Siswa perempuan = 32 − 14 = 18. Rasio bagian terhadap keseluruhan = 18 : 32 = 9 : 16."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Sebuah sepeda motor menghabiskan 3 liter bensin untuk menempuh 117 km. Jarak yang dapat ditempuh untuk setiap liter bensin adalah ....",
+      "options": {
+        "A": "39 km",
+        "B": "36 km",
+        "C": "29 km",
+        "D": "41 km"
+      },
+      "answer": "A",
+      "explanation": "Laju per satuan = 117 km : 3 liter = 39 km per liter."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Nilai y berbanding senilai dengan x. Jika y = 12 ketika x = 3, nilai y ketika x = 7 adalah ....",
+      "options": {
+        "A": "16",
+        "B": "21",
+        "C": "28",
+        "D": "36"
+      },
+      "answer": "C",
+      "explanation": "Pada perbandingan senilai berlaku y = kx. Dari 12 = k × 3 diperoleh k = 4. Untuk x = 7, y = 4 × 7 = 28."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Denah sebuah rumah dibuat dengan skala 1 : 200. Panjang kamar pada denah 7 cm. Panjang kamar sebenarnya adalah ....",
+      "options": {
+        "A": "1,4 m",
+        "B": "3,5 m",
+        "C": "140 m",
+        "D": "14 m"
+      },
+      "answer": "D",
+      "explanation": "Panjang sebenarnya = 7 cm × 200 = 1.400 cm = 14 m."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sebuah toko menjual sabun cair dalam empat ukuran:<br>A: 250 mL seharga Rp12.500,00<br>B: 400 mL seharga Rp18.000,00<br>C: 600 mL seharga Rp28.200,00<br>D: 1 L seharga Rp48.000,00<br>Kemasan yang paling hemat adalah ....",
+      "options": {
+        "A": "kemasan B (400 mL)",
+        "B": "kemasan A (250 mL)",
+        "C": "kemasan C (600 mL)",
+        "D": "kemasan D (1 L)"
+      },
+      "answer": "A",
+      "explanation": "Bandingkan harga per mL: A = Rp50,00; B = Rp45,00; C = Rp47,00; D = Rp48,00. Harga per mL termurah adalah kemasan B."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Jarak dua kota 240 km. Jika v adalah kecepatan mobil (km/jam) dan t adalah waktu tempuh (jam), hubungan v dan t dinyatakan dengan persamaan ....",
+      "options": {
+        "A": "v = 240t",
+        "B": "t = 240v",
+        "C": "v = t + 240",
+        "D": "v × t = 240"
+      },
+      "answer": "D",
+      "explanation": "Makin besar kecepatan, makin singkat waktunya, jadi v dan t berbanding berbalik nilai. Hasil kalinya tetap: v × t = jarak = 240."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang benar tentang grafik perbandingan senilai y = kx (k > 0) adalah ....",
+      "options": {
+        "A": "grafiknya berupa garis lurus yang melalui titik (0, 0)",
+        "B": "grafiknya berupa kurva yang tidak pernah memotong sumbu",
+        "C": "grafiknya berupa garis lurus yang tidak melalui titik (0, 0)",
+        "D": "grafiknya turun dari kiri ke kanan"
+      },
+      "answer": "A",
+      "explanation": "Pada perbandingan senilai, jika x = 0 maka y = 0, dan y bertambah tetap setiap x bertambah 1. Grafiknya garis lurus naik yang melalui titik asal (0, 0)."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Untuk membuat 24 kue diperlukan 3 gelas tepung. Banyak tepung yang diperlukan untuk membuat 40 kue adalah ....",
+      "options": {
+        "A": "4 gelas",
+        "B": "4½ gelas",
+        "C": "5 gelas",
+        "D": "6 gelas"
+      },
+      "answer": "C",
+      "explanation": "Banyak kue dan tepung berbanding senilai. Tepung = 40/24 × 3 = 5 gelas."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Diketahui a : b = 2 : 3 dan b : c = 4 : 5. Perbandingan a : b : c adalah ....",
+      "options": {
+        "A": "2 : 3 : 5",
+        "B": "8 : 3 : 15",
+        "C": "2 : 12 : 5",
+        "D": "8 : 12 : 15"
+      },
+      "answer": "D",
+      "explanation": "Samakan nilai b. a : b = 2 : 3 = 8 : 12 dan b : c = 4 : 5 = 12 : 15. Jadi a : b : c = 8 : 12 : 15."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Uang Rp600.000,00 dibagikan kepada Ali, Beni, dan Cici dengan perbandingan 2 : 3 : 5. Bagian Beni adalah ....",
+      "options": {
+        "A": "Rp180.000,00",
+        "B": "Rp120.000,00",
+        "C": "Rp200.000,00",
+        "D": "Rp300.000,00"
+      },
+      "answer": "A",
+      "explanation": "Jumlah bagian = 2 + 3 + 5 = 10. Bagian Beni = 3/10 × 600.000 = 180.000."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Perbandingan kelereng merah dan biru di dalam kantong adalah 3 : 5. Bagian kelereng merah dari seluruh kelereng adalah ....",
+      "options": {
+        "A": "3/5",
+        "B": "3/8",
+        "C": "5/8",
+        "D": "2/5"
+      },
+      "answer": "B",
+      "explanation": "Rasio bagian ke bagian 3 : 5 berarti setiap 8 kelereng terdiri atas 3 merah. Jadi bagian kelereng merah = 3/8."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah model mobil dibuat dengan skala 1 : 24. Panjang model 18 cm. Panjang mobil sebenarnya adalah ....",
+      "options": {
+        "A": "1,33 m",
+        "B": "2,4 m",
+        "C": "4,32 m",
+        "D": "43,2 m"
+      },
+      "answer": "C",
+      "explanation": "Panjang sebenarnya = 18 cm × 24 = 432 cm = 4,32 m."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Sebuah kolam dapat diisi penuh oleh 4 keran yang sama dalam 9 jam. Jika digunakan 6 keran yang sama, kolam akan penuh dalam waktu ....",
+      "options": {
+        "A": "4 jam",
+        "B": "6 jam",
+        "C": "13½ jam",
+        "D": "15 jam"
+      },
+      "answer": "B",
+      "explanation": "Banyak keran dan waktu berbanding berbalik nilai: 4 × 9 = 6 × t, sehingga t = 36 : 6 = 6 jam."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Sebuah mobil menghabiskan 12 liter bensin untuk menempuh 156 km. Bensin yang diperlukan untuk menempuh 221 km adalah ....",
+      "options": {
+        "A": "15 liter",
+        "B": "16 liter",
+        "C": "17 liter",
+        "D": "18 liter"
+      },
+      "answer": "C",
+      "explanation": "Mobil menempuh 156 : 12 = 13 km per liter. Bensin untuk 221 km = 221 : 13 = 17 liter."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Perbandingan umur ayah dan anaknya sekarang 7 : 2. Lima tahun lagi, jumlah umur mereka 64 tahun. Umur anak sekarang adalah ....",
+      "options": {
+        "A": "10 tahun",
+        "B": "12 tahun",
+        "C": "14 tahun",
+        "D": "17 tahun"
+      },
+      "answer": "B",
+      "explanation": "Lima tahun lagi umur masing-masing bertambah 5, jadi jumlah umur sekarang = 64 − 10 = 54 tahun. Umur anak = 2/9 × 54 = 12 tahun."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Sebuah proyek direncanakan selesai dalam 40 hari oleh 30 pekerja. Setelah dikerjakan 10 hari, pekerjaan berhenti selama 5 hari. Agar proyek selesai tepat waktu, banyak pekerja tambahan yang diperlukan adalah ....",
+      "options": {
+        "A": "5 orang",
+        "B": "6 orang",
+        "C": "8 orang",
+        "D": "10 orang"
+      },
+      "answer": "B",
+      "explanation": "Sisa pekerjaan setara 30 pekerja × 30 hari. Waktu yang tersisa tinggal 40 − 10 − 5 = 25 hari. Pekerja yang diperlukan = 30 × 30 : 25 = 36 orang, jadi tambahan 6 orang."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Jarak kota P dan Q pada peta berskala 1 : 2.500.000 adalah 6 cm. Sebuah mobil berangkat dari P pukul 07.15 dengan kecepatan rata-rata 60 km/jam. Mobil itu tiba di Q pukul ....",
+      "options": {
+        "A": "09.15",
+        "B": "09.30",
+        "C": "09.45",
+        "D": "10.15"
+      },
+      "answer": "C",
+      "explanation": "Jarak sebenarnya = 6 × 2.500.000 cm = 15.000.000 cm = 150 km. Waktu tempuh = 150 : 60 = 2,5 jam = 2 jam 30 menit. Tiba pukul 07.15 + 2.30 = 09.45."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Cat hijau dibuat dengan mencampur cat biru dan cat kuning dengan perbandingan 2 : 3. Sudah tersedia 10 liter campuran. Agar perbandingan cat biru dan kuning menjadi 1 : 1, cat biru yang harus ditambahkan adalah ....",
+      "options": {
+        "A": "1 liter",
+        "B": "2 liter",
+        "C": "3 liter",
+        "D": "4 liter"
+      },
+      "answer": "B",
+      "explanation": "Dalam 10 liter campuran terdapat biru 2/5 × 10 = 4 liter dan kuning 6 liter. Agar 1 : 1, biru harus 6 liter, jadi perlu ditambah 2 liter."
+    }
+  ]
+}

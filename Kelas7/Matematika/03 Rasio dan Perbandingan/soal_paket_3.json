@@ -1,0 +1,269 @@
+{
+  "title": "Latihan Soal Perbandingan (Paket 3)",
+  "topic": "Rasio, Laju Satuan, Perbandingan Senilai dan Berbalik Nilai, serta Skala",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Rasio 600 g terhadap 1,5 kg dalam bentuk paling sederhana adalah ....",
+      "options": {
+        "A": "2 : 5",
+        "B": "4 : 1",
+        "C": "5 : 2",
+        "D": "6 : 15"
+      },
+      "answer": "A",
+      "explanation": "Samakan satuan: 1,5 kg = 1.500 g. Rasio 600 : 1.500, dibagi 300, menjadi 2 : 5."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Rasio 5 : 8 dapat juga ditulis dalam bentuk ....",
+      "options": {
+        "A": "8/5",
+        "B": "5 × 8",
+        "C": "5 − 8",
+        "D": "5/8"
+      },
+      "answer": "D",
+      "explanation": "Rasio a : b dapat ditulis sebagai pecahan a/b atau dibaca \"a banding b\". Jadi 5 : 8 = 5/8."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Nilai x yang memenuhi x : 12 = 3 : 4 adalah ....",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "16",
+        "D": "9"
+      },
+      "answer": "D",
+      "explanation": "x/12 = 3/4, sehingga x = 3/4 × 12 = 9."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Sebuah mesin fotokopi mencetak 1.800 lembar dalam 15 menit. Banyak lembar yang dicetak setiap menit adalah ....",
+      "options": {
+        "A": "90 lembar",
+        "B": "180 lembar",
+        "C": "150 lembar",
+        "D": "120 lembar"
+      },
+      "answer": "D",
+      "explanation": "Laju per satuan = 1.800 : 15 = 120 lembar per menit."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Pasangan besaran berikut yang merupakan perbandingan berbalik nilai adalah ....",
+      "options": {
+        "A": "banyak barang yang dibeli dan harga total",
+        "B": "banyak kue dan tepung yang diperlukan",
+        "C": "jarak tempuh dan bensin yang dipakai",
+        "D": "banyak pekerja dan waktu menyelesaikan pekerjaan yang sama"
+      },
+      "answer": "D",
+      "explanation": "Pada perbandingan berbalik nilai, jika satu besaran bertambah, besaran lain berkurang. Makin banyak pekerja, makin singkat waktu untuk pekerjaan yang sama."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Jarak sebenarnya dua desa 2 km. Pada peta berskala 1 : 50.000, jarak kedua desa adalah ....",
+      "options": {
+        "A": "0,4 cm",
+        "B": "2,5 cm",
+        "C": "4 cm",
+        "D": "40 cm"
+      },
+      "answer": "C",
+      "explanation": "2 km = 200.000 cm. Jarak pada peta = 200.000 : 50.000 = 4 cm."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Tabel berikut menunjukkan perbandingan berbalik nilai antara x dan y.<br>x: 2, 3, 4, 6<br>y: 36, 24, 18, ...<br>Nilai yang tepat untuk mengisi titik-titik adalah ....",
+      "options": {
+        "A": "9",
+        "B": "16",
+        "C": "14",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "Pada perbandingan berbalik nilai, x × y tetap: 2 × 36 = 72. Untuk x = 6, y = 72 : 6 = 12."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Harga 5 kg beras Rp70.000,00. Jika y adalah harga (rupiah) untuk x kg beras, persamaan yang menyatakan hubungan x dan y adalah ....",
+      "options": {
+        "A": "y = 14.000x",
+        "B": "y = 70.000x",
+        "C": "xy = 70.000",
+        "D": "y = x + 14.000"
+      },
+      "answer": "A",
+      "explanation": "Harga 1 kg = 70.000 : 5 = 14.000. Harga berbanding senilai dengan berat, sehingga y = 14.000x."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Jus dibuat dengan mencampur sirup mangga dan air dengan perbandingan 2 : 3. Jika digunakan 15 gelas air, banyak sirup mangga yang diperlukan adalah ....",
+      "options": {
+        "A": "6 gelas",
+        "B": "9 gelas",
+        "C": "10 gelas",
+        "D": "22½ gelas"
+      },
+      "answer": "C",
+      "explanation": "Sirup : air = 2 : 3. Sirup = 2/3 × 15 = 10 gelas."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Denah sebuah kelas dibuat dengan skala 1 : 100. Ukuran kelas pada denah 8 cm × 6 cm. Luas kelas sebenarnya adalah ....",
+      "options": {
+        "A": "48 m²",
+        "B": "4,8 m²",
+        "C": "480 m²",
+        "D": "4.800 m²"
+      },
+      "answer": "A",
+      "explanation": "Ukuran sebenarnya = 800 cm × 600 cm = 8 m × 6 m. Luas = 48 m²."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Diketahui p : q = 3 : 4 dan q : r = 2 : 5. Perbandingan p : r adalah ....",
+      "options": {
+        "A": "3 : 5",
+        "B": "3 : 10",
+        "C": "6 : 5",
+        "D": "3 : 20"
+      },
+      "answer": "B",
+      "explanation": "Samakan q: p : q = 3 : 4 dan q : r = 2 : 5 = 4 : 10. Jadi p : q : r = 3 : 4 : 10, sehingga p : r = 3 : 10."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Uang Rp450.000,00 dibagikan kepada tiga anak dengan perbandingan 2 : 3 : 4. Selisih bagian terbanyak dan bagian tersedikit adalah ....",
+      "options": {
+        "A": "Rp50.000,00",
+        "B": "Rp100.000,00",
+        "C": "Rp150.000,00",
+        "D": "Rp200.000,00"
+      },
+      "answer": "B",
+      "explanation": "Jumlah bagian = 9, jadi 1 bagian = 450.000 : 9 = 50.000. Selisih = (4 − 2) × 50.000 = 100.000."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang benar tentang grafik perbandingan berbalik nilai x × y = k (k > 0, x > 0) adalah ....",
+      "options": {
+        "A": "grafiknya garis lurus melalui titik (0, 0)",
+        "B": "grafiknya kurva yang turun dan tidak pernah memotong sumbu x maupun sumbu y",
+        "C": "grafiknya garis lurus yang naik",
+        "D": "grafiknya memotong sumbu y di titik (0, k)"
+      },
+      "answer": "B",
+      "explanation": "Jika x makin besar, y makin kecil tetapi tidak pernah 0, dan sebaliknya. Grafiknya kurva (hiperbola) yang turun dan tidak memotong kedua sumbu."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah toko menjual buku tulis dalam beberapa paket:<br>Paket isi 3 seharga Rp13.500,00<br>Paket isi 5 seharga Rp21.000,00<br>Paket isi 10 seharga Rp43.000,00<br>Paket isi 12 seharga Rp52.800,00<br>Paket dengan harga per buku termurah adalah ....",
+      "options": {
+        "A": "paket isi 3",
+        "B": "paket isi 5",
+        "C": "paket isi 10",
+        "D": "paket isi 12"
+      },
+      "answer": "B",
+      "explanation": "Harga per buku: isi 3 = Rp4.500; isi 5 = Rp4.200; isi 10 = Rp4.300; isi 12 = Rp4.400. Termurah paket isi 5."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Jika membaca 24 halaman setiap hari, Rudi akan selesai membaca sebuah novel dalam 15 hari. Agar selesai dalam 12 hari, banyak halaman yang harus dibaca setiap hari adalah ....",
+      "options": {
+        "A": "26 halaman",
+        "B": "28 halaman",
+        "C": "30 halaman",
+        "D": "32 halaman"
+      },
+      "answer": "C",
+      "explanation": "Tebal novel tetap: 24 × 15 = 360 halaman. Banyak halaman per hari = 360 : 12 = 30 halaman."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Sirup dibuat dari gula dan air dengan perbandingan 1 : 4. Banyak gula dalam 750 mL sirup adalah ....",
+      "options": {
+        "A": "150 mL",
+        "B": "187,5 mL",
+        "C": "250 mL",
+        "D": "600 mL"
+      },
+      "answer": "A",
+      "explanation": "Gula merupakan 1 dari 1 + 4 = 5 bagian. Gula = 1/5 × 750 = 150 mL."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Perbandingan kelereng Adi dan Bayu 5 : 3. Jika Adi memberikan 10 kelereng kepada Bayu, banyak kelereng mereka menjadi sama. Jumlah kelereng mereka adalah ....",
+      "options": {
+        "A": "40",
+        "B": "60",
+        "C": "80",
+        "D": "100"
+      },
+      "answer": "C",
+      "explanation": "Misalkan kelereng Adi 5k dan Bayu 3k. Maka 5k − 10 = 3k + 10, sehingga k = 10. Jumlah = 8k = 80."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Jarak dua kota pada peta berskala 1 : 400.000 adalah 15 cm. Jika kedua kota digambar pada peta berskala 1 : 600.000, jaraknya pada peta menjadi ....",
+      "options": {
+        "A": "10 cm",
+        "B": "12 cm",
+        "C": "22,5 cm",
+        "D": "25 cm"
+      },
+      "answer": "A",
+      "explanation": "Jarak sebenarnya = 15 × 400.000 = 6.000.000 cm. Pada peta baru: 6.000.000 : 600.000 = 10 cm."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Sebuah pekerjaan dapat diselesaikan 15 pekerja dalam 24 hari. Setelah dikerjakan 8 hari, 5 pekerja berhenti. Pekerjaan itu akan terlambat selama ....",
+      "options": {
+        "A": "4 hari",
+        "B": "6 hari",
+        "C": "8 hari",
+        "D": "16 hari"
+      },
+      "answer": "C",
+      "explanation": "Sisa pekerjaan setara 15 pekerja × 16 hari = 240. Dikerjakan 10 pekerja, perlu 240 : 10 = 24 hari, padahal rencananya 16 hari. Terlambat 24 − 16 = 8 hari."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Jarak dua kota pada peta berskala 1 : 1.200.000 adalah 9 cm. Sebuah mobil menempuh 12 km untuk setiap liter bensin, dan harga bensin Rp10.000,00 per liter. Biaya bensin untuk menempuh jarak tersebut adalah ....",
+      "options": {
+        "A": "Rp75.000,00",
+        "B": "Rp90.000,00",
+        "C": "Rp108.000,00",
+        "D": "Rp120.000,00"
+      },
+      "answer": "B",
+      "explanation": "Jarak sebenarnya = 9 × 1.200.000 cm = 10.800.000 cm = 108 km. Bensin = 108 : 12 = 9 liter. Biaya = 9 × 10.000 = Rp90.000,00."
+    }
+  ]
+}

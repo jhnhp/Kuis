@@ -1,0 +1,269 @@
+{
+  "title": "IPA Kelas VII - Gerak dan Gaya (Paket 3)",
+  "topic": "Jarak dan Perpindahan, Kelajuan dan Kecepatan, GLB dan GLBB, Jenis Gaya, serta Hukum Newton",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Titik atau benda yang dijadikan patokan untuk menentukan kedudukan dan gerak suatu benda disebut ....",
+      "options": {
+        "A": "lintasan",
+        "B": "jarak",
+        "C": "perpindahan",
+        "D": "titik acuan"
+      },
+      "answer": "D",
+      "explanation": "Titik acuan adalah patokan. Misalnya, penumpang di dalam bus bergerak terhadap pohon di pinggir jalan, tetapi diam terhadap sopir."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Kelajuan rata-rata dihitung dengan cara ....",
+      "options": {
+        "A": "jarak tempuh dikali waktu",
+        "B": "waktu tempuh dibagi jarak",
+        "C": "jarak tempuh dibagi waktu tempuh",
+        "D": "perpindahan dikali waktu"
+      },
+      "answer": "C",
+      "explanation": "Kelajuan rata-rata = jarak total : waktu total."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Contoh gerak lurus berubah beraturan (GLBB) dipercepat adalah ....",
+      "options": {
+        "A": "buah kelapa jatuh dari pohon",
+        "B": "mobil melaju dengan kecepatan tetap di jalan tol",
+        "C": "kereta yang direm hingga berhenti",
+        "D": "jarum jam yang berputar"
+      },
+      "answer": "A",
+      "explanation": "Buah yang jatuh bebas kecepatannya terus bertambah secara teratur karena gravitasi. Kereta yang direm mengalami GLBB diperlambat."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Menurut Hukum III Newton, gaya aksi dan gaya reaksi memiliki ....",
+      "options": {
+        "A": "besar sama dan arah sama",
+        "B": "besar berbeda dan arah sama",
+        "C": "besar berbeda dan arah berlawanan",
+        "D": "besar sama dan arah berlawanan"
+      },
+      "answer": "D",
+      "explanation": "Gaya aksi dan reaksi sama besar, berlawanan arah, dan bekerja pada dua benda yang berbeda."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Kecenderungan benda untuk mempertahankan keadaan diam atau keadaan geraknya disebut ....",
+      "options": {
+        "A": "percepatan",
+        "B": "gaya gesek",
+        "C": "inersia (kelembaman)",
+        "D": "momentum"
+      },
+      "answer": "C",
+      "explanation": "Inersia atau kelembaman adalah sifat benda mempertahankan keadaannya. Inilah inti Hukum I Newton."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Arah gaya normal pada benda yang terletak di atas permukaan adalah ....",
+      "options": {
+        "A": "searah gaya berat",
+        "B": "searah gerak benda",
+        "C": "sejajar permukaan bidang sentuh",
+        "D": "tegak lurus terhadap permukaan bidang sentuh"
+      },
+      "answer": "D",
+      "explanation": "Gaya normal adalah gaya dorong permukaan pada benda dan selalu tegak lurus bidang sentuh. Pada lantai datar, arahnya ke atas."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Kelajuan 36 km/jam jika dinyatakan dalam m/s adalah ....",
+      "options": {
+        "A": "3,6 m/s",
+        "B": "36 m/s",
+        "C": "10 m/s",
+        "D": "129,6 m/s"
+      },
+      "answer": "C",
+      "explanation": "36 km/jam = 36.000 m / 3.600 s = 10 m/s."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah bus melaju dengan kecepatan tetap 90 km/jam selama 20 menit. Jarak yang ditempuh bus adalah ....",
+      "options": {
+        "A": "18 km",
+        "B": "1.800 km",
+        "C": "45 km",
+        "D": "30 km"
+      },
+      "answer": "D",
+      "explanation": "20 menit = 1/3 jam. Jarak = 90 × 1/3 = 30 km."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Kecepatan sebuah mobil berubah dari 5 m/s menjadi 25 m/s dalam waktu 4 s. Percepatan mobil adalah ....",
+      "options": {
+        "A": "5 m/s²",
+        "B": "4 m/s²",
+        "C": "6,25 m/s²",
+        "D": "7,5 m/s²"
+      },
+      "answer": "A",
+      "explanation": "a = (25 − 5)/4 = 20/4 = 5 m/s²."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Sebuah mobil menempuh 120 km dalam 2 jam, beristirahat 30 menit, lalu menempuh 60 km lagi dalam 1,5 jam. Kelajuan rata-rata mobil selama seluruh perjalanan adalah ....",
+      "options": {
+        "A": "40 km/jam",
+        "B": "50 km/jam",
+        "C": "45 km/jam",
+        "D": "60 km/jam"
+      },
+      "answer": "C",
+      "explanation": "Jarak total = 180 km. Waktu total termasuk istirahat = 2 + 0,5 + 1,5 = 4 jam. Kelajuan rata-rata = 180/4 = 45 km/jam."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Berat seorang astronot di Bumi 900 N. Jika percepatan gravitasi di Mars sekitar 0,4 kali gravitasi Bumi, berat astronot di Mars adalah ....",
+      "options": {
+        "A": "90 N",
+        "B": "2.250 N",
+        "C": "900 N",
+        "D": "360 N"
+      },
+      "answer": "D",
+      "explanation": "Massa astronot tetap, tetapi berat sebanding dengan gravitasi. Berat di Mars = 0,4 × 900 = 360 N."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Gaya 120 N menyebabkan sebuah benda bergerak dengan percepatan 4 m/s². Massa benda tersebut adalah ....",
+      "options": {
+        "A": "30 kg",
+        "B": "116 kg",
+        "C": "124 kg",
+        "D": "480 kg"
+      },
+      "answer": "A",
+      "explanation": "Dari F = m × a, maka m = F/a = 120/4 = 30 kg."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Sebuah lemari didorong dengan gaya 100 N, tetapi tetap diam. Pernyataan yang benar adalah ....",
+      "options": {
+        "A": "tidak ada gaya gesek pada lemari",
+        "B": "gaya gesek statis pada lemari sebesar 100 N dan berlawanan arah dengan dorongan",
+        "C": "gaya gesek lebih besar daripada 100 N sehingga lemari terdorong mundur",
+        "D": "berat lemari sama dengan 100 N"
+      },
+      "answer": "B",
+      "explanation": "Karena lemari diam, resultan gayanya nol. Gaya gesek statis menyesuaikan diri sehingga sama besar dengan gaya dorong (100 N) dan berlawanan arah."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Oli (pelumas) diberikan pada mesin kendaraan dengan tujuan ....",
+      "options": {
+        "A": "memperbesar gaya gesek",
+        "B": "memperkecil gaya gesek antarbagian mesin",
+        "C": "menambah berat mesin",
+        "D": "mempercepat karat"
+      },
+      "answer": "B",
+      "explanation": "Pelumas membentuk lapisan licin di antara komponen sehingga gesekan berkurang, mesin tidak cepat panas, dan tidak cepat aus."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Pada grafik jarak terhadap waktu (s-t), sebuah benda menunjukkan garis lurus miring ke atas. Benda tersebut sedang ....",
+      "options": {
+        "A": "diam",
+        "B": "bergerak dengan kecepatan tetap",
+        "C": "bergerak dipercepat",
+        "D": "bergerak diperlambat"
+      },
+      "answer": "B",
+      "explanation": "Garis lurus miring pada grafik s-t berarti jarak bertambah sama besar setiap selang waktu yang sama, yaitu kecepatan tetap (GLB)."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Pengemudi mobil diwajibkan memakai sabuk pengaman. Sabuk pengaman melindungi pengemudi saat mobil mengerem mendadak karena ....",
+      "options": {
+        "A": "tubuh cenderung tetap bergerak ke depan akibat kelembaman",
+        "B": "tubuh terdorong ke belakang akibat gaya reaksi",
+        "C": "massa tubuh bertambah saat mobil mengerem",
+        "D": "gaya gravitasi hilang saat mobil berhenti"
+      },
+      "answer": "A",
+      "explanation": "Sesuai Hukum I Newton, tubuh cenderung mempertahankan geraknya ke depan saat mobil berhenti mendadak. Sabuk pengaman menahan tubuh agar tidak terlempar."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Sebuah mobil bergerak dengan kecepatan 10 m/s, lalu dipercepat tetap 2 m/s² selama 5 s. Jarak yang ditempuh selama 5 s tersebut adalah ....",
+      "options": {
+        "A": "50 m",
+        "B": "60 m",
+        "C": "75 m",
+        "D": "100 m"
+      },
+      "answer": "C",
+      "explanation": "s = v₀ × t + ½ × a × t² = 10 × 5 + ½ × 2 × 25 = 50 + 25 = 75 m. Kecepatan akhirnya 20 m/s."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Sebuah benda bermassa 5 kg ditarik dengan gaya 40 N ke kanan dan 25 N ke kanan, serta 50 N ke kiri. Percepatan benda adalah ....",
+      "options": {
+        "A": "3 m/s² ke kanan",
+        "B": "3 m/s² ke kiri",
+        "C": "13 m/s² ke kanan",
+        "D": "23 m/s² ke kanan"
+      },
+      "answer": "A",
+      "explanation": "Resultan gaya = 40 + 25 − 50 = 15 N ke kanan. a = 15/5 = 3 m/s² ke kanan."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Mobil bermassa 1.000 kg yang melaju 72 km/jam direm sehingga berhenti dalam 5 s. Besar gaya pengereman rata-rata adalah ....",
+      "options": {
+        "A": "400 N",
+        "B": "4.000 N",
+        "C": "14.400 N",
+        "D": "72.000 N"
+      },
+      "answer": "B",
+      "explanation": "72 km/jam = 20 m/s. Perlambatan = 20/5 = 4 m/s². Gaya = m × a = 1.000 × 4 = 4.000 N."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah buku terletak diam di atas meja. Pasangan reaksi dari gaya berat buku (gaya tarik Bumi pada buku) adalah ....",
+      "options": {
+        "A": "gaya normal meja pada buku",
+        "B": "gaya tarik buku pada Bumi",
+        "C": "gaya tekan buku pada meja",
+        "D": "gaya gesek meja pada buku"
+      },
+      "answer": "B",
+      "explanation": "Aksi-reaksi bekerja pada dua benda yang saling berinteraksi. Bumi menarik buku, maka buku menarik Bumi. Gaya normal sama besar dengan berat buku, tetapi keduanya bekerja pada benda yang sama (buku), sehingga bukan pasangan aksi-reaksi."
+    }
+  ]
+}

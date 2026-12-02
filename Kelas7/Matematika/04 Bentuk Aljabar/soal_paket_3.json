@@ -1,0 +1,269 @@
+{
+  "title": "Matematika Kelas VII - Bentuk Aljabar (Paket 3)",
+  "topic": "Unsur Bentuk Aljabar, Operasi Aljabar, Faktorisasi, Substitusi, dan Pemodelan",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Variabel pada bentuk aljabar 7p − 3q + 5 adalah ....",
+      "options": {
+        "A": "7 dan −3",
+        "B": "7, −3, dan 5",
+        "C": "5",
+        "D": "p dan q"
+      },
+      "answer": "D",
+      "explanation": "Variabel adalah lambang pengganti bilangan yang belum diketahui, yaitu p dan q. Angka 7 dan −3 adalah koefisien, sedangkan 5 adalah konstanta."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Koefisien y² pada bentuk aljabar 3x² − y² + 4y adalah ....",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "3",
+        "D": "−1"
+      },
+      "answer": "D",
+      "explanation": "Suku −y² sama dengan −1 × y², jadi koefisiennya −1."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Di antara pasangan suku berikut, yang sejenis adalah ....",
+      "options": {
+        "A": "3x² dan 3x",
+        "B": "5p dan 5q",
+        "C": "2ab dan 2a",
+        "D": "4xy dan −7yx"
+      },
+      "answer": "D",
+      "explanation": "Suku sejenis memiliki variabel dan pangkat yang sama. xy dan yx sama karena perkalian bersifat komutatif, jadi 4xy dan −7yx sejenis."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Bentuk sederhana dari 9m − 4n − 3m + 6n adalah ....",
+      "options": {
+        "A": "6m − 2n",
+        "B": "6m − 10n",
+        "C": "12m + 2n",
+        "D": "6m + 2n"
+      },
+      "answer": "D",
+      "explanation": "Kelompokkan suku sejenis: (9m − 3m) + (−4n + 6n) = 6m + 2n."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Hasil dari 4x × (−3x²) adalah ....",
+      "options": {
+        "A": "−12x²",
+        "B": "12x³",
+        "C": "−12x³",
+        "D": "x³"
+      },
+      "answer": "C",
+      "explanation": "Kalikan koefisiennya: 4 × (−3) = −12, dan variabelnya: x × x² = x³. Hasilnya −12x³."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Bentuk aljabar dari \"tiga kurangnya dari setengah bilangan x\" adalah ....",
+      "options": {
+        "A": "3 − x/2",
+        "B": "(x − 3)/2",
+        "C": "x/2 − 3",
+        "D": "2x − 3"
+      },
+      "answer": "C",
+      "explanation": "Setengah bilangan x ditulis x/2. \"Tiga kurangnya dari\" berarti dikurangi 3, jadi x/2 − 3."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (3a + 2)(3a − 2) adalah ....",
+      "options": {
+        "A": "9a² − 4",
+        "B": "9a² + 4",
+        "C": "9a² − 12a − 4",
+        "D": "6a² − 4"
+      },
+      "answer": "A",
+      "explanation": "(3a + 2)(3a − 2) = 9a² − 6a + 6a − 4 = 9a² − 4."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (x − 4)² adalah ....",
+      "options": {
+        "A": "x² − 16",
+        "B": "x² + 16",
+        "C": "x² − 8x + 16",
+        "D": "x² − 4x + 16"
+      },
+      "answer": "C",
+      "explanation": "(x − 4)² = (x − 4)(x − 4) = x² − 4x − 4x + 16 = x² − 8x + 16."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 15p²q : 5pq adalah ....",
+      "options": {
+        "A": "3p",
+        "B": "3pq",
+        "C": "3p²",
+        "D": "10p"
+      },
+      "answer": "A",
+      "explanation": "Bagi koefisien: 15 : 5 = 3. Bagi variabel: p² : p = p dan q : q = 1. Hasilnya 3p."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Bentuk faktor dengan faktor persekutuan terbesar (FPB) dari 6x² + 9x adalah ....",
+      "options": {
+        "A": "3(2x² + 3x)",
+        "B": "6x(x + 9)",
+        "C": "x(6x + 9)",
+        "D": "3x(2x + 3)"
+      },
+      "answer": "D",
+      "explanation": "FPB dari 6x² dan 9x adalah 3x. Jadi 6x² + 9x = 3x(2x + 3). Pilihan lain belum memakai faktor persekutuan terbesar atau salah."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (5x² − 3x + 2) − (2x² + x − 6) adalah ....",
+      "options": {
+        "A": "3x² − 2x − 4",
+        "B": "3x² − 4x + 8",
+        "C": "3x² − 4x − 4",
+        "D": "7x² − 2x − 4"
+      },
+      "answer": "B",
+      "explanation": "Ubah tanda setiap suku dalam kurung kedua: 5x² − 3x + 2 − 2x² − x + 6 = 3x² − 4x + 8."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Nilai 3p²q − pq untuk p = −2 dan q = 3 adalah ....",
+      "options": {
+        "A": "30",
+        "B": "36",
+        "C": "42",
+        "D": "−30"
+      },
+      "answer": "C",
+      "explanation": "3p²q = 3 × 4 × 3 = 36 dan pq = (−2)(3) = −6. Jadi 36 − (−6) = 42."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Umur kakak sekarang x tahun, sedangkan adik 4 tahun lebih muda. Jumlah umur mereka 5 tahun yang akan datang adalah ....",
+      "options": {
+        "A": "(2x + 1) tahun",
+        "B": "(2x + 6) tahun",
+        "C": "(2x + 10) tahun",
+        "D": "(2x − 4) tahun"
+      },
+      "answer": "B",
+      "explanation": "Lima tahun lagi umur kakak x + 5 dan umur adik (x − 4) + 5 = x + 1. Jumlahnya 2x + 6."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah meja persegi dapat dikelilingi 4 kursi. Jika 2 meja disusun berjajar, dapat dikelilingi 6 kursi; 3 meja berjajar, 8 kursi; dan seterusnya. Banyak kursi untuk n meja yang disusun berjajar adalah ....",
+      "options": {
+        "A": "4n",
+        "B": "2n + 2",
+        "C": "2n + 4",
+        "D": "3n + 1"
+      },
+      "answer": "B",
+      "explanation": "Banyak kursi 4, 6, 8, ... bertambah 2 setiap meja ditambah, jadi rumusnya 2n + c. Untuk n = 1: 2 + c = 4, maka c = 2. Rumusnya 2n + 2."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Sebuah segitiga memiliki panjang sisi (2x + 1) cm, (3x − 2) cm, dan (x + 5) cm. Keliling segitiga tersebut adalah ....",
+      "options": {
+        "A": "(6x + 4) cm",
+        "B": "(6x + 8) cm",
+        "C": "(5x + 4) cm",
+        "D": "(6x − 4) cm"
+      },
+      "answer": "A",
+      "explanation": "Keliling = (2x + 1) + (3x − 2) + (x + 5) = 6x + 4."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Bentuk sederhana dari −3(2x − y) + 4(x + 2y) adalah ....",
+      "options": {
+        "A": "−2x + 11y",
+        "B": "−2x + 5y",
+        "C": "10x + 11y",
+        "D": "−2x − 5y"
+      },
+      "answer": "A",
+      "explanation": "−3(2x − y) = −6x + 3y dan 4(x + 2y) = 4x + 8y. Jumlahnya −2x + 11y."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Hasil dari (x + 2)(x² − 2x + 4) adalah ....",
+      "options": {
+        "A": "x³ + 8",
+        "B": "x³ − 8",
+        "C": "x³ + 4x + 8",
+        "D": "x³ + 4x² + 8"
+      },
+      "answer": "A",
+      "explanation": "x(x² − 2x + 4) + 2(x² − 2x + 4) = x³ − 2x² + 4x + 2x² − 4x + 8 = x³ + 8."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Jika 2x − y = 5, nilai dari 6x − 3y + 4 adalah ....",
+      "options": {
+        "A": "11",
+        "B": "15",
+        "C": "19",
+        "D": "23"
+      },
+      "answer": "C",
+      "explanation": "6x − 3y = 3(2x − y) = 3 × 5 = 15. Jadi 6x − 3y + 4 = 19. Nilai x dan y tidak perlu dicari satu per satu."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Sebuah balok memiliki panjang (x + 2) cm, lebar x cm, dan tinggi 3 cm. Luas permukaan balok tersebut adalah ....",
+      "options": {
+        "A": "(2x² + 10x + 6) cm²",
+        "B": "(2x² + 16x + 12) cm²",
+        "C": "(x² + 8x + 6) cm²",
+        "D": "(3x² + 6x) cm²"
+      },
+      "answer": "B",
+      "explanation": "Luas permukaan = 2(pl + pt + lt) = 2[(x + 2)x + 3(x + 2) + 3x] = 2(x² + 2x + 3x + 6 + 3x) = 2x² + 16x + 12. Bentuk 3x² + 6x adalah volumenya."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Bentuk sederhana dari (4x² + 6x) : 2x − (x − 5) adalah ....",
+      "options": {
+        "A": "x − 2",
+        "B": "x + 8",
+        "C": "3x − 2",
+        "D": "x + 2"
+      },
+      "answer": "B",
+      "explanation": "(4x² + 6x) : 2x = 2x + 3. Lalu 2x + 3 − (x − 5) = 2x + 3 − x + 5 = x + 8."
+    }
+  ]
+}

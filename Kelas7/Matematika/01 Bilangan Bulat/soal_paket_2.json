@@ -1,0 +1,269 @@
+{
+  "title": "Matematika Kelas VII - Bilangan Bulat (Paket 2)",
+  "topic": "Operasi Bilangan Bulat, Nilai Mutlak, Faktorisasi Prima, FPB, dan KPK",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Pada suatu pagi, suhu di kota A 3 °C dan suhu di kota B −5 °C. Selisih suhu kedua kota adalah ....",
+      "options": {
+        "A": "2 °C",
+        "B": "−2 °C",
+        "C": "−8 °C",
+        "D": "8 °C"
+      },
+      "answer": "D",
+      "explanation": "Selisih suhu = 3 − (−5) = 3 + 5 = 8 °C. Selisih dinyatakan sebagai bilangan positif."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Nilai dari |−9| + |4| adalah ....",
+      "options": {
+        "A": "−13",
+        "B": "−5",
+        "C": "5",
+        "D": "13"
+      },
+      "answer": "D",
+      "explanation": "Nilai mutlak adalah jarak ke nol, selalu tidak negatif: |−9| = 9 dan |4| = 4. Jadi 9 + 4 = 13."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Hasil dari −15 − (−7) + 3 adalah ....",
+      "options": {
+        "A": "−25",
+        "B": "−11",
+        "C": "5",
+        "D": "−5"
+      },
+      "answer": "D",
+      "explanation": "Mengurangi bilangan negatif sama dengan menambah lawannya: −15 − (−7) + 3 = −15 + 7 + 3 = −5."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Hasil dari −48 : (−6) × (−2) adalah ....",
+      "options": {
+        "A": "16",
+        "B": "−16",
+        "C": "4",
+        "D": "−4"
+      },
+      "answer": "B",
+      "explanation": "Kerjakan dari kiri: −48 : (−6) = 8 (negatif dibagi negatif hasilnya positif), lalu 8 × (−2) = −16."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Banyak bilangan prima di antara 20 dan 40 adalah ....",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "Bilangan prima di antara 20 dan 40 adalah 23, 29, 31, dan 37. Jadi ada 4 bilangan."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Lawan (invers penjumlahan) dari −12 adalah ....",
+      "options": {
+        "A": "12",
+        "B": "−12",
+        "C": "1/12",
+        "D": "−1/12"
+      },
+      "answer": "A",
+      "explanation": "Lawan suatu bilangan adalah bilangan yang jika dijumlahkan dengannya menghasilkan 0. Karena −12 + 12 = 0, lawan dari −12 adalah 12."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "FPB dan KPK dari 24 dan 36 berturut-turut adalah ....",
+      "options": {
+        "A": "6 dan 144",
+        "B": "12 dan 72",
+        "C": "12 dan 144",
+        "D": "6 dan 72"
+      },
+      "answer": "B",
+      "explanation": "24 = 2³ × 3 dan 36 = 2² × 3². FPB = faktor sekutu berpangkat terkecil = 2² × 3 = 12. KPK = semua faktor berpangkat terbesar = 2³ × 3² = 72."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 8 × (−5) + (−12) : 4 adalah ....",
+      "options": {
+        "A": "−43",
+        "B": "−37",
+        "C": "−13",
+        "D": "−7"
+      },
+      "answer": "A",
+      "explanation": "Perkalian dan pembagian dikerjakan lebih dulu: 8 × (−5) = −40 dan (−12) : 4 = −3. Jadi −40 + (−3) = −43."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Dalam lomba cerdas cermat berisi 30 soal, jawaban benar diberi skor 5, salah −2, dan tidak dijawab −1. Raka menjawab benar 18 soal dan salah 8 soal. Skor Raka adalah ....",
+      "options": {
+        "A": "62",
+        "B": "66",
+        "C": "74",
+        "D": "70"
+      },
+      "answer": "D",
+      "explanation": "Soal tidak dijawab = 30 − 18 − 8 = 4. Skor = 18 × 5 + 8 × (−2) + 4 × (−1) = 90 − 16 − 4 = 70."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Andi berada di lantai B2 (dua lantai di bawah lantai dasar) sebuah gedung. Ia naik lift 9 lantai, lalu turun 4 lantai. Sekarang Andi berada di lantai ....",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": "Nyatakan lantai B2 sebagai −2 dan lantai dasar sebagai 0. Posisi akhir = −2 + 9 − 4 = 3, yaitu lantai 3."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Pernyataan 7 × (8 + 5) = 7 × 8 + 7 × 5 menunjukkan sifat ....",
+      "options": {
+        "A": "komutatif penjumlahan",
+        "B": "asosiatif perkalian",
+        "C": "identitas perkalian",
+        "D": "distributif perkalian terhadap penjumlahan"
+      },
+      "answer": "D",
+      "explanation": "Perkalian 7 disebarkan ke setiap suku di dalam kurung. Itulah sifat distributif perkalian terhadap penjumlahan."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Ani berenang setiap 4 hari sekali dan Budi setiap 6 hari sekali. Mereka berenang bersama pada 2 Maret. Mereka akan berenang bersama lagi untuk pertama kalinya pada tanggal ....",
+      "options": {
+        "A": "14 Maret",
+        "B": "10 Maret",
+        "C": "8 Maret",
+        "D": "26 Maret"
+      },
+      "answer": "A",
+      "explanation": "KPK dari 4 dan 6 adalah 12. Jadi mereka berenang bersama lagi 12 hari setelah 2 Maret, yaitu 14 Maret."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (−2)³ + (−3)² adalah ....",
+      "options": {
+        "A": "−17",
+        "B": "1",
+        "C": "−1",
+        "D": "17"
+      },
+      "answer": "B",
+      "explanation": "(−2)³ = (−2) × (−2) × (−2) = −8 dan (−3)² = (−3) × (−3) = 9. Jadi −8 + 9 = 1."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Pada pukul 18.00 suhu di sebuah gurun 6 °C. Setiap jam suhunya turun 2 °C. Suhu gurun itu pada pukul 23.00 adalah ....",
+      "options": {
+        "A": "−4 °C",
+        "B": "−2 °C",
+        "C": "2 °C",
+        "D": "4 °C"
+      },
+      "answer": "A",
+      "explanation": "Dari pukul 18.00 sampai 23.00 ada 5 jam. Penurunan suhu = 5 × 2 = 10 °C. Suhu = 6 − 10 = −4 °C."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Faktorisasi prima dari 180 adalah ....",
+      "options": {
+        "A": "2 × 3² × 5",
+        "B": "2² × 3 × 5",
+        "C": "2² × 3² × 5",
+        "D": "2³ × 3 × 5"
+      },
+      "answer": "C",
+      "explanation": "180 = 2 × 90 = 2 × 2 × 45 = 2 × 2 × 3 × 15 = 2 × 2 × 3 × 3 × 5. Jadi 180 = 2² × 3² × 5."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Jika p : (−3) = 7, nilai p adalah ....",
+      "options": {
+        "A": "−21",
+        "B": "−10",
+        "C": "10",
+        "D": "21"
+      },
+      "answer": "A",
+      "explanation": "p = 7 × (−3) = −21. Periksa: −21 : (−3) = 7."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Jumlah semua bilangan bulat dari −10 sampai dengan 12 adalah ....",
+      "options": {
+        "A": "0",
+        "B": "12",
+        "C": "23",
+        "D": "33"
+      },
+      "answer": "C",
+      "explanation": "Pasangan −10 dan 10, −9 dan 9, dan seterusnya sampai −1 dan 1 masing-masing berjumlah 0, begitu juga 0. Yang tersisa hanya 11 + 12 = 23."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Tiga utas pita panjangnya 84 cm, 126 cm, dan 168 cm. Semua pita dipotong menjadi bagian yang sama panjang, sepanjang mungkin, tanpa sisa. Banyak potongan pita seluruhnya adalah ....",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "9",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "Panjang tiap potongan = FPB(84, 126, 168) = 42 cm. Banyak potongan = 84 : 42 + 126 : 42 + 168 : 42 = 2 + 3 + 4 = 9."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Bilangan bulat positif terkecil yang jika dibagi 4, 6, maupun 9 selalu bersisa 1 adalah ....",
+      "options": {
+        "A": "13",
+        "B": "25",
+        "C": "37",
+        "D": "73"
+      },
+      "answer": "C",
+      "explanation": "Bilangan itu 1 lebihnya dari kelipatan persekutuan 4, 6, dan 9. KPK(4, 6, 9) = 36, jadi bilangannya 36 + 1 = 37."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah kapal selam berada pada kedalaman 150 m di bawah permukaan laut. Kapal itu naik dengan kecepatan 12 m per menit selama 8 menit, lalu turun lagi 20 m. Posisi kapal selam sekarang adalah ....",
+      "options": {
+        "A": "34 m di bawah permukaan laut",
+        "B": "54 m di bawah permukaan laut",
+        "C": "74 m di bawah permukaan laut",
+        "D": "94 m di bawah permukaan laut"
+      },
+      "answer": "C",
+      "explanation": "Nyatakan posisi di bawah permukaan dengan bilangan negatif. Posisi = −150 + 12 × 8 − 20 = −150 + 96 − 20 = −74, yaitu 74 m di bawah permukaan laut."
+    }
+  ]
+}

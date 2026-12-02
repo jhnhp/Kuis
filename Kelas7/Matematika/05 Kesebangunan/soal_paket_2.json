@@ -1,0 +1,269 @@
+{
+  "title": "Matematika Kelas VII - Kesebangunan (Paket 2)",
+  "topic": "Sudut, Garis Sejajar, Kekongruenan, dan Kesebangunan",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Sudut yang besarnya lebih dari 90° tetapi kurang dari 180° disebut sudut ....",
+      "options": {
+        "A": "lancip",
+        "B": "siku-siku",
+        "C": "refleks",
+        "D": "tumpul"
+      },
+      "answer": "D",
+      "explanation": "Sudut lancip kurang dari 90°, sudut siku-siku tepat 90°, sudut tumpul antara 90° dan 180°, dan sudut refleks lebih dari 180°."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Penyiku dari sudut 62° adalah ....",
+      "options": {
+        "A": "28°",
+        "B": "38°",
+        "C": "118°",
+        "D": "128°"
+      },
+      "answer": "A",
+      "explanation": "Dua sudut berpenyiku berjumlah 90°. Penyiku 62° = 90° − 62° = 28°."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Bagian garis yang memiliki satu titik pangkal dan memanjang tanpa batas ke satu arah disebut ....",
+      "options": {
+        "A": "garis",
+        "B": "ruas garis",
+        "C": "titik",
+        "D": "sinar garis"
+      },
+      "answer": "D",
+      "explanation": "Sinar garis memiliki satu titik pangkal dan tidak berujung pada satu arah. Ruas garis memiliki dua titik ujung, sedangkan garis tidak berujung di kedua arah."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Dua bangun datar dikatakan kongruen jika ....",
+      "options": {
+        "A": "bentuk dan ukurannya sama",
+        "B": "bentuknya sama, ukurannya boleh berbeda",
+        "C": "kelilingnya sama",
+        "D": "luasnya sama"
+      },
+      "answer": "A",
+      "explanation": "Kongruen berarti sama bentuk dan sama ukuran, sehingga tepat saling menutupi. Jika hanya bentuknya sama dan ukurannya sebanding, bangun itu sebangun."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Lambang yang digunakan untuk menyatakan bahwa dua bangun sebangun adalah ....",
+      "options": {
+        "A": "~",
+        "B": "≅",
+        "C": "=",
+        "D": "∥"
+      },
+      "answer": "A",
+      "explanation": "Lambang ~ berarti sebangun, ≅ berarti kongruen, dan ∥ berarti sejajar."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Persegi panjang berukuran 6 cm × 4 cm sebangun dengan persegi panjang yang panjangnya 15 cm. Lebar persegi panjang kedua adalah ....",
+      "options": {
+        "A": "8 cm",
+        "B": "13 cm",
+        "C": "12 cm",
+        "D": "10 cm"
+      },
+      "answer": "D",
+      "explanation": "Faktor skala = 15 : 6 = 2,5. Lebar = 4 × 2,5 = 10 cm."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Dua sudut saling berpelurus, besarnya (2x + 10)° dan (x + 20)°. Nilai x adalah ....",
+      "options": {
+        "A": "30",
+        "B": "40",
+        "C": "60",
+        "D": "50"
+      },
+      "answer": "D",
+      "explanation": "Sudut berpelurus berjumlah 180°: (2x + 10) + (x + 20) = 180, sehingga 3x + 30 = 180 dan x = 50."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Dua garis sejajar dipotong oleh sebuah garis transversal. Sepasang sudut luar berseberangan besarnya (3x − 15)° dan (2x + 20)°. Nilai x adalah ....",
+      "options": {
+        "A": "35",
+        "B": "25",
+        "C": "39",
+        "D": "45"
+      },
+      "answer": "A",
+      "explanation": "Sudut luar berseberangan pada dua garis sejajar sama besar: 3x − 15 = 2x + 20, sehingga x = 35 (masing-masing sudut 90°)."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Pada ΔABC, ∠A = 50° dan ∠B = 60°. Pada ΔPQR, ∠P = 70° dan ∠Q = 50°. Pernyataan yang benar adalah ....",
+      "options": {
+        "A": "kedua segitiga sebangun karena ketiga pasang sudut yang bersesuaian sama besar",
+        "B": "kedua segitiga tidak sebangun karena besar sudutnya berbeda",
+        "C": "kedua segitiga kongruen",
+        "D": "tidak dapat ditentukan karena panjang sisi tidak diketahui"
+      },
+      "answer": "A",
+      "explanation": "∠C = 180° − 50° − 60° = 70° dan ∠R = 180° − 70° − 50° = 60°. Kedua segitiga memiliki sudut 50°, 60°, dan 70°, jadi sebangun menurut kriteria sudut-sudut (AA)."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Diketahui ΔABC kongruen dengan ΔPQR, dengan A bersesuaian dengan P, B dengan Q, dan C dengan R. Jika AB = 7 cm, BC = 9 cm, dan AC = 8 cm, panjang QR adalah ....",
+      "options": {
+        "A": "7 cm",
+        "B": "8 cm",
+        "C": "tidak dapat ditentukan",
+        "D": "9 cm"
+      },
+      "answer": "D",
+      "explanation": "Pada segitiga kongruen, sisi yang bersesuaian sama panjang. QR bersesuaian dengan BC, jadi QR = 9 cm."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "ΔABC sebangun dengan ΔDEF, dengan AB bersesuaian dengan DE dan BC dengan EF. Jika AB = 6 cm, BC = 8 cm, dan DE = 9 cm, panjang EF adalah ....",
+      "options": {
+        "A": "10 cm",
+        "B": "11 cm",
+        "C": "12 cm",
+        "D": "13,5 cm"
+      },
+      "answer": "C",
+      "explanation": "Sisi yang bersesuaian sebanding: EF/BC = DE/AB = 9/6. Jadi EF = 8 × 9/6 = 12 cm."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Pasangan persegi panjang berikut yang sebangun adalah ....",
+      "options": {
+        "A": "4 cm × 6 cm dan 6 cm × 8 cm",
+        "B": "4 cm × 6 cm dan 8 cm × 10 cm",
+        "C": "4 cm × 6 cm dan 6 cm × 9 cm",
+        "D": "4 cm × 6 cm dan 5 cm × 7 cm"
+      },
+      "answer": "C",
+      "explanation": "Persegi panjang sebangun jika perbandingan sisi-sisinya sama. 6/4 = 9/6 = 1,5, jadi 4 × 6 dan 6 × 9 sebangun. Pasangan lain tidak sebanding."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Besar sudut-sudut sebuah segitiga adalah 2x°, 3x°, dan 4x°. Besar sudut terbesar segitiga itu adalah ....",
+      "options": {
+        "A": "40°",
+        "B": "60°",
+        "C": "80°",
+        "D": "100°"
+      },
+      "answer": "C",
+      "explanation": "Jumlah sudut segitiga 180°: 9x = 180, jadi x = 20. Sudut terbesar = 4 × 20° = 80°."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Dua garis berpotongan membentuk sepasang sudut bertolak belakang yang besarnya (4x − 10)° dan (2x + 30)°. Besar sudut tersebut adalah ....",
+      "options": {
+        "A": "20°",
+        "B": "70°",
+        "C": "110°",
+        "D": "140°"
+      },
+      "answer": "B",
+      "explanation": "Sudut bertolak belakang sama besar: 4x − 10 = 2x + 30, sehingga x = 20. Besar sudutnya 4 × 20 − 10 = 70°."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Segitiga dengan sisi 4 cm, 6 cm, dan 8 cm sebangun dengan segitiga yang sisinya ....",
+      "options": {
+        "A": "6 cm, 8 cm, dan 10 cm",
+        "B": "6 cm, 9 cm, dan 12 cm",
+        "C": "5 cm, 7 cm, dan 9 cm",
+        "D": "8 cm, 10 cm, dan 12 cm"
+      },
+      "answer": "B",
+      "explanation": "Menurut kriteria sisi-sisi-sisi, ketiga pasang sisi harus sebanding: 6/4 = 9/6 = 12/8 = 1,5. Pasangan lain tidak memiliki perbandingan yang sama."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Dua segitiga sebangun dengan perbandingan sisi yang bersesuaian 2 : 3. Jika luas segitiga kecil 20 cm², luas segitiga besar adalah ....",
+      "options": {
+        "A": "30 cm²",
+        "B": "40 cm²",
+        "C": "45 cm²",
+        "D": "60 cm²"
+      },
+      "answer": "C",
+      "explanation": "Perbandingan luas bangun sebangun sama dengan kuadrat perbandingan sisinya: 2² : 3² = 4 : 9. Luas segitiga besar = 20 × 9/4 = 45 cm²."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Pada ΔABC siku-siku di A, AD adalah garis tinggi dari A ke sisi BC. Jika BD = 4 cm dan DC = 9 cm, panjang AD adalah ....",
+      "options": {
+        "A": "5 cm",
+        "B": "6 cm",
+        "C": "6,5 cm",
+        "D": "13 cm"
+      },
+      "answer": "B",
+      "explanation": "ΔABD sebangun dengan ΔCAD (sudut-sudutnya sama), sehingga AD/BD = DC/AD. Maka AD² = BD × DC = 4 × 9 = 36 dan AD = 6 cm."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Untuk menaksir lebar sungai, Rani berdiri di titik A tepat di seberang pohon P. Ia berjalan menyusuri tepi sungai 12 m ke titik B, lalu 4 m lagi ke titik C. Dari C ia berjalan tegak lurus menjauhi sungai sejauh 3 m ke titik D, sehingga P, B, dan D segaris. Lebar sungai (AP) adalah ....",
+      "options": {
+        "A": "6 m",
+        "B": "9 m",
+        "C": "12 m",
+        "D": "16 m"
+      },
+      "answer": "B",
+      "explanation": "ΔPAB sebangun dengan ΔDCB (siku-siku di A dan C, serta sudut bertolak belakang di B). Jadi AP/CD = AB/CB, sehingga AP = 3 × 12/4 = 9 m."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Dua garis sejajar dipotong oleh sebuah garis transversal. Sepasang sudut sehadap besarnya (3x + 10)° dan (4x − 20)°. Besar pelurus dari sudut tersebut adalah ....",
+      "options": {
+        "A": "30°",
+        "B": "80°",
+        "C": "100°",
+        "D": "110°"
+      },
+      "answer": "B",
+      "explanation": "Sudut sehadap sama besar: 3x + 10 = 4x − 20, jadi x = 30 dan sudutnya 100°. Pelurusnya 180° − 100° = 80°."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah foto berukuran 24 cm × 36 cm ditempel pada karton yang sebangun dengan foto. Lebar karton di sebelah kiri, kanan, dan atas foto masing-masing 3 cm. Luas karton tersebut adalah ....",
+      "options": {
+        "A": "1.080 cm²",
+        "B": "1.200 cm²",
+        "C": "1.350 cm²",
+        "D": "1.440 cm²"
+      },
+      "answer": "C",
+      "explanation": "Lebar karton = 24 + 3 + 3 = 30 cm. Karena sebangun, tinggi karton = 36 × 30/24 = 45 cm. Luas karton = 30 × 45 = 1.350 cm²."
+    }
+  ]
+}

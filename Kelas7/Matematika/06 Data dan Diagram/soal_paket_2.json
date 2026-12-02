@@ -1,0 +1,294 @@
+{
+  "title": "Matematika Kelas VII - Data dan Diagram (Paket 2)",
+  "topic": "Jenis Data, Tabel Frekuensi, Diagram Batang, Garis, Lingkaran, Titik, dan Batang-Daun",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "nilai7b",
+      "title": "Nilai Ulangan Matematika Kelas 7B",
+      "text": [
+        "Hasil ulangan Matematika siswa kelas 7B disajikan dalam tabel distribusi frekuensi berikut.",
+        "Nilai 5: 2 siswa<br>Nilai 6: 4 siswa<br>Nilai 7: 9 siswa<br>Nilai 8: 8 siswa<br>Nilai 9: 4 siswa<br>Nilai 10: 3 siswa"
+      ]
+    },
+    {
+      "id": "perpus",
+      "title": "Pengunjung Perpustakaan Sekolah",
+      "text": [
+        "Petugas perpustakaan mencatat banyak pengunjung selama satu minggu, lalu menyajikannya dalam diagram garis.",
+        "Senin: 45 orang<br>Selasa: 60 orang<br>Rabu: 38 orang<br>Kamis: 52 orang<br>Jumat: 75 orang"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Data berikut yang termasuk data numerik diskret adalah ....",
+      "options": {
+        "A": "banyak saudara kandung siswa",
+        "B": "berat tas siswa",
+        "C": "tinggi badan siswa",
+        "D": "waktu tempuh siswa ke sekolah"
+      },
+      "answer": "A",
+      "explanation": "Data diskret diperoleh dengan membilang dan nilainya bulat, misalnya banyak saudara kandung. Tinggi, berat, dan waktu diperoleh dengan mengukur sehingga termasuk data kontinu."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Cara yang paling tepat untuk mengetahui pendapat seluruh siswa tentang menu kantin sekolah adalah ....",
+      "options": {
+        "A": "menyebarkan angket kepada siswa",
+        "B": "mengamati kantin selama satu jam",
+        "C": "mengukur berat makanan",
+        "D": "membaca buku resep"
+      },
+      "answer": "A",
+      "explanation": "Pendapat siswa paling tepat dikumpulkan dengan angket (kuesioner) atau wawancara, karena data yang dicari adalah tanggapan orang."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Pada tabel turus, setiap kelompok berisi lima turus. Jika suatu baris memuat 3 kelompok penuh dan 4 turus lepas, frekuensinya adalah ....",
+      "options": {
+        "A": "7",
+        "B": "12",
+        "C": "15",
+        "D": "19"
+      },
+      "answer": "D",
+      "explanation": "Frekuensi = 3 × 5 + 4 = 19."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Diagram yang paling tepat untuk menunjukkan bagian setiap jenis pengeluaran terhadap seluruh pengeluaran keluarga adalah ....",
+      "options": {
+        "A": "diagram garis",
+        "B": "diagram titik",
+        "C": "diagram batang-daun",
+        "D": "diagram lingkaran"
+      },
+      "answer": "D",
+      "explanation": "Diagram lingkaran menunjukkan perbandingan setiap bagian terhadap keseluruhan (100% atau 360°)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Jumlah semua sudut pusat juring pada sebuah diagram lingkaran adalah ....",
+      "options": {
+        "A": "90°",
+        "B": "180°",
+        "C": "270°",
+        "D": "360°"
+      },
+      "answer": "D",
+      "explanation": "Satu lingkaran penuh besarnya 360°, sehingga jumlah sudut semua juring 360°."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "passage": "nilai7b",
+      "question": "Berdasarkan teks, nilai yang paling banyak diperoleh siswa adalah ....",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "B",
+      "explanation": "Frekuensi terbesar adalah 9 siswa, yaitu pada nilai 7."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "passage": "nilai7b",
+      "question": "Berdasarkan teks, banyak siswa kelas 7B adalah ....",
+      "options": {
+        "A": "30",
+        "B": "28",
+        "C": "26",
+        "D": "32"
+      },
+      "answer": "A",
+      "explanation": "Jumlahkan semua frekuensi: 2 + 4 + 9 + 8 + 4 + 3 = 30 siswa."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "passage": "nilai7b",
+      "question": "Berdasarkan teks, persentase siswa yang memperoleh nilai 8 atau lebih adalah ....",
+      "options": {
+        "A": "30%",
+        "B": "40%",
+        "C": "60%",
+        "D": "50%"
+      },
+      "answer": "D",
+      "explanation": "Siswa bernilai 8, 9, atau 10 = 8 + 4 + 3 = 15. Persentase = 15/30 × 100% = 50%."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "passage": "nilai7b",
+      "question": "Berdasarkan teks, jika data disajikan dalam diagram lingkaran, besar sudut juring untuk nilai 7 adalah ....",
+      "options": {
+        "A": "108°",
+        "B": "100°",
+        "C": "90°",
+        "D": "120°"
+      },
+      "answer": "A",
+      "explanation": "Sudut juring = 9/30 × 360° = 108°."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "passage": "perpus",
+      "question": "Berdasarkan teks, kenaikan banyak pengunjung terbesar dibandingkan hari sebelumnya terjadi dari ....",
+      "options": {
+        "A": "Senin ke Selasa",
+        "B": "Rabu ke Kamis",
+        "C": "Selasa ke Rabu",
+        "D": "Kamis ke Jumat"
+      },
+      "answer": "D",
+      "explanation": "Kenaikan: Senin ke Selasa 15, Rabu ke Kamis 14, Kamis ke Jumat 23. Selasa ke Rabu justru turun 22. Kenaikan terbesar dari Kamis ke Jumat."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "passage": "perpus",
+      "question": "Berdasarkan teks, pada diagram garis, ruas garis yang turun terletak di antara hari ....",
+      "options": {
+        "A": "Senin dan Selasa",
+        "B": "Selasa dan Rabu",
+        "C": "Rabu dan Kamis",
+        "D": "Kamis dan Jumat"
+      },
+      "answer": "B",
+      "explanation": "Pengunjung berkurang dari 60 orang (Selasa) menjadi 38 orang (Rabu), sehingga garisnya turun di antara kedua hari itu."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "passage": "perpus",
+      "question": "Berdasarkan teks, banyak pengunjung perpustakaan selama lima hari adalah ....",
+      "options": {
+        "A": "270 orang",
+        "B": "260 orang",
+        "C": "250 orang",
+        "D": "280 orang"
+      },
+      "answer": "A",
+      "explanation": "45 + 60 + 38 + 52 + 75 = 270 orang."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Diagram batang-daun berikut menunjukkan berat badan (kg) sepuluh siswa.<br>3 | 2 5 8<br>4 | 0 1 4 4 7<br>5 | 3 6<br>Banyak siswa yang beratnya 40 kg atau lebih adalah ....",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "Batang menyatakan puluhan dan daun menyatakan satuan. Data 40 kg atau lebih: 40, 41, 44, 44, 47, 53, 56, yaitu 7 siswa."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Pada diagram titik ukuran sepatu siswa, di atas angka 38 terdapat 5 titik, di atas 39 terdapat 7 titik, di atas 40 terdapat 4 titik, dan di atas 41 terdapat 2 titik. Banyak siswa yang ukuran sepatunya paling kecil 40 adalah ....",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "Setiap titik mewakili satu siswa. Ukuran paling kecil 40 berarti 40 atau 41: 4 + 2 = 6 siswa."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Sebuah diagram lingkaran tentang hobi siswa mencantumkan persentase: membaca 45%, olahraga 30%, musik 25%, dan menggambar 15%. Kesalahan pada diagram tersebut adalah ....",
+      "options": {
+        "A": "juring membaca seharusnya paling kecil",
+        "B": "jumlah persentasenya 115%, padahal seharusnya 100%",
+        "C": "diagram lingkaran tidak boleh memuat empat kategori",
+        "D": "persentase musik harus sama dengan olahraga"
+      },
+      "answer": "B",
+      "explanation": "Seluruh juring diagram lingkaran mewakili keseluruhan data, jadi jumlahnya harus 100%. Di sini jumlahnya 45 + 30 + 25 + 15 = 115%."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Diagram yang paling tepat untuk membandingkan olahraga favorit siswa kelas 7A dan kelas 7B sekaligus adalah ....",
+      "options": {
+        "A": "diagram lingkaran",
+        "B": "diagram batang ganda",
+        "C": "diagram batang-daun",
+        "D": "diagram garis tunggal"
+      },
+      "answer": "B",
+      "explanation": "Diagram batang ganda menampilkan dua kelompok data berdampingan untuk setiap kategori, sehingga mudah dibandingkan."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Diagram lingkaran menunjukkan olahraga favorit 36 siswa: sepak bola 120°, basket 90°, bulu tangkis 60°, dan sisanya voli. Banyak siswa yang menyukai voli adalah ....",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "9",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "Sudut voli = 360° − 120° − 90° − 60° = 90°. Banyak siswa = 90/360 × 36 = 9."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Pada diagram lingkaran pengeluaran keluarga, makan 40%, transportasi 15%, pendidikan 25%, dan sisanya tabungan. Jika tabungan Rp1.200.000,00 per bulan, pengeluaran untuk makan adalah ....",
+      "options": {
+        "A": "Rp1.800.000,00",
+        "B": "Rp2.000.000,00",
+        "C": "Rp2.400.000,00",
+        "D": "Rp3.000.000,00"
+      },
+      "answer": "C",
+      "explanation": "Tabungan = 100% − 40% − 15% − 25% = 20%. Seluruh pendapatan = 1.200.000 : 20% = 6.000.000. Pengeluaran makan = 40% × 6.000.000 = 2.400.000."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Pada sebuah diagram lingkaran, juring siswa yang menyukai voli bersudut 72° dan mewakili 12 siswa. Jika juring siswa yang menyukai basket bersudut 54°, banyak siswa yang menyukai basket adalah ....",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "answer": "C",
+      "explanation": "Setiap siswa diwakili 72° : 12 = 6°. Banyak siswa basket = 54° : 6° = 9 siswa."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah iklan ingin menunjukkan bahwa penjualan beras naik dua kali lipat. Gambar karung beras untuk tahun kedua dibuat dua kali lebih tinggi <b>dan</b> dua kali lebih lebar daripada gambar tahun pertama. Mengapa gambar tersebut menyesatkan?",
+      "options": {
+        "A": "karena tinggi karung seharusnya tiga kali lipat",
+        "B": "karena luas gambar menjadi empat kali, sehingga kenaikan tampak jauh lebih besar",
+        "C": "karena gambar karung tidak boleh dipakai dalam diagram",
+        "D": "karena penjualan sebenarnya turun"
+      },
+      "answer": "B",
+      "explanation": "Jika tinggi dan lebar sama-sama dikali 2, luas gambar menjadi 2 × 2 = 4 kali. Pembaca menangkap kesan kenaikan empat kali lipat, padahal sebenarnya hanya dua kali lipat."
+    }
+  ]
+}

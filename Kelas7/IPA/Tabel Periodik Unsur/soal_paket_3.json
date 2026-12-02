@@ -1,0 +1,287 @@
+{
+  "title": "IPA Kelas VII - Tabel Periodik Unsur (Paket 3)",
+  "topic": "Lambang Unsur, Golongan dan Periode, Logam-Metaloid-Nonlogam, dan Sejarah Tabel Periodik",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks_periodik",
+      "title": "Sebagian Tabel Periodik Unsur",
+      "text": [
+        "Gambar berikut menunjukkan sebagian tabel periodik unsur golongan A dari periode 1 sampai periode 4. Warna kotak menunjukkan kelompok unsur: logam, metaloid, nonlogam, atau gas mulia."
+      ],
+      "image": "tabel-periodik-sebagian.svg"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Lambang unsur untuk <b>raksa</b> adalah ....",
+      "options": {
+        "A": "Ra",
+        "B": "Rk",
+        "C": "Hg",
+        "D": "Hr"
+      },
+      "answer": "C",
+      "explanation": "Lambang raksa Hg berasal dari nama latinnya, <i>hydrargyrum</i>, yang berarti perak cair."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Unsur dengan lambang <b>S</b> adalah ....",
+      "options": {
+        "A": "natrium",
+        "B": "timah",
+        "C": "silikon",
+        "D": "belerang (sulfur)"
+      },
+      "answer": "D",
+      "explanation": "S adalah belerang atau sulfur. Natrium berlambang Na, silikon Si, dan timah Sn."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Unsur berikut yang termasuk gas mulia adalah ....",
+      "options": {
+        "A": "oksigen",
+        "B": "nitrogen",
+        "C": "neon",
+        "D": "klorin"
+      },
+      "answer": "C",
+      "explanation": "Neon termasuk golongan VIIIA (gas mulia). Oksigen, nitrogen, dan klorin adalah nonlogam yang bukan gas mulia."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Banyak periode pada tabel periodik unsur modern adalah ....",
+      "options": {
+        "A": "18",
+        "B": "8",
+        "C": "16",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": "Tabel periodik modern memiliki 7 periode (lajur mendatar) dan 18 golongan (lajur tegak)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Unsur berikut yang termasuk logam adalah ....",
+      "options": {
+        "A": "tembaga",
+        "B": "karbon",
+        "C": "fosfor",
+        "D": "iodin"
+      },
+      "answer": "A",
+      "explanation": "Tembaga mengilap dan menghantarkan listrik dengan sangat baik, sehingga dipakai untuk kabel. Karbon, fosfor, dan iodin adalah nonlogam."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Pada tabel periodik modern, nomor atom suatu unsur menyatakan ....",
+      "options": {
+        "A": "massa unsur tersebut",
+        "B": "jumlah periode",
+        "C": "jumlah golongan",
+        "D": "jumlah proton dalam inti atomnya"
+      },
+      "answer": "D",
+      "explanation": "Nomor atom adalah jumlah proton di dalam inti atom. Setiap unsur memiliki nomor atom yang berbeda."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Ilmuwan yang menyusun ulang tabel periodik berdasarkan kenaikan nomor atom sehingga menjadi dasar tabel periodik modern adalah ....",
+      "options": {
+        "A": "Johann Döbereiner",
+        "B": "John Newlands",
+        "C": "Henry Moseley",
+        "D": "Antoine Lavoisier"
+      },
+      "answer": "C",
+      "explanation": "Moseley menunjukkan bahwa sifat unsur lebih teratur jika disusun berdasarkan nomor atom, bukan massa atom."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sifat yang umumnya dimiliki unsur nonlogam padat adalah ....",
+      "options": {
+        "A": "mengilap dan dapat ditempa",
+        "B": "selalu berwarna perak",
+        "C": "penghantar panas yang sangat baik",
+        "D": "rapuh dan penghantar listrik yang buruk"
+      },
+      "answer": "D",
+      "explanation": "Nonlogam padat seperti belerang dan karbon (arang) umumnya rapuh, tidak mengilap, dan sulit menghantarkan listrik serta panas."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Unsur-unsur yang terletak dalam satu golongan pada tabel periodik memiliki ....",
+      "options": {
+        "A": "massa atom yang sama",
+        "B": "nomor atom yang sama",
+        "C": "sifat kimia yang mirip",
+        "D": "wujud yang selalu sama"
+      },
+      "answer": "C",
+      "explanation": "Unsur satu golongan memiliki sifat kimia yang mirip. Massa atom dan nomor atomnya berbeda-beda."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Pasangan nama unsur dan lambangnya berikut yang benar adalah ....",
+      "options": {
+        "A": "kalium = Ka",
+        "B": "klorin = Kl",
+        "C": "kalsium = Ca",
+        "D": "karbon = Ka"
+      },
+      "answer": "C",
+      "explanation": "Kalsium berlambang Ca. Kalium berlambang K, klorin Cl, dan karbon C."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur dengan nomor atom 13 terletak pada ....",
+      "options": {
+        "A": "golongan IIIA, periode 3",
+        "B": "golongan IIA, periode 3",
+        "C": "golongan IIIA, periode 2",
+        "D": "golongan IVA, periode 3"
+      },
+      "answer": "A",
+      "explanation": "Nomor atom 13 adalah aluminium (Al), yang berada di kolom IIIA pada baris ketiga."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur yang terletak pada periode 2 dan golongan VA adalah ....",
+      "options": {
+        "A": "fosfor (P)",
+        "B": "karbon (C)",
+        "C": "oksigen (O)",
+        "D": "nitrogen (N)"
+      },
+      "answer": "D",
+      "explanation": "Pada baris kedua kolom VA terdapat nitrogen (N) dengan nomor atom 7. Fosfor berada di bawahnya pada periode 3."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur gas mulia yang terletak pada periode 3 adalah ....",
+      "options": {
+        "A": "neon (Ne)",
+        "B": "argon (Ar)",
+        "C": "klorin (Cl)",
+        "D": "kripton (Kr)"
+      },
+      "answer": "B",
+      "explanation": "Gas mulia periode 3 adalah argon (Ar) dengan nomor atom 18."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, kelompok unsur yang <b>seluruhnya</b> merupakan nonlogam adalah ....",
+      "options": {
+        "A": "N, O, dan F",
+        "B": "Na, O, dan F",
+        "C": "Si, Ge, dan As",
+        "D": "Li, Be, dan B"
+      },
+      "answer": "A",
+      "explanation": "Nitrogen, oksigen, dan fluorin semuanya nonlogam. Na adalah logam, Si, Ge, dan As adalah metaloid, serta Li dan Be adalah logam."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur yang sifat kimianya paling mirip dengan magnesium (Mg) adalah ....",
+      "options": {
+        "A": "natrium (Na)",
+        "B": "kalsium (Ca)",
+        "C": "aluminium (Al)",
+        "D": "kalium (K)"
+      },
+      "answer": "B",
+      "explanation": "Kalsium berada di golongan IIA yang sama dengan magnesium, sehingga sifat kimianya mirip."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, banyak unsur logam pada periode 3 adalah ....",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": "Pada periode 3, unsur logamnya adalah natrium (Na), magnesium (Mg), dan aluminium (Al). Silikon adalah metaloid."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, pernyataan yang benar tentang germanium (Ge) adalah ....",
+      "options": {
+        "A": "terletak pada golongan IVA periode 4 dan termasuk metaloid",
+        "B": "terletak pada golongan IVA periode 3 dan termasuk logam",
+        "C": "terletak pada golongan IIIA periode 4 dan termasuk nonlogam",
+        "D": "terletak pada golongan VA periode 4 dan termasuk gas mulia"
+      },
+      "answer": "A",
+      "explanation": "Germanium bernomor atom 32, berada di kolom IVA pada baris keempat, tepat di bawah silikon, dan termasuk metaloid."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur yang terletak tepat di bawah oksigen pada periode 4 adalah ....",
+      "options": {
+        "A": "belerang (S)",
+        "B": "selenium (Se)",
+        "C": "bromin (Br)",
+        "D": "arsen (As)"
+      },
+      "answer": "B",
+      "explanation": "Oksigen berada di golongan VIA. Di bawahnya terdapat belerang (periode 3) dan selenium (Se) pada periode 4."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Balon udara dan balon pesta sebaiknya diisi helium, bukan hidrogen, walaupun keduanya lebih ringan daripada udara. Alasannya adalah ....",
+      "options": {
+        "A": "helium lebih berat daripada udara",
+        "B": "helium adalah gas mulia yang tidak mudah terbakar, sedangkan hidrogen mudah terbakar dan dapat meledak",
+        "C": "hidrogen adalah gas mulia",
+        "D": "helium dapat menghantarkan listrik"
+      },
+      "answer": "B",
+      "explanation": "Hidrogen sangat mudah terbakar. Helium juga ringan, tetapi termasuk gas mulia yang sangat stabil, sehingga lebih aman."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Logam natrium dan kalium di laboratorium disimpan di dalam minyak tanah. Alasan yang paling tepat adalah ....",
+      "options": {
+        "A": "kedua logam itu sangat reaktif dan dapat bereaksi hebat dengan air serta oksigen di udara",
+        "B": "agar logam tetap dingin",
+        "C": "agar logam tidak meleleh",
+        "D": "minyak tanah membuat logam lebih mengilap"
+      },
+      "answer": "A",
+      "explanation": "Logam alkali sangat reaktif. Jika terkena air atau udara lembap, logam ini bereaksi hebat. Minyak tanah melindungi logam dari udara dan air."
+    }
+  ]
+}

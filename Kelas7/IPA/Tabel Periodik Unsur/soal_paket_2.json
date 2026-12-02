@@ -1,0 +1,287 @@
+{
+  "title": "IPA Kelas VII - Tabel Periodik Unsur (Paket 2)",
+  "topic": "Lambang Unsur, Golongan dan Periode, Logam-Metaloid-Nonlogam, dan Sejarah Tabel Periodik",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "teks_periodik",
+      "title": "Sebagian Tabel Periodik Unsur",
+      "text": [
+        "Gambar berikut menunjukkan sebagian tabel periodik unsur golongan A dari periode 1 sampai periode 4. Warna kotak menunjukkan kelompok unsur: logam, metaloid, nonlogam, atau gas mulia."
+      ],
+      "image": "tabel-periodik-sebagian.svg"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Lambang unsur untuk <b>kalium</b> adalah ....",
+      "options": {
+        "A": "Ka",
+        "B": "Kl",
+        "C": "Ca",
+        "D": "K"
+      },
+      "answer": "D",
+      "explanation": "Lambang kalium K berasal dari nama latinnya, <i>kalium</i>. Ca adalah lambang kalsium."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Unsur dengan lambang <b>Ca</b> adalah ....",
+      "options": {
+        "A": "karbon",
+        "B": "kobalt",
+        "C": "klorin",
+        "D": "kalsium"
+      },
+      "answer": "D",
+      "explanation": "Ca adalah kalsium. Karbon berlambang C, klorin Cl, dan kobalt Co."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Unsur-unsur golongan IA selain hidrogen, seperti litium, natrium, dan kalium, disebut ....",
+      "options": {
+        "A": "logam alkali",
+        "B": "logam alkali tanah",
+        "C": "halogen",
+        "D": "gas mulia"
+      },
+      "answer": "A",
+      "explanation": "Golongan IA (kecuali hidrogen) disebut logam alkali. Golongan IIA disebut logam alkali tanah."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Unsur-unsur golongan IIA, seperti magnesium dan kalsium, dikenal dengan sebutan ....",
+      "options": {
+        "A": "logam alkali",
+        "B": "gas mulia",
+        "C": "halogen",
+        "D": "logam alkali tanah"
+      },
+      "answer": "D",
+      "explanation": "Golongan IIA disebut logam alkali tanah."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Salah satu sifat unsur logam adalah ....",
+      "options": {
+        "A": "rapuh dan mudah hancur",
+        "B": "tidak mengilap",
+        "C": "penghantar listrik dan panas yang baik",
+        "D": "semuanya berwujud gas"
+      },
+      "answer": "C",
+      "explanation": "Logam umumnya mengilap, dapat ditempa, serta menghantarkan listrik dan panas dengan baik."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Unsur nonlogam yang berwujud cair pada suhu kamar adalah ....",
+      "options": {
+        "A": "oksigen",
+        "B": "karbon",
+        "C": "belerang",
+        "D": "bromin"
+      },
+      "answer": "D",
+      "explanation": "Bromin adalah satu-satunya unsur nonlogam yang berwujud cair pada suhu kamar. Oksigen berwujud gas, sedangkan belerang dan karbon padat."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Ilmuwan yang mengelompokkan unsur-unsur menjadi kelompok tiga unsur yang sifatnya mirip (triade) adalah ....",
+      "options": {
+        "A": "Dmitri Mendeleev",
+        "B": "John Newlands",
+        "C": "Johann Döbereiner",
+        "D": "Henry Moseley"
+      },
+      "answer": "C",
+      "explanation": "Döbereiner menemukan bahwa pada satu triade, massa atom unsur di tengah kira-kira sama dengan rata-rata massa atom dua unsur lainnya."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "John Newlands menyusun unsur berdasarkan kenaikan massa atom dan menemukan bahwa sifat unsur berulang setiap unsur kedelapan. Penemuan ini dikenal sebagai ....",
+      "options": {
+        "A": "hukum triade",
+        "B": "hukum kekekalan massa",
+        "C": "hukum periodik modern",
+        "D": "hukum oktaf"
+      },
+      "answer": "D",
+      "explanation": "Newlands menyamakan pola ini dengan tangga nada (oktaf), sehingga disebut hukum oktaf."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Zat berikut yang merupakan senyawa, bukan unsur, adalah ....",
+      "options": {
+        "A": "oksigen (O₂)",
+        "B": "besi (Fe)",
+        "C": "air (H₂O)",
+        "D": "emas (Au)"
+      },
+      "answer": "C",
+      "explanation": "Air tersusun atas dua jenis unsur, yaitu hidrogen dan oksigen, sehingga merupakan senyawa. Oksigen, besi, dan emas masing-masing hanya terdiri atas satu jenis unsur."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Lambang Co dan rumus CO memiliki arti yang berbeda. Pernyataan yang benar adalah ....",
+      "options": {
+        "A": "Co adalah unsur kobalt, sedangkan CO adalah senyawa karbon monoksida",
+        "B": "keduanya sama-sama lambang unsur kobalt",
+        "C": "Co adalah senyawa, sedangkan CO adalah unsur",
+        "D": "keduanya sama-sama senyawa"
+      },
+      "answer": "A",
+      "explanation": "Pada lambang unsur, huruf kedua ditulis kecil: Co adalah kobalt. CO terdiri atas dua huruf kapital, yaitu C (karbon) dan O (oksigen), sehingga merupakan senyawa karbon monoksida."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur dengan nomor atom 17 terletak pada ....",
+      "options": {
+        "A": "golongan VIIA, periode 3",
+        "B": "golongan VIA, periode 3",
+        "C": "golongan VIIA, periode 2",
+        "D": "golongan IA, periode 3"
+      },
+      "answer": "A",
+      "explanation": "Nomor atom 17 adalah klorin (Cl), yang berada di kolom VIIA pada baris ketiga."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur yang satu golongan dengan natrium (Na) dan terletak pada periode 4 adalah ....",
+      "options": {
+        "A": "kalsium (Ca)",
+        "B": "kalium (K)",
+        "C": "magnesium (Mg)",
+        "D": "litium (Li)"
+      },
+      "answer": "B",
+      "explanation": "Natrium berada di golongan IA. Unsur golongan IA pada periode 4 adalah kalium (K)."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur gas mulia yang terletak pada periode 2 adalah ....",
+      "options": {
+        "A": "helium (He)",
+        "B": "neon (Ne)",
+        "C": "argon (Ar)",
+        "D": "fluorin (F)"
+      },
+      "answer": "B",
+      "explanation": "Gas mulia berada di golongan VIIIA. Pada periode 2, unsurnya adalah neon (Ne)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur metaloid yang terletak pada periode 3 adalah ....",
+      "options": {
+        "A": "aluminium (Al)",
+        "B": "silikon (Si)",
+        "C": "fosfor (P)",
+        "D": "belerang (S)"
+      },
+      "answer": "B",
+      "explanation": "Silikon (Si) bernomor atom 14 di periode 3 termasuk metaloid. Aluminium adalah logam, sedangkan fosfor dan belerang adalah nonlogam."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur yang sifat kimianya paling mirip dengan klorin (Cl) adalah ....",
+      "options": {
+        "A": "argon (Ar)",
+        "B": "belerang (S)",
+        "C": "bromin (Br)",
+        "D": "natrium (Na)"
+      },
+      "answer": "C",
+      "explanation": "Unsur-unsur satu golongan memiliki sifat kimia yang mirip. Bromin berada di golongan VIIA yang sama dengan klorin."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, unsur-unsur logam yang terletak pada periode 2 adalah ....",
+      "options": {
+        "A": "litium (Li) dan berilium (Be)",
+        "B": "boron (B) dan karbon (C)",
+        "C": "nitrogen (N) dan oksigen (O)",
+        "D": "fluorin (F) dan neon (Ne)"
+      },
+      "answer": "A",
+      "explanation": "Pada periode 2, unsur logam berada di sebelah kiri, yaitu Li dan Be. Unsur lainnya adalah metaloid, nonlogam, atau gas mulia."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "passage": "teks_periodik",
+      "question": "Berdasarkan gambar, pernyataan yang benar tentang unsur bernomor atom 33 adalah ....",
+      "options": {
+        "A": "unsur tersebut adalah arsen (As), terletak pada golongan VA periode 4, dan termasuk metaloid",
+        "B": "unsur tersebut adalah selenium (Se), terletak pada golongan VIA periode 4",
+        "C": "unsur tersebut adalah fosfor (P), terletak pada golongan VA periode 3",
+        "D": "unsur tersebut adalah arsen (As), terletak pada golongan IVA periode 4, dan termasuk logam"
+      },
+      "answer": "A",
+      "explanation": "Nomor atom 33 adalah arsen (As). Arsen berada di kolom VA pada baris keempat dan termasuk metaloid."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "passage": "teks_periodik",
+      "question": "Unsur Y terletak pada periode 3 dan golongan IIIA. Berdasarkan gambar, unsur Y dan sifatnya adalah ....",
+      "options": {
+        "A": "boron, metaloid",
+        "B": "aluminium, logam",
+        "C": "galium, nonlogam",
+        "D": "silikon, metaloid"
+      },
+      "answer": "B",
+      "explanation": "Golongan IIIA periode 3 ditempati aluminium (Al), yang termasuk logam. Boron berada di periode 2 dan galium di periode 4."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Unsur X berwujud padat berwarna kuning, rapuh, tidak mengilap, dan tidak dapat menghantarkan listrik. Unsur X kemungkinan adalah ....",
+      "options": {
+        "A": "besi",
+        "B": "tembaga",
+        "C": "belerang",
+        "D": "aluminium"
+      },
+      "answer": "C",
+      "explanation": "Ciri-ciri tersebut adalah ciri nonlogam. Belerang (sulfur) adalah nonlogam padat berwarna kuning. Besi, tembaga, dan aluminium adalah logam yang mengilap dan menghantarkan listrik."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Bola lampu pijar diisi gas argon, bukan udara biasa. Alasan yang paling tepat adalah ....",
+      "options": {
+        "A": "argon sangat reaktif sehingga membuat lampu lebih terang",
+        "B": "argon termasuk gas mulia yang sangat stabil sehingga tidak bereaksi dengan kawat pijar yang panas",
+        "C": "argon mudah terbakar",
+        "D": "argon dapat menghantarkan listrik lebih baik daripada logam"
+      },
+      "answer": "B",
+      "explanation": "Oksigen di udara akan bereaksi dengan kawat pijar yang panas sehingga kawat cepat putus. Argon adalah gas mulia yang sukar bereaksi, sehingga kawat lebih awet."
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah (Paket 2)",
+  "topic": "Cabang Sains, Keselamatan Laboratorium, Besaran dan Satuan, Alat Ukur, serta Metode Ilmiah",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Cabang sains yang mempelajari zat, sifat-sifatnya, dan perubahannya adalah ....",
+      "options": {
+        "A": "biologi",
+        "B": "fisika",
+        "C": "astronomi",
+        "D": "kimia"
+      },
+      "answer": "D",
+      "explanation": "Kimia mempelajari susunan, sifat, dan perubahan zat. Biologi mempelajari makhluk hidup, sedangkan fisika mempelajari gerak, gaya, dan energi."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Alat yang digunakan untuk mengukur massa benda adalah ....",
+      "options": {
+        "A": "neraca",
+        "B": "dinamometer",
+        "C": "gelas ukur",
+        "D": "termometer"
+      },
+      "answer": "A",
+      "explanation": "Massa diukur dengan neraca. Dinamometer mengukur gaya (termasuk berat), gelas ukur mengukur volume, dan termometer mengukur suhu."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Besaran berikut yang termasuk besaran turunan adalah ....",
+      "options": {
+        "A": "panjang",
+        "B": "suhu",
+        "C": "kuat arus listrik",
+        "D": "kecepatan"
+      },
+      "answer": "D",
+      "explanation": "Kecepatan diturunkan dari besaran pokok panjang dan waktu (m/s). Panjang, suhu, dan kuat arus listrik adalah besaran pokok."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Satuan SI untuk waktu adalah ....",
+      "options": {
+        "A": "sekon",
+        "B": "jam",
+        "C": "menit",
+        "D": "hari"
+      },
+      "answer": "A",
+      "explanation": "Dalam Sistem Internasional, satuan waktu adalah sekon (detik), disingkat s."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Botol bahan kimia yang diberi simbol nyala api menunjukkan bahwa bahan tersebut ....",
+      "options": {
+        "A": "mudah terbakar",
+        "B": "beracun",
+        "C": "korosif",
+        "D": "mudah meledak"
+      },
+      "answer": "A",
+      "explanation": "Simbol nyala api berarti bahan mudah terbakar (flammable), sehingga harus dijauhkan dari sumber api dan panas."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Dalam percobaan, variabel yang sengaja diubah-ubah oleh peneliti disebut variabel ....",
+      "options": {
+        "A": "terikat",
+        "B": "kontrol",
+        "C": "bebas",
+        "D": "acak"
+      },
+      "answer": "C",
+      "explanation": "Variabel bebas sengaja diubah untuk melihat pengaruhnya. Variabel terikat adalah yang diamati atau diukur, dan variabel kontrol dibuat tetap."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Lama perjalanan 2,5 jam jika dinyatakan dalam satuan SI adalah ....",
+      "options": {
+        "A": "150 s",
+        "B": "2.500 s",
+        "C": "9.000 s",
+        "D": "15.000 s"
+      },
+      "answer": "C",
+      "explanation": "1 jam = 3.600 s. Jadi 2,5 jam = 2,5 × 3.600 s = 9.000 s."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Hasil pengukuran dengan jangka sorong menunjukkan skala utama 2,3 cm, dan garis nonius ke-6 berimpit dengan garis skala utama. Jika ketelitian jangka sorong 0,01 cm, hasil pengukurannya adalah ....",
+      "options": {
+        "A": "2,30 cm",
+        "B": "2,96 cm",
+        "C": "2,60 cm",
+        "D": "2,36 cm"
+      },
+      "answer": "D",
+      "explanation": "Hasil = skala utama + (garis nonius yang berimpit × ketelitian) = 2,3 + 6 × 0,01 = 2,36 cm."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Pada sebuah mikrometer sekrup, skala utama menunjukkan 4,5 mm dan skala putar menunjukkan angka 28. Hasil pengukurannya adalah ....",
+      "options": {
+        "A": "4,28 mm",
+        "B": "4,52 mm",
+        "C": "4,78 mm",
+        "D": "7,30 mm"
+      },
+      "answer": "C",
+      "explanation": "Ketelitian mikrometer sekrup 0,01 mm. Hasil = 4,5 + 28 × 0,01 = 4,5 + 0,28 = 4,78 mm."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Alat ukur yang paling tepat untuk mengukur tebal selembar kertas adalah ....",
+      "options": {
+        "A": "mistar",
+        "B": "meteran kain",
+        "C": "jangka sorong",
+        "D": "mikrometer sekrup"
+      },
+      "answer": "D",
+      "explanation": "Selembar kertas sangat tipis. Mikrometer sekrup memiliki ketelitian 0,01 mm, lebih teliti daripada jangka sorong (0,1 mm) dan mistar (1 mm)."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Seorang siswa menyelidiki \"pengaruh intensitas cahaya terhadap pertumbuhan tanaman kacang hijau\". Variabel terikat dalam percobaan tersebut adalah ....",
+      "options": {
+        "A": "intensitas cahaya",
+        "B": "tinggi tanaman kacang hijau",
+        "C": "jenis tanah",
+        "D": "banyak air yang disiramkan"
+      },
+      "answer": "B",
+      "explanation": "Variabel terikat adalah hasil yang diamati dan dipengaruhi variabel bebas. Di sini yang diukur adalah pertumbuhan (tinggi) tanaman."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Dina ingin mengetahui apakah garam mempercepat es batu mencair. Hipotesis yang paling tepat adalah ....",
+      "options": {
+        "A": "Es batu akan mencair.",
+        "B": "Es batu yang ditaburi garam mencair lebih cepat daripada es batu tanpa garam.",
+        "C": "Garam rasanya asin.",
+        "D": "Apakah garam berpengaruh pada es batu?"
+      },
+      "answer": "B",
+      "explanation": "Hipotesis adalah dugaan jawaban yang dapat diuji dan menghubungkan variabel bebas (garam) dengan variabel terikat (kecepatan mencair). Kalimat tanya adalah rumusan masalah, bukan hipotesis."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Kelajuan 15 m/s jika dinyatakan dalam km/jam adalah ....",
+      "options": {
+        "A": "4,2 km/jam",
+        "B": "15 km/jam",
+        "C": "54 km/jam",
+        "D": "90 km/jam"
+      },
+      "answer": "C",
+      "explanation": "1 m/s = 3.600 m/jam = 3,6 km/jam. Jadi 15 m/s = 15 × 3,6 = 54 km/jam."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Massa jenis air 1 g/cm³. Jika dinyatakan dalam satuan SI, nilainya adalah ....",
+      "options": {
+        "A": "0,001 kg/m³",
+        "B": "1 kg/m³",
+        "C": "100 kg/m³",
+        "D": "1.000 kg/m³"
+      },
+      "answer": "D",
+      "explanation": "1 g = 0,001 kg dan 1 cm³ = 0,000001 m³. Jadi 1 g/cm³ = 0,001 : 0,000001 = 1.000 kg/m³."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Saat membuat grafik hasil percobaan, variabel bebas biasanya diletakkan pada ....",
+      "options": {
+        "A": "sumbu mendatar (sumbu x)",
+        "B": "sumbu tegak (sumbu y)",
+        "C": "judul grafik",
+        "D": "keterangan di bawah grafik"
+      },
+      "answer": "A",
+      "explanation": "Kebiasaan dalam sains: variabel bebas pada sumbu mendatar (x) dan variabel terikat pada sumbu tegak (y), sehingga terlihat bagaimana variabel terikat berubah."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Saat praktikum, larutan kimia tidak sengaja terpercik ke mata seorang siswa. Tindakan pertama yang paling tepat adalah ....",
+      "options": {
+        "A": "menggosok mata dengan tangan",
+        "B": "segera membilas mata dengan air mengalir dan melapor kepada guru",
+        "C": "meneteskan larutan lain untuk menetralkan",
+        "D": "menutup mata dan melanjutkan praktikum"
+      },
+      "answer": "B",
+      "explanation": "Bahan kimia harus segera diencerkan dan dibersihkan dengan air mengalir yang banyak, lalu guru diberi tahu. Menggosok mata atau meneteskan zat lain dapat memperparah luka."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Pada neraca tiga lengan, anting lengan belakang (skala ratusan gram) menunjuk 300 g, lengan tengah (skala puluhan gram) menunjuk 60 g, dan lengan depan menunjuk 4,5 g. Massa benda yang ditimbang adalah ....",
+      "options": {
+        "A": "64,5 g",
+        "B": "304,5 g",
+        "C": "364,5 g",
+        "D": "460,5 g"
+      },
+      "answer": "C",
+      "explanation": "Massa benda = jumlah penunjukan ketiga lengan = 300 + 60 + 4,5 = 364,5 g."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Seorang peneliti hanya mencatat data yang mendukung hipotesisnya dan membuang data yang tidak sesuai. Tindakan ini ....",
+      "options": {
+        "A": "benar, karena hipotesis harus selalu terbukti",
+        "B": "salah, karena menimbulkan bias sehingga kesimpulan tidak dapat dipercaya",
+        "C": "benar, karena mempersingkat waktu penelitian",
+        "D": "salah, karena data harus selalu dibuat dalam bentuk grafik"
+      },
+      "answer": "B",
+      "explanation": "Data harus dicatat apa adanya. Memilih data agar sesuai keinginan adalah bias yang membuat kesimpulan menyesatkan. Hipotesis boleh tidak terbukti."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Volume air dalam sebuah botol 2,5 liter. Volume tersebut dalam satuan SI adalah ....",
+      "options": {
+        "A": "0,0025 m³",
+        "B": "0,025 m³",
+        "C": "2,5 m³",
+        "D": "2.500 m³"
+      },
+      "answer": "A",
+      "explanation": "1 liter = 1 dm³ = 0,001 m³. Jadi 2,5 liter = 2,5 × 0,001 = 0,0025 m³."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Data percobaan pegas: beban 100 g membuat pegas bertambah panjang 2 cm, beban 200 g bertambah 4 cm, dan beban 300 g bertambah 6 cm. Pertambahan panjang pegas jika diberi beban 250 g diperkirakan ....",
+      "options": {
+        "A": "4,5 cm",
+        "B": "5 cm",
+        "C": "5,5 cm",
+        "D": "6 cm"
+      },
+      "answer": "B",
+      "explanation": "Setiap penambahan 100 g menambah panjang 2 cm, jadi pertambahan panjang sebanding dengan beban (2 cm per 100 g). Untuk 250 g: 250 × 2/100 = 5 cm."
+    }
+  ]
+}

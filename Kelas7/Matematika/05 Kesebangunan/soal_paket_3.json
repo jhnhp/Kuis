@@ -1,0 +1,269 @@
+{
+  "title": "Matematika Kelas VII - Kesebangunan (Paket 3)",
+  "topic": "Sudut, Garis Sejajar, Kekongruenan, dan Kesebangunan",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Pelurus dari sudut 75° adalah ....",
+      "options": {
+        "A": "15°",
+        "B": "95°",
+        "C": "285°",
+        "D": "105°"
+      },
+      "answer": "D",
+      "explanation": "Dua sudut berpelurus berjumlah 180°. Pelurus 75° = 180° − 75° = 105°."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Sudut yang besarnya 135° termasuk jenis sudut ....",
+      "options": {
+        "A": "lancip",
+        "B": "siku-siku",
+        "C": "lurus",
+        "D": "tumpul"
+      },
+      "answer": "D",
+      "explanation": "135° lebih dari 90° dan kurang dari 180°, jadi termasuk sudut tumpul."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Bagian garis yang dibatasi oleh dua titik ujung disebut ....",
+      "options": {
+        "A": "ruas garis",
+        "B": "sinar garis",
+        "C": "garis lurus",
+        "D": "garis sejajar"
+      },
+      "answer": "A",
+      "explanation": "Ruas garis memiliki dua titik ujung sehingga panjangnya dapat diukur."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Jika dua garis sejajar dipotong oleh sebuah garis transversal, pasangan sudut sehadap yang terbentuk ....",
+      "options": {
+        "A": "selalu sama besar",
+        "B": "selalu berjumlah 90°",
+        "C": "selalu berjumlah 180°",
+        "D": "besarnya tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "Pada dua garis sejajar, sudut-sudut sehadap selalu sama besar. Yang berjumlah 180° adalah sudut dalam sepihak dan luar sepihak."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Pasangan bangun berikut yang <b>pasti</b> kongruen adalah ....",
+      "options": {
+        "A": "dua persegi yang panjang sisinya sama-sama 5 cm",
+        "B": "dua segitiga sama kaki",
+        "C": "dua persegi panjang yang luasnya sama",
+        "D": "dua belah ketupat yang sisinya sama-sama 4 cm"
+      },
+      "answer": "A",
+      "explanation": "Dua persegi bersisi sama memiliki bentuk dan ukuran yang sama, jadi pasti kongruen. Belah ketupat bersisi sama belum tentu kongruen karena sudutnya bisa berbeda."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Segitiga dengan sisi 3 cm, 4 cm, dan 5 cm diperbesar menjadi segitiga dengan sisi 6 cm, 8 cm, dan 10 cm. Faktor skala perbesarannya adalah ....",
+      "options": {
+        "A": "1",
+        "B": "4",
+        "C": "3",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "Setiap sisi dikalikan 2: 6/3 = 8/4 = 10/5 = 2. Faktor skalanya 2."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Sudut A dan sudut B saling berpenyiku. Jika ∠A = (3x + 6)° dan ∠B = (2x − 1)°, besar ∠A adalah ....",
+      "options": {
+        "A": "17°",
+        "B": "33°",
+        "C": "51°",
+        "D": "57°"
+      },
+      "answer": "D",
+      "explanation": "Sudut berpenyiku berjumlah 90°: 5x + 5 = 90, jadi x = 17. ∠A = 3 × 17 + 6 = 57°."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Dua garis sejajar dipotong oleh sebuah garis transversal. Sepasang sudut dalam sepihak besarnya (2x + 20)° dan (3x − 15)°. Nilai x adalah ....",
+      "options": {
+        "A": "25",
+        "B": "30",
+        "C": "40",
+        "D": "35"
+      },
+      "answer": "D",
+      "explanation": "Sudut dalam sepihak berjumlah 180°: (2x + 20) + (3x − 15) = 180, sehingga 5x + 5 = 180 dan x = 35."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "ΔKLM kongruen dengan ΔXYZ, dengan K bersesuaian dengan X, L dengan Y, dan M dengan Z. Jika ∠K = 40° dan ∠L = 75°, besar ∠Z adalah ....",
+      "options": {
+        "A": "40°",
+        "B": "65°",
+        "C": "75°",
+        "D": "115°"
+      },
+      "answer": "B",
+      "explanation": "∠M = 180° − 40° − 75° = 65°. Sudut yang bersesuaian pada segitiga kongruen sama besar, jadi ∠Z = ∠M = 65°."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Pada ΔABC, AB = 6 cm, AC = 9 cm, dan ∠A = 50°. Pada ΔPQR, PQ = 4 cm, PR = 6 cm, dan ∠P = 50°. Kedua segitiga sebangun berdasarkan kriteria ....",
+      "options": {
+        "A": "sisi-sudut-sisi (SAS)",
+        "B": "sisi-sisi-sisi (SSS)",
+        "C": "sudut-sudut (AA)",
+        "D": "sudut-sisi-sudut (ASA)"
+      },
+      "answer": "A",
+      "explanation": "Dua pasang sisi sebanding (6/4 = 9/6 = 1,5) dan sudut yang diapitnya sama besar (50°). Ini kriteria sisi-sudut-sisi."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Persegi panjang ABCD sebangun dengan persegi panjang PQRS. Diketahui AB = 12 cm, BC = 8 cm, dan PQ = 18 cm. Keliling PQRS adalah ....",
+      "options": {
+        "A": "40 cm",
+        "B": "52 cm",
+        "C": "60 cm",
+        "D": "72 cm"
+      },
+      "answer": "C",
+      "explanation": "Faktor skala = 18/12 = 1,5, jadi QR = 8 × 1,5 = 12 cm. Keliling PQRS = 2 × (18 + 12) = 60 cm."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Pada saat yang sama, sebatang tongkat setinggi 1 m memiliki bayangan 80 cm, sedangkan sebuah gedung memiliki bayangan 20 m. Tinggi gedung tersebut adalah ....",
+      "options": {
+        "A": "16 m",
+        "B": "20 m",
+        "C": "25 m",
+        "D": "28 m"
+      },
+      "answer": "C",
+      "explanation": "Tinggi benda sebanding dengan panjang bayangannya: tinggi gedung = 20 × 1/0,8 = 25 m."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Pada ΔABC, ∠A = 50° dan ∠B = 65°. Besar sudut luar di titik C adalah ....",
+      "options": {
+        "A": "65°",
+        "B": "105°",
+        "C": "115°",
+        "D": "130°"
+      },
+      "answer": "C",
+      "explanation": "Sudut luar segitiga sama dengan jumlah dua sudut dalam yang tidak bersisian dengannya: 50° + 65° = 115°. Bisa juga: ∠C = 65°, jadi sudut luarnya 180° − 65° = 115°."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Sebuah maket gedung sebangun dengan gedung aslinya. Tinggi maket 30 cm dan lebarnya 12 cm. Jika tinggi gedung asli 45 m, lebar gedung asli adalah ....",
+      "options": {
+        "A": "15 m",
+        "B": "18 m",
+        "C": "20 m",
+        "D": "27 m"
+      },
+      "answer": "B",
+      "explanation": "Faktor skala = 45 m : 30 cm = 4.500 cm : 30 cm = 150. Lebar asli = 12 × 150 = 1.800 cm = 18 m."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang benar tentang persegi panjang berukuran 30 cm × 20 cm dan 45 cm × 25 cm adalah ....",
+      "options": {
+        "A": "keduanya sebangun karena semua sudutnya siku-siku",
+        "B": "keduanya sebangun karena panjangnya bertambah 15 cm",
+        "C": "keduanya tidak sebangun karena perbandingan sisi-sisinya tidak sama",
+        "D": "keduanya kongruen"
+      },
+      "answer": "C",
+      "explanation": "Sudut sama belum cukup untuk persegi panjang. Perbandingan panjang 45/30 = 1,5, sedangkan lebar 25/20 = 1,25. Karena tidak sama, keduanya tidak sebangun."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Layar televisi A berukuran 40 cm × 30 cm sebangun dengan layar televisi B. Jika lebar layar B 60 cm, tingginya adalah ....",
+      "options": {
+        "A": "40 cm",
+        "B": "45 cm",
+        "C": "50 cm",
+        "D": "80 cm"
+      },
+      "answer": "B",
+      "explanation": "Faktor skala = 60/40 = 1,5. Tinggi layar B = 30 × 1,5 = 45 cm."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Pada ΔABC siku-siku di A, AB = 6 cm, AC = 8 cm, dan BC = 10 cm. AD adalah garis tinggi dari A ke BC. Panjang BD adalah ....",
+      "options": {
+        "A": "3,6 cm",
+        "B": "4,8 cm",
+        "C": "6,4 cm",
+        "D": "5 cm"
+      },
+      "answer": "A",
+      "explanation": "ΔABD sebangun dengan ΔCBA, sehingga BD/AB = AB/BC. Jadi BD = AB²/BC = 36/10 = 3,6 cm."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Rudi meletakkan cermin datar di tanah 6 m dari sebuah pohon. Ia berdiri 1,5 m dari cermin sehingga dapat melihat puncak pohon pada cermin. Jika tinggi mata Rudi 1,6 m, tinggi pohon adalah ....",
+      "options": {
+        "A": "4 m",
+        "B": "5,6 m",
+        "C": "6,4 m",
+        "D": "9,6 m"
+      },
+      "answer": "C",
+      "explanation": "Sudut datang sama dengan sudut pantul, sehingga segitiga Rudi–cermin sebangun dengan segitiga pohon–cermin. Tinggi pohon = 1,6 × 6/1,5 = 6,4 m."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Dua segitiga sebangun memiliki luas 36 cm² dan 81 cm². Jika sisi terpanjang segitiga kecil 8 cm, sisi terpanjang segitiga besar adalah ....",
+      "options": {
+        "A": "10 cm",
+        "B": "12 cm",
+        "C": "16 cm",
+        "D": "18 cm"
+      },
+      "answer": "B",
+      "explanation": "Perbandingan luas 36 : 81 = 4 : 9 adalah kuadrat perbandingan sisi, jadi perbandingan sisinya 2 : 3. Sisi terpanjang segitiga besar = 8 × 3/2 = 12 cm."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Besar suatu sudut yang pelurusnya sama dengan tiga kali penyikunya adalah ....",
+      "options": {
+        "A": "30°",
+        "B": "45°",
+        "C": "60°",
+        "D": "67,5°"
+      },
+      "answer": "B",
+      "explanation": "Misalkan sudutnya x. Maka 180 − x = 3(90 − x), sehingga 180 − x = 270 − 3x, 2x = 90, dan x = 45°. Periksa: pelurus 135° = 3 × 45° (penyiku)."
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "title": "Matematika Kelas VII - Bilangan Rasional (Paket 2)",
+  "topic": "Pecahan, Desimal, Persen, dan Operasi Bilangan Rasional",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Pecahan yang senilai dengan 3/4 adalah ....",
+      "options": {
+        "A": "6/9",
+        "B": "3/8",
+        "C": "12/15",
+        "D": "9/12"
+      },
+      "answer": "D",
+      "explanation": "Kalikan pembilang dan penyebut dengan bilangan yang sama: 3/4 = (3 × 3)/(4 × 3) = 9/12."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Bentuk pecahan paling sederhana dari 1,25 adalah ....",
+      "options": {
+        "A": "5/4",
+        "B": "4/5",
+        "C": "25/10",
+        "D": "125/10"
+      },
+      "answer": "A",
+      "explanation": "1,25 = 125/100. Bagi pembilang dan penyebut dengan 25: 125/100 = 5/4."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Bentuk pecahan paling sederhana dari 35% adalah ....",
+      "options": {
+        "A": "35/10",
+        "B": "7/10",
+        "C": "3/5",
+        "D": "7/20"
+      },
+      "answer": "D",
+      "explanation": "35% = 35/100. Bagi pembilang dan penyebut dengan 5: 7/20."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Hasil dari 5/6 − 1/4 adalah ....",
+      "options": {
+        "A": "4/2",
+        "B": "1/3",
+        "C": "13/12",
+        "D": "7/12"
+      },
+      "answer": "D",
+      "explanation": "Samakan penyebut menjadi 12: 5/6 = 10/12 dan 1/4 = 3/12. Jadi 10/12 − 3/12 = 7/12."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Hasil dari 3/5 : 9/10 adalah ....",
+      "options": {
+        "A": "2/3",
+        "B": "27/50",
+        "C": "3/2",
+        "D": "5/6"
+      },
+      "answer": "A",
+      "explanation": "Membagi dengan pecahan sama dengan mengalikan kebalikannya: 3/5 × 10/9 = 30/45 = 2/3."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Pecahan berikut yang jika diubah ke bentuk desimal menghasilkan desimal berulang adalah ....",
+      "options": {
+        "A": "1/4",
+        "B": "3/8",
+        "C": "2/9",
+        "D": "7/20"
+      },
+      "answer": "C",
+      "explanation": "1/4 = 0,25; 3/8 = 0,375; 7/20 = 0,35 (semuanya berhenti). 2/9 = 0,222... berulang tanpa akhir, karena penyebutnya memuat faktor selain 2 dan 5."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Urutan bilangan 0,7; 2/3; 68%; dan 5/8 dari yang <b>terbesar</b> adalah ....",
+      "options": {
+        "A": "0,7; 68%; 2/3; 5/8",
+        "B": "0,7; 2/3; 68%; 5/8",
+        "C": "68%; 0,7; 2/3; 5/8",
+        "D": "0,7; 68%; 5/8; 2/3"
+      },
+      "answer": "A",
+      "explanation": "Ubah ke desimal: 0,7; 2/3 ≈ 0,667; 68% = 0,68; 5/8 = 0,625. Dari terbesar: 0,7; 0,68; 0,667; 0,625."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 2⅓ + 1¾ adalah ....",
+      "options": {
+        "A": "3 1/12",
+        "B": "3 2/7",
+        "C": "4 1/12",
+        "D": "4 1/7"
+      },
+      "answer": "C",
+      "explanation": "2⅓ = 7/3 dan 1¾ = 7/4. Samakan penyebut 12: 28/12 + 21/12 = 49/12 = 4 1/12."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 4,5 − 1,25 × 2 adalah ....",
+      "options": {
+        "A": "2",
+        "B": "3,25",
+        "C": "6,5",
+        "D": "7"
+      },
+      "answer": "A",
+      "explanation": "Perkalian dikerjakan lebih dulu: 1,25 × 2 = 2,5. Jadi 4,5 − 2,5 = 2."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 0,4 + 3/5 × 2½ adalah ....",
+      "options": {
+        "A": "1,5",
+        "B": "2,75",
+        "C": "2,5",
+        "D": "1,9"
+      },
+      "answer": "D",
+      "explanation": "3/5 × 5/2 = 15/10 = 1,5. Jadi 0,4 + 1,5 = 1,9."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Ibu mempunyai 3 kg tepung. Sebanyak 1¼ kg dipakai untuk membuat kue dan 0,8 kg untuk membuat gorengan. Sisa tepung Ibu adalah ....",
+      "options": {
+        "A": "0,85 kg",
+        "B": "1,15 kg",
+        "C": "1,05 kg",
+        "D": "0,95 kg"
+      },
+      "answer": "D",
+      "explanation": "1¼ kg = 1,25 kg. Sisa = 3 − 1,25 − 0,8 = 0,95 kg."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Seutas tali sepanjang 4,5 m dipotong-potong dengan panjang masing-masing ¾ m. Banyak potongan tali adalah ....",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "Banyak potongan = 4,5 : ¾ = 9/2 × 4/3 = 36/6 = 6."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Pak Budi memiliki lahan seluas 1.200 m². Sebanyak 2/5 bagian ditanami jagung, 1/3 bagian ditanami singkong, dan sisanya dibuat kolam. Luas kolam adalah ....",
+      "options": {
+        "A": "320 m²",
+        "B": "240 m²",
+        "C": "400 m²",
+        "D": "480 m²"
+      },
+      "answer": "A",
+      "explanation": "Bagian kolam = 1 − 2/5 − 1/3 = 15/15 − 6/15 − 5/15 = 4/15. Luas kolam = 4/15 × 1.200 = 320 m²."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Bentuk pecahan dari desimal berulang 0,666... adalah ....",
+      "options": {
+        "A": "3/5",
+        "B": "2/3",
+        "C": "6/10",
+        "D": "66/100"
+      },
+      "answer": "B",
+      "explanation": "Misalkan x = 0,666...; maka 10x = 6,666... Kurangkan: 9x = 6, sehingga x = 6/9 = 2/3."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Bilangan yang terletak di antara −1/2 dan −1/4 adalah ....",
+      "options": {
+        "A": "−5/8",
+        "B": "−3/8",
+        "C": "−1/8",
+        "D": "1/8"
+      },
+      "answer": "B",
+      "explanation": "−1/2 = −4/8 dan −1/4 = −2/8. Bilangan di antara −4/8 dan −2/8 adalah −3/8."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Sebuah baju seharga Rp150.000,00 mendapat diskon 20%, lalu mendapat diskon tambahan 10% dari harga setelah diskon pertama. Harga yang dibayar adalah ....",
+      "options": {
+        "A": "Rp105.000,00",
+        "B": "Rp108.000,00",
+        "C": "Rp112.500,00",
+        "D": "Rp120.000,00"
+      },
+      "answer": "B",
+      "explanation": "Setelah diskon 20%: 80% × 150.000 = 120.000. Setelah diskon 10%: 90% × 120.000 = 108.000. Diskon bertingkat tidak sama dengan diskon 30%."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Hasil dari (1 − 1/2) × (1 − 1/3) × (1 − 1/4) × ... × (1 − 1/10) adalah ....",
+      "options": {
+        "A": "1/20",
+        "B": "1/10",
+        "C": "1/9",
+        "D": "9/10"
+      },
+      "answer": "B",
+      "explanation": "Tiap faktor dapat ditulis 1/2, 2/3, 3/4, ..., 9/10. Pembilang dan penyebut yang berurutan saling mencoret, sehingga tersisa 1/10."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Sebuah tangki berisi air 3/5 bagian, yaitu 180 liter. Air dipakai sampai isinya tinggal 1/4 bagian tangki. Banyak air yang dipakai adalah ....",
+      "options": {
+        "A": "45 liter",
+        "B": "75 liter",
+        "C": "105 liter",
+        "D": "135 liter"
+      },
+      "answer": "C",
+      "explanation": "Kapasitas tangki = 180 : 3/5 = 300 liter. Sisa air = 1/4 × 300 = 75 liter. Air yang dipakai = 180 − 75 = 105 liter."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Nilai x yang memenuhi 2/3 × x = 1¼ adalah ....",
+      "options": {
+        "A": "5/6",
+        "B": "1⅞",
+        "C": "2 1/3",
+        "D": "3¾"
+      },
+      "answer": "B",
+      "explanation": "x = 1¼ : 2/3 = 5/4 × 3/2 = 15/8 = 1⅞. Periksa: 2/3 × 15/8 = 30/24 = 5/4."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Pak Ali menempuh 3/8 bagian perjalanan pada jam pertama dan 2/5 dari sisa perjalanan pada jam kedua. Sisa perjalanannya 45 km. Panjang seluruh perjalanan adalah ....",
+      "options": {
+        "A": "96 km",
+        "B": "108 km",
+        "C": "120 km",
+        "D": "150 km"
+      },
+      "answer": "C",
+      "explanation": "Setelah jam pertama tersisa 5/8. Jam kedua ditempuh 2/5 × 5/8 = 1/4. Sisa = 5/8 − 2/8 = 3/8 bagian = 45 km. Seluruh perjalanan = 45 : 3/8 = 120 km."
+    }
+  ]
+}
