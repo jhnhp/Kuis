@@ -1,0 +1,270 @@
+{
+  "title": "IPA Kelas IX - Latihan SAS 1 Biologi",
+  "topic": "Sistem Reproduksi Manusia dan Pewarisan Sifat",
+  "subtitle": "15 Pilihan Ganda dan 2 Uraian",
+  "difficulty_summary": "15 soal pilihan ganda dan 2 soal uraian mengikuti kisi-kisi SAS Biologi Kelas 9: hormon dan organ reproduksi, perkembangan zigot hingga janin, gangguan sistem reproduksi, siklus menstruasi, materi genetik, istilah dan hukum Mendel, persilangan monohibrid dan dihibrid, serta penyimpangan semu hukum Mendel. Tingkat kesulitan: 5 mudah, 8 sedang, 4 sulit. Nilai otomatis dihitung dari soal pilihan ganda; soal uraian dicocokkan dengan kunci dan pedoman penskoran.",
+  "total_questions": 17,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Hormon testosteron yang dihasilkan oleh testis berfungsi untuk ....",
+      "options": {
+        "A": "merangsang penebalan dinding rahim",
+        "B": "memicu pelepasan sel telur dari ovarium",
+        "C": "merangsang pembentukan sperma dan munculnya ciri kelamin sekunder laki-laki",
+        "D": "mempertahankan kehamilan pada awal masa kehamilan"
+      },
+      "answer": "C",
+      "explanation": "Testosteron dihasilkan oleh sel Leydig (sel interstisial) di dalam testis. Fungsinya:<br>• membantu pembentukan sperma (spermatogenesis);<br>• memunculkan ciri kelamin sekunder laki-laki: suara membesar, tumbuh jakun, kumis, dan jambang, serta otot dan tulang berkembang.<br>Pilihan A adalah fungsi estrogen dan progesteron, B fungsi LH pada perempuan, dan D fungsi progesteron. Ketiganya hormon reproduksi perempuan."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "image": "02-organ-perempuan.svg",
+      "question": "Perhatikan gambar organ reproduksi perempuan berikut.\nBagian yang berfungsi sebagai tempat terjadinya fertilisasi (pembuahan) ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "Keterangan gambar: 1 = tuba falopi (oviduk), 2 = ovarium, 3 = uterus (rahim), 4 = serviks (leher rahim), 5 = vagina.<br>Fertilisasi (bertemunya sperma dan sel telur) terjadi di <b>tuba falopi</b>, tepatnya di bagian ampula yang dekat dengan ovarium.<br>Pilihan B keliru: ovarium hanya menghasilkan dan melepaskan sel telur. Pilihan C keliru: uterus adalah tempat zigot menempel (implantasi) dan janin berkembang, bukan tempat pembuahan."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Perhatikan pasangan organ reproduksi laki-laki dan fungsinya berikut.\n(1) Testis: menghasilkan sperma dan hormon testosteron.\n(2) Epididimis: tempat pematangan dan penyimpanan sementara sperma.\n(3) Vesikula seminalis: saluran keluarnya urine dan sperma.\n(4) Kelenjar prostat: menghasilkan cairan yang melindungi dan membantu pergerakan sperma.\nPasangan yang tepat ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (2), dan (4)",
+        "C": "(1), (3), dan (4)",
+        "D": "(2), (3), dan (4)"
+      },
+      "answer": "B",
+      "explanation": "(1) <b>Benar.</b> Testis menghasilkan sperma (di tubulus seminiferus) dan testosteron (di sel Leydig).<br>(2) <b>Benar.</b> Sperma dimatangkan dan disimpan sementara di epididimis.<br>(3) <b>Salah.</b> Vesikula seminalis menghasilkan cairan kaya fruktosa sebagai sumber energi sperma. Saluran keluarnya urine dan sperma adalah <b>uretra</b>.<br>(4) <b>Benar.</b> Cairan prostat bersifat basa sehingga melindungi sperma dari suasana asam di saluran reproduksi perempuan.<br>Jadi pasangan yang tepat adalah (1), (2), dan (4)."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "Perhatikan data berikut.\n(1) Menghasilkan sel telur (ovum).\n(2) Menghasilkan hormon estrogen dan progesteron.\n(3) Di dalamnya terdapat folikel yang setelah ovulasi berubah menjadi korpus luteum.\nOrgan yang memiliki ciri-ciri tersebut adalah ....",
+      "options": {
+        "A": "uterus",
+        "B": "tuba falopi",
+        "C": "kelenjar hipofisis",
+        "D": "ovarium"
+      },
+      "answer": "D",
+      "explanation": "Ketiga ciri tersebut dimiliki <b>ovarium</b> (indung telur):<br>• folikel di ovarium mematangkan sel telur (oogenesis);<br>• folikel menghasilkan estrogen, dan setelah ovulasi folikel berubah menjadi korpus luteum yang menghasilkan progesteron.<br>Pilihan C keliru: kelenjar hipofisis menghasilkan FSH dan LH yang <i>mengatur</i> ovarium, tetapi tidak menghasilkan sel telur maupun estrogen."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Perhatikan tahapan perkembangan manusia berikut.\n(1) Blastula\n(2) Zigot\n(3) Gastrula\n(4) Morula\n(5) Janin (fetus)\n(6) Embrio\nUrutan tahapan perkembangan yang benar sejak fertilisasi adalah ....",
+      "options": {
+        "A": "(2) → (1) → (4) → (3) → (6) → (5)",
+        "B": "(2) → (4) → (3) → (1) → (5) → (6)",
+        "C": "(2) → (4) → (1) → (3) → (6) → (5)",
+        "D": "(4) → (2) → (1) → (3) → (6) → (5)"
+      },
+      "answer": "C",
+      "explanation": "<b>Zigot</b>: satu sel hasil peleburan sperma dan sel telur.<br><b>Morula</b>: zigot membelah berkali-kali menjadi bola sel padat (16–32 sel), mirip buah murbei.<br><b>Blastula</b>: bola sel berongga (blastosol); pada tahap ini terjadi implantasi di dinding rahim.<br><b>Gastrula</b>: terbentuk tiga lapisan lembaga, yaitu ektoderm, mesoderm, dan endoderm.<br><b>Embrio</b> (minggu ke-3 sampai ke-8): organ-organ utama mulai terbentuk.<br><b>Janin/fetus</b> (minggu ke-9 sampai lahir): organ sudah lengkap, janin tumbuh membesar.<br>Urutannya: zigot → morula → blastula → gastrula → embrio → janin, yaitu (2) → (4) → (1) → (3) → (6) → (5)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Seorang perempuan berusia 30 tahun belum hamil setelah empat tahun menikah. Hasil pemeriksaan dokter menunjukkan bahwa siklus menstruasinya teratur, ovulasi terjadi setiap bulan, dan rahimnya normal, tetapi kedua tuba falopinya tersumbat.\nKesimpulan yang tepat tentang permasalahan tersebut adalah ....",
+      "options": {
+        "A": "ovarium tidak dapat menghasilkan sel telur",
+        "B": "sel telur dan sperma tidak dapat bertemu sehingga fertilisasi tidak terjadi",
+        "C": "dinding rahim tidak dapat menebal sehingga tidak terjadi implantasi",
+        "D": "hormon estrogen tidak dihasilkan sehingga ovulasi tidak terjadi"
+      },
+      "answer": "B",
+      "explanation": "Data pemeriksaan menunjukkan ovulasi normal (sel telur dihasilkan dan dilepaskan) dan rahim normal. Satu-satunya masalah adalah <b>tuba falopi tersumbat</b>.<br>Tuba falopi adalah jalan sel telur menuju rahim sekaligus tempat sperma bertemu sel telur. Jika tersumbat, sperma tidak dapat mencapai sel telur sehingga fertilisasi tidak terjadi.<br>Pilihan A dan D bertentangan dengan data karena ovulasi terjadi setiap bulan. Pilihan C bertentangan dengan data rahim yang normal."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sulit",
+      "image": "07-siklus-menstruasi.svg",
+      "question": "Perhatikan grafik kadar hormon selama satu siklus menstruasi berikut.\nPada fase S kadar progesteron tinggi. Kondisi yang terjadi pada fase tersebut adalah ....",
+      "options": {
+        "A": "dinding rahim meluruh sehingga terjadi pendarahan",
+        "B": "folikel di ovarium berkembang dan dinding rahim mulai menebal",
+        "C": "sel telur matang dilepaskan dari folikel",
+        "D": "korpus luteum menghasilkan progesteron sehingga dinding rahim tetap tebal dan siap menerima embrio"
+      },
+      "answer": "D",
+      "explanation": "Fase pada grafik:<br>• <b>P (hari 1–5), menstruasi</b>: estrogen dan progesteron rendah, dinding rahim (endometrium) meluruh. Ini pilihan A.<br>• <b>Q (hari 6–13), praovulasi/folikuler</b>: FSH merangsang folikel berkembang, estrogen naik, dan dinding rahim menebal kembali. Ini pilihan B.<br>• <b>R (sekitar hari ke-14), ovulasi</b>: LH melonjak dan sel telur dilepaskan. Ini pilihan C.<br>• <b>S (hari 15–28), pascaovulasi/luteal</b>: folikel bekas ovulasi berubah menjadi <b>korpus luteum</b> yang menghasilkan progesteron. Progesteron mempertahankan dinding rahim tetap tebal dan kaya pembuluh darah agar siap menerima embrio.<br>Jika tidak terjadi fertilisasi, korpus luteum mengecil, progesteron turun, dan dinding rahim meluruh lagi (menstruasi berikutnya)."
+    },
+    {
+      "number": 8,
+      "difficulty": "Mudah",
+      "question": "Materi genetik yang berbentuk benang-benang halus di dalam inti sel, tersusun atas DNA dan protein, serta tampak jelas ketika sel membelah disebut ....",
+      "options": {
+        "A": "kromosom",
+        "B": "gen",
+        "C": "RNA",
+        "D": "nukleotida"
+      },
+      "answer": "A",
+      "explanation": "<b>Kromosom</b> adalah benang-benang pembawa sifat di dalam inti sel, tersusun atas DNA yang tergulung pada protein. Kromosom paling jelas terlihat saat pembelahan sel.<br><b>Gen</b> adalah bagian (segmen) DNA pada kromosom yang membawa satu sifat tertentu. <b>RNA</b> berupa rantai tunggal dan berperan dalam sintesis protein. <b>Nukleotida</b> adalah unit penyusun DNA dan RNA."
+    },
+    {
+      "number": 9,
+      "difficulty": "Mudah",
+      "question": "Sifat yang tampak dari luar dan dapat diamati secara langsung, misalnya warna bunga merah atau batang tinggi, disebut ....",
+      "options": {
+        "A": "genotipe",
+        "B": "alel",
+        "C": "fenotipe",
+        "D": "homozigot"
+      },
+      "answer": "C",
+      "explanation": "<b>Fenotipe</b> adalah sifat yang tampak (dapat diamati), misalnya bunga merah atau batang tinggi.<br><b>Genotipe</b> adalah susunan gen yang menentukan sifat, misalnya TT atau Tt; genotipe tidak dapat diamati langsung.<br><b>Alel</b> adalah pasangan gen yang terletak pada lokus yang sama, misalnya T dan t. <b>Homozigot</b> adalah individu dengan pasangan alel sama, misalnya TT atau tt."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Pada tanaman ercis, biji bulat (B) dominan terhadap biji keriput (b). Tanaman berbiji bulat heterozigot disilangkan dengan tanaman berbiji keriput.\nPerbandingan fenotipe keturunannya adalah ....",
+      "options": {
+        "A": "1 bulat : 1 keriput",
+        "B": "3 bulat : 1 keriput",
+        "C": "semua bulat",
+        "D": "1 bulat : 3 keriput"
+      },
+      "answer": "A",
+      "explanation": "Bulat heterozigot = Bb, keriput = bb (sifat resesif selalu homozigot).<br>P: Bb × bb. Gamet: (B, b) dan (b).<br>Keturunan: Bb (bulat) dan bb (keriput).<br>Genotipe Bb : bb = 1 : 1, sehingga fenotipe <b>bulat : keriput = 1 : 1</b>.<br>Rasio 3 : 1 hanya diperoleh jika kedua induk heterozigot (Bb × Bb)."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang sesuai dengan hukum Mendel I (hukum segregasi) adalah ....",
+      "options": {
+        "A": "gen-gen dari pasangan alel yang berbeda bergabung secara bebas saat pembentukan gamet",
+        "B": "saat pembentukan gamet, pasangan alel memisah sehingga setiap gamet hanya menerima satu alel",
+        "C": "sifat resesif selalu muncul pada keturunan pertama (F1)",
+        "D": "saat pembentukan gamet, kedua alel dari satu pasangan masuk ke gamet yang sama"
+      },
+      "answer": "B",
+      "explanation": "<b>Hukum Mendel I (segregasi)</b>: pada pembentukan gamet, pasangan alel <b>memisah</b> secara bebas sehingga setiap gamet hanya membawa satu alel. Contoh: Tt membentuk gamet T dan t.<br>Pilihan A adalah bunyi <b>hukum Mendel II</b> (asortasi bebas), yang berlaku pada persilangan dengan dua sifat beda atau lebih.<br>Pilihan C salah karena sifat resesif tertutup oleh sifat dominan pada F1 dan baru muncul lagi pada F2. Pilihan D bertentangan dengan hukum segregasi."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Suatu individu memiliki genotipe AaBbCC. Banyaknya macam gamet yang dapat dibentuk oleh individu tersebut adalah ....",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "Rumus macam gamet: 2<sup>n</sup>, dengan n = banyaknya pasangan alel <b>heterozigot</b>.<br>AaBbCC memiliki dua pasangan heterozigot (Aa dan Bb), sedangkan CC homozigot sehingga hanya menyumbang C.<br>2<sup>2</sup> = <b>4</b> macam gamet: ABC, AbC, aBC, dan abC.<br>8 diperoleh jika CC ikut dihitung sebagai heterozigot (2<sup>3</sup>). 6 diperoleh dari 2 × 3 yang tidak sesuai rumus."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Tanaman ercis berbatang tinggi (TT) disilangkan dengan tanaman berbatang pendek (tt). Tanaman F1 kemudian disilangkan sesamanya dan menghasilkan 240 tanaman F2.\nJumlah tanaman F2 yang berbatang tinggi adalah ....",
+      "options": {
+        "A": "60",
+        "B": "120",
+        "C": "180",
+        "D": "240"
+      },
+      "answer": "C",
+      "explanation": "P: TT × tt menghasilkan F1 seluruhnya Tt (tinggi).<br>F1 × F1: Tt × Tt.<br>F2: TT, Tt, Tt, tt → tinggi : pendek = 3 : 1.<br>Genotipe TT : Tt : tt = 1 : 2 : 1, fenotipe tinggi : pendek = 3 : 1.<br>Jumlah tanaman tinggi: 3/4 × 240 = <b>180</b> tanaman.<br>60 adalah jumlah tanaman pendek (1/4), dan 120 hanyalah tanaman tinggi heterozigot Tt (2/4)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sulit",
+      "question": "Pada tanaman ercis, biji bulat (B) dominan terhadap biji keriput (b), dan biji kuning (K) dominan terhadap biji hijau (k). Tanaman berbiji bulat kuning (BbKk) disilangkan dengan tanaman berbiji bulat hijau (Bbkk).\nPersentase keturunan yang berbiji bulat kuning adalah ....",
+      "options": {
+        "A": "12,5%",
+        "B": "18,75%",
+        "C": "25%",
+        "D": "37,5%"
+      },
+      "answer": "D",
+      "explanation": "Gamet BbKk: BK, Bk, bK, bk (4 macam). Gamet Bbkk: Bk, bk (2 macam). Jadi ada 4 × 2 = 8 kotak.<br>Bulat kuning: BBKk, BbKk, BbKk = 3 dari 8 kotak.<br>Bulat kuning (B_K_) ada 3 dari 8 kotak: 3/8 × 100% = <b>37,5%</b>.<br>Cara cepat: hitung peluang tiap sifat lalu kalikan. Bb × Bb → bulat 3/4; Kk × kk → kuning 1/2; 3/4 × 1/2 = 3/8.<br>18,75% (= 3/16) diperoleh jika memakai rasio 9 : 3 : 3 : 1, padahal rasio itu hanya berlaku untuk persilangan BbKk × BbKk."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Pada ayam, bentuk pial ditentukan oleh interaksi dua gen: R_P_ = walnut, R_pp = rose (gerigi), rrP_ = pea (biji), dan rrpp = single (bilah). Persilangan ayam berpial walnut dengan ayam berpial pea menghasilkan keturunan walnut, rose, pea, dan single dengan perbandingan 3 : 1 : 3 : 1.\nGenotipe kedua induk tersebut adalah ....",
+      "options": {
+        "A": "RrPp × rrPp",
+        "B": "RRPp × rrPp",
+        "C": "RrPP × rrPp",
+        "D": "RrPp × rrPP"
+      },
+      "answer": "A",
+      "explanation": "Ini penyimpangan semu Mendel jenis <b>interaksi gen (atavisme)</b>.<br>Jumlah bagian rasio 3 + 1 + 3 + 1 = 8 = 4 × 2. Artinya satu induk membentuk 4 macam gamet (heterozigot ganda) dan induk lain 2 macam gamet.<br>• Muncul keturunan single (rrpp), jadi kedua induk harus membawa r dan p.<br>• Induk walnut (R_P_) yang membawa r dan p adalah <b>RrPp</b> (4 macam gamet).<br>• Induk pea (rrP_) yang membawa p adalah <b>rrPp</b> (2 macam gamet).<br>Cek: Rr × rr → R_ : rr = 1 : 1, dan Pp × Pp → P_ : pp = 3 : 1. Walnut 1/2 × 3/4 = 3/8, rose 1/2 × 1/4 = 1/8, pea 3/8, single 1/8, jadi 3 : 1 : 3 : 1 ✓.<br>Pilihan B (RR) tidak menghasilkan pea dan single, pilihan C (PP) tidak menghasilkan rose dan single, dan pilihan D (rrPP) hanya menghasilkan walnut dan pea."
+    },
+    {
+      "number": 16,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "question": "Pada marmut, rambut hitam (H) dominan terhadap rambut putih (h). Seekor marmut berambut hitam disilangkan dengan marmut berambut putih dan menghasilkan 8 anak: 4 berambut hitam dan 4 berambut putih.\na. Tentukan genotipe kedua induk dan jelaskan alasannya.\nb. Tuliskan diagram persilangannya (gamet dan keturunan).\nc. Tentukan perbandingan genotipe dan fenotipe keturunannya.\nd. Jika dua marmut hitam dari keturunan tersebut disilangkan, berapa persen kemungkinan muncul anak berambut putih?",
+      "answer": "a. Induk hitam Hh, induk putih hh. Ada anak putih (hh), jadi induk hitam pasti membawa alel h.\nb. P: Hh × hh; gamet (H, h) dan (h); keturunan Hh dan hh.\nc. Genotipe Hh : hh = 1 : 1; fenotipe hitam : putih = 1 : 1.\nd. Hh × Hh → HH : Hh : hh = 1 : 2 : 1, anak putih = 25%.",
+      "rubric": [
+        {
+          "text": "Menentukan induk putih hh dan induk hitam Hh",
+          "score": 2
+        },
+        {
+          "text": "Alasan: muncul anak putih (hh) sehingga induk hitam membawa h",
+          "score": 2
+        },
+        {
+          "text": "Diagram persilangan lengkap: gamet dan keturunan",
+          "score": 2
+        },
+        {
+          "text": "Rasio genotipe 1 : 1 dan fenotipe 1 : 1",
+          "score": 2
+        },
+        {
+          "text": "Menyilangkan Hh × Hh dan menyimpulkan peluang anak putih 25%",
+          "score": 2
+        }
+      ],
+      "explanation": "<b>a.</b> Rambut putih bersifat resesif, jadi induk putih pasti <b>hh</b>.<br>Induk hitam bisa HH atau Hh. Karena ada anak berambut putih (hh), anak itu menerima satu h dari setiap induk. Jadi induk hitam pasti <b>Hh</b>. Seandainya HH, semua anak akan berambut hitam.<br><b>b.</b> P: Hh (hitam) × hh (putih). Gamet: (H, h) dan (h).<br>Keturunan: Hh (hitam) dan hh (putih).<br><b>c.</b> Genotipe Hh : hh = 1 : 1; fenotipe hitam : putih = 1 : 1. Hasil ini cocok dengan data 4 hitam : 4 putih.<br><b>d.</b> Anak berambut hitam pasti Hh. Hh × Hh:<br>HH, Hh, Hh, hh → putih 1 dari 4.<br>Peluang anak putih (hh) = 1/4 = <b>25%</b>."
+    },
+    {
+      "number": 17,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Pada bunga Linaria maroccana, gen A menentukan adanya pigmen antosianin dan gen B menentukan suasana sitoplasma basa. Fenotipenya: A_B_ = ungu, A_bb = merah, aaB_ dan aabb = putih. Tanaman berbunga merah (AAbb) disilangkan dengan tanaman berbunga putih (aaBB).\na. Tentukan genotipe dan fenotipe F1.\nb. Tuliskan macam gamet yang dibentuk oleh F1.\nc. Tentukan perbandingan fenotipe F2.\nd. Jika diperoleh 160 tanaman F2, hitunglah jumlah tanaman berbunga merah dan berbunga putih.",
+      "answer": "a. F1: AaBb, berbunga ungu.\nb. AB, Ab, aB, ab.\nc. ungu : merah : putih = 9 : 3 : 4.\nd. Merah = 3/16 × 160 = 30 tanaman; putih = 4/16 × 160 = 40 tanaman.",
+      "rubric": [
+        {
+          "text": "Genotipe F1 AaBb dan fenotipe ungu",
+          "score": 2
+        },
+        {
+          "text": "Empat macam gamet F1: AB, Ab, aB, ab",
+          "score": 2
+        },
+        {
+          "text": "Kotak Punnett atau cara lain yang benar untuk F2",
+          "score": 1
+        },
+        {
+          "text": "Rasio fenotipe F2 = 9 : 3 : 4",
+          "score": 1
+        },
+        {
+          "text": "Jumlah merah 30 tanaman",
+          "score": 2
+        },
+        {
+          "text": "Jumlah putih 40 tanaman",
+          "score": 2
+        }
+      ],
+      "explanation": "Ini penyimpangan semu Mendel jenis <b>kriptomeri</b>: gen B tersembunyi dan baru tampak pengaruhnya jika ada gen A (pigmen).<br><b>a.</b> P: AAbb (merah) × aaBB (putih). Gamet: Ab dan aB, sehingga F1 = <b>AaBb</b>, berbunga <b>ungu</b> (ada A dan B).<br><b>b.</b> Gamet F1 (2<sup>2</sup> = 4 macam): <b>AB, Ab, aB, ab</b>.<br><b>c.</b> F1 × F1: AaBb × AaBb.<br>F2: A_B_ ungu 9, A_bb merah 3, aaB_ dan aabb putih 3 + 1 = 4.<br>Ungu (A_B_) = 9, merah (A_bb) = 3, putih (aaB_ dan aabb) = 3 + 1 = 4. Rasio <b>ungu : merah : putih = 9 : 3 : 4</b>.<br><b>d.</b> Merah = 3/16 × 160 = <b>30</b> tanaman; putih = 4/16 × 160 = <b>40</b> tanaman (ungu 90 tanaman; jumlah 160 ✓).<br>Kesalahan umum: memakai rasio 9 : 3 : 3 : 1 sehingga aaB_ dan aabb dihitung sebagai dua fenotipe berbeda."
+    }
+  ]
+}

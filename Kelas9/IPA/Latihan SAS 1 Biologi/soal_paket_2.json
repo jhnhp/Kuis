@@ -1,0 +1,266 @@
+{
+  "title": "IPA Kelas IX - Latihan SAS 1 Biologi (Paket 2)",
+  "topic": "Sistem Reproduksi Manusia dan Pewarisan Sifat",
+  "subtitle": "15 Pilihan Ganda dan 2 Uraian",
+  "difficulty_summary": "15 soal pilihan ganda dan 2 soal uraian mengikuti kisi-kisi SAS Biologi Kelas 9: hormon dan organ reproduksi, perkembangan zigot hingga janin, gangguan sistem reproduksi, siklus menstruasi, materi genetik, istilah dan hukum Mendel, persilangan monohibrid dan dihibrid, serta penyimpangan semu hukum Mendel. Tingkat kesulitan: 5 mudah, 8 sedang, 4 sulit. Nilai otomatis dihitung dari soal pilihan ganda; soal uraian dicocokkan dengan kunci dan pedoman penskoran.",
+  "total_questions": 17,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Pada laki-laki, hormon LH (<i>luteinizing hormone</i>) yang dihasilkan oleh kelenjar hipofisis berfungsi untuk ....",
+      "options": {
+        "A": "merangsang penebalan dinding rahim",
+        "B": "merangsang sel Leydig di testis menghasilkan testosteron",
+        "C": "mematangkan sperma di dalam epididimis",
+        "D": "mempertahankan korpus luteum selama kehamilan"
+      },
+      "answer": "B",
+      "explanation": "Pada laki-laki, kelenjar hipofisis menghasilkan dua hormon yang mengatur testis:<br>• <b>FSH</b> merangsang tubulus seminiferus membentuk sperma (spermatogenesis);<br>• <b>LH</b> merangsang sel Leydig (sel interstisial) menghasilkan <b>testosteron</b>.<br>Pilihan A dan D berkaitan dengan hormon reproduksi perempuan (estrogen, progesteron, hCG). Pematangan sperma di epididimis tidak dikendalikan langsung oleh LH."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "image": "p2-02-organ-perempuan.svg",
+      "question": "Perhatikan gambar organ reproduksi perempuan berikut.\nBagian yang berfungsi sebagai tempat menempelnya embrio dan berkembangnya janin ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "Keterangan gambar: 1 = ovarium, 2 = serviks (leher rahim), 3 = tuba falopi, 4 = uterus (rahim), 5 = vagina.<br>Embrio menempel (implantasi) pada dinding <b>uterus</b>, lalu berkembang menjadi janin di sana hingga lahir.<br>Ovarium (1) menghasilkan sel telur, serviks (2) menghubungkan rahim dengan vagina, dan tuba falopi (3) adalah tempat fertilisasi."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Saluran yang berfungsi mengangkut sperma dari epididimis menuju uretra adalah ....",
+      "options": {
+        "A": "uretra",
+        "B": "vesikula seminalis",
+        "C": "vas deferens",
+        "D": "tubulus seminiferus"
+      },
+      "answer": "C",
+      "explanation": "Jalur sperma: tubulus seminiferus (di testis) → epididimis → <b>vas deferens</b> → saluran ejakulasi → uretra.<br>Vas deferens adalah saluran panjang yang membawa sperma dari epididimis menuju uretra.<br>Tubulus seminiferus adalah tempat sperma dibentuk, vesikula seminalis menghasilkan cairan kaya fruktosa, dan uretra adalah saluran akhir keluarnya sperma dan urine."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "Perhatikan data berikut.\n(1) Menghasilkan sperma melalui proses spermatogenesis.\n(2) Menghasilkan hormon testosteron.\n(3) Terletak di dalam skrotum yang suhunya sedikit lebih rendah dari suhu tubuh.\nOrgan yang memiliki ciri-ciri tersebut adalah ....",
+      "options": {
+        "A": "testis",
+        "B": "epididimis",
+        "C": "kelenjar prostat",
+        "D": "vesikula seminalis"
+      },
+      "answer": "A",
+      "explanation": "Ketiga ciri tersebut dimiliki <b>testis</b>:<br>• tubulus seminiferus di dalam testis membentuk sperma;<br>• sel Leydig di dalam testis menghasilkan testosteron;<br>• testis berada di dalam skrotum karena pembentukan sperma memerlukan suhu sekitar 2–3 °C lebih rendah dari suhu tubuh.<br>Epididimis hanya mematangkan dan menyimpan sperma, sedangkan prostat dan vesikula seminalis menghasilkan cairan semen."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Perhatikan ciri-ciri tahapan perkembangan manusia berikut.\n(1) Bola sel padat yang tersusun atas 16–32 sel.\n(2) Sel tunggal hasil peleburan sperma dan sel telur.\n(3) Bola sel berongga dengan lapisan sel di bagian luar.\n(4) Terbentuk tiga lapisan lembaga: ektoderm, mesoderm, dan endoderm.\n(5) Organ-organ utama mulai terbentuk.\n(6) Organ sudah lengkap dan janin terus tumbuh membesar.\nUrutan tahapan yang benar adalah ....",
+      "options": {
+        "A": "(1) → (2) → (3) → (4) → (5) → (6)",
+        "B": "(2) → (3) → (1) → (4) → (5) → (6)",
+        "C": "(2) → (1) → (4) → (3) → (5) → (6)",
+        "D": "(2) → (1) → (3) → (4) → (5) → (6)"
+      },
+      "answer": "D",
+      "explanation": "Kenali nama setiap tahap: (2) zigot, (1) morula, (3) blastula, (4) gastrula, (5) embrio, (6) janin.<br>Urutan perkembangan: zigot → morula → blastula → gastrula → embrio → janin, yaitu (2) → (1) → (3) → (4) → (5) → (6).<br>Pilihan A keliru karena perkembangan selalu diawali zigot. Pilihan C menukar blastula dan gastrula: rongga (blastula) terbentuk lebih dulu, baru lapisan lembaga (gastrula)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Seorang perempuan mengalami menstruasi yang sangat jarang dan tidak teratur. Hasil USG menunjukkan banyak folikel kecil di ovarium yang tidak berkembang matang, dan pemeriksaan hormon menunjukkan lonjakan LH tidak terjadi.\nKesimpulan yang tepat tentang permasalahan tersebut adalah ....",
+      "options": {
+        "A": "folikel tidak matang sehingga ovulasi tidak terjadi dan peluang kehamilan menurun",
+        "B": "tuba falopi tersumbat sehingga sperma tidak dapat mencapai sel telur",
+        "C": "jaringan dinding rahim tumbuh di luar rahim (endometriosis)",
+        "D": "serviks terinfeksi virus sehingga terjadi kanker serviks"
+      },
+      "answer": "A",
+      "explanation": "Ovulasi memerlukan folikel yang matang dan lonjakan LH. Data menunjukkan folikel tidak matang dan lonjakan LH tidak terjadi, jadi <b>ovulasi tidak terjadi</b>.<br>Tanpa ovulasi, tidak ada sel telur yang dapat dibuahi, sehingga peluang kehamilan menurun dan siklus menstruasi menjadi tidak teratur. Gangguan seperti ini dikenal sebagai sindrom ovarium polikistik (PCOS).<br>Pilihan B, C, dan D tidak didukung data pemeriksaan: tidak ada keterangan tentang tuba falopi, jaringan di luar rahim, ataupun infeksi serviks."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sulit",
+      "image": "p2-07-siklus-menstruasi.svg",
+      "question": "Perhatikan grafik kadar hormon selama satu siklus menstruasi berikut.\nPada fase M kadar LH meningkat tajam. Peristiwa yang terjadi pada fase tersebut adalah ....",
+      "options": {
+        "A": "dinding rahim meluruh dan keluar bersama darah",
+        "B": "korpus luteum menghasilkan progesteron dalam jumlah tinggi",
+        "C": "folikel matang pecah dan melepaskan sel telur dari ovarium (ovulasi)",
+        "D": "folikel baru mulai berkembang karena rangsangan FSH"
+      },
+      "answer": "C",
+      "explanation": "Fase pada grafik: K = menstruasi (hari 1–5), L = praovulasi/folikuler (hari 6–13), M = ovulasi (sekitar hari ke-14), N = pascaovulasi/luteal (hari 15–28).<br>Menjelang hari ke-14, estrogen yang tinggi memicu hipofisis melepaskan LH dalam jumlah besar (lonjakan LH). Lonjakan LH membuat folikel matang pecah dan <b>melepaskan sel telur</b>: inilah <b>ovulasi</b>.<br>Pilihan A terjadi pada fase K, pilihan B pada fase N, dan pilihan D pada awal fase L."
+    },
+    {
+      "number": 8,
+      "difficulty": "Mudah",
+      "question": "Materi genetik yang berupa rantai tunggal, mengandung gula ribosa, dan berperan dalam sintesis protein adalah ....",
+      "options": {
+        "A": "DNA",
+        "B": "RNA",
+        "C": "gen",
+        "D": "kromosom"
+      },
+      "answer": "B",
+      "explanation": "<b>RNA</b> (asam ribonukleat): rantai tunggal, gula ribosa, basa nitrogen urasil (U) menggantikan timin, dan berperan dalam sintesis protein.<br><b>DNA</b> (asam deoksiribonukleat): rantai ganda berpilin (<i>double helix</i>), gula deoksiribosa, dan menyimpan informasi genetik.<br>Gen adalah segmen DNA pembawa satu sifat, sedangkan kromosom adalah struktur pembawa DNA di dalam inti sel."
+    },
+    {
+      "number": 9,
+      "difficulty": "Mudah",
+      "question": "Individu yang memiliki pasangan alel berbeda untuk suatu sifat, misalnya Tt, disebut ....",
+      "options": {
+        "A": "homozigot dominan",
+        "B": "homozigot resesif",
+        "C": "heterozigot",
+        "D": "galur murni"
+      },
+      "answer": "C",
+      "explanation": "<b>Heterozigot</b>: pasangan alelnya berbeda, misalnya Tt.<br><b>Homozigot dominan</b>: TT. <b>Homozigot resesif</b>: tt. <b>Galur murni</b> adalah individu homozigot yang jika disilangkan sesamanya selalu menghasilkan keturunan dengan sifat yang sama."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Bunga pukul empat (<i>Mirabilis jalapa</i>) berwarna merah (MM) disilangkan dengan bunga berwarna putih (mm) dan menghasilkan F1 berwarna merah muda (Mm). Jika F1 disilangkan sesamanya, perbandingan fenotipe F2 adalah ....",
+      "options": {
+        "A": "3 merah : 1 putih",
+        "B": "1 merah : 1 putih",
+        "C": "3 merah muda : 1 putih",
+        "D": "1 merah : 2 merah muda : 1 putih"
+      },
+      "answer": "D",
+      "explanation": "F1 berwarna merah muda (campuran merah dan putih), artinya sifat ini <b>intermediet</b> (dominansi tidak penuh): M tidak menutupi m sepenuhnya.<br>F1 × F1: Mm × Mm.<br>F2: MM merah, Mm merah muda, Mm merah muda, mm putih.<br>Genotipe MM : Mm : mm = 1 : 2 : 1, dan karena intermediet, fenotipenya juga <b>1 merah : 2 merah muda : 1 putih</b>.<br>Rasio 3 : 1 hanya berlaku jika sifatnya dominan penuh."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang sesuai dengan hukum Mendel II (hukum asortasi bebas) adalah ....",
+      "options": {
+        "A": "saat pembentukan gamet, gen-gen dari pasangan alel yang berbeda bergabung secara bebas",
+        "B": "setiap pasangan alel memisah sehingga gamet hanya menerima satu alel dari pasangannya",
+        "C": "hukum ini hanya berlaku pada persilangan monohibrid",
+        "D": "sifat dominan dan sifat resesif selalu muncul bercampur pada keturunan"
+      },
+      "answer": "A",
+      "explanation": "<b>Hukum Mendel II (asortasi bebas)</b>: saat pembentukan gamet, gen-gen dari pasangan alel yang berbeda bergabung (berpasangan) secara bebas. Contoh: BbKk membentuk gamet BK, Bk, bK, dan bk.<br>Pilihan B adalah bunyi hukum Mendel I (segregasi). Hukum Mendel II justru teramati pada persilangan <b>dihibrid</b> atau lebih, bukan monohibrid (pilihan C). Pilihan D tidak sesuai hukum Mendel."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Suatu individu memiliki genotipe AaBbCcDD. Banyaknya macam gamet yang dapat dibentuk oleh individu tersebut adalah ....",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "8",
+        "D": "16"
+      },
+      "answer": "C",
+      "explanation": "Macam gamet = 2<sup>n</sup>, dengan n = banyaknya pasangan alel heterozigot.<br>Pasangan heterozigot: Aa, Bb, Cc, jadi n = 3. DD homozigot sehingga tidak menambah variasi.<br>2<sup>3</sup> = <b>8</b> macam gamet.<br>16 diperoleh jika DD ikut dihitung (2<sup>4</sup>), dan 3 jika hanya menghitung banyaknya pasangan heterozigot."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Tanaman ercis berbiji bulat kuning (BBKK) disilangkan dengan tanaman berbiji keriput hijau (bbkk). Tanaman F1 disilangkan sesamanya dan menghasilkan 320 tanaman F2.\nJumlah tanaman F2 yang berbiji bulat hijau adalah ....",
+      "options": {
+        "A": "20",
+        "B": "60",
+        "C": "180",
+        "D": "240"
+      },
+      "answer": "B",
+      "explanation": "F1 = BbKk (bulat kuning). F1 × F1 adalah persilangan dihibrid dengan rasio fenotipe F2:<br>bulat kuning : bulat hijau : keriput kuning : keriput hijau = 9 : 3 : 3 : 1 (jumlah 16 bagian).<br>Bulat hijau (B_kk) = 3 bagian: 3/16 × 320 = <b>60</b> tanaman.<br>20 adalah keriput hijau (1/16), 180 adalah bulat kuning (9/16), dan 240 adalah semua yang berbiji bulat (12/16)."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sulit",
+      "question": "Pada tanaman ercis, biji bulat (B) dominan terhadap biji keriput (b), dan biji kuning (K) dominan terhadap biji hijau (k). Tanaman bergenotipe BbKk disilangkan dengan tanaman bergenotipe bbKk.\nPersentase keturunan yang berbiji bulat hijau adalah ....",
+      "options": {
+        "A": "12,5%",
+        "B": "18,75%",
+        "C": "25%",
+        "D": "37,5%"
+      },
+      "answer": "A",
+      "explanation": "Hitung peluang setiap sifat, lalu kalikan.<br>• Bb × bb → bulat (Bb) : keriput (bb) = 1 : 1, jadi peluang bulat = 1/2.<br>• Kk × Kk → KK : Kk : kk = 1 : 2 : 1, jadi peluang hijau (kk) = 1/4.<br>Bulat hijau = 1/2 × 1/4 = 1/8 = <b>12,5%</b>.<br>Bulat hijau: Bbkk = 1 dari 8 kotak.<br>37,5% adalah persentase bulat kuning (1/2 × 3/4), dan 18,75% diperoleh jika memakai rasio 9 : 3 : 3 : 1."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sulit",
+      "question": "Pada bunga <i>Linaria maroccana</i>, A_B_ = ungu, A_bb = merah, dan aaB_ serta aabb = putih. Persilangan tanaman berbunga ungu dengan tanaman berbunga merah menghasilkan keturunan ungu : merah : putih = 3 : 3 : 2.\nGenotipe kedua induk tersebut adalah ....",
+      "options": {
+        "A": "AaBB × Aabb",
+        "B": "AABb × Aabb",
+        "C": "AaBb × AAbb",
+        "D": "AaBb × Aabb"
+      },
+      "answer": "D",
+      "explanation": "Ini penyimpangan semu Mendel jenis <b>kriptomeri</b>.<br>Jumlah bagian rasio 3 + 3 + 2 = 8 = 4 × 2: induk ungu membentuk 4 macam gamet (AaBb), induk merah 2 macam gamet.<br>Muncul keturunan putih (aa), jadi induk merah juga harus membawa a: induk merah = <b>Aabb</b>.<br>Cek AaBb × Aabb: Aa × Aa → A_ = 3/4, aa = 1/4; Bb × bb → B_ = 1/2, bb = 1/2.<br>Ungu = 3/4 × 1/2 = 3/8, merah = 3/4 × 1/2 = 3/8, putih = 1/4 = 2/8, jadi 3 : 3 : 2 ✓.<br>Pilihan A menghasilkan ungu : putih = 3 : 1 (tanpa merah), sedangkan pilihan B dan C menghasilkan ungu : merah = 1 : 1 (tanpa putih)."
+    },
+    {
+      "number": 16,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "question": "Pada tanaman ercis, batang tinggi (T) dominan terhadap batang pendek (t). Dua tanaman berbatang tinggi disilangkan dan menghasilkan 120 keturunan: 90 berbatang tinggi dan 30 berbatang pendek.\na. Tentukan genotipe kedua induk dan jelaskan alasannya.\nb. Tuliskan diagram persilangannya (gamet dan keturunan).\nc. Tentukan perbandingan genotipe dan fenotipe keturunannya.\nd. Berapa banyak keturunan yang berbatang tinggi homozigot?",
+      "answer": "a. Tt × Tt. Muncul keturunan pendek (tt), jadi kedua induk tinggi membawa alel t; rasio 90 : 30 = 3 : 1.\nb. Gamet (T, t) × (T, t) → TT, Tt, Tt, tt.\nc. Genotipe TT : Tt : tt = 1 : 2 : 1; fenotipe tinggi : pendek = 3 : 1.\nd. TT = 1/4 × 120 = 30 tanaman.",
+      "rubric": [
+        {
+          "text": "Menentukan genotipe kedua induk Tt × Tt",
+          "score": 2
+        },
+        {
+          "text": "Alasan: muncul tt atau rasio 3 : 1",
+          "score": 2
+        },
+        {
+          "text": "Diagram persilangan lengkap",
+          "score": 2
+        },
+        {
+          "text": "Rasio genotipe 1 : 2 : 1 dan fenotipe 3 : 1",
+          "score": 2
+        },
+        {
+          "text": "Jumlah tinggi homozigot 30 tanaman",
+          "score": 2
+        }
+      ],
+      "explanation": "<b>a.</b> Keturunan pendek (tt) hanya muncul jika kedua induk menyumbang alel t. Kedua induk tinggi, jadi masing-masing <b>Tt</b>.<br>Data juga mendukung: 90 : 30 = 3 : 1, rasio khas persilangan dua individu heterozigot.<br><b>b.</b> P: Tt × Tt. Gamet: (T, t) dan (T, t).<br>F: TT, Tt, Tt, tt.<br><b>c.</b> Genotipe TT : Tt : tt = 1 : 2 : 1; fenotipe tinggi : pendek = 3 : 1.<br><b>d.</b> Tinggi homozigot (TT) = 1/4 × 120 = <b>30</b> tanaman. Sisanya, 60 tanaman tinggi, adalah heterozigot (Tt).<br>Kesalahan umum: menjawab 90 karena semua tanaman tinggi dianggap homozigot."
+    },
+    {
+      "number": 17,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Pada gandum, warna merah biji ditentukan oleh dua pasang gen yang bersifat kumulatif (polimeri), yaitu M<sub>1</sub> dan M<sub>2</sub>. Biji berwarna merah jika memiliki sedikitnya satu gen dominan, dan berwarna putih jika tidak memiliki gen dominan sama sekali (m<sub>1</sub>m<sub>1</sub>m<sub>2</sub>m<sub>2</sub>). Gandum berbiji merah (M<sub>1</sub>M<sub>1</sub>M<sub>2</sub>M<sub>2</sub>) disilangkan dengan gandum berbiji putih (m<sub>1</sub>m<sub>1</sub>m<sub>2</sub>m<sub>2</sub>).\na. Tentukan genotipe dan fenotipe F1.\nb. Tuliskan macam gamet yang dibentuk oleh F1.\nc. Tentukan perbandingan fenotipe F2.\nd. Jika diperoleh 480 tanaman F2, hitunglah jumlah gandum berbiji merah dan berbiji putih.",
+      "answer": "a. F1: M<sub>1</sub>m<sub>1</sub>M<sub>2</sub>m<sub>2</sub>, berbiji merah.\nb. M<sub>1</sub>M<sub>2</sub>, M<sub>1</sub>m<sub>2</sub>, m<sub>1</sub>M<sub>2</sub>, m<sub>1</sub>m<sub>2</sub>.\nc. merah : putih = 15 : 1.\nd. Merah = 15/16 × 480 = 450; putih = 1/16 × 480 = 30.",
+      "rubric": [
+        {
+          "text": "Genotipe F1 M<sub>1</sub>m<sub>1</sub>M<sub>2</sub>m<sub>2</sub> dan fenotipe merah",
+          "score": 2
+        },
+        {
+          "text": "Empat macam gamet F1",
+          "score": 2
+        },
+        {
+          "text": "Rasio fenotipe F2 merah : putih = 15 : 1",
+          "score": 2
+        },
+        {
+          "text": "Jumlah merah 450",
+          "score": 2
+        },
+        {
+          "text": "Jumlah putih 30",
+          "score": 2
+        }
+      ],
+      "explanation": "Ini penyimpangan semu Mendel jenis <b>polimeri</b>: dua pasang gen bekerja sama menghasilkan satu sifat, dan makin banyak gen dominan, makin merah warnanya.<br><b>a.</b> P: M<sub>1</sub>M<sub>1</sub>M<sub>2</sub>M<sub>2</sub> × m<sub>1</sub>m<sub>1</sub>m<sub>2</sub>m<sub>2</sub>. Gamet M<sub>1</sub>M<sub>2</sub> dan m<sub>1</sub>m<sub>2</sub>, sehingga F1 = <b>M<sub>1</sub>m<sub>1</sub>M<sub>2</sub>m<sub>2</sub></b>, berbiji <b>merah</b> (memiliki dua gen dominan; warnanya lebih muda dari induk merah).<br><b>b.</b> F1 heterozigot pada dua pasang gen, jadi membentuk 2<sup>2</sup> = 4 macam gamet: M<sub>1</sub>M<sub>2</sub>, M<sub>1</sub>m<sub>2</sub>, m<sub>1</sub>M<sub>2</sub>, dan m<sub>1</sub>m<sub>2</sub>.<br><b>c.</b> F1 × F1 menghasilkan 16 kombinasi. Hanya satu kombinasi yang sama sekali tidak memiliki gen dominan, yaitu m<sub>1</sub>m<sub>1</sub>m<sub>2</sub>m<sub>2</sub> (putih). Kombinasi lainnya (15) memiliki sedikitnya satu gen dominan sehingga berwarna merah. Rasio <b>merah : putih = 15 : 1</b>.<br><b>d.</b> Merah = 15/16 × 480 = <b>450</b> tanaman; putih = 1/16 × 480 = <b>30</b> tanaman.<br>Kesalahan umum: memakai rasio 9 : 3 : 3 : 1. Pada polimeri, semua genotipe yang memiliki gen dominan berfenotipe merah sehingga digabung menjadi 15."
+    }
+  ]
+}

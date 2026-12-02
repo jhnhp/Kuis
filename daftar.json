@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T19:15:01",
+  "generated": "2026-12-02T19:36:55",
   "kuis": [
     {
       "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah",
@@ -924,6 +924,30 @@
         "Latihan ASTSI IPA Kelas IX"
       ],
       "path": "Kelas9/IPA/Latihan_ASTSI_IPA_Kelas_IX/soal.json"
+    },
+    {
+      "title": "IPA Kelas IX - Latihan SAS 1 Biologi",
+      "topic": "Sistem Reproduksi Manusia dan Pewarisan Sifat",
+      "summary": "15 soal pilihan ganda dan 2 soal uraian mengikuti kisi-kisi SAS Biologi Kelas 9: hormon dan organ reproduksi, perkembangan zigot hingga janin, gangguan sistem reproduksi, siklus menstruasi, materi genetik, istilah dan hukum Mendel, persilangan monohibrid dan dihibrid, serta penyimpangan semu hukum Mendel. Tingkat kesulitan: 5 mudah, 8 sedang, 4 sulit. Nilai otomatis dihitung dari soal pilihan ganda; soal uraian dicocokkan dengan kunci dan pedoman penskoran.",
+      "questions": 17,
+      "kelas": "Kelas 9",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan SAS 1 Biologi"
+      ],
+      "path": "Kelas9/IPA/Latihan SAS 1 Biologi/soal.json"
+    },
+    {
+      "title": "IPA Kelas IX - Latihan SAS 1 Biologi (Paket 2)",
+      "topic": "Sistem Reproduksi Manusia dan Pewarisan Sifat",
+      "summary": "15 soal pilihan ganda dan 2 soal uraian mengikuti kisi-kisi SAS Biologi Kelas 9: hormon dan organ reproduksi, perkembangan zigot hingga janin, gangguan sistem reproduksi, siklus menstruasi, materi genetik, istilah dan hukum Mendel, persilangan monohibrid dan dihibrid, serta penyimpangan semu hukum Mendel. Tingkat kesulitan: 5 mudah, 8 sedang, 4 sulit. Nilai otomatis dihitung dari soal pilihan ganda; soal uraian dicocokkan dengan kunci dan pedoman penskoran.",
+      "questions": 17,
+      "kelas": "Kelas 9",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan SAS 1 Biologi"
+      ],
+      "path": "Kelas9/IPA/Latihan SAS 1 Biologi/soal_paket_2.json"
     },
     {
       "title": "IPA Kelas IX - Latihan SAS 1 Fisika",
