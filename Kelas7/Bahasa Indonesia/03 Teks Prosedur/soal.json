@@ -1,0 +1,298 @@
+{
+  "title": "Bahasa Indonesia Kelas VII - Teks Prosedur",
+  "topic": "Ciri, Tujuan, Struktur, dan Unsur Kebahasaan Teks Prosedur",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "pr1a",
+      "title": "Membuat Kompos Sederhana di Rumah",
+      "text": [
+        "Setiap hari dapur kita menghasilkan sisa sayur, kulit buah, dan ampas teh. Daripada dibuang begitu saja, sampah itu dapat kalian ubah menjadi pupuk kompos yang menyuburkan tanaman. Caranya mudah dan murah, lo!",
+        "<b>Alat dan bahan:</b> 1 ember bekas bertutup yang bagian bawahnya dilubangi, 2 kilogram sampah dapur, 1 kilogram tanah kebun, 5 sendok makan larutan gula merah, dan sekop kecil.",
+        "<b>Langkah-langkah:</b><br>(1) Potong-potonglah sampah dapur menjadi bagian kecil agar cepat terurai.<br>(2) Masukkan tanah setebal 5 cm ke dasar ember, lalu tutupi dengan selapis sampah dapur.<br>(3) Ulangi cara yang sama sampai ember hampir penuh.<br>(4) Siramkan larutan gula merah secara merata, kemudian tutup ember rapat-rapat.<br>(5) Aduk isi ember dengan sekop tiga hari sekali.<br>(6) Jangan memasukkan tulang, daging, atau minyak karena dapat menimbulkan bau busuk.",
+        "Dalam waktu sekitar satu bulan, kompos kalian siap dipakai. Ayo, mulai olah sampah dapurmu sendiri!"
+      ]
+    },
+    {
+      "id": "pr1b",
+      "title": "Dua Bacaan tentang Tidur",
+      "text": [
+        "<b>Bacaan I</b><br>Tidur cukup membuat tubuh segar. Kurangi bermain gawai pada malam hari. Kamar yang gelap dan sejuk juga membantu tidur lebih nyenyak. Minum susu hangat bisa menjadi pilihan. Usahakan tidur dan bangun pada jam yang sama setiap hari.",
+        "<b>Bacaan II</b><br>Pertama, matikan gawai satu jam sebelum tidur. Setelah itu, cuci muka dan gosok gigi. Kemudian, rapikan tempat tidur dan matikan lampu kamar. Terakhir, berbaringlah dengan posisi nyaman dan tarik napas dalam-dalam sebanyak lima kali."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "passage": "pr1a",
+      "question": "Bagian teks yang berfungsi sebagai pendahuluan adalah paragraf pertama karena paragraf itu ....",
+      "options": {
+        "A": "menyebutkan alat dan bahan secara lengkap",
+        "B": "mengajak pembaca dan menunjukkan manfaat serta kemudahan kegiatan",
+        "C": "berisi urutan langkah membuat kompos",
+        "D": "menjelaskan waktu yang diperlukan sampai kompos jadi"
+      },
+      "answer": "B",
+      "explanation": "Menurut buku, pendahuluan berfungsi mengajak pembaca melakukan kegiatan yang akan dijelaskan. Paragraf pertama menyebut manfaat (menyuburkan tanaman) dan kemudahannya (<i>mudah dan murah</i>)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "passage": "pr1a",
+      "question": "Bahan yang tidak boleh dimasukkan ke dalam ember kompos menurut teks adalah ....",
+      "options": {
+        "A": "tanah kebun dan sisa sayur",
+        "B": "kulit buah dan ampas teh",
+        "C": "tulang, daging, dan minyak",
+        "D": "larutan gula merah"
+      },
+      "answer": "C",
+      "explanation": "Langkah (6) melarang memasukkan tulang, daging, atau minyak karena dapat menimbulkan bau busuk."
+    },
+    {
+      "number": 3,
+      "difficulty": "Sedang",
+      "passage": "pr1a",
+      "question": "Kalimat larangan dalam teks tersebut terdapat pada langkah ....",
+      "options": {
+        "A": "(6)",
+        "B": "(1)",
+        "C": "(3)",
+        "D": "(5)"
+      },
+      "answer": "A",
+      "explanation": "Kalimat larangan ditandai kata <i>jangan</i>: <i>Jangan memasukkan tulang, daging, atau minyak ...</i>. Langkah lain berupa kalimat perintah."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "passage": "pr1a",
+      "question": "Kata keterangan tujuan terdapat pada bagian ....",
+      "options": {
+        "A": "<i>tiga hari sekali</i> pada langkah (5)",
+        "B": "<i>secara merata</i> pada langkah (4)",
+        "C": "<i>dengan sekop</i> pada langkah (5)",
+        "D": "<i>agar cepat terurai</i> pada langkah (1)"
+      },
+      "answer": "D",
+      "explanation": "Keterangan tujuan biasanya memakai kata <i>untuk, supaya,</i> atau <i>agar</i>. <i>Secara merata</i> adalah keterangan cara, <i>dengan sekop</i> keterangan alat, dan <i>tiga hari sekali</i> keterangan jumlah (frekuensi)."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "passage": "pr1a",
+      "question": "Frasa <i>cara yang sama</i> pada langkah (3) merujuk pada kegiatan ....",
+      "options": {
+        "A": "menyiramkan larutan gula merah",
+        "B": "memotong sampah dapur menjadi bagian kecil",
+        "C": "menyusun lapisan tanah dan lapisan sampah dapur secara bergantian",
+        "D": "mengaduk isi ember dengan sekop"
+      },
+      "answer": "C",
+      "explanation": "Langkah (3) mengulang langkah (2), yaitu memasukkan lapisan tanah lalu menutupinya dengan lapisan sampah, sampai ember hampir penuh."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sulit",
+      "passage": "pr1a",
+      "question": "Kalimat ajakan pada bagian penutup teks bertujuan untuk ....",
+      "options": {
+        "A": "menjelaskan penyebab kompos berbau busuk",
+        "B": "memerinci bahan yang harus disiapkan",
+        "C": "melarang pembaca membuang sampah dapur",
+        "D": "mengulang ajakan agar pembaca benar-benar mencoba mengolah sampah dapur"
+      },
+      "answer": "D",
+      "explanation": "Buku menyebut teks prosedur dapat memiliki bagian penutup yang <i>mengulang ajakan kepada pembaca untuk melakukan kegiatan</i>. Kalimat <i>Ayo, mulai olah sampah dapurmu sendiri!</i> menjalankan fungsi itu."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "passage": "pr1b",
+      "question": "Berdasarkan ciri-cirinya, kedua bacaan tersebut dapat digolongkan sebagai ....",
+      "options": {
+        "A": "keduanya berisi tip",
+        "B": "Bacaan I berisi teks prosedur, sedangkan Bacaan II berisi tip",
+        "C": "keduanya berisi teks prosedur",
+        "D": "Bacaan I berisi tip, sedangkan Bacaan II berisi teks prosedur"
+      },
+      "answer": "D",
+      "explanation": "Buku membedakan: tip adalah saran praktis <b>tanpa urutan tertentu</b>, sedangkan teks prosedur memuat tahapan yang berurutan. Bacaan II memakai penanda urutan <i>pertama, setelah itu, kemudian, terakhir</i>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "passage": "pr1b",
+      "question": "Kata keterangan jumlah terdapat dalam Bacaan II, yaitu ....",
+      "options": {
+        "A": "dengan posisi nyaman",
+        "B": "sebanyak lima kali",
+        "C": "satu jam sebelum tidur",
+        "D": "dalam-dalam"
+      },
+      "answer": "B",
+      "explanation": "Keterangan jumlah menjelaskan berapa banyak atau berapa kali sesuatu dilakukan, seperti <i>sebanyak lima kali</i>. <i>Dengan posisi nyaman</i> dan <i>dalam-dalam</i> menyatakan cara."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "passage": "pr1b",
+      "question": "Jika kalimat <i>Kurangi bermain gawai pada malam hari</i> dalam Bacaan I diubah agar sesuai dengan ciri teks prosedur, kalimat yang paling tepat adalah ....",
+      "options": {
+        "A": "Gawai sering dimainkan pada malam hari.",
+        "B": "Bermain gawai pada malam hari tidak baik.",
+        "C": "Pertama, matikan gawai pukul 20.00.",
+        "D": "Banyak remaja bermain gawai sampai larut."
+      },
+      "answer": "C",
+      "explanation": "Teks prosedur memuat langkah yang jelas dan berurutan. Kalimat perintah dengan penanda urutan (<i>pertama</i>) dan keterangan waktu yang pasti membuat langkah mudah diikuti. Pilihan lain bukan kalimat perintah."
+    },
+    {
+      "number": 10,
+      "difficulty": "Mudah",
+      "question": "Menurut buku siswa, teks prosedur adalah teks yang ....",
+      "options": {
+        "A": "memberikan petunjuk, panduan, atau instruksi untuk melakukan sesuatu",
+        "B": "melukiskan suatu benda atau tempat secara terperinci",
+        "C": "menceritakan rangkaian peristiwa khayalan",
+        "D": "memberitakan peristiwa terkini yang terjadi di suatu tempat"
+      },
+      "answer": "A",
+      "explanation": "Teks prosedur memberikan petunjuk, panduan, atau instruksi agar seseorang dapat melakukan suatu pekerjaan secara tepat. Melukiskan objek adalah ciri teks deskripsi."
+    },
+    {
+      "number": 11,
+      "difficulty": "Mudah",
+      "question": "Ciri kalimat perintah dalam teks prosedur adalah ....",
+      "options": {
+        "A": "menggunakan partikel <i>-lah</i> atau <i>-kan</i> dan dapat diakhiri tanda seru",
+        "B": "selalu diawali subjek lalu predikat",
+        "C": "selalu menggunakan kata <i>jangan</i>",
+        "D": "diakhiri tanda tanya"
+      },
+      "answer": "A",
+      "explanation": "Buku menyebut ciri kalimat perintah: memakai partikel <i>-lah</i> atau <i>-kan</i> pada predikat, diakhiri tanda seru, dan dapat berpola inversi. Kata <i>jangan</i> menandai kalimat larangan."
+    },
+    {
+      "number": 12,
+      "difficulty": "Mudah",
+      "question": "Informasi yang disajikan dalam bentuk gambar atau grafis disebut ....",
+      "options": {
+        "A": "tabel data",
+        "B": "ilustrasi cerita",
+        "C": "infografik",
+        "D": "denah"
+      },
+      "answer": "C",
+      "explanation": "Buku menjelaskan bahwa teks prosedur dapat disajikan dalam bentuk gambar atau grafis, dan informasi yang tersaji dalam bentuk gambar disebut infografik."
+    },
+    {
+      "number": 13,
+      "difficulty": "Mudah",
+      "question": "Kalimat berikut yang termasuk kalimat ajakan adalah ....",
+      "options": {
+        "A": "Tangan dicuci sebelum makan.",
+        "B": "Cuci tangan sebelum makan.",
+        "C": "Jangan lupa mencuci tangan!",
+        "D": "Ayo, kita cuci tangan sebelum makan!"
+      },
+      "answer": "D",
+      "explanation": "Kalimat ajakan mengikutsertakan pembicara bersama pendengar, biasanya ditandai <i>ayo, mari,</i> atau <i>kita</i>. Kalimat <i>Jangan lupa ...</i> berbentuk larangan."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Perhatikan kalimat berikut.<br><i>Ambil nomor antrean di loket. Setelah mendapat nomor antrean, duduklah di ruang tunggu.</i><br>Perbaikan dengan pelesapan yang tepat adalah ....",
+      "options": {
+        "A": "Ambil nomor antrean di loket nomor antrean, duduklah di ruang tunggu.",
+        "B": "Ambil nomor antrean di loket, lalu duduklah di ruang tunggu.",
+        "C": "Setelah ambil, mendapat nomor antrean, duduk.",
+        "D": "Ambil nomor antrean di loket. Setelah mendapat nomor antrean di loket, duduklah di ruang tunggu dokter."
+      },
+      "answer": "B",
+      "explanation": "Pelesapan adalah penghilangan bagian yang sama dan sudah disebutkan pada kalimat sebelumnya. Bagian <i>setelah mendapat nomor antrean</i> dihilangkan dan cukup diganti kata penghubung <i>lalu</i>."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Kalimat <i>Tuangkan adonan itu ke dalam cetakan!</i> disebut berpola inversi karena ....",
+      "options": {
+        "A": "diawali subjek, kemudian diikuti predikat",
+        "B": "diawali predikat, yaitu kata kerja perintah <i>tuangkan</i>",
+        "C": "tidak memiliki predikat",
+        "D": "diakhiri tanda titik"
+      },
+      "answer": "B",
+      "explanation": "Buku menjelaskan bahwa kalimat perintah dapat berpola inversi, yaitu kalimat yang diawali predikat (P), lalu diikuti subjek (S)."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sulit",
+      "question": "Berikut langkah-langkah menanak nasi dengan penanak nasi listrik.<br>(1) Tekan tombol <i>cook</i>.<br>(2) Cuci beras sampai air bilasan jernih.<br>(3) Masukkan beras dan air secukupnya ke dalam panci penanak.<br>(4) Takar beras sesuai kebutuhan.<br>(5) Sambungkan kabel ke stopkontak.<br>Urutan yang tepat adalah ....",
+      "options": {
+        "A": "(4), (2), (3), (5), (1)",
+        "B": "(2), (4), (3), (1), (5)",
+        "C": "(4), (3), (2), (5), (1)",
+        "D": "(5), (4), (2), (3), (1)"
+      },
+      "answer": "A",
+      "explanation": "Beras ditakar dulu (4), dicuci (2), dimasukkan ke panci bersama air (3), lalu kabel disambungkan (5), dan terakhir tombol <i>cook</i> ditekan (1). Teks prosedur harus runtut agar hasilnya tepat."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "question": "Struktur teks prosedur menurut buku siswa adalah ....",
+      "options": {
+        "A": "pendahuluan, alat dan bahan, langkah-langkah, dan dapat ditutup dengan penutup",
+        "B": "orientasi, komplikasi, dan resolusi",
+        "C": "judul, teras berita, dan isi berita",
+        "D": "pernyataan umum, deretan penjelas, dan simpulan"
+      },
+      "answer": "A",
+      "explanation": "Struktur teks prosedur: pendahuluan, informasi alat dan bahan, langkah-langkah, serta dapat memiliki penutup yang mengulang ajakan. Judul–teras–isi adalah unsur teks berita."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sedang",
+      "question": "Kalimat berikut yang <b>tidak</b> umum ditemukan dalam teks prosedur adalah ....",
+      "options": {
+        "A": "Jemur pakaian di bawah sinar matahari agar tidak lembap.",
+        "B": "Rendam pakaian selama 30 menit.",
+        "C": "Sikat bagian yang kotor sampai bersih.",
+        "D": "Menjaga kebersihan kamar adalah hal yang penting."
+      },
+      "answer": "D",
+      "explanation": "Teks prosedur berisi kalimat perintah, ajakan, atau larangan. <i>Menjaga kebersihan kamar adalah hal yang penting</i> adalah kalimat pernyataan, bukan langkah yang harus dilakukan."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "question": "<i>Campurkan tepung dan gula dengan pengocok telur.</i><br>Bagian yang merupakan kata keterangan alat adalah ....",
+      "options": {
+        "A": "tepung dan gula",
+        "B": "campurkan",
+        "C": "dengan pengocok telur",
+        "D": "tepung"
+      },
+      "answer": "C",
+      "explanation": "Keterangan alat menyatakan alat yang dipakai untuk melakukan kegiatan, biasanya diawali <i>dengan</i> atau <i>menggunakan</i>: <i>dengan pengocok telur</i>."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Kamu akan menulis teks prosedur cara membuat layang-layang untuk adik-adik kelas 3 SD. Hal yang paling perlu kamu perhatikan adalah ....",
+      "options": {
+        "A": "memakai istilah teknis sebanyak mungkin agar terlihat ilmiah",
+        "B": "memilih sapaan dan kosakata yang sederhana, santun, dan menyenangkan bagi pembaca sasaran",
+        "C": "menghilangkan bagian alat dan bahan agar teks lebih singkat",
+        "D": "menulis langkah-langkah secara acak agar adik-adik berpikir"
+      },
+      "answer": "B",
+      "explanation": "Buku mengingatkan bahwa penulis perlu merencanakan siapa pembaca teks prosedur agar dapat memilih sapaan dan kosakata yang tepat, santun, dan menyenangkan."
+    }
+  ]
+}

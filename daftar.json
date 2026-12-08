@@ -1,6 +1,150 @@
 {
-  "generated": "2026-12-02T19:36:55",
+  "generated": "2026-12-08T17:19:34",
   "kuis": [
+    {
+      "title": "Bahasa Indonesia Kelas VII - Cerita Fiksi",
+      "topic": "Teks Naratif dan Cerita Fantasi: Alur, Tokoh, Majas Asosiasi, serta Kalimat Langsung dan Tak Langsung",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "02 Cerita Fiksi"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/02 Cerita Fiksi/soal.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Cerita Fiksi (Paket 2)",
+      "topic": "Teks Naratif dan Cerita Fantasi: Alur, Tokoh, Majas Asosiasi, serta Kalimat Langsung dan Tak Langsung",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "02 Cerita Fiksi"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/02 Cerita Fiksi/soal_paket_2.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Cerita Fiksi (Paket 3)",
+      "topic": "Teks Naratif dan Cerita Fantasi: Alur, Tokoh, Majas Asosiasi, serta Kalimat Langsung dan Tak Langsung",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "02 Cerita Fiksi"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/02 Cerita Fiksi/soal_paket_3.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Teks Prosedur",
+      "topic": "Ciri, Tujuan, Struktur, dan Unsur Kebahasaan Teks Prosedur",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "03 Teks Prosedur"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/03 Teks Prosedur/soal.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Teks Prosedur (Paket 2)",
+      "topic": "Ciri, Tujuan, Struktur, dan Unsur Kebahasaan Teks Prosedur",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "03 Teks Prosedur"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/03 Teks Prosedur/soal_paket_2.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Teks Prosedur (Paket 3)",
+      "topic": "Ciri, Tujuan, Struktur, dan Unsur Kebahasaan Teks Prosedur",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "03 Teks Prosedur"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/03 Teks Prosedur/soal_paket_3.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Teks Berita",
+      "topic": "Unsur Berita, ADIKSIMBA, Unsur Kebahasaan, Berita di Berbagai Media, dan Berita Hoaks",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "04 Teks Berita"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/04 Teks Berita/soal.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Teks Berita (Paket 2)",
+      "topic": "Unsur Berita, ADIKSIMBA, Unsur Kebahasaan, Berita di Berbagai Media, dan Berita Hoaks",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "04 Teks Berita"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/04 Teks Berita/soal_paket_2.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Teks Berita (Paket 3)",
+      "topic": "Unsur Berita, ADIKSIMBA, Unsur Kebahasaan, Berita di Berbagai Media, dan Berita Hoaks",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "04 Teks Berita"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/04 Teks Berita/soal_paket_3.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Surat Pribadi",
+      "topic": "Tujuan, Unsur, dan Kebahasaan Surat Pribadi: Kata Sapaan, Pronomina, Kata Baku, serta Fakta dan Opini",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "06 Surat Pribadi"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/06 Surat Pribadi/soal.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Surat Pribadi (Paket 2)",
+      "topic": "Tujuan, Unsur, dan Kebahasaan Surat Pribadi: Kata Sapaan, Pronomina, Kata Baku, serta Fakta dan Opini",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "06 Surat Pribadi"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/06 Surat Pribadi/soal_paket_2.json"
+    },
+    {
+      "title": "Bahasa Indonesia Kelas VII - Surat Pribadi (Paket 3)",
+      "topic": "Tujuan, Unsur, dan Kebahasaan Surat Pribadi: Kata Sapaan, Pronomina, Kata Baku, serta Fakta dan Opini",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "Bahasa Indonesia",
+      "topik": [
+        "06 Surat Pribadi"
+      ],
+      "path": "Kelas7/Bahasa Indonesia/06 Surat Pribadi/soal_paket_3.json"
+    },
     {
       "title": "IPA Kelas VII - Hakikat Ilmu Sains dan Metode Ilmiah",
       "topic": "Sains, Laboratorium, Metode Ilmiah, dan Pengukuran",

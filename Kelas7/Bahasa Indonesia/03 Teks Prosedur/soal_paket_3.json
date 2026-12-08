@@ -1,0 +1,299 @@
+{
+  "title": "Bahasa Indonesia Kelas VII - Teks Prosedur (Paket 3)",
+  "topic": "Ciri, Tujuan, Struktur, dan Unsur Kebahasaan Teks Prosedur",
+  "subtitle": "Latihan Mandiri 20 Soal",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
+  "total_questions": 20,
+  "passages": [
+    {
+      "id": "pr3a",
+      "title": "Pot Gantung dari Botol Bekas",
+      "text": [
+        "Botol plastik bekas sering menumpuk di rumah. Daripada mengotori lingkungan, mari kita ubah menjadi pot gantung yang cantik untuk tanaman hias!",
+        "<b>Alat dan bahan:</b> 1 botol plastik ukuran 1,5 liter, gunting, paku yang sudah dipanaskan, tali rafia sepanjang 1 meter, cat akrilik, kuas, tanah, dan bibit tanaman.",
+        "<b>Langkah-langkah:</b><br>(1) Cuci botol sampai bersih, lalu keringkan.<br>(2) Potong botol menjadi dua bagian dengan gunting. Gunakan bagian bawah botol.<br>(3) Buatlah tiga lubang kecil di dasar botol untuk saluran air.<br>(4) Buat pula dua lubang di sisi atas yang berhadapan, lalu ikatkan tali rafia.<br>(5) Hias botol dengan cat akrilik sesuai selera, kemudian biarkan kering.<br>(6) Isi botol dengan tanah dan tanam bibit tanaman.<br>(7) Mintalah bantuan orang dewasa ketika memanaskan paku.",
+        "Pot gantungmu sudah jadi. Selain menghias rumah, kalian juga ikut mengurangi sampah plastik. Ayo, coba buat!"
+      ]
+    },
+    {
+      "id": "pr3b",
+      "title": "Langkah Mencuci Tangan",
+      "text": [
+        "Tangan yang tampak bersih belum tentu bebas kuman. Mencuci tangan dengan benar hanya memerlukan waktu sekitar 20 detik.",
+        "(1) Basahi kedua tangan dengan air mengalir.<br>(2) Tuangkan sabun secukupnya ke telapak tangan.<br>(3) Gosok telapak, punggung tangan, sela-sela jari, dan ujung kuku secara bergantian.<br>(4) Bilas tangan dengan air mengalir sampai bersih.<br>(5) Keringkan tangan menggunakan tisu atau handuk bersih.",
+        "Biasakan mencuci tangan sebelum makan dan setelah menggunakan toilet, ya!"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "passage": "pr3a",
+      "question": "Bagian botol yang digunakan untuk membuat pot gantung adalah ....",
+      "options": {
+        "A": "seluruh botol tanpa dipotong",
+        "B": "bagian atas botol",
+        "C": "tutup botol",
+        "D": "bagian bawah botol"
+      },
+      "answer": "D",
+      "explanation": "Langkah (2) menyebutkan: <i>Gunakan bagian bawah botol.</i>"
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "passage": "pr3a",
+      "question": "Fungsi lubang di dasar botol menurut teks adalah ....",
+      "options": {
+        "A": "untuk menghias pot",
+        "B": "sebagai tempat mengikat tali",
+        "C": "agar botol lebih ringan",
+        "D": "sebagai saluran air"
+      },
+      "answer": "D",
+      "explanation": "Langkah (3): <i>Buatlah tiga lubang kecil di dasar botol untuk saluran air.</i> Kata <i>untuk</i> menandai keterangan tujuan."
+    },
+    {
+      "number": 3,
+      "difficulty": "Sedang",
+      "passage": "pr3a",
+      "question": "Kalimat <i>mari kita ubah menjadi pot gantung yang cantik</i> pada pendahuluan termasuk kalimat ....",
+      "options": {
+        "A": "ajakan",
+        "B": "larangan",
+        "C": "berita",
+        "D": "tanya"
+      },
+      "answer": "A",
+      "explanation": "Kata <i>mari</i> dan <i>kita</i> menandakan kalimat ajakan; penulis mengajak pembaca melakukan kegiatan bersama."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "passage": "pr3a",
+      "question": "Langkah (7) <i>Mintalah bantuan orang dewasa ketika memanaskan paku</i> sebaiknya diletakkan ....",
+      "options": {
+        "A": "setelah langkah (6), karena merupakan penutup",
+        "B": "sebelum langkah (3), karena paku panas dipakai untuk membuat lubang",
+        "C": "di bagian alat dan bahan",
+        "D": "di bagian penutup sebagai ajakan"
+      },
+      "answer": "B",
+      "explanation": "Paku panas dipakai untuk melubangi botol pada langkah (3) dan (4). Peringatan keselamatan lebih bermanfaat jika dibaca sebelum langkah itu dikerjakan. Teks prosedur harus runtut."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "passage": "pr3a",
+      "question": "Keterangan alat terdapat pada langkah ....",
+      "options": {
+        "A": "(3), yaitu <i>untuk saluran air</i>",
+        "B": "(1), yaitu <i>sampai bersih</i>",
+        "C": "(5), yaitu <i>sesuai selera</i>",
+        "D": "(2), yaitu <i>dengan gunting</i>"
+      },
+      "answer": "D",
+      "explanation": "Keterangan alat menyatakan alat yang dipakai: <i>dengan gunting</i>. <i>Sampai bersih</i> dan <i>sesuai selera</i> menyatakan cara, sedangkan <i>untuk saluran air</i> menyatakan tujuan."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sulit",
+      "passage": "pr3a",
+      "question": "Kalimat pada bagian penutup teks pot gantung menguatkan ajakan dengan cara ....",
+      "options": {
+        "A": "menyebutkan ulang semua bahan",
+        "B": "menyebutkan manfaat kegiatan bagi rumah dan lingkungan, lalu mengajak pembaca mencoba",
+        "C": "menjelaskan sejarah botol plastik",
+        "D": "melarang pembaca membeli pot baru"
+      },
+      "answer": "B",
+      "explanation": "Penutup menyebut dua manfaat (menghias rumah dan mengurangi sampah plastik) lalu diakhiri ajakan <i>Ayo, coba buat!</i> Cara ini meyakinkan pembaca bahwa kegiatan itu baik."
+    },
+    {
+      "number": 7,
+      "difficulty": "Mudah",
+      "passage": "pr3b",
+      "question": "Langkah yang dilakukan tepat setelah menuangkan sabun adalah ....",
+      "options": {
+        "A": "membasahi kedua tangan",
+        "B": "menggosok telapak, punggung tangan, sela-sela jari, dan ujung kuku",
+        "C": "membilas tangan dengan air mengalir",
+        "D": "mengeringkan tangan dengan tisu"
+      },
+      "answer": "B",
+      "explanation": "Setelah langkah (2) menuangkan sabun, langkah (3) adalah menggosok seluruh bagian tangan."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "passage": "pr3b",
+      "question": "Kata <i>secara bergantian</i> pada langkah (3) berfungsi sebagai keterangan ....",
+      "options": {
+        "A": "cara",
+        "B": "alat",
+        "C": "tujuan",
+        "D": "tempat"
+      },
+      "answer": "A",
+      "explanation": "<i>Secara bergantian</i> menjelaskan bagaimana tindakan menggosok dilakukan, sehingga termasuk keterangan cara."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "passage": "pr3b",
+      "question": "Jika teks mencuci tangan diubah menjadi infografik untuk ditempel di atas wastafel sekolah, perubahan yang paling tepat adalah ....",
+      "options": {
+        "A": "mengganti kalimat perintah dengan paragraf cerita panjang",
+        "B": "menghapus semua nomor langkah agar tampak rapi",
+        "C": "menyajikan setiap langkah dengan gambar bernomor disertai kalimat perintah yang singkat",
+        "D": "hanya menampilkan judul dan foto sabun"
+      },
+      "answer": "C",
+      "explanation": "Infografik menyajikan informasi dalam bentuk gambar. Agar tetap berupa teks prosedur, urutan langkah (nomor) dan kalimat perintah harus dipertahankan, ditulis singkat dan jelas."
+    },
+    {
+      "number": 10,
+      "difficulty": "Mudah",
+      "question": "Bagian teks prosedur yang memuat langkah-langkah dengan perincian cara, waktu, dan bahan disebut ....",
+      "options": {
+        "A": "penutup",
+        "B": "pendahuluan",
+        "C": "langkah-langkah",
+        "D": "alat dan bahan"
+      },
+      "answer": "C",
+      "explanation": "Buku menyebut bagian langkah-langkah berisi perincian cara, waktu, dan bahan untuk diikuti."
+    },
+    {
+      "number": 11,
+      "difficulty": "Mudah",
+      "question": "Penghilangan bagian tertentu yang sama dan sudah disebutkan pada kalimat sebelumnya disebut ....",
+      "options": {
+        "A": "penegasan",
+        "B": "inversi",
+        "C": "pengulangan",
+        "D": "pelesapan"
+      },
+      "answer": "D",
+      "explanation": "Definisi buku: pelesapan adalah penghilangan bagian tertentu yang sama dan sudah disebutkan pada kalimat sebelumnya. Umumnya terjadi pada kalimat majemuk rapatan."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Kalimat majemuk rapatan adalah ....",
+      "options": {
+        "A": "gabungan beberapa kalimat tunggal yang memiliki subjek, predikat, atau objek yang sama",
+        "B": "kalimat yang hanya memiliki satu klausa",
+        "C": "kalimat yang diawali predikat",
+        "D": "kalimat yang berisi kutipan langsung"
+      },
+      "answer": "A",
+      "explanation": "Buku menjelaskan bahwa pelesapan umumnya terjadi pada kalimat majemuk rapatan, yaitu gabungan beberapa kalimat tunggal yang memiliki subjek, predikat, atau objek yang sama."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Perhatikan kalimat-kalimat berikut.<br>(1) Bacalah petunjuk pemakaian sebelum menyalakan setrika.<br>(2) Setrika baru saja dibeli Ayah.<br>(3) Atur suhu sesuai jenis kain.<br>(4) Jangan meninggalkan setrika yang masih menyala.<br>Kalimat yang <b>tidak</b> sesuai dengan ciri teks prosedur adalah ....",
+      "options": {
+        "A": "(4)",
+        "B": "(1)",
+        "C": "(3)",
+        "D": "(2)"
+      },
+      "answer": "D",
+      "explanation": "Kalimat (2) hanya memberitahukan sesuatu, bukan perintah, ajakan, atau larangan. Kalimat (1) dan (3) adalah perintah, sedangkan (4) larangan."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "<i>Siram tanaman setiap pagi ... tanah tetap lembap.</i><br>Kata yang tepat untuk membentuk keterangan tujuan adalah ....",
+      "options": {
+        "A": "sampai",
+        "B": "dengan",
+        "C": "agar",
+        "D": "selama"
+      },
+      "answer": "C",
+      "explanation": "Keterangan tujuan biasanya memakai kata <i>untuk, supaya,</i> atau <i>agar</i>."
+    },
+    {
+      "number": 15,
+      "difficulty": "Mudah",
+      "question": "Kalimat <i>Potonglah sebuah papan menjadi tiga bagian.</i> termasuk ragam kalimat ....",
+      "options": {
+        "A": "larangan",
+        "B": "ajakan",
+        "C": "perintah",
+        "D": "tanya"
+      },
+      "answer": "C",
+      "explanation": "Kalimat itu menyuruh pembaca melakukan sesuatu dan memakai partikel <i>-lah</i>, ciri kalimat perintah. Tidak ada kata <i>ayo/mari</i> (ajakan) atau <i>jangan</i> (larangan)."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Dalam infografik, hal yang perlu diperhatikan agar pesan prosedur tersampaikan dengan jelas adalah ....",
+      "options": {
+        "A": "warna sebanyak mungkin walaupun tulisan sulit dibaca",
+        "B": "gambar mendukung informasi serta bentuk dan ukuran huruf mudah dibaca",
+        "C": "kalimat yang panjang tanpa gambar",
+        "D": "gambar yang tidak berhubungan dengan langkah"
+      },
+      "answer": "B",
+      "explanation": "Saat menilai infografik, buku meminta siswa memeriksa apakah gambar mendukung informasi, apakah bentuk dan ukuran huruf mendukung kejelasan, dan apakah kalimatnya jelas."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang <b>benar</b> tentang teks prosedur adalah ....",
+      "options": {
+        "A": "Teks prosedur adalah teks yang melukiskan suatu objek secara terperinci.",
+        "B": "Teks prosedur umumnya menggunakan kata penghubung seperti <i>kemudian, lalu,</i> dan <i>berikutnya</i>.",
+        "C": "Teks prosedur selalu berisi tokoh dan konflik.",
+        "D": "Teks prosedur tidak boleh berisi kalimat larangan."
+      },
+      "answer": "B",
+      "explanation": "Kata penghubung urutan memang lazim dalam teks prosedur. Teks yang melukiskan objek adalah teks deskripsi, tokoh dan konflik ada dalam cerita, dan teks prosedur dapat berisi larangan."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sedang",
+      "question": "Pada video tutorial memasak, kalimat <i>Sampai jumpa di episode berikutnya. Jangan lupa coba resepnya di rumah, ya!</i> berfungsi sebagai ....",
+      "options": {
+        "A": "penutup yang menguatkan ajakan dan berpamitan kepada pemirsa",
+        "B": "pendahuluan yang memperkenalkan bahan",
+        "C": "langkah-langkah memasak",
+        "D": "daftar alat yang diperlukan"
+      },
+      "answer": "A",
+      "explanation": "Buku mencatat bahwa video tutorial memerlukan kalimat penutup untuk menguatkan ajakan dan berpamitan kepada pemirsa dengan sapaan yang santun."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "<i>Cuci jagung sampai bersih. Setelah jagung dicuci bersih, olesi jagung dengan mentega. Setelah jagung diolesi mentega, bakar jagung di atas bara api.</i><br>Perbaikan yang paling efektif adalah ....",
+      "options": {
+        "A": "Cuci jagung sampai bersih, olesi dengan mentega, lalu bakar di atas bara api.",
+        "B": "Cuci jagung. Olesi jagung. Bakar jagung.",
+        "C": "Setelah jagung dicuci bersih dan jagung diolesi mentega, jagung dibakar.",
+        "D": "Jagung dicuci, jagung diolesi, dan jagung dibakar di atas bara api."
+      },
+      "answer": "A",
+      "explanation": "Dengan pelesapan, kata <i>jagung</i> dan anak kalimat <i>setelah ...</i> yang berulang dihilangkan. Keterangan penting (<i>sampai bersih, dengan mentega, di atas bara api</i>) tetap dipertahankan dan kalimat tetap berbentuk perintah."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Rina menulis teks prosedur membuat roti bakar. Pada bagian bahan ia menulis <i>roti, selai, mentega</i>. Saran perbaikan yang paling tepat adalah ....",
+      "options": {
+        "A": "menambahkan cerita tentang asal-usul roti",
+        "B": "menghapus bagian bahan karena sudah disebut dalam langkah",
+        "C": "menuliskan bahan dengan ukuran yang jelas, misalnya 4 lembar roti tawar dan 2 sendok makan selai",
+        "D": "mengganti daftar bahan dengan kalimat larangan"
+      },
+      "answer": "C",
+      "explanation": "Lembar periksa buku (Tabel 3.7) menuntut informasi alat dan bahan <i>dalam ukuran yang jelas</i>. Takaran membuat pembaca dapat menyiapkan bahan dengan tepat."
+    }
+  ]
+}
