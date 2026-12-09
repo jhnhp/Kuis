@@ -1,0 +1,787 @@
+{
+  "presentation": {
+    "title": "Persiapan AAS Ganjil IPA Biologi Kelas VII",
+    "subtitle": "Karakteristik dan Klasifikasi Makhluk Hidup serta Organisasi Kehidupan",
+    "target_audience": "Siswa SMP Kelas VII",
+    "language": "id-ID",
+    "estimated_slides": 21,
+    "estimated_duration_minutes": 80,
+    "design_theme": {
+      "style": "Modern educational, segar, infografis biologi bernuansa alam",
+      "primary_color": "#15803D",
+      "secondary_color": "#F59E0B",
+      "accent_color": "#0EA5E9",
+      "background_color": "#F7FDF9",
+      "text_color": "#1E293B",
+      "font_heading": "Poppins",
+      "font_body": "Inter",
+      "visual_guidelines": [
+        "Bagian Klasifikasi memakai penanda hijau daun, bagian Organisasi Kehidupan memakai penanda biru toska.",
+        "Gunakan ilustrasi vektor makhluk hidup dan sel yang akurat secara ilmiah, dengan label garis penunjuk.",
+        "Nama ilmiah selalu ditulis miring.",
+        "Batasi teks 3–5 poin per slide; contoh tambahan di catatan pembicara.",
+        "Diagram hierarki (takson, tingkatan organisasi) digambar sebagai piramida atau tangga bertingkat."
+      ]
+    },
+    "learning_objectives": [
+      "Mengidentifikasi ciri-ciri makhluk hidup dan membedakannya dengan benda tak hidup.",
+      "Menjelaskan tujuan dan dasar klasifikasi, urutan takson, serta aturan tata nama ilmiah.",
+      "Menggunakan kunci determinasi dikotom untuk mengidentifikasi makhluk hidup.",
+      "Membedakan ciri lima kingdom serta kelompok utama tumbuhan dan hewan.",
+      "Menjelaskan bagian-bagian sel hewan dan sel tumbuhan beserta fungsinya, serta cara mengamatinya dengan mikroskop.",
+      "Mengurutkan tingkatan organisasi kehidupan dari sel sampai organisme dan memberikan contohnya."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "title": "Persiapan AAS Ganjil IPA Biologi Kelas VII",
+        "type": "cover",
+        "main_points": [
+          "Karakteristik dan Klasifikasi Makhluk Hidup",
+          "Organisasi Kehidupan: sel, jaringan, organ, sistem organ",
+          "Asesmen Akhir Semester Ganjil 2026/2027"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Judul besar: \"Persiapan AAS Ganjil IPA Biologi\"; subjudul: \"Kelas VII · Semester Ganjil 2026/2027\""
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Dua label materi berbentuk pil: Klasifikasi Makhluk Hidup dan Organisasi Kehidupan"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi kaca pembesar yang memperlihatkan sel tumbuhan, dikelilingi daun, kupu-kupu, jamur, dan mikroskop"
+          },
+          {
+            "jenis": "Logo",
+            "isi": "Tempat logo Nalarin di pojok kanan bawah"
+          }
+        ],
+        "image_used": {
+          "description": "Ilustrasi kaca pembesar berisi sel tumbuhan dikelilingi berbagai makhluk hidup.",
+          "purpose": "Membuka sesi dan memperlihatkan dua bagian besar materi."
+        },
+        "visual_design": {
+          "layout": "Judul di setengah kiri; ilustrasi di setengah kanan; dua label materi di bawah judul.",
+          "style": "Latar hijau sangat muda dengan ornamen daun di sudut, judul tebal hijau tua."
+        },
+        "speaker_notes": "Sambut siswa. Jelaskan bahwa sesi ini mengulang materi Biologi AAS dan ditutup dengan kuis 40 soal.",
+        "prompt": "Buat slide 1 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Persiapan AAS Ganjil IPA Biologi Kelas VII\nPoin utama yang ditulis di slide:\n- Karakteristik dan Klasifikasi Makhluk Hidup\n- Organisasi Kehidupan: sel, jaringan, organ, sistem organ\n- Asesmen Akhir Semester Ganjil 2026/2027\nElemen yang perlu ditambahkan:\n- [Teks] Judul besar: \"Persiapan AAS Ganjil IPA Biologi\"; subjudul: \"Kelas VII · Semester Ganjil 2026/2027\"\n- [Teks] Dua label materi berbentuk pil: Klasifikasi Makhluk Hidup dan Organisasi Kehidupan\n- [Gambar] Ilustrasi kaca pembesar yang memperlihatkan sel tumbuhan, dikelilingi daun, kupu-kupu, jamur, dan mikroskop\n- [Logo] Tempat logo Nalarin di pojok kanan bawah\nVisual utama: Ilustrasi kaca pembesar berisi sel tumbuhan dikelilingi berbagai makhluk hidup. Tujuannya: Membuka sesi dan memperlihatkan dua bagian besar materi.\nTata letak: Judul di setengah kiri; ilustrasi di setengah kanan; dua label materi di bawah judul.\nRancangan visual: Latar hijau sangat muda dengan ornamen daun di sudut, judul tebal hijau tua. Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 2,
+        "title": "Peta Materi AAS Biologi",
+        "type": "agenda",
+        "main_points": [
+          "Bagian 1 – Ciri makhluk hidup, klasifikasi, takson, nama ilmiah, kunci determinasi, lima kingdom",
+          "Bagian 2 – Sel hewan dan tumbuhan, mikroskop, jaringan, organ, sistem organ, organisme",
+          "Praktikum terkait: pengamatan sel, prototipe sel, pembedahan mencit",
+          "Setelah materi: Kuis Latihan AAS Biologi (3 paket × 40 soal)"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram",
+            "isi": "Peta konsep dua cabang dari lingkaran pusat \"IPA Biologi Kelas VII\" dengan kata kunci subbab"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon daun untuk Bagian 1 dan ikon sel untuk Bagian 2; ikon mikroskop, model sel, dan pinset untuk praktikum"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Kotak jadwal: \"AAS IPA: Jumat, 11 Desember 2026, 07.30–09.00\""
+          }
+        ],
+        "image_used": {
+          "description": "Mind map dua cabang berwarna hijau dan toska.",
+          "purpose": "Memberi gambaran utuh materi."
+        },
+        "visual_design": {
+          "layout": "Peta konsep di tengah; kotak jadwal di bawah.",
+          "style": "Mind map dengan garis lengkung dan ikon bulat."
+        },
+        "speaker_notes": "Kaitkan materi dengan praktikum yang sudah dilakukan siswa semester ini.",
+        "prompt": "Buat slide 2 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Peta Materi AAS Biologi\nPoin utama yang ditulis di slide:\n- Bagian 1 – Ciri makhluk hidup, klasifikasi, takson, nama ilmiah, kunci determinasi, lima kingdom\n- Bagian 2 – Sel hewan dan tumbuhan, mikroskop, jaringan, organ, sistem organ, organisme\n- Praktikum terkait: pengamatan sel, prototipe sel, pembedahan mencit\n- Setelah materi: Kuis Latihan AAS Biologi (3 paket × 40 soal)\nElemen yang perlu ditambahkan:\n- [Diagram] Peta konsep dua cabang dari lingkaran pusat \"IPA Biologi Kelas VII\" dengan kata kunci subbab\n- [Ikon] Ikon daun untuk Bagian 1 dan ikon sel untuk Bagian 2; ikon mikroskop, model sel, dan pinset untuk praktikum\n- [Teks] Kotak jadwal: \"AAS IPA: Jumat, 11 Desember 2026, 07.30–09.00\"\nVisual utama: Mind map dua cabang berwarna hijau dan toska. Tujuannya: Memberi gambaran utuh materi.\nTata letak: Peta konsep di tengah; kotak jadwal di bawah.\nRancangan visual: Mind map dengan garis lengkung dan ikon bulat. Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 3,
+        "title": "Hidup atau Tidak Hidup?",
+        "type": "apersepsi",
+        "main_points": [
+          "Robot bisa bergerak, apakah ia hidup?",
+          "Mobil butuh bahan bakar dan mengeluarkan asap, apakah ia hidup?",
+          "Biji kering di dalam toples, apakah ia hidup?",
+          "Makhluk hidup harus memiliki SEMUA ciri kehidupan"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Tiga kartu bergambar: robot, mobil, biji kacang hijau; masing-masing dengan tanda tanya"
+          },
+          {
+            "jenis": "Elemen interaktif",
+            "isi": "Tombol tebak \"Hidup / Tidak hidup\" di bawah setiap kartu (animasi jawaban muncul saat diklik)"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Kesimpulan di bawah dalam kotak hijau"
+          }
+        ],
+        "image_used": {
+          "description": "Tiga kartu benda yang sering mengecoh: robot, mobil, dan biji.",
+          "purpose": "Memancing diskusi tentang ciri makhluk hidup."
+        },
+        "visual_design": {
+          "layout": "Tiga kartu berjajar horizontal; kotak kesimpulan di bawah.",
+          "style": "Kartu putih membulat dengan bayangan lembut."
+        },
+        "speaker_notes": "Biji kering sebenarnya hidup (dorman): jika disiram, ia tumbuh. Robot dan mobil tidak tumbuh dan tidak berkembang biak.",
+        "prompt": "Buat slide 3 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Hidup atau Tidak Hidup?\nPoin utama yang ditulis di slide:\n- Robot bisa bergerak, apakah ia hidup?\n- Mobil butuh bahan bakar dan mengeluarkan asap, apakah ia hidup?\n- Biji kering di dalam toples, apakah ia hidup?\n- Makhluk hidup harus memiliki SEMUA ciri kehidupan\nElemen yang perlu ditambahkan:\n- [Gambar] Tiga kartu bergambar: robot, mobil, biji kacang hijau; masing-masing dengan tanda tanya\n- [Elemen interaktif] Tombol tebak \"Hidup / Tidak hidup\" di bawah setiap kartu (animasi jawaban muncul saat diklik)\n- [Teks] Kesimpulan di bawah dalam kotak hijau\nVisual utama: Tiga kartu benda yang sering mengecoh: robot, mobil, dan biji. Tujuannya: Memancing diskusi tentang ciri makhluk hidup.\nTata letak: Tiga kartu berjajar horizontal; kotak kesimpulan di bawah.\nRancangan visual: Kartu putih membulat dengan bayangan lembut. Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 4,
+        "title": "Ciri-Ciri Makhluk Hidup",
+        "type": "concept",
+        "main_points": [
+          "Bernapas, bergerak, memerlukan makanan (nutrisi), mengeluarkan zat sisa (ekskresi)",
+          "Tumbuh (bertambah ukuran, tidak dapat kembali) dan berkembang (menuju dewasa, misalnya metamorfosis)",
+          "Peka terhadap rangsang (iritabilitas): bunga matahari menghadap cahaya, putri malu menutup daun",
+          "Berkembang biak (reproduksi) dan beradaptasi (punuk unta)"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram",
+            "isi": "Diagram roda dengan 8 jari-jari, setiap jari-jari satu ciri makhluk hidup lengkap dengan ikon"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Foto kecil contoh di setiap ciri: ikan berinsang, burung terbang, tumbuhan berfotosintesis, anak berkeringat, kecambah, kecebong-katak, bunga matahari, kucing dan anaknya"
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita \"BAGIAN 1 · KLASIFIKASI MAKHLUK HIDUP\""
+          }
+        ],
+        "image_used": {
+          "description": "Roda delapan ciri makhluk hidup dengan foto contoh.",
+          "purpose": "Siswa dapat mengenali ciri makhluk hidup dari suatu peristiwa."
+        },
+        "visual_design": {
+          "layout": "Roda ciri di tengah; foto contoh mengelilingi roda.",
+          "style": "Roda berwarna-warni lembut dengan ikon putih. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun)."
+        },
+        "speaker_notes": "Latih: \"Kucing melahirkan\" = ciri apa? \"Kecebong menjadi katak\" = ciri apa?",
+        "prompt": "Buat slide 4 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Ciri-Ciri Makhluk Hidup\nPoin utama yang ditulis di slide:\n- Bernapas, bergerak, memerlukan makanan (nutrisi), mengeluarkan zat sisa (ekskresi)\n- Tumbuh (bertambah ukuran, tidak dapat kembali) dan berkembang (menuju dewasa, misalnya metamorfosis)\n- Peka terhadap rangsang (iritabilitas): bunga matahari menghadap cahaya, putri malu menutup daun\n- Berkembang biak (reproduksi) dan beradaptasi (punuk unta)\nElemen yang perlu ditambahkan:\n- [Diagram] Diagram roda dengan 8 jari-jari, setiap jari-jari satu ciri makhluk hidup lengkap dengan ikon\n- [Gambar] Foto kecil contoh di setiap ciri: ikan berinsang, burung terbang, tumbuhan berfotosintesis, anak berkeringat, kecambah, kecebong-katak, bunga matahari, kucing dan anaknya\n- [Label] Pita \"BAGIAN 1 · KLASIFIKASI MAKHLUK HIDUP\"\nVisual utama: Roda delapan ciri makhluk hidup dengan foto contoh. Tujuannya: Siswa dapat mengenali ciri makhluk hidup dari suatu peristiwa.\nTata letak: Roda ciri di tengah; foto contoh mengelilingi roda.\nRancangan visual: Roda berwarna-warni lembut dengan ikon putih. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 5,
+        "title": "Mengapa Makhluk Hidup Diklasifikasikan?",
+        "type": "section_intro",
+        "main_points": [
+          "Tujuan: memudahkan mempelajari makhluk hidup yang sangat beragam",
+          "Dasar: persamaan dan perbedaan ciri (struktur tubuh, cara makan, cara berkembang biak)",
+          "Sistem alami berdasar struktur tubuh; sistem buatan berdasar kegunaan",
+          "Hasilnya: mengetahui hubungan kekerabatan antarmakhluk hidup"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi rak perpustakaan dengan buku yang dikelompokkan, sebagai analogi pengelompokan makhluk hidup"
+          },
+          {
+            "jenis": "Diagram",
+            "isi": "Kumpulan 8 gambar hewan acak di kiri, panah, lalu kelompok rapi di kanan (berkaki empat, bersayap, hidup di air)"
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita BAGIAN 1"
+          }
+        ],
+        "image_used": {
+          "description": "Analogi perpustakaan dan diagram pengelompokan hewan sebelum-sesudah.",
+          "purpose": "Memahami alasan perlunya klasifikasi."
+        },
+        "visual_design": {
+          "layout": "Diagram sebelum-sesudah di atas; poin teks di bawah; ilustrasi perpustakaan kecil di pojok.",
+          "style": "Ilustrasi flat ceria. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun)."
+        },
+        "speaker_notes": "Tanya: bagaimana kalau buku perpustakaan tidak dikelompokkan? Begitu juga makhluk hidup.",
+        "prompt": "Buat slide 5 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Mengapa Makhluk Hidup Diklasifikasikan?\nPoin utama yang ditulis di slide:\n- Tujuan: memudahkan mempelajari makhluk hidup yang sangat beragam\n- Dasar: persamaan dan perbedaan ciri (struktur tubuh, cara makan, cara berkembang biak)\n- Sistem alami berdasar struktur tubuh; sistem buatan berdasar kegunaan\n- Hasilnya: mengetahui hubungan kekerabatan antarmakhluk hidup\nElemen yang perlu ditambahkan:\n- [Gambar] Ilustrasi rak perpustakaan dengan buku yang dikelompokkan, sebagai analogi pengelompokan makhluk hidup\n- [Diagram] Kumpulan 8 gambar hewan acak di kiri, panah, lalu kelompok rapi di kanan (berkaki empat, bersayap, hidup di air)\n- [Label] Pita BAGIAN 1\nVisual utama: Analogi perpustakaan dan diagram pengelompokan hewan sebelum-sesudah. Tujuannya: Memahami alasan perlunya klasifikasi.\nTata letak: Diagram sebelum-sesudah di atas; poin teks di bawah; ilustrasi perpustakaan kecil di pojok.\nRancangan visual: Ilustrasi flat ceria. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 6,
+        "title": "Tingkatan Takson",
+        "type": "concept",
+        "main_points": [
+          "Kingdom → Filum/Divisio → Kelas → Ordo → Famili → Genus → Spesies",
+          "Nama Indonesia: kerajaan, filum/divisi, kelas, bangsa, suku, marga, jenis",
+          "Makin rendah takson: anggota makin sedikit, persamaan ciri makin banyak, kekerabatan makin dekat",
+          "Divisio dipakai untuk tumbuhan, filum untuk hewan"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram SVG",
+            "isi": "Piramida terbalik 7 tingkat dari Kingdom (paling lebar, atas) sampai Spesies (paling sempit, bawah), setiap tingkat berwarna gradasi hijau"
+          },
+          {
+            "jenis": "Panah",
+            "isi": "Panah di samping piramida: ke bawah = \"persamaan ciri bertambah\", ke atas = \"jumlah anggota bertambah\""
+          },
+          {
+            "jenis": "Contoh",
+            "isi": "Kolom contoh klasifikasi kucing di sebelah kanan: Animalia – Chordata – Mamalia – Karnivora – Felidae – Felis – Felis catus"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Jembatan keledai: \"Kita Fikir Kelas Orang Fisika Gampang Saja\""
+          }
+        ],
+        "image_used": {
+          "description": "Piramida takson terbalik dengan contoh klasifikasi kucing.",
+          "purpose": "Siswa dapat mengurutkan takson dan memahami arti tingkatan."
+        },
+        "visual_design": {
+          "layout": "Piramida di kiri; contoh kucing dan jembatan keledai di kanan.",
+          "style": "Piramida bergradasi hijau tua ke hijau muda. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun)."
+        },
+        "speaker_notes": "Pakai jembatan keledai untuk menghafal urutan. Tanyakan takson di bawah ordo dan takson terendah.",
+        "prompt": "Buat slide 6 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Tingkatan Takson\nPoin utama yang ditulis di slide:\n- Kingdom → Filum/Divisio → Kelas → Ordo → Famili → Genus → Spesies\n- Nama Indonesia: kerajaan, filum/divisi, kelas, bangsa, suku, marga, jenis\n- Makin rendah takson: anggota makin sedikit, persamaan ciri makin banyak, kekerabatan makin dekat\n- Divisio dipakai untuk tumbuhan, filum untuk hewan\nElemen yang perlu ditambahkan:\n- [Diagram SVG] Piramida terbalik 7 tingkat dari Kingdom (paling lebar, atas) sampai Spesies (paling sempit, bawah), setiap tingkat berwarna gradasi hijau\n- [Panah] Panah di samping piramida: ke bawah = \"persamaan ciri bertambah\", ke atas = \"jumlah anggota bertambah\"\n- [Contoh] Kolom contoh klasifikasi kucing di sebelah kanan: Animalia – Chordata – Mamalia – Karnivora – Felidae – Felis – Felis catus\n- [Teks] Jembatan keledai: \"Kita Fikir Kelas Orang Fisika Gampang Saja\"\nVisual utama: Piramida takson terbalik dengan contoh klasifikasi kucing. Tujuannya: Siswa dapat mengurutkan takson dan memahami arti tingkatan.\nTata letak: Piramida di kiri; contoh kucing dan jembatan keledai di kanan.\nRancangan visual: Piramida bergradasi hijau tua ke hijau muda. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 7,
+        "title": "Tata Nama Ilmiah (Binomial Nomenklatur)",
+        "type": "rules",
+        "main_points": [
+          "Diperkenalkan oleh Carolus Linnaeus (Bapak Taksonomi)",
+          "Terdiri atas dua kata: nama genus + penunjuk spesies",
+          "Huruf pertama kata pertama kapital, kata kedua huruf kecil semua",
+          "Dicetak miring atau digarisbawahi terpisah jika ditulis tangan"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks besar",
+            "isi": "Contoh nama ilmiah raksasa: Oryza sativa dengan label panah \"Genus\" ke Oryza dan \"Penunjuk spesies\" ke sativa"
+          },
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel tiga contoh: padi Oryza sativa, mangga Mangifera indica, jagung Zea mays"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak benar-salah: ✔ Felis catus | ✘ Felis Catus | ✘ felis catus"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Potret ilustrasi Carolus Linnaeus berukuran kecil"
+          }
+        ],
+        "image_used": {
+          "description": "Contoh nama ilmiah besar dengan anotasi, tabel contoh, dan kotak benar-salah.",
+          "purpose": "Siswa dapat menulis dan membaca nama ilmiah dengan benar."
+        },
+        "visual_design": {
+          "layout": "Contoh besar di atas tengah; tabel contoh kiri bawah; kotak benar-salah kanan bawah.",
+          "style": "Tipografi kontras dengan huruf miring yang jelas. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun)."
+        },
+        "speaker_notes": "Minta siswa menulis nama ilmiah kucing di buku dan saling mengoreksi.",
+        "prompt": "Buat slide 7 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Tata Nama Ilmiah (Binomial Nomenklatur)\nPoin utama yang ditulis di slide:\n- Diperkenalkan oleh Carolus Linnaeus (Bapak Taksonomi)\n- Terdiri atas dua kata: nama genus + penunjuk spesies\n- Huruf pertama kata pertama kapital, kata kedua huruf kecil semua\n- Dicetak miring atau digarisbawahi terpisah jika ditulis tangan\nElemen yang perlu ditambahkan:\n- [Teks besar] Contoh nama ilmiah raksasa: Oryza sativa dengan label panah \"Genus\" ke Oryza dan \"Penunjuk spesies\" ke sativa\n- [Tabel] Tabel tiga contoh: padi Oryza sativa, mangga Mangifera indica, jagung Zea mays\n- [Kotak] Kotak benar-salah: ✔ Felis catus | ✘ Felis Catus | ✘ felis catus\n- [Gambar] Potret ilustrasi Carolus Linnaeus berukuran kecil\nVisual utama: Contoh nama ilmiah besar dengan anotasi, tabel contoh, dan kotak benar-salah. Tujuannya: Siswa dapat menulis dan membaca nama ilmiah dengan benar.\nTata letak: Contoh besar di atas tengah; tabel contoh kiri bawah; kotak benar-salah kanan bawah.\nRancangan visual: Tipografi kontras dengan huruf miring yang jelas. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 8,
+        "title": "Kunci Determinasi Dikotom",
+        "type": "example",
+        "main_points": [
+          "Setiap nomor berisi dua ciri yang berlawanan (a dan b)",
+          "Pilih ciri yang sesuai, ikuti nomor berikutnya sampai menemukan nama",
+          "Contoh: kucing → 1a (bertulang belakang) – 2b (paru-paru) – 3b (berambut)",
+          "Kode jawaban ditulis berurutan, misalnya 1a – 2b – 3b"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Kunci determinasi hewan 3 nomor: 1a bertulang belakang → 2; 1b tidak → cacing tanah; 2a insang → ikan mas; 2b paru-paru → 3; 3a bulu → burung merpati; 3b rambut → kucing"
+          },
+          {
+            "jenis": "Diagram SVG",
+            "isi": "Diagram pohon bercabang dua dari kunci di atas dengan gambar hewan di ujung cabang; jalur kucing disorot oranye"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak latihan: \"Kode 1a – 2a adalah ...?\""
+          }
+        ],
+        "image_used": {
+          "description": "Kunci determinasi dalam bentuk teks dan pohon bercabang dengan jalur kucing disorot.",
+          "purpose": "Melatih siswa membaca kunci determinasi."
+        },
+        "visual_design": {
+          "layout": "Teks kunci di kiri; pohon bercabang di kanan; kotak latihan di bawah.",
+          "style": "Diagram pohon dengan garis hijau dan sorotan jalur oranye. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun)."
+        },
+        "speaker_notes": "Lanjutkan dengan kunci tumbuhan (biji/spora, terbuka/tertutup, paku/lumut) yang juga sering keluar di soal.",
+        "prompt": "Buat slide 8 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kunci Determinasi Dikotom\nPoin utama yang ditulis di slide:\n- Setiap nomor berisi dua ciri yang berlawanan (a dan b)\n- Pilih ciri yang sesuai, ikuti nomor berikutnya sampai menemukan nama\n- Contoh: kucing → 1a (bertulang belakang) – 2b (paru-paru) – 3b (berambut)\n- Kode jawaban ditulis berurutan, misalnya 1a – 2b – 3b\nElemen yang perlu ditambahkan:\n- [Teks] Kunci determinasi hewan 3 nomor: 1a bertulang belakang → 2; 1b tidak → cacing tanah; 2a insang → ikan mas; 2b paru-paru → 3; 3a bulu → burung merpati; 3b rambut → kucing\n- [Diagram SVG] Diagram pohon bercabang dua dari kunci di atas dengan gambar hewan di ujung cabang; jalur kucing disorot oranye\n- [Kotak] Kotak latihan: \"Kode 1a – 2a adalah ...?\"\nVisual utama: Kunci determinasi dalam bentuk teks dan pohon bercabang dengan jalur kucing disorot. Tujuannya: Melatih siswa membaca kunci determinasi.\nTata letak: Teks kunci di kiri; pohon bercabang di kanan; kotak latihan di bawah.\nRancangan visual: Diagram pohon dengan garis hijau dan sorotan jalur oranye. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 9,
+        "title": "Sistem Lima Kingdom",
+        "type": "concept",
+        "main_points": [
+          "Monera: prokariotik, bersel satu (bakteri, ganggang hijau-biru)",
+          "Protista: eukariotik, umumnya bersel satu (Amoeba, Paramecium, Euglena)",
+          "Fungi: dinding sel kitin, heterotrof, berspora (jamur tiram, Rhizopus tempe)",
+          "Plantae: berklorofil, autotrof; Animalia: heterotrof, tanpa dinding sel",
+          "Virus tidak termasuk lima kingdom karena tidak bersel"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram",
+            "isi": "Lima kartu kingdom berjajar, masing-masing dengan gambar contoh, warna berbeda, dan tiga ciri kunci"
+          },
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel mini ciri pembeda: prokariotik/eukariotik, uniseluler/multiseluler, autotrof/heterotrof, dinding sel"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi virus kecil di pojok dengan catatan \"bukan anggota lima kingdom\""
+          }
+        ],
+        "image_used": {
+          "description": "Lima kartu kingdom dengan contoh organisme dan tabel ciri pembeda.",
+          "purpose": "Siswa dapat menentukan kingdom dari ciri-ciri organisme."
+        },
+        "visual_design": {
+          "layout": "Lima kartu berjajar di atas; tabel ciri pembeda di bawah; catatan virus di pojok kanan bawah.",
+          "style": "Kartu berwarna pastel berbeda untuk tiap kingdom. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun)."
+        },
+        "speaker_notes": "Latih dengan teka-teki: \"eukariotik, bersel satu, berklorofil, berflagel\" → Protista (Euglena).",
+        "prompt": "Buat slide 9 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Sistem Lima Kingdom\nPoin utama yang ditulis di slide:\n- Monera: prokariotik, bersel satu (bakteri, ganggang hijau-biru)\n- Protista: eukariotik, umumnya bersel satu (Amoeba, Paramecium, Euglena)\n- Fungi: dinding sel kitin, heterotrof, berspora (jamur tiram, Rhizopus tempe)\n- Plantae: berklorofil, autotrof; Animalia: heterotrof, tanpa dinding sel\n- Virus tidak termasuk lima kingdom karena tidak bersel\nElemen yang perlu ditambahkan:\n- [Diagram] Lima kartu kingdom berjajar, masing-masing dengan gambar contoh, warna berbeda, dan tiga ciri kunci\n- [Tabel] Tabel mini ciri pembeda: prokariotik/eukariotik, uniseluler/multiseluler, autotrof/heterotrof, dinding sel\n- [Gambar] Ilustrasi virus kecil di pojok dengan catatan \"bukan anggota lima kingdom\"\nVisual utama: Lima kartu kingdom dengan contoh organisme dan tabel ciri pembeda. Tujuannya: Siswa dapat menentukan kingdom dari ciri-ciri organisme.\nTata letak: Lima kartu berjajar di atas; tabel ciri pembeda di bawah; catatan virus di pojok kanan bawah.\nRancangan visual: Kartu berwarna pastel berbeda untuk tiap kingdom. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 10,
+        "title": "Kelompok Tumbuhan dan Hewan",
+        "type": "comparison",
+        "main_points": [
+          "Tumbuhan: lumut (rizoid, belum berakar sejati), paku (spora, sorus), berbiji terbuka (melinjo, pinus), berbiji tertutup (mangga, padi)",
+          "Vertebrata: ikan (insang, sisik), amfibi (dua alam), reptil (bersisik kering), burung (bulu), mamalia (menyusui, rambut)",
+          "Invertebrata: cacing, siput, Arthropoda berkaki beruas (serangga, laba-laba, udang)",
+          "Kelelawar dan paus termasuk mamalia"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram",
+            "isi": "Dua diagram pohon berdampingan: PLANTAE (4 cabang) dan ANIMALIA (vertebrata 5 kelas, invertebrata)"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ikon contoh di setiap cabang: lumut, paku, melinjo, mangga, ikan, katak, kadal, burung, kucing, kupu-kupu"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak \"Awas jebakan!\": kelelawar dan paus = mamalia"
+          }
+        ],
+        "image_used": {
+          "description": "Dua diagram pohon pengelompokan tumbuhan dan hewan dengan ikon contoh.",
+          "purpose": "Siswa dapat mengelompokkan tumbuhan dan hewan berdasarkan cirinya."
+        },
+        "visual_design": {
+          "layout": "Pohon Plantae di kiri, pohon Animalia di kanan, kotak jebakan di bawah tengah.",
+          "style": "Ikon flat berwarna dengan garis cabang hijau. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun)."
+        },
+        "speaker_notes": "Ajak siswa menjelaskan mengapa kelelawar bukan burung.",
+        "prompt": "Buat slide 10 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kelompok Tumbuhan dan Hewan\nPoin utama yang ditulis di slide:\n- Tumbuhan: lumut (rizoid, belum berakar sejati), paku (spora, sorus), berbiji terbuka (melinjo, pinus), berbiji tertutup (mangga, padi)\n- Vertebrata: ikan (insang, sisik), amfibi (dua alam), reptil (bersisik kering), burung (bulu), mamalia (menyusui, rambut)\n- Invertebrata: cacing, siput, Arthropoda berkaki beruas (serangga, laba-laba, udang)\n- Kelelawar dan paus termasuk mamalia\nElemen yang perlu ditambahkan:\n- [Diagram] Dua diagram pohon berdampingan: PLANTAE (4 cabang) dan ANIMALIA (vertebrata 5 kelas, invertebrata)\n- [Gambar] Ikon contoh di setiap cabang: lumut, paku, melinjo, mangga, ikan, katak, kadal, burung, kucing, kupu-kupu\n- [Kotak] Kotak \"Awas jebakan!\": kelelawar dan paus = mamalia\nVisual utama: Dua diagram pohon pengelompokan tumbuhan dan hewan dengan ikon contoh. Tujuannya: Siswa dapat mengelompokkan tumbuhan dan hewan berdasarkan cirinya.\nTata letak: Pohon Plantae di kiri, pohon Animalia di kanan, kotak jebakan di bawah tengah.\nRancangan visual: Ikon flat berwarna dengan garis cabang hijau. Warna penanda bagian Klasifikasi Makhluk Hidup (hijau daun). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 11,
+        "title": "Sel: Satuan Terkecil Kehidupan",
+        "type": "section_intro",
+        "main_points": [
+          "Sel adalah satuan struktural dan fungsional terkecil makhluk hidup",
+          "Istilah sel pertama dipakai Robert Hooke (1665) saat mengamati gabus",
+          "Organisme uniseluler (satu sel: Amoeba) dan multiseluler (banyak sel: manusia)",
+          "Pada organisme multiseluler sel-sel memiliki tugas khusus (spesialisasi)"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi mikroskop kuno Robert Hooke dan gambar sel gabus seperti sarang lebah"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Perbandingan Amoeba (satu sel) dan siluet manusia berisi aneka sel (otot, saraf, darah)"
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita \"BAGIAN 2 · ORGANISASI KEHIDUPAN\""
+          }
+        ],
+        "image_used": {
+          "description": "Ilustrasi sel gabus Robert Hooke dan perbandingan organisme uniseluler-multiseluler.",
+          "purpose": "Memperkenalkan konsep sel."
+        },
+        "visual_design": {
+          "layout": "Ilustrasi Hooke di kiri; perbandingan uniseluler-multiseluler di kanan.",
+          "style": "Ilustrasi bergaya buku sains vintage berpadu flat modern. Warna penanda bagian Organisasi Kehidupan (biru toska)."
+        },
+        "speaker_notes": "Tanyakan: berapa sel yang menyusun tubuh Amoeba? Berapa pada tubuh manusia? (triliunan).",
+        "prompt": "Buat slide 11 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Sel: Satuan Terkecil Kehidupan\nPoin utama yang ditulis di slide:\n- Sel adalah satuan struktural dan fungsional terkecil makhluk hidup\n- Istilah sel pertama dipakai Robert Hooke (1665) saat mengamati gabus\n- Organisme uniseluler (satu sel: Amoeba) dan multiseluler (banyak sel: manusia)\n- Pada organisme multiseluler sel-sel memiliki tugas khusus (spesialisasi)\nElemen yang perlu ditambahkan:\n- [Gambar] Ilustrasi mikroskop kuno Robert Hooke dan gambar sel gabus seperti sarang lebah\n- [Gambar] Perbandingan Amoeba (satu sel) dan siluet manusia berisi aneka sel (otot, saraf, darah)\n- [Label] Pita \"BAGIAN 2 · ORGANISASI KEHIDUPAN\"\nVisual utama: Ilustrasi sel gabus Robert Hooke dan perbandingan organisme uniseluler-multiseluler. Tujuannya: Memperkenalkan konsep sel.\nTata letak: Ilustrasi Hooke di kiri; perbandingan uniseluler-multiseluler di kanan.\nRancangan visual: Ilustrasi bergaya buku sains vintage berpadu flat modern. Warna penanda bagian Organisasi Kehidupan (biru toska). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 12,
+        "title": "Mikroskop dan Pengamatan Sel",
+        "type": "rules",
+        "main_points": [
+          "Bagian optik: lensa okuler (dekat mata), lensa objektif (dekat preparat), cermin/lampu",
+          "Bagian mekanik: meja benda, revolver, sekrup kasar (mencari bayangan), sekrup halus (mempertajam)",
+          "Perbesaran total = okuler × objektif (10× × 40× = 400 kali)",
+          "Preparat bawang ditetesi iodin dan epitel pipi ditetesi metilen biru; sayatan harus tipis"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi mikroskop cahaya berlabel lengkap dengan garis penunjuk"
+          },
+          {
+            "jenis": "Kotak rumus",
+            "isi": "Perbesaran total = okuler × objektif; ukuran asli = ukuran bayangan : perbesaran"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Dua lingkaran pandang mikroskop: sel bawang merah (kotak-kotak teratur) dan sel epitel pipi (tidak beraturan, inti biru)"
+          }
+        ],
+        "image_used": {
+          "description": "Mikroskop berlabel dan dua lingkaran pandang hasil pengamatan sel.",
+          "purpose": "Siswa memahami bagian mikroskop, cara menghitung perbesaran, dan hasil praktikum sel."
+        },
+        "visual_design": {
+          "layout": "Mikroskop berlabel di kiri; kotak rumus di kanan atas; dua lingkaran pandang di kanan bawah.",
+          "style": "Ilustrasi teknis dengan label rapi. Warna penanda bagian Organisasi Kehidupan (biru toska)."
+        },
+        "speaker_notes": "Hubungkan dengan praktikum pengamatan sel tumbuhan dan hewan yang sudah dilakukan.",
+        "prompt": "Buat slide 12 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Mikroskop dan Pengamatan Sel\nPoin utama yang ditulis di slide:\n- Bagian optik: lensa okuler (dekat mata), lensa objektif (dekat preparat), cermin/lampu\n- Bagian mekanik: meja benda, revolver, sekrup kasar (mencari bayangan), sekrup halus (mempertajam)\n- Perbesaran total = okuler × objektif (10× × 40× = 400 kali)\n- Preparat bawang ditetesi iodin dan epitel pipi ditetesi metilen biru; sayatan harus tipis\nElemen yang perlu ditambahkan:\n- [Gambar] Ilustrasi mikroskop cahaya berlabel lengkap dengan garis penunjuk\n- [Kotak rumus] Perbesaran total = okuler × objektif; ukuran asli = ukuran bayangan : perbesaran\n- [Gambar] Dua lingkaran pandang mikroskop: sel bawang merah (kotak-kotak teratur) dan sel epitel pipi (tidak beraturan, inti biru)\nVisual utama: Mikroskop berlabel dan dua lingkaran pandang hasil pengamatan sel. Tujuannya: Siswa memahami bagian mikroskop, cara menghitung perbesaran, dan hasil praktikum sel.\nTata letak: Mikroskop berlabel di kiri; kotak rumus di kanan atas; dua lingkaran pandang di kanan bawah.\nRancangan visual: Ilustrasi teknis dengan label rapi. Warna penanda bagian Organisasi Kehidupan (biru toska). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 13,
+        "title": "Organel Sel dan Fungsinya",
+        "type": "concept",
+        "main_points": [
+          "Membran sel: mengatur keluar masuk zat; sitoplasma: cairan tempat organel",
+          "Nukleus: pengatur kegiatan sel dan penyimpan materi genetik",
+          "Mitokondria: respirasi sel, penghasil energi; ribosom: sintesis protein; lisosom: pencernaan sel",
+          "Kloroplas: fotosintesis; vakuola: menyimpan air dan zat, menjaga turgor; dinding sel: bentuk tetap"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi sel tumbuhan potongan 3D dengan organel berwarna dan berlabel nomor"
+          },
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel 2 kolom (Organel | Fungsi) dengan 9 baris sesuai nomor di gambar"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon analogi kecil: nukleus = otak/kepala sekolah, mitokondria = pembangkit listrik, ribosom = pabrik"
+          }
+        ],
+        "image_used": {
+          "description": "Sel tumbuhan 3D berlabel nomor dengan tabel fungsi organel.",
+          "purpose": "Siswa mengetahui fungsi setiap organel."
+        },
+        "visual_design": {
+          "layout": "Gambar sel di kiri (55%); tabel fungsi di kanan (45%).",
+          "style": "Organel dengan warna khas yang konsisten di semua slide. Warna penanda bagian Organisasi Kehidupan (biru toska)."
+        },
+        "speaker_notes": "Gunakan analogi sekolah/kota agar fungsi organel mudah diingat.",
+        "prompt": "Buat slide 13 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Organel Sel dan Fungsinya\nPoin utama yang ditulis di slide:\n- Membran sel: mengatur keluar masuk zat; sitoplasma: cairan tempat organel\n- Nukleus: pengatur kegiatan sel dan penyimpan materi genetik\n- Mitokondria: respirasi sel, penghasil energi; ribosom: sintesis protein; lisosom: pencernaan sel\n- Kloroplas: fotosintesis; vakuola: menyimpan air dan zat, menjaga turgor; dinding sel: bentuk tetap\nElemen yang perlu ditambahkan:\n- [Gambar] Ilustrasi sel tumbuhan potongan 3D dengan organel berwarna dan berlabel nomor\n- [Tabel] Tabel 2 kolom (Organel | Fungsi) dengan 9 baris sesuai nomor di gambar\n- [Ikon] Ikon analogi kecil: nukleus = otak/kepala sekolah, mitokondria = pembangkit listrik, ribosom = pabrik\nVisual utama: Sel tumbuhan 3D berlabel nomor dengan tabel fungsi organel. Tujuannya: Siswa mengetahui fungsi setiap organel.\nTata letak: Gambar sel di kiri (55%); tabel fungsi di kanan (45%).\nRancangan visual: Organel dengan warna khas yang konsisten di semua slide. Warna penanda bagian Organisasi Kehidupan (biru toska). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 14,
+        "title": "Sel Hewan vs Sel Tumbuhan",
+        "type": "comparison",
+        "main_points": [
+          "Hanya sel tumbuhan: dinding sel, kloroplas, vakuola besar",
+          "Hanya sel hewan: sentriol, lisosom (umumnya), vakuola kecil",
+          "Dimiliki keduanya: membran sel, sitoplasma, nukleus, mitokondria, ribosom",
+          "Bentuk: sel tumbuhan tetap (kotak), sel hewan tidak tetap (bulat)"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi sel hewan (kiri) dan sel tumbuhan (kanan) berdampingan, organel pembeda diberi lingkaran oranye"
+          },
+          {
+            "jenis": "Diagram",
+            "isi": "Diagram Venn di bawah: lingkaran hewan, lingkaran tumbuhan, irisan berisi organel yang sama"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Tips praktikum prototipe sel: model sel hewan TIDAK punya dinding sel dan kloroplas"
+          }
+        ],
+        "image_used": {
+          "description": "Dua ilustrasi sel berdampingan dengan diagram Venn perbandingan.",
+          "purpose": "Siswa dapat membedakan sel hewan dan sel tumbuhan."
+        },
+        "visual_design": {
+          "layout": "Dua sel di setengah atas; diagram Venn dan kotak tips di setengah bawah.",
+          "style": "Perbandingan berhadapan dengan sorotan oranye pada pembeda. Warna penanda bagian Organisasi Kehidupan (biru toska)."
+        },
+        "speaker_notes": "Tanyakan: mengapa sel akar bawang tidak memiliki kloroplas? (tidak terkena cahaya).",
+        "prompt": "Buat slide 14 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Sel Hewan vs Sel Tumbuhan\nPoin utama yang ditulis di slide:\n- Hanya sel tumbuhan: dinding sel, kloroplas, vakuola besar\n- Hanya sel hewan: sentriol, lisosom (umumnya), vakuola kecil\n- Dimiliki keduanya: membran sel, sitoplasma, nukleus, mitokondria, ribosom\n- Bentuk: sel tumbuhan tetap (kotak), sel hewan tidak tetap (bulat)\nElemen yang perlu ditambahkan:\n- [Gambar] Ilustrasi sel hewan (kiri) dan sel tumbuhan (kanan) berdampingan, organel pembeda diberi lingkaran oranye\n- [Diagram] Diagram Venn di bawah: lingkaran hewan, lingkaran tumbuhan, irisan berisi organel yang sama\n- [Kotak] Tips praktikum prototipe sel: model sel hewan TIDAK punya dinding sel dan kloroplas\nVisual utama: Dua ilustrasi sel berdampingan dengan diagram Venn perbandingan. Tujuannya: Siswa dapat membedakan sel hewan dan sel tumbuhan.\nTata letak: Dua sel di setengah atas; diagram Venn dan kotak tips di setengah bawah.\nRancangan visual: Perbandingan berhadapan dengan sorotan oranye pada pembeda. Warna penanda bagian Organisasi Kehidupan (biru toska). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 15,
+        "title": "Jaringan pada Hewan dan Tumbuhan",
+        "type": "concept",
+        "main_points": [
+          "Jaringan: kumpulan sel yang bentuk dan fungsinya sama",
+          "Hewan: epitel (pelapis), otot (gerak), saraf (menghantar rangsang), ikat (darah, tulang)",
+          "Tumbuhan: epidermis (pelindung), meristem (membelah), parenkim (pengisi), xilem (air dan mineral naik), floem (hasil fotosintesis)"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Empat ilustrasi mikroskopis jaringan hewan di kiri: epitel, otot, saraf, darah"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Penampang melintang batang/daun berlabel epidermis, xilem, floem, parenkim di kanan; panah biru (air, xilem) naik dan panah oranye (makanan, floem) turun"
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita BAGIAN 2"
+          }
+        ],
+        "image_used": {
+          "description": "Ilustrasi jaringan hewan dan penampang jaringan tumbuhan dengan panah transport.",
+          "purpose": "Siswa dapat menyebutkan jenis jaringan dan fungsinya."
+        },
+        "visual_design": {
+          "layout": "Jaringan hewan dalam kisi 2 × 2 di kiri; penampang tumbuhan di kanan.",
+          "style": "Gaya ilustrasi preparat mikroskop dengan warna pewarnaan. Warna penanda bagian Organisasi Kehidupan (biru toska)."
+        },
+        "speaker_notes": "Jebakan soal: darah termasuk jaringan ikat; xilem mengangkut air, floem mengangkut makanan.",
+        "prompt": "Buat slide 15 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Jaringan pada Hewan dan Tumbuhan\nPoin utama yang ditulis di slide:\n- Jaringan: kumpulan sel yang bentuk dan fungsinya sama\n- Hewan: epitel (pelapis), otot (gerak), saraf (menghantar rangsang), ikat (darah, tulang)\n- Tumbuhan: epidermis (pelindung), meristem (membelah), parenkim (pengisi), xilem (air dan mineral naik), floem (hasil fotosintesis)\nElemen yang perlu ditambahkan:\n- [Gambar] Empat ilustrasi mikroskopis jaringan hewan di kiri: epitel, otot, saraf, darah\n- [Gambar] Penampang melintang batang/daun berlabel epidermis, xilem, floem, parenkim di kanan; panah biru (air, xilem) naik dan panah oranye (makanan, floem) turun\n- [Label] Pita BAGIAN 2\nVisual utama: Ilustrasi jaringan hewan dan penampang jaringan tumbuhan dengan panah transport. Tujuannya: Siswa dapat menyebutkan jenis jaringan dan fungsinya.\nTata letak: Jaringan hewan dalam kisi 2 × 2 di kiri; penampang tumbuhan di kanan.\nRancangan visual: Gaya ilustrasi preparat mikroskop dengan warna pewarnaan. Warna penanda bagian Organisasi Kehidupan (biru toska). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 16,
+        "title": "Organ dan Sistem Organ: Belajar dari Pembedahan Mencit",
+        "type": "example",
+        "main_points": [
+          "Organ: tersusun atas beberapa jaringan, misalnya jantung, lambung, hati, paru-paru, daun, akar",
+          "Rongga dada: jantung dan paru-paru; rongga perut: lambung, hati, usus, ginjal",
+          "Sistem organ: pencernaan (mulut, lambung, usus), pernapasan (paru-paru), peredaran darah (jantung, pembuluh, darah), saraf (otak, sumsum tulang belakang)"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi skematis (tidak realistis/tidak berdarah) organ dalam mencit berlabel dengan garis diafragma pemisah rongga dada dan perut"
+          },
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel pasangan Organ → Sistem Organ berwarna sesuai sistem"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon sistem: lambung, paru-paru, jantung, otak"
+          }
+        ],
+        "image_used": {
+          "description": "Diagram skematis organ mencit berlabel dan tabel organ-sistem organ.",
+          "purpose": "Mengaitkan praktikum pembedahan dengan konsep organ dan sistem organ."
+        },
+        "visual_design": {
+          "layout": "Diagram mencit di kiri; tabel organ-sistem organ di kanan.",
+          "style": "Ilustrasi skematis bergaya buku pelajaran, warna lembut, ramah untuk siswa. Warna penanda bagian Organisasi Kehidupan (biru toska)."
+        },
+        "speaker_notes": "Ulas pengalaman praktikum pembedahan: organ apa saja yang terlihat?",
+        "prompt": "Buat slide 16 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Organ dan Sistem Organ: Belajar dari Pembedahan Mencit\nPoin utama yang ditulis di slide:\n- Organ: tersusun atas beberapa jaringan, misalnya jantung, lambung, hati, paru-paru, daun, akar\n- Rongga dada: jantung dan paru-paru; rongga perut: lambung, hati, usus, ginjal\n- Sistem organ: pencernaan (mulut, lambung, usus), pernapasan (paru-paru), peredaran darah (jantung, pembuluh, darah), saraf (otak, sumsum tulang belakang)\nElemen yang perlu ditambahkan:\n- [Gambar] Ilustrasi skematis (tidak realistis/tidak berdarah) organ dalam mencit berlabel dengan garis diafragma pemisah rongga dada dan perut\n- [Tabel] Tabel pasangan Organ → Sistem Organ berwarna sesuai sistem\n- [Ikon] Ikon sistem: lambung, paru-paru, jantung, otak\nVisual utama: Diagram skematis organ mencit berlabel dan tabel organ-sistem organ. Tujuannya: Mengaitkan praktikum pembedahan dengan konsep organ dan sistem organ.\nTata letak: Diagram mencit di kiri; tabel organ-sistem organ di kanan.\nRancangan visual: Ilustrasi skematis bergaya buku pelajaran, warna lembut, ramah untuk siswa. Warna penanda bagian Organisasi Kehidupan (biru toska). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 17,
+        "title": "Tingkatan Organisasi Kehidupan",
+        "type": "concept",
+        "main_points": [
+          "Sel → Jaringan → Organ → Sistem Organ → Organisme",
+          "Contoh hewan: sel otot jantung → jaringan otot jantung → jantung → sistem peredaran darah → manusia",
+          "Contoh tumbuhan: sel palisade → jaringan palisade → daun → (sistem tunas) → pohon mangga",
+          "Organel adalah bagian di dalam sel, bukan tingkatan organisasi"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram SVG",
+            "isi": "Tangga naik lima anak tangga dengan gambar di tiap anak tangga: sel otot, jaringan otot, jantung, sistem peredaran darah, manusia"
+          },
+          {
+            "jenis": "Diagram SVG",
+            "isi": "Tangga kedua yang lebih kecil untuk contoh tumbuhan"
+          },
+          {
+            "jenis": "Panah",
+            "isi": "Panah besar \"makin kompleks\" di sepanjang tangga"
+          }
+        ],
+        "image_used": {
+          "description": "Dua diagram tangga tingkatan organisasi, contoh hewan dan contoh tumbuhan.",
+          "purpose": "Siswa dapat mengurutkan tingkatan dan memberi contoh."
+        },
+        "visual_design": {
+          "layout": "Tangga hewan memenuhi bagian atas; tangga tumbuhan lebih kecil di bawah.",
+          "style": "Tangga bergradasi toska dengan gambar ikonik. Warna penanda bagian Organisasi Kehidupan (biru toska)."
+        },
+        "speaker_notes": "Latih: urutkan (1) daun (2) sel palisade (3) pohon mangga (4) jaringan palisade.",
+        "prompt": "Buat slide 17 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Tingkatan Organisasi Kehidupan\nPoin utama yang ditulis di slide:\n- Sel → Jaringan → Organ → Sistem Organ → Organisme\n- Contoh hewan: sel otot jantung → jaringan otot jantung → jantung → sistem peredaran darah → manusia\n- Contoh tumbuhan: sel palisade → jaringan palisade → daun → (sistem tunas) → pohon mangga\n- Organel adalah bagian di dalam sel, bukan tingkatan organisasi\nElemen yang perlu ditambahkan:\n- [Diagram SVG] Tangga naik lima anak tangga dengan gambar di tiap anak tangga: sel otot, jaringan otot, jantung, sistem peredaran darah, manusia\n- [Diagram SVG] Tangga kedua yang lebih kecil untuk contoh tumbuhan\n- [Panah] Panah besar \"makin kompleks\" di sepanjang tangga\nVisual utama: Dua diagram tangga tingkatan organisasi, contoh hewan dan contoh tumbuhan. Tujuannya: Siswa dapat mengurutkan tingkatan dan memberi contoh.\nTata letak: Tangga hewan memenuhi bagian atas; tangga tumbuhan lebih kecil di bawah.\nRancangan visual: Tangga bergradasi toska dengan gambar ikonik. Warna penanda bagian Organisasi Kehidupan (biru toska). Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 18,
+        "title": "Kesalahan yang Sering Terjadi",
+        "type": "misconception",
+        "main_points": [
+          "Menulis nama ilmiah dengan huruf kapital pada kata kedua",
+          "Menganggap semua sel tumbuhan memiliki kloroplas",
+          "Mengira kelelawar adalah burung dan paus adalah ikan",
+          "Menukar fungsi xilem dan floem",
+          "Menganggap darah sebagai organ, padahal jaringan ikat"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Format dua kolom \"Keliru\" vs \"Benar\" untuk setiap poin"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Tanda silang merah dan centang hijau"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi kecil siswa berpikir di pojok"
+          }
+        ],
+        "image_used": {
+          "description": "Tabel dua kolom kesalahan umum dan koreksinya.",
+          "purpose": "Mencegah siswa terjebak pengecoh soal."
+        },
+        "visual_design": {
+          "layout": "Tabel dua kolom memenuhi slide.",
+          "style": "Merah lembut untuk keliru, hijau lembut untuk benar."
+        },
+        "speaker_notes": "Bahas satu per satu dan minta siswa memberi contoh yang benar.",
+        "prompt": "Buat slide 18 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kesalahan yang Sering Terjadi\nPoin utama yang ditulis di slide:\n- Menulis nama ilmiah dengan huruf kapital pada kata kedua\n- Menganggap semua sel tumbuhan memiliki kloroplas\n- Mengira kelelawar adalah burung dan paus adalah ikan\n- Menukar fungsi xilem dan floem\n- Menganggap darah sebagai organ, padahal jaringan ikat\nElemen yang perlu ditambahkan:\n- [Teks] Format dua kolom \"Keliru\" vs \"Benar\" untuk setiap poin\n- [Ikon] Tanda silang merah dan centang hijau\n- [Gambar] Ilustrasi kecil siswa berpikir di pojok\nVisual utama: Tabel dua kolom kesalahan umum dan koreksinya. Tujuannya: Mencegah siswa terjebak pengecoh soal.\nTata letak: Tabel dua kolom memenuhi slide.\nRancangan visual: Merah lembut untuk keliru, hijau lembut untuk benar. Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 19,
+        "title": "Latihan Terbimbing",
+        "type": "practice",
+        "main_points": [
+          "Soal 1: Organisme eukariotik, dinding sel kitin, heterotrof, berspora termasuk kingdom apa?",
+          "Soal 2: Perbesaran okuler 10× dan objektif 40×, bayangan sel 8 mm. Berapa ukuran asli sel?",
+          "Soal 3: Urutkan: jantung, sel otot jantung, manusia, sistem peredaran darah, jaringan otot jantung",
+          "Kunci: Fungi; 0,02 mm; sel – jaringan – jantung – sistem peredaran darah – manusia"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Tiga kartu soal bernomor"
+          },
+          {
+            "jenis": "Elemen interaktif",
+            "isi": "Kunci jawaban tersembunyi yang muncul dengan animasi saat diklik"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon pensil dan timer 2 menit"
+          }
+        ],
+        "image_used": {
+          "description": "Tiga kartu soal bergaya kartu kuis.",
+          "purpose": "Mengecek pemahaman sebelum kuis."
+        },
+        "visual_design": {
+          "layout": "Tiga kartu berjajar dengan area kunci jawaban di bawahnya.",
+          "style": "Kartu putih berbingkai hijau dengan nomor oranye besar."
+        },
+        "speaker_notes": "Beri waktu 2 menit per soal, lalu bahas bersama.",
+        "prompt": "Buat slide 19 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Latihan Terbimbing\nPoin utama yang ditulis di slide:\n- Soal 1: Organisme eukariotik, dinding sel kitin, heterotrof, berspora termasuk kingdom apa?\n- Soal 2: Perbesaran okuler 10× dan objektif 40×, bayangan sel 8 mm. Berapa ukuran asli sel?\n- Soal 3: Urutkan: jantung, sel otot jantung, manusia, sistem peredaran darah, jaringan otot jantung\n- Kunci: Fungi; 0,02 mm; sel – jaringan – jantung – sistem peredaran darah – manusia\nElemen yang perlu ditambahkan:\n- [Teks] Tiga kartu soal bernomor\n- [Elemen interaktif] Kunci jawaban tersembunyi yang muncul dengan animasi saat diklik\n- [Ikon] Ikon pensil dan timer 2 menit\nVisual utama: Tiga kartu soal bergaya kartu kuis. Tujuannya: Mengecek pemahaman sebelum kuis.\nTata letak: Tiga kartu berjajar dengan area kunci jawaban di bawahnya.\nRancangan visual: Kartu putih berbingkai hijau dengan nomor oranye besar. Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 20,
+        "title": "Rangkuman dan Strategi AAS Biologi",
+        "type": "summary",
+        "main_points": [
+          "Ciri makhluk hidup harus lengkap; takson K–F–K–O–F–G–S; nama ilmiah dua kata miring",
+          "Lima kingdom dibedakan dari sel (pro/eukariotik), jumlah sel, cara makan, dan dinding sel",
+          "Sel tumbuhan: dinding sel, kloroplas, vakuola besar; sel hewan: sentriol",
+          "Sel → jaringan → organ → sistem organ → organisme",
+          "Strategi: cari kata kunci ciri di soal, coret pilihan yang jelas salah, lalu kerjakan Kuis Latihan AAS Biologi Paket 1–3"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram",
+            "isi": "Peta konsep ringkas dua cabang (Klasifikasi | Organisasi Kehidupan) dengan poin kunci"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon centang di setiap poin kunci"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Label ajakan \"Ayo kerjakan kuisnya!\""
+          }
+        ],
+        "image_used": {
+          "description": "Peta konsep ringkas seluruh materi.",
+          "purpose": "Merangkum dan menyiapkan siswa mengerjakan kuis."
+        },
+        "visual_design": {
+          "layout": "Peta konsep di kiri; strategi di kanan; label ajakan di bawah.",
+          "style": "Mind map ringkas berwarna hijau dan toska."
+        },
+        "speaker_notes": "Minta siswa menyebutkan satu hal terpenting yang mereka ingat dari setiap bagian.",
+        "prompt": "Buat slide 20 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Rangkuman dan Strategi AAS Biologi\nPoin utama yang ditulis di slide:\n- Ciri makhluk hidup harus lengkap; takson K–F–K–O–F–G–S; nama ilmiah dua kata miring\n- Lima kingdom dibedakan dari sel (pro/eukariotik), jumlah sel, cara makan, dan dinding sel\n- Sel tumbuhan: dinding sel, kloroplas, vakuola besar; sel hewan: sentriol\n- Sel → jaringan → organ → sistem organ → organisme\n- Strategi: cari kata kunci ciri di soal, coret pilihan yang jelas salah, lalu kerjakan Kuis Latihan AAS Biologi Paket 1–3\nElemen yang perlu ditambahkan:\n- [Diagram] Peta konsep ringkas dua cabang (Klasifikasi | Organisasi Kehidupan) dengan poin kunci\n- [Ikon] Ikon centang di setiap poin kunci\n- [Teks] Label ajakan \"Ayo kerjakan kuisnya!\"\nVisual utama: Peta konsep ringkas seluruh materi. Tujuannya: Merangkum dan menyiapkan siswa mengerjakan kuis.\nTata letak: Peta konsep di kiri; strategi di kanan; label ajakan di bawah.\nRancangan visual: Mind map ringkas berwarna hijau dan toska. Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 21,
+        "title": "Terima Kasih",
+        "type": "closing",
+        "main_points": [
+          "Terima kasih sudah belajar bersama!",
+          "Selamat mengerjakan AAS IPA, Jumat 11 Desember 2026",
+          "Sampai jumpa di kuis Latihan AAS Biologi"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Tulisan besar \"Terima Kasih!\" di tengah"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Ucapan semangat dan jadwal AAS IPA"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi siswa melambai di samping mikroskop, tanaman, dan kupu-kupu"
+          },
+          {
+            "jenis": "Logo",
+            "isi": "Logo Nalarin di bawah tengah"
+          }
+        ],
+        "image_used": {
+          "description": "Ilustrasi penutup ceria bertema alam dan laboratorium.",
+          "purpose": "Menutup presentasi dengan suasana positif."
+        },
+        "visual_design": {
+          "layout": "Teks di tengah; ilustrasi di bawah atau samping; logo di bawah.",
+          "style": "Latar gradasi hijau ke toska lembut, huruf putih tebal."
+        },
+        "speaker_notes": "Tutup sesi dan arahkan siswa membuka kuis.",
+        "prompt": "Buat slide 21 dari 21 untuk presentasi \"Persiapan AAS Ganjil IPA Biologi Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Terima Kasih\nPoin utama yang ditulis di slide:\n- Terima kasih sudah belajar bersama!\n- Selamat mengerjakan AAS IPA, Jumat 11 Desember 2026\n- Sampai jumpa di kuis Latihan AAS Biologi\nElemen yang perlu ditambahkan:\n- [Teks] Tulisan besar \"Terima Kasih!\" di tengah\n- [Teks] Ucapan semangat dan jadwal AAS IPA\n- [Gambar] Ilustrasi siswa melambai di samping mikroskop, tanaman, dan kupu-kupu\n- [Logo] Logo Nalarin di bawah tengah\nVisual utama: Ilustrasi penutup ceria bertema alam dan laboratorium. Tujuannya: Menutup presentasi dengan suasana positif.\nTata letak: Teks di tengah; ilustrasi di bawah atau samping; logo di bawah.\nRancangan visual: Latar gradasi hijau ke toska lembut, huruf putih tebal. Warna latar #F7FDF9, teks #1E293B, warna utama #15803D, sekunder #F59E0B, aksen #0EA5E9. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      }
+    ]
+  }
+}

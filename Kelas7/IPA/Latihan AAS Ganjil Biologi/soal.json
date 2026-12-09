@@ -1,0 +1,529 @@
+{
+  "title": "IPA Kelas VII - Latihan AAS Ganjil Biologi",
+  "topic": "Karakteristik dan Klasifikasi Makhluk Hidup serta Organisasi Kehidupan",
+  "subtitle": "40 Soal Pilihan Ganda",
+  "difficulty_summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Biologi Kelas VII: ciri makhluk hidup, takson dan tata nama ilmiah, kunci determinasi, lima kingdom, sel hewan dan sel tumbuhan beserta organelnya, pengamatan sel dengan mikroskop, serta tingkatan organisasi kehidupan dari sel sampai organisme. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+  "total_questions": 40,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Bunga matahari selalu menghadap ke arah datangnya cahaya matahari. Hal ini menunjukkan bahwa makhluk hidup ....",
+      "options": {
+        "A": "memerlukan makanan (nutrisi)",
+        "B": "peka terhadap rangsang (iritabilitas)",
+        "C": "tumbuh dan berkembang",
+        "D": "berkembang biak (reproduksi)"
+      },
+      "answer": "B",
+      "explanation": "Gerak bunga matahari menuju cahaya adalah tanggapan terhadap rangsang cahaya. Kemampuan menanggapi rangsang disebut <b>iritabilitas</b>."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Seekor kucing melahirkan tiga ekor anak. Ciri makhluk hidup yang ditunjukkan adalah ....",
+      "options": {
+        "A": "bernapas",
+        "B": "bergerak",
+        "C": "mengeluarkan zat sisa",
+        "D": "berkembang biak"
+      },
+      "answer": "D",
+      "explanation": "Melahirkan anak adalah cara kucing menghasilkan keturunan baru. Ciri ini disebut <b>berkembang biak (reproduksi)</b>, yang menjaga makhluk hidup agar tidak punah."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Saat berolahraga, tubuh kita mengeluarkan keringat. Hal ini menunjukkan ciri makhluk hidup yaitu ....",
+      "options": {
+        "A": "mengeluarkan zat sisa (ekskresi)",
+        "B": "memerlukan makanan",
+        "C": "beradaptasi",
+        "D": "tumbuh"
+      },
+      "answer": "A",
+      "explanation": "Keringat mengandung air dan garam sisa metabolisme yang dikeluarkan lewat kulit. Pengeluaran zat sisa ini disebut <b>ekskresi</b>."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Ilmuwan yang memperkenalkan sistem tata nama ganda (binomial nomenklatur) adalah ....",
+      "options": {
+        "A": "Charles Darwin",
+        "B": "Robert Hooke",
+        "C": "Gregor Mendel",
+        "D": "Carolus Linnaeus"
+      },
+      "answer": "D",
+      "explanation": "Carolus Linnaeus, ilmuwan Swedia, memperkenalkan sistem pemberian nama ilmiah dua kata (binomial nomenklatur) sehingga ia disebut Bapak Taksonomi.<br>Robert Hooke menemukan istilah sel, Darwin dikenal dengan teori evolusi, dan Mendel dengan pewarisan sifat."
+    },
+    {
+      "number": 5,
+      "difficulty": "Mudah",
+      "question": "Urutan takson dari tingkat tertinggi ke tingkat terendah yang benar adalah ....",
+      "options": {
+        "A": "kingdom – filum – kelas – ordo – famili – genus – spesies",
+        "B": "kingdom – kelas – filum – ordo – genus – famili – spesies",
+        "C": "spesies – genus – famili – ordo – kelas – filum – kingdom",
+        "D": "kingdom – filum – ordo – kelas – famili – spesies – genus"
+      },
+      "answer": "A",
+      "explanation": "Urutan takson dari tertinggi: kingdom (kerajaan) → filum/divisi → kelas → ordo (bangsa) → famili (suku) → genus (marga) → spesies (jenis).<br>Jembatan keledai: <i>Kingdom Filum Kelas Ordo Famili Genus Spesies</i>."
+    },
+    {
+      "number": 6,
+      "difficulty": "Mudah",
+      "question": "Takson terendah dalam sistem klasifikasi makhluk hidup adalah ....",
+      "options": {
+        "A": "kingdom",
+        "B": "spesies",
+        "C": "genus",
+        "D": "famili"
+      },
+      "answer": "B",
+      "explanation": "Spesies (jenis) adalah takson terendah. Anggota satu spesies memiliki persamaan ciri paling banyak dan dapat kawin menghasilkan keturunan yang fertil."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Penulisan nama ilmiah tanaman padi yang benar adalah ....",
+      "options": {
+        "A": "<i>Oryza sativa</i>",
+        "B": "<i>Oryza Sativa</i>",
+        "C": "<i>oryza sativa</i>",
+        "D": "ORYZA SATIVA"
+      },
+      "answer": "A",
+      "explanation": "Aturan binomial nomenklatur:<br>• terdiri atas dua kata: nama genus dan penunjuk spesies;<br>• huruf pertama kata pertama kapital, kata kedua seluruhnya huruf kecil;<br>• dicetak miring (atau digarisbawahi terpisah jika ditulis tangan)."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Pada nama ilmiah mangga, <i>Mangifera indica</i>, kata <i>Mangifera</i> menunjukkan ....",
+      "options": {
+        "A": "nama spesies",
+        "B": "nama famili",
+        "C": "nama penemu",
+        "D": "nama genus"
+      },
+      "answer": "D",
+      "explanation": "Kata pertama nama ilmiah adalah nama <b>genus</b> (marga), sedangkan kata kedua (<i>indica</i>) adalah penunjuk spesies (epitet spesifik). Gabungan keduanya menjadi nama spesies."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Semakin rendah tingkat takson, maka ....",
+      "options": {
+        "A": "persamaan ciri anggotanya semakin sedikit dan jumlah anggotanya semakin banyak",
+        "B": "persamaan ciri anggotanya semakin banyak dan jumlah anggotanya semakin sedikit",
+        "C": "persamaan ciri dan jumlah anggotanya semakin banyak",
+        "D": "persamaan ciri dan jumlah anggotanya semakin sedikit"
+      },
+      "answer": "B",
+      "explanation": "Takson tinggi (misalnya kingdom) berisi banyak anggota dengan ciri yang beragam. Makin ke bawah (sampai spesies), anggotanya makin sedikit tetapi makin mirip, sehingga hubungan kekerabatannya makin dekat."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Tujuan utama klasifikasi makhluk hidup adalah ....",
+      "options": {
+        "A": "menentukan makhluk hidup yang paling kuat",
+        "B": "menambah jumlah spesies di bumi",
+        "C": "memisahkan makhluk hidup yang berbahaya dari yang tidak berbahaya",
+        "D": "memudahkan mempelajari makhluk hidup yang sangat beragam"
+      },
+      "answer": "D",
+      "explanation": "Makhluk hidup di bumi sangat banyak dan beragam. Dengan mengelompokkannya berdasarkan persamaan dan perbedaan ciri, kita lebih mudah mengenali, mempelajari, dan mengetahui hubungan kekerabatannya."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Perhatikan kunci determinasi berikut!<br>1a. Memiliki tulang belakang ........ 2<br>1b. Tidak memiliki tulang belakang ........ cacing tanah<br>2a. Bernapas dengan insang ........ ikan mas<br>2b. Bernapas dengan paru-paru ........ 3<br>3a. Tubuh ditutupi bulu ........ burung merpati<br>3b. Tubuh ditutupi rambut ........ kucing<br>Urutan kode determinasi untuk kucing adalah ....",
+      "options": {
+        "A": "1a – 2a – 3b",
+        "B": "1b – 2b – 3a",
+        "C": "1a – 2b – 3b",
+        "D": "1a – 2b – 3a"
+      },
+      "answer": "C",
+      "explanation": "Kucing bertulang belakang (1a), bernapas dengan paru-paru (2b), dan tubuhnya ditutupi rambut (3b). Jadi kodenya <b>1a – 2b – 3b</b>. Kode 1a – 2b – 3a adalah burung merpati."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sedang",
+      "question": "Suatu organisme memiliki ciri: eukariotik, bersel banyak, dinding selnya mengandung kitin, tidak berklorofil sehingga heterotrof, dan berkembang biak dengan spora. Organisme tersebut termasuk kingdom ....",
+      "options": {
+        "A": "Plantae",
+        "B": "Monera",
+        "C": "Fungi",
+        "D": "Protista"
+      },
+      "answer": "C",
+      "explanation": "Dinding sel dari kitin, tidak berklorofil (heterotrof), dan berkembang biak dengan spora adalah ciri khas <b>jamur (Fungi)</b>, misalnya jamur tiram dan jamur merang."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Makhluk hidup yang selnya tidak memiliki membran inti (prokariotik) adalah ....",
+      "options": {
+        "A": "bakteri",
+        "B": "jamur",
+        "C": "amoeba",
+        "D": "lumut"
+      },
+      "answer": "A",
+      "explanation": "Bakteri termasuk kingdom Monera yang bersel prokariotik: materi intinya tidak dibungkus membran inti. Jamur, amoeba, dan lumut bersel eukariotik."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Organisme berikut yang termasuk kingdom Protista adalah ....",
+      "options": {
+        "A": "bakteri, ragi, dan jamur tiram",
+        "B": "lumut, paku, dan ganggang hijau-biru",
+        "C": "<i>Amoeba</i>, <i>Paramecium</i>, dan <i>Euglena</i>",
+        "D": "cacing, ubur-ubur, dan bintang laut"
+      },
+      "answer": "C",
+      "explanation": "Protista adalah organisme eukariotik yang sebagian besar bersel satu dan tidak dapat digolongkan ke hewan, tumbuhan, atau jamur. Contohnya <i>Amoeba</i> dan <i>Paramecium</i> (mirip hewan) serta <i>Euglena</i> (mirip tumbuhan)."
+    },
+    {
+      "number": 15,
+      "difficulty": "Sedang",
+      "question": "Organisme yang eukariotik, bersel banyak, memiliki klorofil, dan dapat membuat makanannya sendiri (autotrof) dikelompokkan ke dalam kingdom ....",
+      "options": {
+        "A": "Animalia",
+        "B": "Plantae",
+        "C": "Fungi",
+        "D": "Monera"
+      },
+      "answer": "B",
+      "explanation": "Ciri kingdom Plantae: eukariotik, multiseluler, berdinding sel selulosa, memiliki klorofil, dan autotrof (berfotosintesis)."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Kelompok hewan berikut yang seluruhnya termasuk vertebrata (bertulang belakang) adalah ....",
+      "options": {
+        "A": "ikan, katak, dan ular",
+        "B": "cacing, ikan, dan katak",
+        "C": "ular, siput, dan burung",
+        "D": "kupu-kupu, kucing, dan ayam"
+      },
+      "answer": "A",
+      "explanation": "Vertebrata meliputi ikan, amfibi (katak), reptil (ular), burung, dan mamalia. Cacing, siput, dan kupu-kupu tidak memiliki tulang belakang (invertebrata)."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sulit",
+      "question": "Kucing (<i>Felis catus</i>), harimau (<i>Panthera tigris</i>), singa (<i>Panthera leo</i>), dan anjing (<i>Canis familiaris</i>). Pasangan hewan yang kekerabatannya paling dekat adalah ....",
+      "options": {
+        "A": "kucing dan harimau",
+        "B": "kucing dan anjing",
+        "C": "singa dan anjing",
+        "D": "harimau dan singa"
+      },
+      "answer": "D",
+      "explanation": "Harimau dan singa sama-sama bergenus <i>Panthera</i>. Kucing satu famili dengan keduanya (Felidae) tetapi berbeda genus, sedangkan anjing berbeda famili (Canidae). Makin rendah takson yang sama, makin dekat kekerabatannya."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Perhatikan kunci determinasi berikut!<br>1a. Berkembang biak dengan biji ........ 2<br>1b. Berkembang biak dengan spora ........ 3<br>2a. Biji terbungkus daun buah ........ mangga<br>2b. Biji terbuka ........ melinjo<br>3a. Memiliki akar, batang, dan daun sejati ........ paku<br>3b. Belum memiliki akar, batang, dan daun sejati ........ lumut<br>Tumbuhan dengan kode determinasi 1b – 3a adalah ....",
+      "options": {
+        "A": "lumut",
+        "B": "melinjo",
+        "C": "mangga",
+        "D": "paku"
+      },
+      "answer": "D",
+      "explanation": "1b berarti berkembang biak dengan spora, dan 3a berarti sudah memiliki akar, batang, dan daun sejati. Tumbuhan itu adalah <b>paku</b>. Lumut juga berspora tetapi belum memiliki akar, batang, dan daun sejati (3b)."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sulit",
+      "question": "Kelelawar dapat terbang seperti burung. Namun, dalam klasifikasi kelelawar justru dikelompokkan bersama kucing. Alasan yang paling tepat adalah ....",
+      "options": {
+        "A": "kelelawar menyusui anaknya dan tubuhnya ditutupi rambut seperti kucing",
+        "B": "kelelawar aktif pada malam hari seperti kucing",
+        "C": "kelelawar memakan serangga seperti kucing",
+        "D": "kelelawar tidak memiliki sayap yang sebenarnya"
+      },
+      "answer": "A",
+      "explanation": "Klasifikasi didasarkan pada ciri tubuh yang penting, bukan sekadar kemampuan terbang. Kelelawar melahirkan, menyusui anaknya, dan berambut, sehingga termasuk mamalia seperti kucing. Burung bertelur dan berbulu."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sulit",
+      "question": "Sebuah mobil dapat bergerak, memerlukan bahan bakar, dan mengeluarkan gas buang. Meskipun demikian, mobil tidak termasuk makhluk hidup karena ....",
+      "options": {
+        "A": "mobil tidak memiliki roda yang hidup",
+        "B": "mobil membutuhkan bahan bakar, bukan makanan",
+        "C": "mobil dapat bergerak lebih cepat daripada makhluk hidup",
+        "D": "mobil tidak dapat tumbuh, berkembang biak, dan menanggapi rangsang sendiri"
+      },
+      "answer": "D",
+      "explanation": "Benda tak hidup dapat memiliki sebagian ciri yang mirip (bergerak, butuh energi, mengeluarkan sisa), tetapi suatu benda baru disebut makhluk hidup jika memiliki <b>semua</b> ciri kehidupan, termasuk tumbuh, berkembang biak, dan peka terhadap rangsang."
+    },
+    {
+      "number": 21,
+      "difficulty": "Mudah",
+      "question": "Satuan struktural dan fungsional terkecil penyusun makhluk hidup adalah ....",
+      "options": {
+        "A": "jaringan",
+        "B": "organ",
+        "C": "sel",
+        "D": "organel"
+      },
+      "answer": "C",
+      "explanation": "Sel adalah unit terkecil yang dapat menjalankan semua fungsi kehidupan, sehingga disebut satuan struktural dan fungsional makhluk hidup."
+    },
+    {
+      "number": 22,
+      "difficulty": "Mudah",
+      "question": "Bagian yang hanya dimiliki oleh sel tumbuhan dan tidak dimiliki oleh sel hewan adalah ....",
+      "options": {
+        "A": "membran sel dan inti sel",
+        "B": "dinding sel dan kloroplas",
+        "C": "mitokondria dan ribosom",
+        "D": "sitoplasma dan membran sel"
+      },
+      "answer": "B",
+      "explanation": "Sel tumbuhan memiliki dinding sel (pemberi bentuk tetap), kloroplas (tempat fotosintesis), dan vakuola besar. Membran sel, inti sel, sitoplasma, mitokondria, dan ribosom dimiliki keduanya."
+    },
+    {
+      "number": 23,
+      "difficulty": "Mudah",
+      "question": "Organel sel yang berfungsi sebagai tempat berlangsungnya fotosintesis adalah ....",
+      "options": {
+        "A": "mitokondria",
+        "B": "vakuola",
+        "C": "kloroplas",
+        "D": "ribosom"
+      },
+      "answer": "C",
+      "explanation": "Kloroplas mengandung klorofil (zat hijau daun) yang menyerap cahaya untuk fotosintesis, yaitu proses membuat glukosa dari air dan karbon dioksida."
+    },
+    {
+      "number": 24,
+      "difficulty": "Mudah",
+      "question": "Bagian sel yang berfungsi mengatur seluruh kegiatan sel dan menyimpan materi genetik adalah ....",
+      "options": {
+        "A": "inti sel (nukleus)",
+        "B": "membran sel",
+        "C": "sitoplasma",
+        "D": "dinding sel"
+      },
+      "answer": "A",
+      "explanation": "Nukleus adalah pusat pengatur kegiatan sel dan tempat menyimpan materi genetik (DNA) yang membawa sifat keturunan."
+    },
+    {
+      "number": 25,
+      "difficulty": "Mudah",
+      "question": "Urutan tingkatan organisasi kehidupan dari yang paling sederhana adalah ....",
+      "options": {
+        "A": "sel – organ – jaringan – sistem organ – organisme",
+        "B": "jaringan – sel – organ – organisme – sistem organ",
+        "C": "organisme – sistem organ – organ – jaringan – sel",
+        "D": "sel – jaringan – organ – sistem organ – organisme"
+      },
+      "answer": "D",
+      "explanation": "Sel-sel yang sama membentuk jaringan, jaringan-jaringan membentuk organ, organ-organ bekerja sama membentuk sistem organ, dan sistem-sistem organ membentuk organisme."
+    },
+    {
+      "number": 26,
+      "difficulty": "Mudah",
+      "question": "Alat yang digunakan untuk mengamati sel bawang merah di laboratorium adalah ....",
+      "options": {
+        "A": "lup (kaca pembesar)",
+        "B": "teleskop",
+        "C": "mikroskop",
+        "D": "periskop"
+      },
+      "answer": "C",
+      "explanation": "Sel berukuran sangat kecil sehingga perlu diperbesar ratusan kali dengan <b>mikroskop</b>. Lup hanya memperbesar beberapa kali, teleskop untuk benda jauh, dan periskop untuk melihat dari balik penghalang."
+    },
+    {
+      "number": 27,
+      "difficulty": "Sedang",
+      "question": "Organel yang berfungsi sebagai tempat respirasi sel untuk menghasilkan energi adalah ....",
+      "options": {
+        "A": "ribosom",
+        "B": "mitokondria",
+        "C": "badan Golgi",
+        "D": "lisosom"
+      },
+      "answer": "B",
+      "explanation": "Mitokondria disebut \"pembangkit tenaga sel\" karena di sinilah glukosa diolah bersama oksigen menjadi energi (ATP) melalui respirasi sel."
+    },
+    {
+      "number": 28,
+      "difficulty": "Sedang",
+      "question": "Bagian sel yang berfungsi mengatur keluar masuknya zat dari dan ke dalam sel adalah ....",
+      "options": {
+        "A": "dinding sel",
+        "B": "membran sel",
+        "C": "nukleus",
+        "D": "kloroplas"
+      },
+      "answer": "B",
+      "explanation": "Membran sel bersifat selektif permeabel: hanya zat tertentu yang boleh keluar masuk. Dinding sel pada tumbuhan berfungsi memberi bentuk dan melindungi sel."
+    },
+    {
+      "number": 29,
+      "difficulty": "Sedang",
+      "question": "Vakuola yang berukuran besar pada sel tumbuhan berfungsi untuk ....",
+      "options": {
+        "A": "menyimpan air dan zat makanan serta menjaga tekanan turgor sel",
+        "B": "menghasilkan energi untuk sel",
+        "C": "membuat protein",
+        "D": "melakukan fotosintesis"
+      },
+      "answer": "A",
+      "explanation": "Vakuola tumbuhan berisi cairan sel. Fungsinya menyimpan air, cadangan makanan, dan zat sisa, serta menjaga tekanan turgor sehingga sel tetap kaku dan tumbuhan tidak layu."
+    },
+    {
+      "number": 30,
+      "difficulty": "Sedang",
+      "question": "Pada saat praktikum, sel epidermis bawang merah tampak berbentuk persegi panjang yang teratur, sedangkan sel epitel pipi berbentuk tidak beraturan. Perbedaan bentuk ini disebabkan oleh ....",
+      "options": {
+        "A": "adanya kloroplas pada sel bawang merah",
+        "B": "adanya inti sel pada sel epitel pipi",
+        "C": "adanya dinding sel pada sel bawang merah",
+        "D": "tidak adanya membran sel pada sel epitel pipi"
+      },
+      "answer": "C",
+      "explanation": "Dinding sel yang kaku membuat sel tumbuhan berbentuk tetap. Sel hewan (termasuk sel pipi) hanya dibatasi membran sel yang lentur, sehingga bentuknya tidak tetap."
+    },
+    {
+      "number": 31,
+      "difficulty": "Sedang",
+      "question": "Saat mengamati sel epitel pipi, preparat ditetesi larutan metilen biru. Tujuannya adalah ....",
+      "options": {
+        "A": "membunuh kuman di dalam mulut",
+        "B": "mewarnai sel sehingga bagian-bagiannya, terutama inti sel, terlihat jelas",
+        "C": "membuat sel menjadi lebih besar",
+        "D": "menghilangkan membran sel"
+      },
+      "answer": "B",
+      "explanation": "Sel pipi hampir bening. Metilen biru mewarnai sel, terutama inti sel, sehingga bagian-bagiannya mudah terlihat di bawah mikroskop. Untuk sel bawang biasa dipakai larutan iodin."
+    },
+    {
+      "number": 32,
+      "difficulty": "Sedang",
+      "question": "Dalam praktikum pembedahan mencit, siswa mengamati jantung, lambung, dan hati. Ketiga bagian tersebut termasuk tingkat organisasi ....",
+      "options": {
+        "A": "sel",
+        "B": "organ",
+        "C": "jaringan",
+        "D": "sistem organ"
+      },
+      "answer": "B",
+      "explanation": "Jantung, lambung, dan hati masing-masing tersusun atas beberapa jenis jaringan yang bekerja sama untuk fungsi tertentu, sehingga termasuk tingkat <b>organ</b>."
+    },
+    {
+      "number": 33,
+      "difficulty": "Sedang",
+      "question": "Mulut, kerongkongan, lambung, dan usus halus bekerja sama mencerna makanan. Kerja sama organ-organ ini membentuk ....",
+      "options": {
+        "A": "sistem pernapasan",
+        "B": "sistem peredaran darah",
+        "C": "sistem pencernaan",
+        "D": "jaringan pencernaan"
+      },
+      "answer": "C",
+      "explanation": "Beberapa organ yang bekerja sama menjalankan satu fungsi membentuk sistem organ. Organ-organ yang mencerna makanan membentuk <b>sistem pencernaan</b>."
+    },
+    {
+      "number": 34,
+      "difficulty": "Sedang",
+      "question": "Kumpulan sel yang memiliki bentuk dan fungsi yang sama disebut ....",
+      "options": {
+        "A": "organ",
+        "B": "jaringan",
+        "C": "organel",
+        "D": "sistem organ"
+      },
+      "answer": "B",
+      "explanation": "Jaringan adalah kumpulan sel yang bentuk dan fungsinya sama, misalnya jaringan otot, jaringan saraf, dan jaringan epitel. Organel adalah bagian di dalam sel."
+    },
+    {
+      "number": 35,
+      "difficulty": "Sedang",
+      "question": "Jaringan pada tumbuhan yang berfungsi mengangkut air dan mineral dari akar ke daun adalah ....",
+      "options": {
+        "A": "floem",
+        "B": "epidermis",
+        "C": "parenkim",
+        "D": "xilem"
+      },
+      "answer": "D",
+      "explanation": "Xilem (pembuluh kayu) mengangkut air dan mineral dari akar ke daun. Floem (pembuluh tapis) mengangkut hasil fotosintesis dari daun ke seluruh tubuh tumbuhan."
+    },
+    {
+      "number": 36,
+      "difficulty": "Sedang",
+      "question": "Rani akan membuat model (prototipe) sel hewan dari bahan sederhana. Bagian yang <b>tidak</b> boleh ada pada model tersebut adalah ....",
+      "options": {
+        "A": "dinding sel",
+        "B": "membran sel",
+        "C": "inti sel",
+        "D": "mitokondria"
+      },
+      "answer": "A",
+      "explanation": "Sel hewan tidak memiliki dinding sel, kloroplas, dan vakuola besar. Bagian yang perlu ada antara lain membran sel, sitoplasma, inti sel, mitokondria, dan ribosom."
+    },
+    {
+      "number": 37,
+      "difficulty": "Sulit",
+      "question": "Perhatikan bagian-bagian berikut!<br>(1) jantung &nbsp; (2) sel otot jantung &nbsp; (3) manusia &nbsp; (4) sistem peredaran darah &nbsp; (5) jaringan otot jantung<br>Urutan tingkatan organisasi kehidupan dari yang paling sederhana adalah ....",
+      "options": {
+        "A": "(2) – (5) – (1) – (4) – (3)",
+        "B": "(5) – (2) – (1) – (4) – (3)",
+        "C": "(2) – (1) – (5) – (4) – (3)",
+        "D": "(2) – (5) – (4) – (1) – (3)"
+      },
+      "answer": "A",
+      "explanation": "sel otot jantung (sel) → jaringan otot jantung (jaringan) → jantung (organ) → sistem peredaran darah (sistem organ) → manusia (organisme)."
+    },
+    {
+      "number": 38,
+      "difficulty": "Sulit",
+      "question": "Seorang atlet mengalami gangguan pada mitokondria sel-sel ototnya. Akibat yang paling mungkin terjadi adalah ....",
+      "options": {
+        "A": "otot tidak dapat menerima oksigen dari darah",
+        "B": "sel otot tidak memiliki bentuk yang tetap",
+        "C": "otot cepat lelah karena energi yang dihasilkan sedikit",
+        "D": "otot tidak dapat membuat protein"
+      },
+      "answer": "C",
+      "explanation": "Mitokondria menghasilkan energi melalui respirasi sel. Otot sangat banyak membutuhkan energi untuk berkontraksi, sehingga jika mitokondria terganggu, energi berkurang dan otot cepat lelah."
+    },
+    {
+      "number": 39,
+      "difficulty": "Sulit",
+      "question": "Hasil pengamatan dua sel:<br>• Sel P: memiliki membran sel, sitoplasma, inti sel, vakuola kecil, dan sentriol.<br>• Sel Q: memiliki dinding sel, membran sel, kloroplas, inti sel, dan vakuola besar.<br>Kesimpulan yang tepat adalah ....",
+      "options": {
+        "A": "P adalah sel tumbuhan dan Q adalah sel hewan",
+        "B": "P dan Q sama-sama sel tumbuhan karena memiliki vakuola",
+        "C": "P adalah sel hewan yang dapat berfotosintesis karena memiliki inti sel",
+        "D": "P adalah sel hewan dan Q adalah sel tumbuhan yang dapat berfotosintesis"
+      },
+      "answer": "D",
+      "explanation": "Sentriol dan vakuola kecil adalah ciri sel hewan (P). Dinding sel, kloroplas, dan vakuola besar adalah ciri sel tumbuhan (Q). Adanya kloroplas berarti sel Q dapat berfotosintesis."
+    },
+    {
+      "number": 40,
+      "difficulty": "Sulit",
+      "question": "Pasangan organ dan sistem organ yang tepat berdasarkan hasil pembedahan mencit adalah ....",
+      "options": {
+        "A": "lambung – pernapasan, paru-paru – pencernaan, jantung – peredaran darah",
+        "B": "lambung – pencernaan, paru-paru – peredaran darah, jantung – pernapasan",
+        "C": "lambung – pencernaan, paru-paru – pernapasan, jantung – peredaran darah",
+        "D": "lambung – peredaran darah, paru-paru – pernapasan, jantung – pencernaan"
+      },
+      "answer": "C",
+      "explanation": "• Lambung mencerna makanan → sistem pencernaan.<br>• Paru-paru tempat pertukaran oksigen dan karbon dioksida → sistem pernapasan.<br>• Jantung memompa darah → sistem peredaran darah."
+    }
+  ]
+}

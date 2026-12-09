@@ -1,0 +1,529 @@
+{
+  "title": "IPA Kelas VII - Latihan AAS Ganjil Fisika (Paket 2)",
+  "topic": "Sains dan Pengukuran, Klasifikasi Materi dan Perubahan Zat, serta Suhu, Kalor, dan Pemuaian",
+  "subtitle": "40 Soal Pilihan Ganda",
+  "difficulty_summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Fisika Kelas VII: besaran dan satuan, alat ukur, metode ilmiah, wujud dan perubahan wujud zat, unsur-senyawa-campuran, pemisahan campuran, perubahan fisika dan kimia, massa jenis, skala suhu, kalor, perpindahan kalor, dan pemuaian. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+  "total_questions": 40,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Satuan massa dalam Sistem Internasional (SI) adalah ....",
+      "options": {
+        "A": "gram",
+        "B": "kilogram",
+        "C": "ons",
+        "D": "newton"
+      },
+      "answer": "B",
+      "explanation": "Satuan SI massa adalah kilogram (kg). Newton adalah satuan gaya (termasuk berat), bukan massa."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Besaran pokok yang satuannya ampere adalah ....",
+      "options": {
+        "A": "intensitas cahaya",
+        "B": "kuat arus listrik",
+        "C": "jumlah zat",
+        "D": "suhu"
+      },
+      "answer": "B",
+      "explanation": "Pasangan besaran pokok dan satuannya: kuat arus listrik – ampere (A), intensitas cahaya – kandela (cd), jumlah zat – mol, suhu – kelvin (K)."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Alat yang digunakan untuk mengukur massa benda di laboratorium adalah ....",
+      "options": {
+        "A": "dinamometer",
+        "B": "gelas ukur",
+        "C": "neraca",
+        "D": "termometer"
+      },
+      "answer": "C",
+      "explanation": "Massa diukur dengan neraca (misalnya neraca Ohaus atau neraca digital). Dinamometer mengukur gaya, gelas ukur mengukur volume, dan termometer mengukur suhu."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Dugaan sementara terhadap jawaban rumusan masalah dalam metode ilmiah disebut ....",
+      "options": {
+        "A": "kesimpulan",
+        "B": "hipotesis",
+        "C": "variabel",
+        "D": "teori"
+      },
+      "answer": "B",
+      "explanation": "Hipotesis adalah jawaban sementara yang akan diuji kebenarannya melalui eksperimen."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Hasil pengukuran dengan jangka sorong menunjukkan skala utama 3,1 cm dan garis nonius ke-4 berimpit dengan skala utama. Hasil pengukurannya adalah ....",
+      "options": {
+        "A": "3,10 cm",
+        "B": "3,40 cm",
+        "C": "3,50 cm",
+        "D": "3,14 cm"
+      },
+      "answer": "D",
+      "explanation": "Hasil = 3,1 cm + 4 × 0,01 cm = 3,1 + 0,04 = <b>3,14 cm</b>."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Pada mikrometer sekrup terbaca skala utama 7 mm dan skala putar menunjuk angka 15. Hasil pengukurannya adalah ....",
+      "options": {
+        "A": "7,015 mm",
+        "B": "7,50 mm",
+        "C": "7,15 mm",
+        "D": "22 mm"
+      },
+      "answer": "C",
+      "explanation": "Hasil = 7 mm + 15 × 0,01 mm = 7 + 0,15 = <b>7,15 mm</b>."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Kecepatan sebuah sepeda motor 54 km/jam. Dalam satuan SI kecepatan tersebut adalah ....",
+      "options": {
+        "A": "5,4 m/s",
+        "B": "54 m/s",
+        "C": "15 m/s",
+        "D": "150 m/s"
+      },
+      "answer": "C",
+      "explanation": "54 km/jam = 54.000 m : 3.600 s = <b>15 m/s</b> (atau 54 : 3,6)."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah batu dimasukkan ke dalam gelas berpancuran yang penuh berisi air. Air yang tumpah ditampung dalam gelas ukur dan volumenya 35 mL. Volume batu tersebut adalah ....",
+      "options": {
+        "A": "35 cm³",
+        "B": "3,5 cm³",
+        "C": "70 cm³",
+        "D": "350 cm³"
+      },
+      "answer": "A",
+      "explanation": "Volume air yang tumpah sama dengan volume batu yang tercelup: 35 mL = <b>35 cm³</b>."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Waktu 2,5 jam jika dinyatakan dalam satuan SI adalah ....",
+      "options": {
+        "A": "150 sekon",
+        "B": "9.000 sekon",
+        "C": "2.500 sekon",
+        "D": "15.000 sekon"
+      },
+      "answer": "B",
+      "explanation": "Satuan SI waktu adalah sekon. 2,5 jam = 2,5 × 3.600 s = <b>9.000 s</b>."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Alat ukur yang tepat untuk mengukur diameter dalam sebuah cincin adalah ....",
+      "options": {
+        "A": "mistar",
+        "B": "mikrometer sekrup",
+        "C": "jangka sorong",
+        "D": "meteran gulung"
+      },
+      "answer": "C",
+      "explanation": "Jangka sorong memiliki rahang atas (rahang dalam) yang dapat dimasukkan ke lubang untuk mengukur diameter dalam. Mikrometer sekrup hanya dapat mengukur ketebalan atau diameter luar benda kecil."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Saat praktikum, tangan Bima terkena larutan asam. Tindakan pertama yang paling tepat adalah ....",
+      "options": {
+        "A": "segera membilas tangan dengan air mengalir yang banyak",
+        "B": "mengelap tangan dengan kertas",
+        "C": "menutup luka dengan plester",
+        "D": "membiarkannya hingga kering sendiri"
+      },
+      "answer": "A",
+      "explanation": "Bahan kimia yang mengenai kulit harus segera diencerkan dan dibersihkan dengan air mengalir yang banyak, lalu laporkan kepada guru."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sulit",
+      "question": "Seorang siswa ingin menyelidiki pengaruh suhu air terhadap kecepatan larutnya gula. Hipotesis yang paling tepat adalah ....",
+      "options": {
+        "A": "Gula adalah zat yang dapat larut dalam air.",
+        "B": "Jika suhu air makin tinggi, gula makin cepat larut.",
+        "C": "Apakah suhu air memengaruhi kecepatan larutnya gula?",
+        "D": "Gula larut dalam air panas selama 30 detik."
+      },
+      "answer": "B",
+      "explanation": "Hipotesis berupa pernyataan dugaan yang menghubungkan variabel bebas (suhu air) dan variabel terikat (kecepatan larut) serta dapat diuji. Pilihan berbentuk pertanyaan adalah rumusan masalah, sedangkan \"30 detik\" adalah data hasil."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sulit",
+      "question": "Urutan massa berikut dari yang terkecil adalah ....<br>(1) 2,5 kg &nbsp; (2) 2.300 g &nbsp; (3) 0,03 kuintal &nbsp; (4) 2.400.000 mg",
+      "options": {
+        "A": "(2), (4), (1), (3)",
+        "B": "(4), (2), (1), (3)",
+        "C": "(2), (1), (4), (3)",
+        "D": "(3), (1), (4), (2)"
+      },
+      "answer": "A",
+      "explanation": "Ubah ke kilogram:<br>(1) 2,5 kg<br>(2) 2.300 g = 2,3 kg<br>(3) 0,03 kuintal = 0,03 × 100 kg = 3 kg<br>(4) 2.400.000 mg = 2.400 g = 2,4 kg<br>Dari terkecil: 2,3 → 2,4 → 2,5 → 3, yaitu <b>(2), (4), (1), (3)</b>."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sulit",
+      "question": "Luas sebuah papan tulis 2,5 m². Jika dinyatakan dalam cm², luasnya adalah ....",
+      "options": {
+        "A": "250 cm²",
+        "B": "25.000 cm²",
+        "C": "2.500 cm²",
+        "D": "250.000 cm²"
+      },
+      "answer": "B",
+      "explanation": "1 m = 100 cm, sehingga 1 m² = 100 × 100 = 10.000 cm².<br>2,5 m² = 2,5 × 10.000 = <b>25.000 cm²</b>."
+    },
+    {
+      "number": 15,
+      "difficulty": "Mudah",
+      "question": "Zat berikut yang termasuk senyawa adalah ....",
+      "options": {
+        "A": "emas",
+        "B": "oksigen",
+        "C": "perak",
+        "D": "garam dapur"
+      },
+      "answer": "D",
+      "explanation": "Garam dapur (NaCl) tersusun atas unsur natrium dan klor, jadi termasuk senyawa. Emas, oksigen, dan perak adalah unsur."
+    },
+    {
+      "number": 16,
+      "difficulty": "Mudah",
+      "question": "Lilin yang dipanaskan akan meleleh. Perubahan wujud ini disebut ....",
+      "options": {
+        "A": "membeku",
+        "B": "menguap",
+        "C": "mencair",
+        "D": "menyublim"
+      },
+      "answer": "C",
+      "explanation": "Perubahan dari padat ke cair disebut mencair (melebur). Pada peristiwa ini zat menyerap kalor."
+    },
+    {
+      "number": 17,
+      "difficulty": "Mudah",
+      "question": "Air yang dimasukkan ke dalam freezer berubah menjadi es. Peristiwa ini disebut ....",
+      "options": {
+        "A": "membeku",
+        "B": "mencair",
+        "C": "mengembun",
+        "D": "mengkristal"
+      },
+      "answer": "A",
+      "explanation": "Perubahan dari cair ke padat disebut membeku. Pada peristiwa ini zat melepaskan kalor."
+    },
+    {
+      "number": 18,
+      "difficulty": "Mudah",
+      "question": "Zat yang bentuk dan volumenya selalu berubah mengikuti wadahnya adalah zat ....",
+      "options": {
+        "A": "gas",
+        "B": "padat",
+        "C": "cair",
+        "D": "padat dan cair"
+      },
+      "answer": "A",
+      "explanation": "Gas memenuhi seluruh ruang wadahnya, sehingga bentuk dan volumenya mengikuti wadah."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "question": "Metode yang tepat untuk memisahkan zat-zat warna pada tinta spidol adalah ....",
+      "options": {
+        "A": "distilasi",
+        "B": "filtrasi",
+        "C": "sublimasi",
+        "D": "kromatografi"
+      },
+      "answer": "D",
+      "explanation": "Kromatografi memisahkan campuran berdasarkan perbedaan kecepatan merambat komponen pada media (misalnya kertas saring). Setiap zat warna bergerak dengan jarak berbeda."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sedang",
+      "question": "Air sumur yang keruh dapat dijernihkan dengan dialirkan melalui lapisan pasir, ijuk, dan kerikil. Metode pemisahan ini disebut ....",
+      "options": {
+        "A": "penguapan",
+        "B": "kromatografi",
+        "C": "penyaringan (filtrasi)",
+        "D": "sublimasi"
+      },
+      "answer": "C",
+      "explanation": "Lapisan pasir, ijuk, dan kerikil menahan kotoran padat yang tidak larut sehingga air yang lolos lebih jernih. Cara ini adalah filtrasi."
+    },
+    {
+      "number": 21,
+      "difficulty": "Sedang",
+      "question": "Berikut ini yang <b>bukan</b> merupakan tanda terjadinya perubahan kimia adalah ....",
+      "options": {
+        "A": "perubahan bentuk dan ukuran",
+        "B": "timbulnya gas",
+        "C": "terjadinya perubahan warna",
+        "D": "terbentuknya endapan"
+      },
+      "answer": "A",
+      "explanation": "Tanda perubahan kimia: perubahan warna, timbul gas, terbentuk endapan, perubahan suhu, dan perubahan bau. Perubahan bentuk dan ukuran (misalnya kertas digunting) hanya perubahan fisika."
+    },
+    {
+      "number": 22,
+      "difficulty": "Sedang",
+      "question": "Perhatikan campuran berikut!<br>(1) air garam &nbsp; (2) udara bersih &nbsp; (3) air lumpur &nbsp; (4) minyak dan air &nbsp; (5) sirup<br>Yang termasuk campuran heterogen adalah ....",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(3) dan (4)",
+        "C": "(1) dan (5)",
+        "D": "(2) dan (3)"
+      },
+      "answer": "B",
+      "explanation": "Campuran heterogen komponennya masih dapat dibedakan: air lumpur (partikel tanah terlihat) dan minyak dengan air (membentuk dua lapisan). Air garam, udara bersih, dan sirup adalah campuran homogen."
+    },
+    {
+      "number": 23,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang tepat tentang partikel zat gas adalah ....",
+      "options": {
+        "A": "jarak antarpartikel sangat jauh dan partikel bergerak sangat bebas",
+        "B": "partikel tersusun rapat dan hanya bergetar",
+        "C": "gaya tarik antarpartikelnya sangat kuat",
+        "D": "partikel tersusun teratur dalam pola tertentu"
+      },
+      "answer": "A",
+      "explanation": "Pada gas, jarak antarpartikel sangat jauh, gaya tarik sangat lemah, dan partikel bergerak bebas ke segala arah. Karena itu gas mudah dimampatkan."
+    },
+    {
+      "number": 24,
+      "difficulty": "Sedang",
+      "question": "Kelompok perubahan wujud berikut yang seluruhnya <b>melepaskan</b> kalor adalah ....",
+      "options": {
+        "A": "mencair, menguap, dan menyublim",
+        "B": "membeku, menguap, dan mengkristal",
+        "C": "mencair, mengembun, dan menyublim",
+        "D": "membeku, mengembun, dan mengkristal"
+      },
+      "answer": "D",
+      "explanation": "• Menyerap kalor: mencair, menguap, menyublim (partikel menjadi lebih bebas).<br>• Melepas kalor: membeku, mengembun, mengkristal (partikel menjadi lebih teratur)."
+    },
+    {
+      "number": 25,
+      "difficulty": "Sulit",
+      "question": "Sebuah balok logam berukuran 4 cm × 5 cm × 10 cm memiliki massa 1,6 kg. Massa jenis logam tersebut adalah ....",
+      "options": {
+        "A": "8.000 kg/m³",
+        "B": "8 kg/m³",
+        "C": "800 kg/m³",
+        "D": "80.000 kg/m³"
+      },
+      "answer": "A",
+      "explanation": "V = 4 × 5 × 10 = 200 cm³; m = 1,6 kg = 1.600 g.<br>ρ = 1.600 : 200 = 8 g/cm³ = <b>8.000 kg/m³</b>."
+    },
+    {
+      "number": 26,
+      "difficulty": "Sulit",
+      "question": "Sebuah benda memiliki volume 50 cm³ dan massa jenis 0,9 g/cm³. Massa benda tersebut dan keadaannya jika dimasukkan ke dalam air (massa jenis 1 g/cm³) adalah ....",
+      "options": {
+        "A": "45 g dan tenggelam",
+        "B": "45 g dan terapung",
+        "C": "55,6 g dan terapung",
+        "D": "50 g dan melayang"
+      },
+      "answer": "B",
+      "explanation": "m = ρ × V = 0,9 × 50 = 45 g.<br>Massa jenis benda (0,9 g/cm³) lebih kecil dari air, sehingga benda <b>terapung</b>."
+    },
+    {
+      "number": 27,
+      "difficulty": "Sulit",
+      "question": "Sebuah logam bermassa 158 g dan bervolume 20 cm³. Berdasarkan tabel massa jenis berikut, logam tersebut kemungkinan adalah ....<br>aluminium 2,7 g/cm³ &nbsp;|&nbsp; besi 7,9 g/cm³ &nbsp;|&nbsp; tembaga 8,9 g/cm³ &nbsp;|&nbsp; emas 19,3 g/cm³",
+      "options": {
+        "A": "aluminium",
+        "B": "tembaga",
+        "C": "besi",
+        "D": "emas"
+      },
+      "answer": "C",
+      "explanation": "ρ = 158 : 20 = 7,9 g/cm³, sama dengan massa jenis <b>besi</b>. Massa jenis adalah ciri khas suatu zat sehingga dapat dipakai untuk mengenali jenis zat."
+    },
+    {
+      "number": 28,
+      "difficulty": "Mudah",
+      "question": "Pada skala Celsius, titik didih air (titik tetap atas) pada tekanan 1 atmosfer adalah ....",
+      "options": {
+        "A": "0 °C",
+        "B": "80 °C",
+        "C": "212 °C",
+        "D": "100 °C"
+      },
+      "answer": "D",
+      "explanation": "Skala Celsius: titik tetap bawah 0 °C (es melebur) dan titik tetap atas 100 °C (air mendidih). 212 adalah titik didih pada skala Fahrenheit, sedangkan 80 pada skala Reamur."
+    },
+    {
+      "number": 29,
+      "difficulty": "Mudah",
+      "question": "Suhu 300 K jika dinyatakan dalam skala Celsius adalah ....",
+      "options": {
+        "A": "573 °C",
+        "B": "−27 °C",
+        "C": "300 °C",
+        "D": "27 °C"
+      },
+      "answer": "D",
+      "explanation": "t(°C) = T(K) − 273 = 300 − 273 = <b>27 °C</b>."
+    },
+    {
+      "number": 30,
+      "difficulty": "Mudah",
+      "question": "Kabel listrik dipasang kendur di antara dua tiang. Tujuannya adalah ....",
+      "options": {
+        "A": "agar arus listrik mengalir lebih cepat",
+        "B": "agar kabel tidak putus saat menyusut pada suhu dingin",
+        "C": "agar kabel tidak tersambar petir",
+        "D": "agar burung dapat hinggap"
+      },
+      "answer": "B",
+      "explanation": "Pada malam hari yang dingin kabel menyusut (memendek). Jika dipasang tegang, kabel bisa putus saat menyusut."
+    },
+    {
+      "number": 31,
+      "difficulty": "Mudah",
+      "question": "Perpindahan kalor yang disertai perpindahan partikel zat perantaranya disebut ....",
+      "options": {
+        "A": "konveksi",
+        "B": "konduksi",
+        "C": "radiasi",
+        "D": "isolasi"
+      },
+      "answer": "A",
+      "explanation": "Pada konveksi, partikel zat (cair atau gas) yang panas ikut bergerak membawa kalor, misalnya air yang direbus bergerak naik-turun."
+    },
+    {
+      "number": 32,
+      "difficulty": "Sedang",
+      "question": "Suhu 30 °C jika dinyatakan dalam skala Reamur adalah ....",
+      "options": {
+        "A": "37,5 °R",
+        "B": "24 °R",
+        "C": "86 °R",
+        "D": "303 °R"
+      },
+      "answer": "B",
+      "explanation": "t(°R) = 4/5 × t(°C) = 4/5 × 30 = <b>24 °R</b>."
+    },
+    {
+      "number": 33,
+      "difficulty": "Sedang",
+      "question": "Suhu 20 °C jika dinyatakan dalam skala Fahrenheit adalah ....",
+      "options": {
+        "A": "68 °F",
+        "B": "36 °F",
+        "C": "52 °F",
+        "D": "43,6 °F"
+      },
+      "answer": "A",
+      "explanation": "t(°F) = 9/5 × 20 + 32 = 36 + 32 = <b>68 °F</b>."
+    },
+    {
+      "number": 34,
+      "difficulty": "Sedang",
+      "question": "Air bermassa 500 g dipanaskan sehingga suhunya naik 20 °C. Jika kalor jenis air 4.200 J/kg °C, kalor yang diserap air adalah ....",
+      "options": {
+        "A": "4.200 J",
+        "B": "420.000 J",
+        "C": "42.000.000 J",
+        "D": "42.000 J"
+      },
+      "answer": "D",
+      "explanation": "m = 500 g = 0,5 kg.<br>Q = m × c × ΔT = 0,5 × 4.200 × 20 = <b>42.000 J</b>."
+    },
+    {
+      "number": 35,
+      "difficulty": "Sedang",
+      "question": "Pada siang hari, pasir pantai terasa jauh lebih panas daripada air laut walaupun menerima panas matahari yang sama. Hal ini terjadi karena ....",
+      "options": {
+        "A": "kalor jenis pasir lebih besar daripada kalor jenis air",
+        "B": "massa jenis pasir lebih kecil daripada air",
+        "C": "kalor jenis pasir lebih kecil daripada kalor jenis air",
+        "D": "pasir tidak dapat menyerap kalor"
+      },
+      "answer": "C",
+      "explanation": "Zat dengan kalor jenis kecil memerlukan kalor lebih sedikit untuk naik suhunya, sehingga cepat panas (dan cepat dingin). Kalor jenis pasir jauh lebih kecil daripada air."
+    },
+    {
+      "number": 36,
+      "difficulty": "Sedang",
+      "question": "Dinding bagian dalam termos dibuat mengilap. Tujuannya adalah ....",
+      "options": {
+        "A": "mengurangi perpindahan kalor secara konduksi",
+        "B": "mempercepat air menjadi panas",
+        "C": "agar termos mudah dibersihkan",
+        "D": "mengurangi perpindahan kalor secara radiasi"
+      },
+      "answer": "D",
+      "explanation": "Permukaan mengilap memantulkan radiasi kalor kembali ke dalam, sehingga panas tidak mudah keluar. Ruang hampa di antara dinding berfungsi mencegah konduksi dan konveksi."
+    },
+    {
+      "number": 37,
+      "difficulty": "Sedang",
+      "question": "Gelas kaca yang tebal dapat retak ketika tiba-tiba dituangi air mendidih. Penyebabnya adalah ....",
+      "options": {
+        "A": "bagian luar gelas memuai lebih cepat daripada bagian dalamnya",
+        "B": "kaca menyusut ketika terkena air panas",
+        "C": "massa jenis kaca bertambah",
+        "D": "bagian dalam gelas memuai lebih cepat daripada bagian luarnya"
+      },
+      "answer": "D",
+      "explanation": "Kaca adalah penghantar kalor yang buruk. Bagian dalam langsung panas dan memuai, sedangkan bagian luar belum. Perbedaan pemuaian ini menimbulkan tegangan sehingga gelas retak."
+    },
+    {
+      "number": 38,
+      "difficulty": "Sedang",
+      "question": "Botol minuman tidak diisi penuh sampai ke mulut botol. Alasannya adalah ....",
+      "options": {
+        "A": "menghemat biaya produksi",
+        "B": "agar minuman tidak cepat basi",
+        "C": "memberi ruang bagi minuman untuk memuai saat suhunya naik",
+        "D": "agar botol lebih ringan"
+      },
+      "answer": "C",
+      "explanation": "Zat cair memuai jika suhunya naik. Jika botol diisi penuh, pemuaian dapat membuat tutup terdorong atau botol pecah."
+    },
+    {
+      "number": 39,
+      "difficulty": "Sulit",
+      "question": "Sebuah batang logam panjangnya 50 cm pada suhu 20 °C. Setelah dipanaskan sampai 70 °C, panjangnya bertambah 0,6 mm. Koefisien muai panjang logam tersebut adalah ....",
+      "options": {
+        "A": "0,000012 /°C",
+        "B": "0,00024 /°C",
+        "C": "0,000024 /°C",
+        "D": "0,0012 /°C"
+      },
+      "answer": "C",
+      "explanation": "L₀ = 50 cm = 500 mm, ΔL = 0,6 mm, ΔT = 70 − 20 = 50 °C.<br>α = ΔL : (L₀ × ΔT) = 0,6 : (500 × 50) = 0,6 : 25.000 = <b>0,000024 /°C</b> (aluminium)."
+    },
+    {
+      "number": 40,
+      "difficulty": "Sulit",
+      "question": "Sebuah termometer X menunjukkan angka −20 °X saat es melebur dan 180 °X saat air mendidih. Jika termometer Celsius menunjukkan 40 °C, termometer X menunjukkan ....",
+      "options": {
+        "A": "40 °X",
+        "B": "80 °X",
+        "C": "100 °X",
+        "D": "60 °X"
+      },
+      "answer": "D",
+      "explanation": "Rentang X = 180 − (−20) = 200 skala, rentang Celsius = 100 skala.<br>(X − (−20))/200 = 40/100 → X + 20 = 80 → X = <b>60 °X</b>."
+    }
+  ]
+}

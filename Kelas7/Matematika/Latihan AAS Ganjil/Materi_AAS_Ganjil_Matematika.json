@@ -1,0 +1,868 @@
+{
+  "presentation": {
+    "title": "Persiapan AAS Ganjil Matematika Kelas VII",
+    "subtitle": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+    "target_audience": "Siswa SMP Kelas VII",
+    "language": "id-ID",
+    "estimated_slides": 23,
+    "estimated_duration_minutes": 90,
+    "design_theme": {
+      "style": "Modern educational, bersih, minimalis, infografis matematika",
+      "primary_color": "#2563EB",
+      "secondary_color": "#F97316",
+      "accent_color": "#16A34A",
+      "background_color": "#F8FAFC",
+      "text_color": "#1E293B",
+      "font_heading": "Poppins",
+      "font_body": "Inter",
+      "visual_guidelines": [
+        "Setiap bab memakai satu warna penanda: Bilangan Bulat biru, Pecahan ungu, Perbandingan oranye, Aljabar hijau.",
+        "Rumus dan aturan ditaruh dalam kotak sorotan; langkah penyelesaian ditulis bernomor dan rata kiri pada tanda sama dengan.",
+        "Jawaban akhir contoh soal diberi warna hijau dan dicetak tebal.",
+        "Gunakan garis bilangan, diagram batang pecahan, dan model luas persegi panjang sebagai visual utama.",
+        "Batasi teks 3–5 poin per slide."
+      ]
+    },
+    "learning_objectives": [
+      "Melakukan operasi hitung campuran bilangan bulat serta menentukan faktorisasi prima, FPB, dan KPK.",
+      "Menyelesaikan masalah sehari-hari yang berkaitan dengan FPB dan KPK.",
+      "Mengubah bentuk pecahan, desimal, dan persen, membandingkan pecahan, serta menuliskan bentuk baku.",
+      "Melakukan operasi hitung pecahan dan menyelesaikan masalah persen (diskon, untung, bunga).",
+      "Menyederhanakan rasio, menggunakan skala, dan menyelesaikan masalah perbandingan senilai dan berbalik nilai.",
+      "Mengenali unsur bentuk aljabar, melakukan operasi aljabar, dan menghitung nilai bentuk aljabar."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "title": "Persiapan AAS Ganjil Matematika Kelas VII",
+        "type": "cover",
+        "main_points": [
+          "Bilangan Bulat",
+          "Bilangan Pecahan",
+          "Perbandingan",
+          "Bentuk Aljabar",
+          "Asesmen Akhir Semester Ganjil 2026/2027"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Judul besar: \"Persiapan AAS Ganjil Matematika\"; subjudul: \"Kelas VII · Semester Ganjil 2026/2027\""
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Empat label pil berwarna sesuai bab: Bilangan Bulat, Pecahan, Perbandingan, Aljabar"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi flat garis bilangan, potongan pizza pecahan, peta dengan skala, dan ekspresi 2x + 3 melayang di sekitar buku dan kalkulator"
+          },
+          {
+            "jenis": "Logo",
+            "isi": "Logo Nalarin di pojok kanan bawah"
+          }
+        ],
+        "image_used": {
+          "description": "Kolase ilustrasi simbol keempat bab matematika.",
+          "purpose": "Membuka sesi dan memperlihatkan keempat bab."
+        },
+        "visual_design": {
+          "layout": "Judul di kiri; kolase ilustrasi di kanan; empat label di bawah judul.",
+          "style": "Latar terang dengan pola kertas berpetak tipis, judul biru tua tebal."
+        },
+        "speaker_notes": "Sambut siswa. Jelaskan alur: ulas materi, latihan terbimbing, lalu kuis 40 soal.",
+        "prompt": "Buat slide 1 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Persiapan AAS Ganjil Matematika Kelas VII\nPoin utama yang ditulis di slide:\n- Bilangan Bulat\n- Bilangan Pecahan\n- Perbandingan\n- Bentuk Aljabar\n- Asesmen Akhir Semester Ganjil 2026/2027\nElemen yang perlu ditambahkan:\n- [Teks] Judul besar: \"Persiapan AAS Ganjil Matematika\"; subjudul: \"Kelas VII · Semester Ganjil 2026/2027\"\n- [Teks] Empat label pil berwarna sesuai bab: Bilangan Bulat, Pecahan, Perbandingan, Aljabar\n- [Gambar] Ilustrasi flat garis bilangan, potongan pizza pecahan, peta dengan skala, dan ekspresi 2x + 3 melayang di sekitar buku dan kalkulator\n- [Logo] Logo Nalarin di pojok kanan bawah\nVisual utama: Kolase ilustrasi simbol keempat bab matematika. Tujuannya: Membuka sesi dan memperlihatkan keempat bab.\nTata letak: Judul di kiri; kolase ilustrasi di kanan; empat label di bawah judul.\nRancangan visual: Latar terang dengan pola kertas berpetak tipis, judul biru tua tebal. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 2,
+        "title": "Peta Materi AAS Matematika",
+        "type": "agenda",
+        "main_points": [
+          "Bab 1 – Bilangan bulat: operasi, faktorisasi prima, FPB, KPK",
+          "Bab 2 – Pecahan: bentuk pecahan/desimal/persen, operasi, bentuk baku, aritmetika sosial",
+          "Bab 3 – Perbandingan: rasio, skala, senilai, berbalik nilai",
+          "Bab 4 – Aljabar: unsur, operasi, nilai bentuk aljabar, pemodelan",
+          "Setelah materi: Kuis Latihan AAS Matematika (3 paket × 40 soal)"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram",
+            "isi": "Peta konsep empat cabang dari pusat \"Matematika Kelas VII\" dengan kata kunci subbab"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon garis bilangan, pizza, peta, dan huruf x"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Kotak jadwal: \"AAS Matematika: Sabtu, 12 Desember 2026, 07.30–09.00\""
+          }
+        ],
+        "image_used": {
+          "description": "Mind map empat cabang berwarna sesuai penanda bab.",
+          "purpose": "Memberi gambaran utuh materi."
+        },
+        "visual_design": {
+          "layout": "Peta konsep di tengah; kotak jadwal di bawah.",
+          "style": "Mind map rapi dengan ikon bulat."
+        },
+        "speaker_notes": "Tunjukkan keterkaitan: FPB dipakai untuk menyederhanakan pecahan dan rasio.",
+        "prompt": "Buat slide 2 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Peta Materi AAS Matematika\nPoin utama yang ditulis di slide:\n- Bab 1 – Bilangan bulat: operasi, faktorisasi prima, FPB, KPK\n- Bab 2 – Pecahan: bentuk pecahan/desimal/persen, operasi, bentuk baku, aritmetika sosial\n- Bab 3 – Perbandingan: rasio, skala, senilai, berbalik nilai\n- Bab 4 – Aljabar: unsur, operasi, nilai bentuk aljabar, pemodelan\n- Setelah materi: Kuis Latihan AAS Matematika (3 paket × 40 soal)\nElemen yang perlu ditambahkan:\n- [Diagram] Peta konsep empat cabang dari pusat \"Matematika Kelas VII\" dengan kata kunci subbab\n- [Ikon] Ikon garis bilangan, pizza, peta, dan huruf x\n- [Teks] Kotak jadwal: \"AAS Matematika: Sabtu, 12 Desember 2026, 07.30–09.00\"\nVisual utama: Mind map empat cabang berwarna sesuai penanda bab. Tujuannya: Memberi gambaran utuh materi.\nTata letak: Peta konsep di tengah; kotak jadwal di bawah.\nRancangan visual: Mind map rapi dengan ikon bulat. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 3,
+        "title": "Pemanasan: Matematika Sehari-hari",
+        "type": "apersepsi",
+        "main_points": [
+          "Suhu freezer −18 °C naik 20 °C, menjadi berapa?",
+          "Diskon 20% untuk tas Rp250.000, bayar berapa?",
+          "Jarak 5 cm di peta berskala 1 : 200.000, aslinya berapa km?",
+          "Harga apel x rupiah per kg, harga 3 kg apel?"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Empat kartu bergambar: freezer, label diskon, peta, keranjang apel"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Satu pertanyaan di bawah setiap kartu"
+          },
+          {
+            "jenis": "Elemen interaktif",
+            "isi": "Jawaban muncul saat diklik: 2 °C; Rp200.000; 10 km; 3x rupiah"
+          }
+        ],
+        "image_used": {
+          "description": "Empat kartu situasi sehari-hari yang mewakili setiap bab.",
+          "purpose": "Mengaitkan materi dengan kehidupan nyata dan membangkitkan minat."
+        },
+        "visual_design": {
+          "layout": "Kisi 2 × 2 kartu bergambar.",
+          "style": "Kartu membulat dengan warna penanda bab masing-masing."
+        },
+        "speaker_notes": "Biarkan siswa menjawab spontan, lalu katakan bahwa semua itu akan dibahas hari ini.",
+        "prompt": "Buat slide 3 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Pemanasan: Matematika Sehari-hari\nPoin utama yang ditulis di slide:\n- Suhu freezer −18 °C naik 20 °C, menjadi berapa?\n- Diskon 20% untuk tas Rp250.000, bayar berapa?\n- Jarak 5 cm di peta berskala 1 : 200.000, aslinya berapa km?\n- Harga apel x rupiah per kg, harga 3 kg apel?\nElemen yang perlu ditambahkan:\n- [Gambar] Empat kartu bergambar: freezer, label diskon, peta, keranjang apel\n- [Teks] Satu pertanyaan di bawah setiap kartu\n- [Elemen interaktif] Jawaban muncul saat diklik: 2 °C; Rp200.000; 10 km; 3x rupiah\nVisual utama: Empat kartu situasi sehari-hari yang mewakili setiap bab. Tujuannya: Mengaitkan materi dengan kehidupan nyata dan membangkitkan minat.\nTata letak: Kisi 2 × 2 kartu bergambar.\nRancangan visual: Kartu membulat dengan warna penanda bab masing-masing. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 4,
+        "title": "Bilangan Bulat dan Garis Bilangan",
+        "type": "section_intro",
+        "main_points": [
+          "Bilangan bulat: ..., −3, −2, −1, 0, 1, 2, 3, ...",
+          "Makin ke kanan makin besar: −5 < −2 < 0 < 3",
+          "Negatif dipakai untuk suhu di bawah nol, kedalaman di bawah laut, utang, dan lantai bawah tanah",
+          "Selisih suhu 12 °C dan −7 °C = 12 − (−7) = 19 °C"
+        ],
+        "elements": [
+          {
+            "jenis": "SVG",
+            "isi": "Garis bilangan horizontal dari −8 sampai 8; sisi negatif merah muda, sisi positif biru muda, angka 0 tebal"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Termometer vertikal di samping garis bilangan sebagai contoh nyata"
+          },
+          {
+            "jenis": "Panah",
+            "isi": "Lengkung panah dari −7 ke 12 dengan label \"selisih 19\""
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita \"BAB 1 · BILANGAN BULAT\""
+          }
+        ],
+        "image_used": {
+          "description": "Garis bilangan berwarna dan termometer.",
+          "purpose": "Memvisualkan urutan dan selisih bilangan bulat."
+        },
+        "visual_design": {
+          "layout": "Garis bilangan selebar slide di tengah; termometer di kiri; poin di bawah.",
+          "style": "Garis bilangan bersih, angka besar. Warna penanda Bab Bilangan Bulat (biru)."
+        },
+        "speaker_notes": "Tanyakan: mana yang lebih besar, −5 atau −2? Banyak siswa keliru menjawab −5.",
+        "prompt": "Buat slide 4 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Bilangan Bulat dan Garis Bilangan\nPoin utama yang ditulis di slide:\n- Bilangan bulat: ..., −3, −2, −1, 0, 1, 2, 3, ...\n- Makin ke kanan makin besar: −5 < −2 < 0 < 3\n- Negatif dipakai untuk suhu di bawah nol, kedalaman di bawah laut, utang, dan lantai bawah tanah\n- Selisih suhu 12 °C dan −7 °C = 12 − (−7) = 19 °C\nElemen yang perlu ditambahkan:\n- [SVG] Garis bilangan horizontal dari −8 sampai 8; sisi negatif merah muda, sisi positif biru muda, angka 0 tebal\n- [Gambar] Termometer vertikal di samping garis bilangan sebagai contoh nyata\n- [Panah] Lengkung panah dari −7 ke 12 dengan label \"selisih 19\"\n- [Label] Pita \"BAB 1 · BILANGAN BULAT\"\nVisual utama: Garis bilangan berwarna dan termometer. Tujuannya: Memvisualkan urutan dan selisih bilangan bulat.\nTata letak: Garis bilangan selebar slide di tengah; termometer di kiri; poin di bawah.\nRancangan visual: Garis bilangan bersih, angka besar. Warna penanda Bab Bilangan Bulat (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 5,
+        "title": "Operasi Hitung Bilangan Bulat",
+        "type": "rules",
+        "main_points": [
+          "a − (−b) = a + b; a + (−b) = a − b",
+          "Perkalian dan pembagian: tanda sama → positif, tanda beda → negatif",
+          "Urutan: kurung → pangkat → kali/bagi (dari kiri) → tambah/kurang (dari kiri)",
+          "Contoh: −3 × (8 − 12)² : (−6) + 5 = −3 × 16 : (−6) + 5 = 8 + 5 = 13"
+        ],
+        "elements": [
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel tanda perkalian 2 × 2: (+)(+) = +, (+)(−) = −, (−)(+) = −, (−)(−) = +"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak urutan operasi berbentuk tangga: Kurung → Pangkat → × : → + −"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Contoh langkah demi langkah dengan setiap langkah di baris baru, jawaban 13 hijau"
+          }
+        ],
+        "image_used": {
+          "description": "Tabel tanda dan tangga urutan operasi.",
+          "purpose": "Siswa dapat menghitung operasi campuran dengan benar."
+        },
+        "visual_design": {
+          "layout": "Tabel tanda kiri atas; tangga urutan kanan atas; contoh langkah di bawah selebar slide.",
+          "style": "Kotak sorotan kuning muda untuk aturan. Warna penanda Bab Bilangan Bulat (biru)."
+        },
+        "speaker_notes": "Latih: (−12) × 3 : (−4) dan (−48) : 6 + (−3) × (−5).",
+        "prompt": "Buat slide 5 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Operasi Hitung Bilangan Bulat\nPoin utama yang ditulis di slide:\n- a − (−b) = a + b; a + (−b) = a − b\n- Perkalian dan pembagian: tanda sama → positif, tanda beda → negatif\n- Urutan: kurung → pangkat → kali/bagi (dari kiri) → tambah/kurang (dari kiri)\n- Contoh: −3 × (8 − 12)² : (−6) + 5 = −3 × 16 : (−6) + 5 = 8 + 5 = 13\nElemen yang perlu ditambahkan:\n- [Tabel] Tabel tanda perkalian 2 × 2: (+)(+) = +, (+)(−) = −, (−)(+) = −, (−)(−) = +\n- [Kotak] Kotak urutan operasi berbentuk tangga: Kurung → Pangkat → × : → + −\n- [Teks] Contoh langkah demi langkah dengan setiap langkah di baris baru, jawaban 13 hijau\nVisual utama: Tabel tanda dan tangga urutan operasi. Tujuannya: Siswa dapat menghitung operasi campuran dengan benar.\nTata letak: Tabel tanda kiri atas; tangga urutan kanan atas; contoh langkah di bawah selebar slide.\nRancangan visual: Kotak sorotan kuning muda untuk aturan. Warna penanda Bab Bilangan Bulat (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 6,
+        "title": "Faktorisasi Prima, FPB, dan KPK",
+        "type": "rules",
+        "main_points": [
+          "Bilangan prima: hanya punya faktor 1 dan dirinya (2, 3, 5, 7, 11, ...)",
+          "Faktorisasi prima dengan pohon faktor: 180 = 2² × 3² × 5",
+          "FPB: ambil faktor yang SAMA dengan pangkat TERKECIL",
+          "KPK: ambil SEMUA faktor dengan pangkat TERBESAR",
+          "Contoh: 36 = 2² × 3², 48 = 2⁴ × 3 → FPB = 12, KPK = 144"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram SVG",
+            "isi": "Dua pohon faktor berdampingan untuk 36 dan 48, daun bilangan prima dilingkari"
+          },
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel faktor prima 36 dan 48 dalam bentuk pangkat; faktor untuk FPB disorot biru, untuk KPK disorot oranye"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak aturan FPB (sama, terkecil) dan KPK (semua, terbesar)"
+          }
+        ],
+        "image_used": {
+          "description": "Pohon faktor dan tabel pemilihan faktor untuk FPB dan KPK.",
+          "purpose": "Siswa dapat menentukan faktorisasi prima, FPB, dan KPK."
+        },
+        "visual_design": {
+          "layout": "Pohon faktor di kiri; tabel dan kotak aturan di kanan.",
+          "style": "Pohon faktor dengan lingkaran prima berwarna. Warna penanda Bab Bilangan Bulat (biru)."
+        },
+        "speaker_notes": "Ingatkan bahwa 1 bukan bilangan prima, dan 2 adalah satu-satunya bilangan prima genap.",
+        "prompt": "Buat slide 6 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Faktorisasi Prima, FPB, dan KPK\nPoin utama yang ditulis di slide:\n- Bilangan prima: hanya punya faktor 1 dan dirinya (2, 3, 5, 7, 11, ...)\n- Faktorisasi prima dengan pohon faktor: 180 = 2² × 3² × 5\n- FPB: ambil faktor yang SAMA dengan pangkat TERKECIL\n- KPK: ambil SEMUA faktor dengan pangkat TERBESAR\n- Contoh: 36 = 2² × 3², 48 = 2⁴ × 3 → FPB = 12, KPK = 144\nElemen yang perlu ditambahkan:\n- [Diagram SVG] Dua pohon faktor berdampingan untuk 36 dan 48, daun bilangan prima dilingkari\n- [Tabel] Tabel faktor prima 36 dan 48 dalam bentuk pangkat; faktor untuk FPB disorot biru, untuk KPK disorot oranye\n- [Kotak] Kotak aturan FPB (sama, terkecil) dan KPK (semua, terbesar)\nVisual utama: Pohon faktor dan tabel pemilihan faktor untuk FPB dan KPK. Tujuannya: Siswa dapat menentukan faktorisasi prima, FPB, dan KPK.\nTata letak: Pohon faktor di kiri; tabel dan kotak aturan di kanan.\nRancangan visual: Pohon faktor dengan lingkaran prima berwarna. Warna penanda Bab Bilangan Bulat (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 7,
+        "title": "Soal Cerita FPB dan KPK",
+        "type": "example",
+        "main_points": [
+          "Kata kunci KPK: \"bersamaan lagi\", \"serentak\" (lampu berkedip, jadwal berenang)",
+          "Kata kunci FPB: \"dibagi sama banyak\", \"sebanyak-banyaknya\" (parsel, kelompok)",
+          "Contoh KPK: lampu 6, 8, 10 detik → menyala bersama tiap KPK = 120 detik",
+          "Contoh FPB: 48 pensil, 60 buku, 36 penghapus → FPB = 12 kantong, tiap kantong 5 buku"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Kiri: tiga lampu berkedip dengan jam; kanan: kantong-kantong parsel berisi pensil, buku, penghapus"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Dua contoh soal dengan langkah penyelesaian bernomor dan jawaban hijau"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak kata kunci berwarna: biru = FPB, oranye = KPK"
+          }
+        ],
+        "image_used": {
+          "description": "Ilustrasi lampu berkedip dan kantong parsel berdampingan.",
+          "purpose": "Siswa dapat menentukan kapan memakai FPB atau KPK."
+        },
+        "visual_design": {
+          "layout": "Dua panel berdampingan (KPK kiri, FPB kanan), kotak kata kunci di atas.",
+          "style": "Panel berwarna lembut dengan ilustrasi flat. Warna penanda Bab Bilangan Bulat (biru)."
+        },
+        "speaker_notes": "Untuk soal tanggal (berenang bersama 5 Maret + 36 hari), ingatkan jumlah hari tiap bulan.",
+        "prompt": "Buat slide 7 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Soal Cerita FPB dan KPK\nPoin utama yang ditulis di slide:\n- Kata kunci KPK: \"bersamaan lagi\", \"serentak\" (lampu berkedip, jadwal berenang)\n- Kata kunci FPB: \"dibagi sama banyak\", \"sebanyak-banyaknya\" (parsel, kelompok)\n- Contoh KPK: lampu 6, 8, 10 detik → menyala bersama tiap KPK = 120 detik\n- Contoh FPB: 48 pensil, 60 buku, 36 penghapus → FPB = 12 kantong, tiap kantong 5 buku\nElemen yang perlu ditambahkan:\n- [Gambar] Kiri: tiga lampu berkedip dengan jam; kanan: kantong-kantong parsel berisi pensil, buku, penghapus\n- [Teks] Dua contoh soal dengan langkah penyelesaian bernomor dan jawaban hijau\n- [Kotak] Kotak kata kunci berwarna: biru = FPB, oranye = KPK\nVisual utama: Ilustrasi lampu berkedip dan kantong parsel berdampingan. Tujuannya: Siswa dapat menentukan kapan memakai FPB atau KPK.\nTata letak: Dua panel berdampingan (KPK kiri, FPB kanan), kotak kata kunci di atas.\nRancangan visual: Panel berwarna lembut dengan ilustrasi flat. Warna penanda Bab Bilangan Bulat (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 8,
+        "title": "Bentuk Pecahan, Desimal, dan Persen",
+        "type": "section_intro",
+        "main_points": [
+          "Pecahan biasa (3/4), campuran (1 1/4), desimal (0,75), persen (75%)",
+          "Persen = per seratus: 2/5 = 40/100 = 40%; 0,35 = 35/100 = 7/20",
+          "Membandingkan: ubah semua ke desimal lalu urutkan (3/5 = 0,6 < 62% < 0,65 < 2/3)",
+          "Hafalan berguna: 1/2 = 0,5; 1/4 = 0,25; 1/8 = 0,125; 1/5 = 0,2"
+        ],
+        "elements": [
+          {
+            "jenis": "SVG",
+            "isi": "Diagram batang pecahan: satu batang utuh dibagi 4, tiga bagian diarsir, dengan label 3/4 = 0,75 = 75%"
+          },
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel konversi 6 baris: 1/2, 1/4, 3/4, 1/5, 2/5, 1/8 ke desimal dan persen"
+          },
+          {
+            "jenis": "SVG",
+            "isi": "Garis bilangan 0–1 dengan titik 3/5, 62%, 0,65, 2/3 untuk membandingkan"
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita \"BAB 2 · BILANGAN PECAHAN\""
+          }
+        ],
+        "image_used": {
+          "description": "Batang pecahan, tabel konversi, dan garis bilangan 0–1.",
+          "purpose": "Siswa dapat mengubah bentuk dan membandingkan pecahan."
+        },
+        "visual_design": {
+          "layout": "Batang pecahan di atas; tabel konversi kiri bawah; garis bilangan kanan bawah.",
+          "style": "Diagram diarsir ungu muda. Warna penanda Bab Pecahan (ungu #7C3AED)."
+        },
+        "speaker_notes": "Latih menyederhanakan dengan FPB: 35/100 dibagi 5 menjadi 7/20.",
+        "prompt": "Buat slide 8 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Bentuk Pecahan, Desimal, dan Persen\nPoin utama yang ditulis di slide:\n- Pecahan biasa (3/4), campuran (1 1/4), desimal (0,75), persen (75%)\n- Persen = per seratus: 2/5 = 40/100 = 40%; 0,35 = 35/100 = 7/20\n- Membandingkan: ubah semua ke desimal lalu urutkan (3/5 = 0,6 < 62% < 0,65 < 2/3)\n- Hafalan berguna: 1/2 = 0,5; 1/4 = 0,25; 1/8 = 0,125; 1/5 = 0,2\nElemen yang perlu ditambahkan:\n- [SVG] Diagram batang pecahan: satu batang utuh dibagi 4, tiga bagian diarsir, dengan label 3/4 = 0,75 = 75%\n- [Tabel] Tabel konversi 6 baris: 1/2, 1/4, 3/4, 1/5, 2/5, 1/8 ke desimal dan persen\n- [SVG] Garis bilangan 0–1 dengan titik 3/5, 62%, 0,65, 2/3 untuk membandingkan\n- [Label] Pita \"BAB 2 · BILANGAN PECAHAN\"\nVisual utama: Batang pecahan, tabel konversi, dan garis bilangan 0–1. Tujuannya: Siswa dapat mengubah bentuk dan membandingkan pecahan.\nTata letak: Batang pecahan di atas; tabel konversi kiri bawah; garis bilangan kanan bawah.\nRancangan visual: Diagram diarsir ungu muda. Warna penanda Bab Pecahan (ungu #7C3AED). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 9,
+        "title": "Operasi Hitung Pecahan",
+        "type": "rules",
+        "main_points": [
+          "Penjumlahan/pengurangan: samakan penyebut (pakai KPK): 3/4 + 1/6 = 9/12 + 2/12 = 11/12",
+          "Perkalian: pembilang × pembilang, penyebut × penyebut",
+          "Pembagian: kalikan dengan kebalikan: 3/4 : 9/8 = 3/4 × 8/9 = 2/3",
+          "Pecahan campuran diubah dulu ke pecahan biasa: 2 1/3 = 7/3"
+        ],
+        "elements": [
+          {
+            "jenis": "Kotak rumus",
+            "isi": "Empat kotak aturan: a/b + c/d, a/b × c/d, a/b : c/d = a/b × d/c, dan cara mengubah pecahan campuran"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Satu contoh singkat di bawah setiap kotak dengan jawaban hijau"
+          },
+          {
+            "jenis": "SVG",
+            "isi": "Panah melengkung yang menunjukkan \"balik\" pecahan pembagi pada operasi pembagian"
+          }
+        ],
+        "image_used": {
+          "description": "Empat kotak aturan operasi pecahan beserta contohnya.",
+          "purpose": "Siswa dapat mengoperasikan pecahan dengan benar."
+        },
+        "visual_design": {
+          "layout": "Kisi 2 × 2 kotak aturan.",
+          "style": "Kotak sorotan bingkai ungu. Warna penanda Bab Pecahan (ungu #7C3AED)."
+        },
+        "speaker_notes": "Kesalahan umum: menjumlahkan penyebut (3/4 + 1/6 ≠ 4/10).",
+        "prompt": "Buat slide 9 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Operasi Hitung Pecahan\nPoin utama yang ditulis di slide:\n- Penjumlahan/pengurangan: samakan penyebut (pakai KPK): 3/4 + 1/6 = 9/12 + 2/12 = 11/12\n- Perkalian: pembilang × pembilang, penyebut × penyebut\n- Pembagian: kalikan dengan kebalikan: 3/4 : 9/8 = 3/4 × 8/9 = 2/3\n- Pecahan campuran diubah dulu ke pecahan biasa: 2 1/3 = 7/3\nElemen yang perlu ditambahkan:\n- [Kotak rumus] Empat kotak aturan: a/b + c/d, a/b × c/d, a/b : c/d = a/b × d/c, dan cara mengubah pecahan campuran\n- [Teks] Satu contoh singkat di bawah setiap kotak dengan jawaban hijau\n- [SVG] Panah melengkung yang menunjukkan \"balik\" pecahan pembagi pada operasi pembagian\nVisual utama: Empat kotak aturan operasi pecahan beserta contohnya. Tujuannya: Siswa dapat mengoperasikan pecahan dengan benar.\nTata letak: Kisi 2 × 2 kotak aturan.\nRancangan visual: Kotak sorotan bingkai ungu. Warna penanda Bab Pecahan (ungu #7C3AED). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 10,
+        "title": "Bentuk Baku (Notasi Ilmiah)",
+        "type": "concept",
+        "main_points": [
+          "Bentuk baku: a × 10ⁿ dengan 1 ≤ a < 10",
+          "Bilangan besar → pangkat positif: 3.450.000 = 3,45 × 10⁶",
+          "Bilangan kecil → pangkat negatif: 0,000067 = 6,7 × 10⁻⁵",
+          "Perkalian: (2,5 × 10³) × (4 × 10²) = 10 × 10⁵ = 1 × 10⁶"
+        ],
+        "elements": [
+          {
+            "jenis": "SVG",
+            "isi": "Animasi/diagram koma yang melompat: 3.450.000 dengan 6 lompatan panah ke kiri, 0,000067 dengan 5 lompatan panah ke kanan"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak syarat: 1 ≤ a < 10, dengan contoh ✘ 34,5 × 10⁵ (bukan bentuk baku)"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ikon kecil: bintang (jarak besar) dan bakteri (ukuran kecil) sebagai penerapan"
+          }
+        ],
+        "image_used": {
+          "description": "Diagram lompatan koma untuk bilangan besar dan kecil.",
+          "purpose": "Siswa dapat menulis bilangan dalam bentuk baku."
+        },
+        "visual_design": {
+          "layout": "Dua diagram lompatan koma bertumpuk; kotak syarat di kanan.",
+          "style": "Panah lompatan oranye, angka monospace besar. Warna penanda Bab Pecahan (ungu #7C3AED)."
+        },
+        "speaker_notes": "Hitung lompatan bersama-sama sambil menunjuk setiap angka.",
+        "prompt": "Buat slide 10 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Bentuk Baku (Notasi Ilmiah)\nPoin utama yang ditulis di slide:\n- Bentuk baku: a × 10ⁿ dengan 1 ≤ a < 10\n- Bilangan besar → pangkat positif: 3.450.000 = 3,45 × 10⁶\n- Bilangan kecil → pangkat negatif: 0,000067 = 6,7 × 10⁻⁵\n- Perkalian: (2,5 × 10³) × (4 × 10²) = 10 × 10⁵ = 1 × 10⁶\nElemen yang perlu ditambahkan:\n- [SVG] Animasi/diagram koma yang melompat: 3.450.000 dengan 6 lompatan panah ke kiri, 0,000067 dengan 5 lompatan panah ke kanan\n- [Kotak] Kotak syarat: 1 ≤ a < 10, dengan contoh ✘ 34,5 × 10⁵ (bukan bentuk baku)\n- [Gambar] Ikon kecil: bintang (jarak besar) dan bakteri (ukuran kecil) sebagai penerapan\nVisual utama: Diagram lompatan koma untuk bilangan besar dan kecil. Tujuannya: Siswa dapat menulis bilangan dalam bentuk baku.\nTata letak: Dua diagram lompatan koma bertumpuk; kotak syarat di kanan.\nRancangan visual: Panah lompatan oranye, angka monospace besar. Warna penanda Bab Pecahan (ungu #7C3AED). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 11,
+        "title": "Persen dalam Kehidupan: Diskon, Untung, Bunga",
+        "type": "example",
+        "main_points": [
+          "Diskon: harga bayar = harga awal − (persen diskon × harga awal)",
+          "Untung (%) = untung : harga beli × 100%",
+          "Bunga 1 tahun = persen bunga × tabungan awal",
+          "Mencari harga awal: setelah diskon 25%, harga = 75% harga awal → 180.000 : 0,75 = 240.000",
+          "Naik 10% lalu turun 10% ≠ harga semula (200.000 → 220.000 → 198.000)"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Tiga ilustrasi: label diskon di toko, pedagang dengan uang, buku tabungan"
+          },
+          {
+            "jenis": "Kotak rumus",
+            "isi": "Tiga kotak rumus singkat untuk diskon, untung, dan bunga"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Contoh mencari harga awal dengan langkah bernomor dan jawaban hijau"
+          }
+        ],
+        "image_used": {
+          "description": "Ilustrasi aritmetika sosial: toko, pedagang, dan tabungan.",
+          "purpose": "Siswa dapat menyelesaikan soal persen sehari-hari."
+        },
+        "visual_design": {
+          "layout": "Tiga ilustrasi dan rumus di atas; contoh langkah di bawah.",
+          "style": "Ilustrasi flat dengan aksen ungu. Warna penanda Bab Pecahan (ungu #7C3AED)."
+        },
+        "speaker_notes": "Tekankan jebakan: harga awal bukan 180.000 + 25% × 180.000.",
+        "prompt": "Buat slide 11 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Persen dalam Kehidupan: Diskon, Untung, Bunga\nPoin utama yang ditulis di slide:\n- Diskon: harga bayar = harga awal − (persen diskon × harga awal)\n- Untung (%) = untung : harga beli × 100%\n- Bunga 1 tahun = persen bunga × tabungan awal\n- Mencari harga awal: setelah diskon 25%, harga = 75% harga awal → 180.000 : 0,75 = 240.000\n- Naik 10% lalu turun 10% ≠ harga semula (200.000 → 220.000 → 198.000)\nElemen yang perlu ditambahkan:\n- [Gambar] Tiga ilustrasi: label diskon di toko, pedagang dengan uang, buku tabungan\n- [Kotak rumus] Tiga kotak rumus singkat untuk diskon, untung, dan bunga\n- [Teks] Contoh mencari harga awal dengan langkah bernomor dan jawaban hijau\nVisual utama: Ilustrasi aritmetika sosial: toko, pedagang, dan tabungan. Tujuannya: Siswa dapat menyelesaikan soal persen sehari-hari.\nTata letak: Tiga ilustrasi dan rumus di atas; contoh langkah di bawah.\nRancangan visual: Ilustrasi flat dengan aksen ungu. Warna penanda Bab Pecahan (ungu #7C3AED). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 12,
+        "title": "Rasio dan Skala",
+        "type": "section_intro",
+        "main_points": [
+          "Rasio a : b disederhanakan dengan membagi keduanya oleh FPB: 45 : 60 = 3 : 4",
+          "Samakan satuan dulu: 2 jam : 45 menit = 120 : 45 = 8 : 3",
+          "Skala = jarak pada peta : jarak sebenarnya",
+          "Jarak sebenarnya = jarak peta × penyebut skala; ubah cm ke km (: 100.000)"
+        ],
+        "elements": [
+          {
+            "jenis": "Gambar",
+            "isi": "Potongan peta dua kota dengan penggaris menunjukkan 5 cm dan keterangan skala 1 : 200.000"
+          },
+          {
+            "jenis": "Kotak rumus",
+            "isi": "Segitiga rumus skala: JP (jarak peta) di atas, S (skala) dan JS (jarak sebenarnya) di bawah"
+          },
+          {
+            "jenis": "Diagram",
+            "isi": "Tangga konversi cm → m → km dengan pembagi 100 dan 1.000"
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita \"BAB 3 · PERBANDINGAN\""
+          }
+        ],
+        "image_used": {
+          "description": "Potongan peta dengan penggaris dan segitiga rumus skala.",
+          "purpose": "Siswa dapat menyederhanakan rasio dan menghitung skala."
+        },
+        "visual_design": {
+          "layout": "Peta di kiri; segitiga rumus dan tangga konversi di kanan.",
+          "style": "Peta bergaya flat dengan warna lembut. Warna penanda Bab Perbandingan (oranye)."
+        },
+        "speaker_notes": "Latih: jarak sebenarnya 36 km, jarak peta 12 cm → skala 1 : 300.000.",
+        "prompt": "Buat slide 12 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Rasio dan Skala\nPoin utama yang ditulis di slide:\n- Rasio a : b disederhanakan dengan membagi keduanya oleh FPB: 45 : 60 = 3 : 4\n- Samakan satuan dulu: 2 jam : 45 menit = 120 : 45 = 8 : 3\n- Skala = jarak pada peta : jarak sebenarnya\n- Jarak sebenarnya = jarak peta × penyebut skala; ubah cm ke km (: 100.000)\nElemen yang perlu ditambahkan:\n- [Gambar] Potongan peta dua kota dengan penggaris menunjukkan 5 cm dan keterangan skala 1 : 200.000\n- [Kotak rumus] Segitiga rumus skala: JP (jarak peta) di atas, S (skala) dan JS (jarak sebenarnya) di bawah\n- [Diagram] Tangga konversi cm → m → km dengan pembagi 100 dan 1.000\n- [Label] Pita \"BAB 3 · PERBANDINGAN\"\nVisual utama: Potongan peta dengan penggaris dan segitiga rumus skala. Tujuannya: Siswa dapat menyederhanakan rasio dan menghitung skala.\nTata letak: Peta di kiri; segitiga rumus dan tangga konversi di kanan.\nRancangan visual: Peta bergaya flat dengan warna lembut. Warna penanda Bab Perbandingan (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 13,
+        "title": "Perbandingan Senilai vs Berbalik Nilai",
+        "type": "comparison",
+        "main_points": [
+          "Senilai: satu naik, yang lain ikut naik (banyak barang–harga, bensin–jarak)",
+          "Senilai: a₁/b₁ = a₂/b₂ → 4 buku Rp30.000, 10 buku Rp75.000",
+          "Berbalik nilai: satu naik, yang lain turun (pekerja–waktu, kecepatan–waktu)",
+          "Berbalik nilai: a₁ × b₁ = a₂ × b₂ → 12 pekerja 15 hari = 9 pekerja 20 hari"
+        ],
+        "elements": [
+          {
+            "jenis": "Tabel",
+            "isi": "Dua kolom berhadapan: SENILAI (panah naik-naik) dan BERBALIK NILAI (panah naik-turun), masing-masing berisi rumus dan contoh"
+          },
+          {
+            "jenis": "Grafik SVG",
+            "isi": "Grafik kecil: garis lurus naik (senilai) dan kurva turun (berbalik nilai)"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon contoh: keranjang belanja, pompa bensin, pekerja, mobil"
+          }
+        ],
+        "image_used": {
+          "description": "Tabel perbandingan dua kolom dengan grafik kecil.",
+          "purpose": "Siswa dapat mengenali jenis perbandingan dan memakai rumusnya."
+        },
+        "visual_design": {
+          "layout": "Dua kolom berhadapan; grafik kecil di bawah setiap kolom.",
+          "style": "Kontras oranye dan biru untuk dua jenis perbandingan. Warna penanda Bab Perbandingan (oranye)."
+        },
+        "speaker_notes": "Pertanyaan kunci: \"Jika yang satu ditambah, yang lain bertambah atau berkurang?\"",
+        "prompt": "Buat slide 13 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perbandingan Senilai vs Berbalik Nilai\nPoin utama yang ditulis di slide:\n- Senilai: satu naik, yang lain ikut naik (banyak barang–harga, bensin–jarak)\n- Senilai: a₁/b₁ = a₂/b₂ → 4 buku Rp30.000, 10 buku Rp75.000\n- Berbalik nilai: satu naik, yang lain turun (pekerja–waktu, kecepatan–waktu)\n- Berbalik nilai: a₁ × b₁ = a₂ × b₂ → 12 pekerja 15 hari = 9 pekerja 20 hari\nElemen yang perlu ditambahkan:\n- [Tabel] Dua kolom berhadapan: SENILAI (panah naik-naik) dan BERBALIK NILAI (panah naik-turun), masing-masing berisi rumus dan contoh\n- [Grafik SVG] Grafik kecil: garis lurus naik (senilai) dan kurva turun (berbalik nilai)\n- [Ikon] Ikon contoh: keranjang belanja, pompa bensin, pekerja, mobil\nVisual utama: Tabel perbandingan dua kolom dengan grafik kecil. Tujuannya: Siswa dapat mengenali jenis perbandingan dan memakai rumusnya.\nTata letak: Dua kolom berhadapan; grafik kecil di bawah setiap kolom.\nRancangan visual: Kontras oranye dan biru untuk dua jenis perbandingan. Warna penanda Bab Perbandingan (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 14,
+        "title": "Soal Cerita Perbandingan",
+        "type": "example",
+        "main_points": [
+          "Pembagian dengan rasio: bagian = rasio bagian : jumlah rasio × total (Ani : Budi = 3 : 5, total 240.000 → Budi 150.000)",
+          "Diketahui selisih: selisih rasio = selisih nilai (4 : 7, selisih 27 → 1 bagian = 9)",
+          "Tiga rasio: samakan nilai tengah (A : B = 2 : 3, B : C = 4 : 5 → 8 : 12 : 15)",
+          "Pekerja tambahan: 15 orang 20 hari, berhenti 2 hari setelah 8 hari → 15 × 12 = n × 10 → n = 18 (tambah 3)"
+        ],
+        "elements": [
+          {
+            "jenis": "SVG",
+            "isi": "Model batang (bar model): batang Ani 3 kotak dan Budi 5 kotak, total 240.000 di kurung kurawal"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Empat contoh singkat bernomor dengan jawaban hijau"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak strategi: \"Gambar model batang dulu!\""
+          }
+        ],
+        "image_used": {
+          "description": "Model batang untuk pembagian dengan rasio dan contoh soal cerita.",
+          "purpose": "Siswa dapat menyelesaikan berbagai tipe soal cerita perbandingan."
+        },
+        "visual_design": {
+          "layout": "Model batang di atas; empat contoh di kisi 2 × 2 di bawah.",
+          "style": "Model batang berwarna oranye dan biru. Warna penanda Bab Perbandingan (oranye)."
+        },
+        "speaker_notes": "Kerjakan contoh pekerja tambahan bersama-sama langkah demi langkah karena paling sering salah.",
+        "prompt": "Buat slide 14 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Soal Cerita Perbandingan\nPoin utama yang ditulis di slide:\n- Pembagian dengan rasio: bagian = rasio bagian : jumlah rasio × total (Ani : Budi = 3 : 5, total 240.000 → Budi 150.000)\n- Diketahui selisih: selisih rasio = selisih nilai (4 : 7, selisih 27 → 1 bagian = 9)\n- Tiga rasio: samakan nilai tengah (A : B = 2 : 3, B : C = 4 : 5 → 8 : 12 : 15)\n- Pekerja tambahan: 15 orang 20 hari, berhenti 2 hari setelah 8 hari → 15 × 12 = n × 10 → n = 18 (tambah 3)\nElemen yang perlu ditambahkan:\n- [SVG] Model batang (bar model): batang Ani 3 kotak dan Budi 5 kotak, total 240.000 di kurung kurawal\n- [Teks] Empat contoh singkat bernomor dengan jawaban hijau\n- [Kotak] Kotak strategi: \"Gambar model batang dulu!\"\nVisual utama: Model batang untuk pembagian dengan rasio dan contoh soal cerita. Tujuannya: Siswa dapat menyelesaikan berbagai tipe soal cerita perbandingan.\nTata letak: Model batang di atas; empat contoh di kisi 2 × 2 di bawah.\nRancangan visual: Model batang berwarna oranye dan biru. Warna penanda Bab Perbandingan (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 15,
+        "title": "Unsur-Unsur Bentuk Aljabar",
+        "type": "section_intro",
+        "main_points": [
+          "Contoh: 5x² − 3x + 7",
+          "Variabel: huruf pengganti bilangan (x)",
+          "Koefisien: angka di depan variabel (5 untuk x², −3 untuk x)",
+          "Konstanta: suku tanpa variabel (7); suku: bagian yang dipisahkan + atau − (3 suku = trinomial)",
+          "Suku sejenis: variabel dan pangkat sama (3a dan −7a)"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks besar",
+            "isi": "Bentuk 5x² − 3x + 7 ditulis besar di tengah dengan label panah: koefisien, variabel, pangkat, konstanta, suku"
+          },
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel kecil suku sejenis vs tidak sejenis: 3a & −7a ✔; 3a & 3a² ✘; 5x & 5y ✘"
+          },
+          {
+            "jenis": "Label",
+            "isi": "Pita \"BAB 4 · BENTUK ALJABAR\""
+          }
+        ],
+        "image_used": {
+          "description": "Bentuk aljabar besar dengan anotasi unsur-unsurnya.",
+          "purpose": "Siswa dapat menyebutkan unsur bentuk aljabar."
+        },
+        "visual_design": {
+          "layout": "Bentuk aljabar beranotasi di tengah atas; tabel suku sejenis di bawah.",
+          "style": "Anotasi panah berwarna berbeda untuk tiap unsur. Warna penanda Bab Aljabar (hijau)."
+        },
+        "speaker_notes": "Ingatkan bahwa tanda negatif ikut dengan koefisien: koefisien x pada 5x² − 3x + 7 adalah −3.",
+        "prompt": "Buat slide 15 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Unsur-Unsur Bentuk Aljabar\nPoin utama yang ditulis di slide:\n- Contoh: 5x² − 3x + 7\n- Variabel: huruf pengganti bilangan (x)\n- Koefisien: angka di depan variabel (5 untuk x², −3 untuk x)\n- Konstanta: suku tanpa variabel (7); suku: bagian yang dipisahkan + atau − (3 suku = trinomial)\n- Suku sejenis: variabel dan pangkat sama (3a dan −7a)\nElemen yang perlu ditambahkan:\n- [Teks besar] Bentuk 5x² − 3x + 7 ditulis besar di tengah dengan label panah: koefisien, variabel, pangkat, konstanta, suku\n- [Tabel] Tabel kecil suku sejenis vs tidak sejenis: 3a & −7a ✔; 3a & 3a² ✘; 5x & 5y ✘\n- [Label] Pita \"BAB 4 · BENTUK ALJABAR\"\nVisual utama: Bentuk aljabar besar dengan anotasi unsur-unsurnya. Tujuannya: Siswa dapat menyebutkan unsur bentuk aljabar.\nTata letak: Bentuk aljabar beranotasi di tengah atas; tabel suku sejenis di bawah.\nRancangan visual: Anotasi panah berwarna berbeda untuk tiap unsur. Warna penanda Bab Aljabar (hijau). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 16,
+        "title": "Operasi Penjumlahan, Pengurangan, dan Sifat Distributif",
+        "type": "rules",
+        "main_points": [
+          "Jumlahkan/kurangkan suku sejenis saja: 4p − 2q + 3p + 5q = 7p + 3q",
+          "Sifat distributif: a(b + c) = ab + ac → 3(2a − 4) = 6a − 12",
+          "Tanda negatif di depan kurung mengubah semua tanda di dalamnya: −2(a − 5) = −2a + 10",
+          "\"Kurangkan A dari B\" artinya B − A"
+        ],
+        "elements": [
+          {
+            "jenis": "SVG",
+            "isi": "Model ubin aljabar: ubin x berwarna hijau dan ubin satuan kuning untuk menggambarkan pengelompokan suku sejenis"
+          },
+          {
+            "jenis": "Kotak rumus",
+            "isi": "Kotak distributif dengan panah lengkung dari pengali ke setiap suku di dalam kurung"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Contoh: 3(2a − 4) − 2(a − 5) = 6a − 12 − 2a + 10 = 4a − 2"
+          }
+        ],
+        "image_used": {
+          "description": "Ubin aljabar dan panah distributif.",
+          "purpose": "Siswa dapat menyederhanakan bentuk aljabar."
+        },
+        "visual_design": {
+          "layout": "Ubin aljabar di kiri; kotak distributif dan contoh di kanan.",
+          "style": "Ubin berwarna hijau dan kuning. Warna penanda Bab Aljabar (hijau)."
+        },
+        "speaker_notes": "Kesalahan umum: −2(a − 5) ditulis −2a − 10.",
+        "prompt": "Buat slide 16 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Operasi Penjumlahan, Pengurangan, dan Sifat Distributif\nPoin utama yang ditulis di slide:\n- Jumlahkan/kurangkan suku sejenis saja: 4p − 2q + 3p + 5q = 7p + 3q\n- Sifat distributif: a(b + c) = ab + ac → 3(2a − 4) = 6a − 12\n- Tanda negatif di depan kurung mengubah semua tanda di dalamnya: −2(a − 5) = −2a + 10\n- \"Kurangkan A dari B\" artinya B − A\nElemen yang perlu ditambahkan:\n- [SVG] Model ubin aljabar: ubin x berwarna hijau dan ubin satuan kuning untuk menggambarkan pengelompokan suku sejenis\n- [Kotak rumus] Kotak distributif dengan panah lengkung dari pengali ke setiap suku di dalam kurung\n- [Teks] Contoh: 3(2a − 4) − 2(a − 5) = 6a − 12 − 2a + 10 = 4a − 2\nVisual utama: Ubin aljabar dan panah distributif. Tujuannya: Siswa dapat menyederhanakan bentuk aljabar.\nTata letak: Ubin aljabar di kiri; kotak distributif dan contoh di kanan.\nRancangan visual: Ubin berwarna hijau dan kuning. Warna penanda Bab Aljabar (hijau). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 17,
+        "title": "Perkalian dan Pembagian Bentuk Aljabar",
+        "type": "rules",
+        "main_points": [
+          "(a + b)(c + d) = ac + ad + bc + bd",
+          "(x + 3)(x − 5) = x² − 5x + 3x − 15 = x² − 2x − 15",
+          "Kuadrat: (x − 4)² = x² − 8x + 16 (bukan x² − 16)",
+          "Pembagian: bagi setiap suku: (8x²y − 12xy²) : 4xy = 2x − 3y"
+        ],
+        "elements": [
+          {
+            "jenis": "SVG",
+            "isi": "Model luas persegi panjang (x + 3) × (x − 5) dibagi menjadi 4 petak berisi x², −5x, 3x, −15"
+          },
+          {
+            "jenis": "Panah",
+            "isi": "Empat panah pelangi yang menghubungkan setiap suku pada perkalian dua suku dua"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak peringatan merah: (a − b)² ≠ a² − b²"
+          }
+        ],
+        "image_used": {
+          "description": "Model luas persegi panjang untuk perkalian suku dua.",
+          "purpose": "Siswa dapat mengalikan dan membagi bentuk aljabar."
+        },
+        "visual_design": {
+          "layout": "Model luas di kiri; langkah contoh di kanan; kotak peringatan di bawah.",
+          "style": "Petak model luas berwarna lembut. Warna penanda Bab Aljabar (hijau)."
+        },
+        "speaker_notes": "Cek hasil dengan memasukkan x = 1 ke bentuk awal dan hasil akhir.",
+        "prompt": "Buat slide 17 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perkalian dan Pembagian Bentuk Aljabar\nPoin utama yang ditulis di slide:\n- (a + b)(c + d) = ac + ad + bc + bd\n- (x + 3)(x − 5) = x² − 5x + 3x − 15 = x² − 2x − 15\n- Kuadrat: (x − 4)² = x² − 8x + 16 (bukan x² − 16)\n- Pembagian: bagi setiap suku: (8x²y − 12xy²) : 4xy = 2x − 3y\nElemen yang perlu ditambahkan:\n- [SVG] Model luas persegi panjang (x + 3) × (x − 5) dibagi menjadi 4 petak berisi x², −5x, 3x, −15\n- [Panah] Empat panah pelangi yang menghubungkan setiap suku pada perkalian dua suku dua\n- [Kotak] Kotak peringatan merah: (a − b)² ≠ a² − b²\nVisual utama: Model luas persegi panjang untuk perkalian suku dua. Tujuannya: Siswa dapat mengalikan dan membagi bentuk aljabar.\nTata letak: Model luas di kiri; langkah contoh di kanan; kotak peringatan di bawah.\nRancangan visual: Petak model luas berwarna lembut. Warna penanda Bab Aljabar (hijau). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 18,
+        "title": "Nilai Bentuk Aljabar dan Pemodelan",
+        "type": "example",
+        "main_points": [
+          "Substitusi: ganti variabel dengan angka dalam kurung: 2x² − 3x + 1 untuk x = −2 → 2(4) + 6 + 1 = 15",
+          "Pemodelan: buku x rupiah, pulpen y rupiah → kembalian 100.000 − 4x − 3y",
+          "Keliling persegi panjang (2x + 3) dan x → 2(3x + 3) = 6x + 6",
+          "Soal berlapis: keliling 42 → cari x dulu, lalu hitung luas"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Contoh substitusi dengan angka negatif ditulis dalam kurung berwarna oranye"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi belanja (buku dan pulpen) dan persegi panjang berlabel sisi aljabar"
+          },
+          {
+            "jenis": "Kotak",
+            "isi": "Kotak tips: \"Selalu beri kurung saat substitusi bilangan negatif\""
+          }
+        ],
+        "image_used": {
+          "description": "Contoh substitusi dan ilustrasi pemodelan belanja serta bangun datar.",
+          "purpose": "Siswa dapat menghitung nilai dan membuat model aljabar dari soal cerita."
+        },
+        "visual_design": {
+          "layout": "Substitusi di kiri; pemodelan di kanan; kotak tips di bawah.",
+          "style": "Angka substitusi disorot oranye. Warna penanda Bab Aljabar (hijau)."
+        },
+        "speaker_notes": "Tekankan (−2)² = 4, bukan −4.",
+        "prompt": "Buat slide 18 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Nilai Bentuk Aljabar dan Pemodelan\nPoin utama yang ditulis di slide:\n- Substitusi: ganti variabel dengan angka dalam kurung: 2x² − 3x + 1 untuk x = −2 → 2(4) + 6 + 1 = 15\n- Pemodelan: buku x rupiah, pulpen y rupiah → kembalian 100.000 − 4x − 3y\n- Keliling persegi panjang (2x + 3) dan x → 2(3x + 3) = 6x + 6\n- Soal berlapis: keliling 42 → cari x dulu, lalu hitung luas\nElemen yang perlu ditambahkan:\n- [Teks] Contoh substitusi dengan angka negatif ditulis dalam kurung berwarna oranye\n- [Gambar] Ilustrasi belanja (buku dan pulpen) dan persegi panjang berlabel sisi aljabar\n- [Kotak] Kotak tips: \"Selalu beri kurung saat substitusi bilangan negatif\"\nVisual utama: Contoh substitusi dan ilustrasi pemodelan belanja serta bangun datar. Tujuannya: Siswa dapat menghitung nilai dan membuat model aljabar dari soal cerita.\nTata letak: Substitusi di kiri; pemodelan di kanan; kotak tips di bawah.\nRancangan visual: Angka substitusi disorot oranye. Warna penanda Bab Aljabar (hijau). Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 19,
+        "title": "Ringkasan Rumus dan Aturan",
+        "type": "summary_table",
+        "main_points": [
+          "FPB: faktor sama pangkat terkecil; KPK: semua faktor pangkat terbesar",
+          "Pecahan: samakan penyebut; bagi = kali kebalikan; bentuk baku a × 10ⁿ",
+          "Skala = JP : JS; senilai a₁/b₁ = a₂/b₂; berbalik nilai a₁b₁ = a₂b₂",
+          "Aljabar: suku sejenis; distributif; (a + b)(c + d) = ac + ad + bc + bd"
+        ],
+        "elements": [
+          {
+            "jenis": "Tabel",
+            "isi": "Tabel 3 kolom (Bab | Rumus/Aturan | Contoh) untuk keempat bab"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon bab di setiap baris"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Catatan kaki: \"Foto slide ini untuk belajar!\""
+          }
+        ],
+        "image_used": {
+          "description": "Tabel ringkasan rumus keempat bab.",
+          "purpose": "Menjadi lembar contekan belajar sebelum kuis."
+        },
+        "visual_design": {
+          "layout": "Tabel penuh di tengah slide.",
+          "style": "Tabel bersih dengan baris berwarna penanda bab."
+        },
+        "speaker_notes": "Sarankan siswa memotret slide ini.",
+        "prompt": "Buat slide 19 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Ringkasan Rumus dan Aturan\nPoin utama yang ditulis di slide:\n- FPB: faktor sama pangkat terkecil; KPK: semua faktor pangkat terbesar\n- Pecahan: samakan penyebut; bagi = kali kebalikan; bentuk baku a × 10ⁿ\n- Skala = JP : JS; senilai a₁/b₁ = a₂/b₂; berbalik nilai a₁b₁ = a₂b₂\n- Aljabar: suku sejenis; distributif; (a + b)(c + d) = ac + ad + bc + bd\nElemen yang perlu ditambahkan:\n- [Tabel] Tabel 3 kolom (Bab | Rumus/Aturan | Contoh) untuk keempat bab\n- [Ikon] Ikon bab di setiap baris\n- [Teks] Catatan kaki: \"Foto slide ini untuk belajar!\"\nVisual utama: Tabel ringkasan rumus keempat bab. Tujuannya: Menjadi lembar contekan belajar sebelum kuis.\nTata letak: Tabel penuh di tengah slide.\nRancangan visual: Tabel bersih dengan baris berwarna penanda bab. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 20,
+        "title": "Kesalahan yang Sering Terjadi",
+        "type": "misconception",
+        "main_points": [
+          "−5 dianggap lebih besar dari −2",
+          "3/4 + 1/6 = 4/10 (menjumlahkan penyebut)",
+          "Lupa menyamakan satuan sebelum membuat rasio",
+          "Tertukar senilai dan berbalik nilai",
+          "(x − 4)² = x² − 16 dan −2(a − 5) = −2a − 10"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Format dua kolom \"Keliru\" vs \"Benar\""
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Tanda silang merah dan centang hijau"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi kecil siswa menepuk dahi"
+          }
+        ],
+        "image_used": {
+          "description": "Tabel dua kolom kesalahan dan koreksi.",
+          "purpose": "Mencegah siswa terjebak pengecoh soal."
+        },
+        "visual_design": {
+          "layout": "Tabel dua kolom memenuhi slide.",
+          "style": "Merah lembut untuk keliru, hijau lembut untuk benar."
+        },
+        "speaker_notes": "Minta siswa menemukan sendiri letak kesalahan sebelum koreksi ditampilkan.",
+        "prompt": "Buat slide 20 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kesalahan yang Sering Terjadi\nPoin utama yang ditulis di slide:\n- −5 dianggap lebih besar dari −2\n- 3/4 + 1/6 = 4/10 (menjumlahkan penyebut)\n- Lupa menyamakan satuan sebelum membuat rasio\n- Tertukar senilai dan berbalik nilai\n- (x − 4)² = x² − 16 dan −2(a − 5) = −2a − 10\nElemen yang perlu ditambahkan:\n- [Teks] Format dua kolom \"Keliru\" vs \"Benar\"\n- [Ikon] Tanda silang merah dan centang hijau\n- [Gambar] Ilustrasi kecil siswa menepuk dahi\nVisual utama: Tabel dua kolom kesalahan dan koreksi. Tujuannya: Mencegah siswa terjebak pengecoh soal.\nTata letak: Tabel dua kolom memenuhi slide.\nRancangan visual: Merah lembut untuk keliru, hijau lembut untuk benar. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 21,
+        "title": "Latihan Terbimbing",
+        "type": "practice",
+        "main_points": [
+          "Soal 1: Bu Tini punya 48 pensil, 60 buku, 36 penghapus untuk kantong sebanyak-banyaknya. Berapa buku per kantong?",
+          "Soal 2: Setelah diskon 25%, harga sepatu Rp180.000. Berapa harga awalnya?",
+          "Soal 3: Sederhanakan (2x − 3)(x + 4) − x(x − 2)",
+          "Kunci: 5 buku; Rp240.000; x² + 7x − 12"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Tiga kartu soal bernomor"
+          },
+          {
+            "jenis": "Elemen interaktif",
+            "isi": "Kunci jawaban tersembunyi yang muncul saat diklik"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon pensil dan timer 3 menit"
+          }
+        ],
+        "image_used": {
+          "description": "Tiga kartu soal bergaya kartu kuis.",
+          "purpose": "Mengecek pemahaman sebelum kuis."
+        },
+        "visual_design": {
+          "layout": "Tiga kartu berjajar dengan area kunci di bawahnya.",
+          "style": "Kartu putih berbingkai biru dengan nomor oranye besar."
+        },
+        "speaker_notes": "Beri waktu 3 menit per soal dan minta siswa menuliskan langkahnya.",
+        "prompt": "Buat slide 21 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Latihan Terbimbing\nPoin utama yang ditulis di slide:\n- Soal 1: Bu Tini punya 48 pensil, 60 buku, 36 penghapus untuk kantong sebanyak-banyaknya. Berapa buku per kantong?\n- Soal 2: Setelah diskon 25%, harga sepatu Rp180.000. Berapa harga awalnya?\n- Soal 3: Sederhanakan (2x − 3)(x + 4) − x(x − 2)\n- Kunci: 5 buku; Rp240.000; x² + 7x − 12\nElemen yang perlu ditambahkan:\n- [Teks] Tiga kartu soal bernomor\n- [Elemen interaktif] Kunci jawaban tersembunyi yang muncul saat diklik\n- [Ikon] Ikon pensil dan timer 3 menit\nVisual utama: Tiga kartu soal bergaya kartu kuis. Tujuannya: Mengecek pemahaman sebelum kuis.\nTata letak: Tiga kartu berjajar dengan area kunci di bawahnya.\nRancangan visual: Kartu putih berbingkai biru dengan nomor oranye besar. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 22,
+        "title": "Strategi Mengerjakan AAS Matematika",
+        "type": "summary",
+        "main_points": [
+          "Tulis yang diketahui dan ditanyakan, lalu pilih konsep (FPB/KPK, senilai/berbalik nilai)",
+          "Samakan satuan sebelum menghitung",
+          "Cek jawaban dengan cara lain (substitusi x = 1, perkiraan kasar)",
+          "Kerjakan soal mudah dulu dan tandai soal sulit untuk diulang",
+          "Langkah berikutnya: kerjakan Kuis Latihan AAS Matematika Paket 1–3"
+        ],
+        "elements": [
+          {
+            "jenis": "Diagram",
+            "isi": "Alur lima langkah berbentuk jalan berkelok dengan nomor dalam lingkaran"
+          },
+          {
+            "jenis": "Ikon",
+            "isi": "Ikon catatan, penggaris, centang, bendera, dan trofi"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Label ajakan \"Ayo kerjakan kuisnya!\""
+          }
+        ],
+        "image_used": {
+          "description": "Jalur langkah strategi bergaya peta perjalanan.",
+          "purpose": "Membekali siswa dengan strategi mengerjakan soal."
+        },
+        "visual_design": {
+          "layout": "Alur lima langkah melintang di tengah; label ajakan di bawah.",
+          "style": "Ikon bulat biru dengan jalur putus-putus oranye."
+        },
+        "speaker_notes": "AAS Matematika berlangsung 90 menit; sisakan 10 menit terakhir untuk memeriksa jawaban.",
+        "prompt": "Buat slide 22 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Strategi Mengerjakan AAS Matematika\nPoin utama yang ditulis di slide:\n- Tulis yang diketahui dan ditanyakan, lalu pilih konsep (FPB/KPK, senilai/berbalik nilai)\n- Samakan satuan sebelum menghitung\n- Cek jawaban dengan cara lain (substitusi x = 1, perkiraan kasar)\n- Kerjakan soal mudah dulu dan tandai soal sulit untuk diulang\n- Langkah berikutnya: kerjakan Kuis Latihan AAS Matematika Paket 1–3\nElemen yang perlu ditambahkan:\n- [Diagram] Alur lima langkah berbentuk jalan berkelok dengan nomor dalam lingkaran\n- [Ikon] Ikon catatan, penggaris, centang, bendera, dan trofi\n- [Teks] Label ajakan \"Ayo kerjakan kuisnya!\"\nVisual utama: Jalur langkah strategi bergaya peta perjalanan. Tujuannya: Membekali siswa dengan strategi mengerjakan soal.\nTata letak: Alur lima langkah melintang di tengah; label ajakan di bawah.\nRancangan visual: Ikon bulat biru dengan jalur putus-putus oranye. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      },
+      {
+        "slide_number": 23,
+        "title": "Terima Kasih",
+        "type": "closing",
+        "main_points": [
+          "Terima kasih sudah belajar bersama!",
+          "Selamat mengerjakan AAS Matematika, Sabtu 12 Desember 2026",
+          "Sampai jumpa di kuis Latihan AAS Matematika"
+        ],
+        "elements": [
+          {
+            "jenis": "Teks",
+            "isi": "Tulisan besar \"Terima Kasih!\" di tengah"
+          },
+          {
+            "jenis": "Teks",
+            "isi": "Ucapan semangat dan jadwal AAS Matematika"
+          },
+          {
+            "jenis": "Gambar",
+            "isi": "Ilustrasi siswa bersorak dengan simbol matematika (+, −, ×, ÷, x) beterbangan"
+          },
+          {
+            "jenis": "Logo",
+            "isi": "Logo Nalarin di bawah tengah"
+          }
+        ],
+        "image_used": {
+          "description": "Ilustrasi penutup ceria dengan simbol matematika.",
+          "purpose": "Menutup presentasi dengan suasana positif."
+        },
+        "visual_design": {
+          "layout": "Teks di tengah; ilustrasi di samping atau bawah; logo di bawah.",
+          "style": "Latar gradasi biru ke hijau lembut, huruf putih tebal."
+        },
+        "speaker_notes": "Tutup sesi dan arahkan siswa membuka kuis.",
+        "prompt": "Buat slide 23 dari 23 untuk presentasi \"Persiapan AAS Ganjil Matematika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Terima Kasih\nPoin utama yang ditulis di slide:\n- Terima kasih sudah belajar bersama!\n- Selamat mengerjakan AAS Matematika, Sabtu 12 Desember 2026\n- Sampai jumpa di kuis Latihan AAS Matematika\nElemen yang perlu ditambahkan:\n- [Teks] Tulisan besar \"Terima Kasih!\" di tengah\n- [Teks] Ucapan semangat dan jadwal AAS Matematika\n- [Gambar] Ilustrasi siswa bersorak dengan simbol matematika (+, −, ×, ÷, x) beterbangan\n- [Logo] Logo Nalarin di bawah tengah\nVisual utama: Ilustrasi penutup ceria dengan simbol matematika. Tujuannya: Menutup presentasi dengan suasana positif.\nTata letak: Teks di tengah; ilustrasi di samping atau bawah; logo di bawah.\nRancangan visual: Latar gradasi biru ke hijau lembut, huruf putih tebal. Warna latar #F8FAFC, teks #1E293B, warna utama #2563EB, sekunder #F97316, aksen #16A34A. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+      }
+    ]
+  }
+}

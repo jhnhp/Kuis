@@ -1,0 +1,529 @@
+{
+  "title": "IPA Kelas VII - Latihan AAS Ganjil Fisika (Paket 3)",
+  "topic": "Sains dan Pengukuran, Klasifikasi Materi dan Perubahan Zat, serta Suhu, Kalor, dan Pemuaian",
+  "subtitle": "40 Soal Pilihan Ganda",
+  "difficulty_summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Fisika Kelas VII: besaran dan satuan, alat ukur, metode ilmiah, wujud dan perubahan wujud zat, unsur-senyawa-campuran, pemisahan campuran, perubahan fisika dan kimia, massa jenis, skala suhu, kalor, perpindahan kalor, dan pemuaian. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+  "total_questions": 40,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Pasangan besaran pokok dan satuan SI yang benar adalah ....",
+      "options": {
+        "A": "massa – gram",
+        "B": "panjang – sentimeter",
+        "C": "suhu – derajat Celsius",
+        "D": "waktu – sekon"
+      },
+      "answer": "D",
+      "explanation": "Satuan SI: waktu – sekon (s), massa – kilogram (kg), panjang – meter (m), suhu – kelvin (K)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Alat yang tepat digunakan untuk mengukur waktu tempuh pelari dalam lomba lari adalah ....",
+      "options": {
+        "A": "termometer",
+        "B": "neraca",
+        "C": "stopwatch",
+        "D": "speedometer"
+      },
+      "answer": "C",
+      "explanation": "Stopwatch dipakai untuk mengukur selang waktu dengan teliti. Speedometer mengukur kelajuan kendaraan."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Ketelitian jangka sorong adalah ....",
+      "options": {
+        "A": "1 mm",
+        "B": "0,01 mm",
+        "C": "0,1 mm",
+        "D": "1 cm"
+      },
+      "answer": "C",
+      "explanation": "Jangka sorong memiliki ketelitian 0,1 mm (0,01 cm), mistar 1 mm, dan mikrometer sekrup 0,01 mm."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Dalam metode ilmiah, kesimpulan dibuat berdasarkan ....",
+      "options": {
+        "A": "pendapat teman sekelas",
+        "B": "hasil analisis data percobaan",
+        "C": "hipotesis saja tanpa percobaan",
+        "D": "buku cerita"
+      },
+      "answer": "B",
+      "explanation": "Kesimpulan harus didasarkan pada data hasil percobaan yang sudah dianalisis. Kesimpulan bisa mendukung atau menolak hipotesis."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Pada jangka sorong terbaca skala utama 2,5 cm dan garis nonius ke-3 berimpit dengan skala utama. Hasil pengukurannya adalah ....",
+      "options": {
+        "A": "2,53 cm",
+        "B": "2,35 cm",
+        "C": "2,80 cm",
+        "D": "2,503 cm"
+      },
+      "answer": "A",
+      "explanation": "Hasil = 2,5 cm + 3 × 0,01 cm = <b>2,53 cm</b>."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Pada mikrometer sekrup terbaca skala utama 3,5 mm dan skala putar menunjuk angka 42. Hasil pengukurannya adalah ....",
+      "options": {
+        "A": "3,92 mm",
+        "B": "3,42 mm",
+        "C": "4,20 mm",
+        "D": "7,70 mm"
+      },
+      "answer": "A",
+      "explanation": "Hasil = 3,5 mm + 42 × 0,01 mm = 3,5 + 0,42 = <b>3,92 mm</b>."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Kecepatan sebuah sepeda 36 km/jam. Dalam satuan SI kecepatan tersebut adalah ....",
+      "options": {
+        "A": "3,6 m/s",
+        "B": "10 m/s",
+        "C": "36 m/s",
+        "D": "100 m/s"
+      },
+      "answer": "B",
+      "explanation": "36 km/jam = 36.000 m : 3.600 s = <b>10 m/s</b>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Volume sebuah botol air mineral 1,5 liter. Volume tersebut sama dengan ....",
+      "options": {
+        "A": "15 cm³",
+        "B": "1.500 cm³",
+        "C": "150 cm³",
+        "D": "15.000 cm³"
+      },
+      "answer": "B",
+      "explanation": "1 liter = 1 dm³ = 1.000 cm³. Jadi 1,5 liter = 1,5 × 1.000 = <b>1.500 cm³</b>."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Satuan SI untuk massa jenis adalah ....",
+      "options": {
+        "A": "g/cm³",
+        "B": "kg/m²",
+        "C": "N/m³",
+        "D": "kg/m³"
+      },
+      "answer": "D",
+      "explanation": "Massa jenis = massa : volume, sehingga satuan SI-nya kg : m³ = kg/m³. g/cm³ juga sering dipakai, tetapi bukan satuan SI."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Alat yang digunakan untuk mengukur volume benda yang bentuknya tidak beraturan, seperti batu, adalah ....",
+      "options": {
+        "A": "mistar",
+        "B": "neraca",
+        "C": "gelas ukur berisi air",
+        "D": "jangka sorong"
+      },
+      "answer": "C",
+      "explanation": "Volume benda tidak beraturan tidak bisa dihitung dengan rumus, sehingga diukur dengan memasukkannya ke gelas ukur berisi air lalu membaca kenaikan volume air."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Ilmuwan yang dikenal dengan hukum-hukum gerak dan hukum gravitasi adalah ....",
+      "options": {
+        "A": "Isaac Newton",
+        "B": "Albert Einstein",
+        "C": "Thomas Alva Edison",
+        "D": "Galileo Galilei"
+      },
+      "answer": "A",
+      "explanation": "Isaac Newton merumuskan tiga hukum gerak dan hukum gravitasi umum. Einstein dikenal dengan teori relativitas, Edison dengan lampu pijar, dan Galileo dengan pengamatan benda langit menggunakan teleskop."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sulit",
+      "question": "Siswa menyelidiki pengaruh jenis permukaan lantai (keramik, karpet, kayu) terhadap jarak tempuh bola yang digelindingkan dari papan miring. Variabel kontrol pada percobaan ini adalah ....",
+      "options": {
+        "A": "jenis permukaan lantai",
+        "B": "jarak tempuh bola",
+        "C": "jenis permukaan lantai dan jarak tempuh bola",
+        "D": "massa bola dan kemiringan papan"
+      },
+      "answer": "D",
+      "explanation": "• Variabel bebas: jenis permukaan lantai.<br>• Variabel terikat: jarak tempuh bola.<br>• Variabel kontrol: yang dibuat sama, misalnya massa bola, kemiringan, dan tinggi papan."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sulit",
+      "question": "Urutan selang waktu berikut dari yang paling singkat adalah ....<br>(1) 2 jam &nbsp; (2) 150 menit &nbsp; (3) 7.500 sekon &nbsp; (4) 1/4 hari",
+      "options": {
+        "A": "(3), (1), (2), (4)",
+        "B": "(1), (2), (3), (4)",
+        "C": "(4), (2), (3), (1)",
+        "D": "(1), (3), (2), (4)"
+      },
+      "answer": "D",
+      "explanation": "Ubah ke sekon:<br>(1) 2 jam = 7.200 s<br>(2) 150 menit = 9.000 s<br>(3) 7.500 s<br>(4) 1/4 hari = 6 jam = 21.600 s<br>Urutan: <b>(1), (3), (2), (4)</b>."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sulit",
+      "question": "Sebuah lantai berukuran 4 m × 250 cm. Luas lantai tersebut adalah ....",
+      "options": {
+        "A": "10 m²",
+        "B": "1.000 m²",
+        "C": "100 m²",
+        "D": "1 m²"
+      },
+      "answer": "A",
+      "explanation": "Samakan satuan dulu: 250 cm = 2,5 m.<br>Luas = 4 m × 2,5 m = <b>10 m²</b>. Mengalikan 4 × 250 tanpa menyamakan satuan menghasilkan 1.000, yang keliru."
+    },
+    {
+      "number": 15,
+      "difficulty": "Mudah",
+      "question": "Zat berikut yang termasuk campuran adalah ....",
+      "options": {
+        "A": "air murni",
+        "B": "oksigen",
+        "C": "besi",
+        "D": "udara"
+      },
+      "answer": "D",
+      "explanation": "Udara adalah campuran berbagai gas (nitrogen, oksigen, karbon dioksida, uap air, dan lainnya). Air murni adalah senyawa, sedangkan oksigen dan besi adalah unsur."
+    },
+    {
+      "number": 16,
+      "difficulty": "Mudah",
+      "question": "Pakaian basah yang dijemur lama-kelamaan menjadi kering. Peristiwa ini merupakan contoh ....",
+      "options": {
+        "A": "mengembun",
+        "B": "menyublim",
+        "C": "menguap",
+        "D": "membeku"
+      },
+      "answer": "C",
+      "explanation": "Air pada pakaian berubah dari cair menjadi gas (uap air). Perubahan cair → gas disebut menguap."
+    },
+    {
+      "number": 17,
+      "difficulty": "Mudah",
+      "question": "Perubahan wujud dari gas menjadi padat disebut ....",
+      "options": {
+        "A": "menyublim",
+        "B": "membeku",
+        "C": "mengkristal",
+        "D": "mengembun"
+      },
+      "answer": "C",
+      "explanation": "Gas → padat disebut mengkristal (deposisi), misalnya pembentukan salju di awan. Kebalikannya, padat → gas, disebut menyublim."
+    },
+    {
+      "number": 18,
+      "difficulty": "Mudah",
+      "question": "Contoh perubahan fisika adalah ....",
+      "options": {
+        "A": "es mencair",
+        "B": "kertas terbakar",
+        "C": "besi berkarat",
+        "D": "susu menjadi basi"
+      },
+      "answer": "A",
+      "explanation": "Pada es mencair tidak terbentuk zat baru; es dan air sama-sama H₂O. Kertas terbakar, besi berkarat, dan susu basi menghasilkan zat baru (perubahan kimia)."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "question": "Kelompok unsur berikut yang seluruhnya merupakan unsur nonlogam adalah ....",
+      "options": {
+        "A": "besi, tembaga, dan emas",
+        "B": "oksigen, besi, dan perak",
+        "C": "aluminium, karbon, dan seng",
+        "D": "oksigen, karbon, dan belerang"
+      },
+      "answer": "D",
+      "explanation": "Unsur nonlogam umumnya tidak mengilap dan bukan penghantar listrik yang baik, misalnya oksigen, karbon, belerang, nitrogen. Besi, tembaga, emas, perak, aluminium, dan seng adalah logam."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sedang",
+      "question": "Cara yang tepat untuk memisahkan serbuk besi yang tercampur dengan pasir adalah ....",
+      "options": {
+        "A": "menggunakan magnet",
+        "B": "penyaringan",
+        "C": "penguapan",
+        "D": "distilasi"
+      },
+      "answer": "A",
+      "explanation": "Serbuk besi bersifat magnetis, sedangkan pasir tidak. Magnet akan menarik serbuk besi sehingga terpisah dari pasir."
+    },
+    {
+      "number": 21,
+      "difficulty": "Sedang",
+      "question": "Campuran kapur barus dan garam dapur dapat dipisahkan dengan cara pemanasan karena kapur barus dapat langsung berubah menjadi gas. Metode ini disebut ....",
+      "options": {
+        "A": "sublimasi",
+        "B": "kromatografi",
+        "C": "filtrasi",
+        "D": "distilasi"
+      },
+      "answer": "A",
+      "explanation": "Sublimasi memisahkan zat yang dapat menyublim (kapur barus, iodin) dari zat yang tidak dapat menyublim. Uap kapur barus kemudian didinginkan sehingga mengkristal kembali."
+    },
+    {
+      "number": 22,
+      "difficulty": "Sedang",
+      "question": "Pembuatan tape dari singkong termasuk perubahan kimia karena ....",
+      "options": {
+        "A": "bentuk singkong berubah menjadi lunak",
+        "B": "singkong dikupas dan dipotong",
+        "C": "suhu singkong tetap",
+        "D": "terbentuk zat baru, seperti alkohol dan rasa manis"
+      },
+      "answer": "D",
+      "explanation": "Pada fermentasi tape, ragi mengubah zat tepung (pati) menjadi gula dan alkohol. Terbentuknya zat baru adalah ciri perubahan kimia."
+    },
+    {
+      "number": 23,
+      "difficulty": "Sedang",
+      "question": "Pada larutan air gula, gula berperan sebagai ....",
+      "options": {
+        "A": "pelarut",
+        "B": "endapan",
+        "C": "zat terlarut",
+        "D": "campuran heterogen"
+      },
+      "answer": "C",
+      "explanation": "Larutan terdiri atas zat terlarut (yang jumlahnya lebih sedikit dan dilarutkan, yaitu gula) dan pelarut (yang melarutkan, yaitu air)."
+    },
+    {
+      "number": 24,
+      "difficulty": "Sedang",
+      "question": "Kelompok perubahan wujud berikut yang seluruhnya <b>memerlukan</b> kalor adalah ....",
+      "options": {
+        "A": "membeku, mengembun, dan mengkristal",
+        "B": "mencair, menguap, dan menyublim",
+        "C": "mencair, membeku, dan menguap",
+        "D": "menguap, mengembun, dan menyublim"
+      },
+      "answer": "B",
+      "explanation": "Perubahan yang membuat partikel makin bebas (padat → cair → gas) memerlukan kalor: mencair, menguap, menyublim."
+    },
+    {
+      "number": 25,
+      "difficulty": "Sulit",
+      "question": "Sebuah kubus aluminium memiliki panjang rusuk 5 cm. Jika massa jenis aluminium 2,7 g/cm³, massa kubus tersebut adalah ....",
+      "options": {
+        "A": "13,5 g",
+        "B": "67,5 g",
+        "C": "337,5 g",
+        "D": "46,3 g"
+      },
+      "answer": "C",
+      "explanation": "V = 5 × 5 × 5 = 125 cm³.<br>m = ρ × V = 2,7 × 125 = <b>337,5 g</b>."
+    },
+    {
+      "number": 26,
+      "difficulty": "Sulit",
+      "question": "Minyak (0,8 g/cm³), air (1,0 g/cm³), dan raksa (13,6 g/cm³) dimasukkan ke dalam satu tabung dan dibiarkan diam. Urutan lapisan zat cair dari atas ke bawah adalah ....",
+      "options": {
+        "A": "raksa, air, minyak",
+        "B": "minyak, air, raksa",
+        "C": "air, minyak, raksa",
+        "D": "minyak, raksa, air"
+      },
+      "answer": "B",
+      "explanation": "Zat cair dengan massa jenis paling kecil berada paling atas: minyak (0,8) → air (1,0) → raksa (13,6) di dasar."
+    },
+    {
+      "number": 27,
+      "difficulty": "Sulit",
+      "question": "Kapal laut terbuat dari besi yang massa jenisnya lebih besar daripada air, tetapi kapal dapat terapung. Penjelasan yang tepat adalah ....",
+      "options": {
+        "A": "kapal dibuat berongga sehingga massa jenis rata-rata kapal lebih kecil daripada massa jenis air",
+        "B": "besi kapal sudah diubah menjadi zat yang lebih ringan",
+        "C": "air laut mengandung garam sehingga semua benda terapung",
+        "D": "mesin kapal mendorong kapal ke atas"
+      },
+      "answer": "A",
+      "explanation": "Rongga besar di dalam kapal berisi udara. Massa total kapal dibagi volume totalnya (termasuk rongga) menghasilkan massa jenis rata-rata yang lebih kecil daripada air, sehingga kapal terapung."
+    },
+    {
+      "number": 28,
+      "difficulty": "Mudah",
+      "question": "Satuan kalor dalam Sistem Internasional (SI) adalah ....",
+      "options": {
+        "A": "joule",
+        "B": "kalori",
+        "C": "kelvin",
+        "D": "watt"
+      },
+      "answer": "A",
+      "explanation": "Satuan SI kalor adalah joule (J). Kalori juga dipakai (1 kalori = 4,2 J), tetapi bukan satuan SI."
+    },
+    {
+      "number": 29,
+      "difficulty": "Mudah",
+      "question": "Termometer yang digunakan untuk mengukur suhu tubuh manusia adalah termometer ....",
+      "options": {
+        "A": "ruang",
+        "B": "laboratorium",
+        "C": "klinis",
+        "D": "maksimum-minimum"
+      },
+      "answer": "C",
+      "explanation": "Termometer klinis (termometer badan) memiliki rentang sekitar 35–42 °C, sesuai rentang suhu tubuh manusia."
+    },
+    {
+      "number": 30,
+      "difficulty": "Mudah",
+      "question": "Badan terasa hangat ketika berada di dekat api unggun. Perpindahan kalor ini terjadi secara ....",
+      "options": {
+        "A": "konduksi",
+        "B": "radiasi",
+        "C": "konveksi",
+        "D": "kondensasi"
+      },
+      "answer": "B",
+      "explanation": "Kalor dari api unggun sampai ke tubuh dalam bentuk pancaran tanpa memanaskan udara di antaranya secara langsung, jadi terjadi secara radiasi."
+    },
+    {
+      "number": 31,
+      "difficulty": "Mudah",
+      "question": "Untuk memasang bingkai besi pada roda pedati, bingkai besi dipanaskan terlebih dahulu. Tujuannya adalah ....",
+      "options": {
+        "A": "agar bingkai lebih kuat",
+        "B": "agar bingkai memuai sehingga mudah dipasang",
+        "C": "agar bingkai berubah warna",
+        "D": "agar bingkai menyusut"
+      },
+      "answer": "B",
+      "explanation": "Bingkai yang dipanaskan memuai (membesar) sehingga mudah dipasang. Setelah dingin, bingkai menyusut dan mencengkeram roda dengan kuat."
+    },
+    {
+      "number": 32,
+      "difficulty": "Sedang",
+      "question": "Suhu 68 °F jika dinyatakan dalam skala Celsius adalah ....",
+      "options": {
+        "A": "20 °C",
+        "B": "36 °C",
+        "C": "54,4 °C",
+        "D": "100 °C"
+      },
+      "answer": "A",
+      "explanation": "t(°C) = 5/9 × (68 − 32) = 5/9 × 36 = <b>20 °C</b>."
+    },
+    {
+      "number": 33,
+      "difficulty": "Sedang",
+      "question": "Air mendidih pada suhu 100 °C. Suhu ini jika dinyatakan dalam skala Reamur adalah ....",
+      "options": {
+        "A": "100 °R",
+        "B": "80 °R",
+        "C": "125 °R",
+        "D": "212 °R"
+      },
+      "answer": "B",
+      "explanation": "t(°R) = 4/5 × 100 = <b>80 °R</b>."
+    },
+    {
+      "number": 34,
+      "difficulty": "Sedang",
+      "question": "Aluminium bermassa 1 kg dipanaskan sehingga suhunya naik 40 °C. Jika kalor jenis aluminium 900 J/kg °C, kalor yang diperlukan adalah ....",
+      "options": {
+        "A": "3.600 J",
+        "B": "22,5 J",
+        "C": "36.000 J",
+        "D": "360.000 J"
+      },
+      "answer": "C",
+      "explanation": "Q = m × c × ΔT = 1 × 900 × 40 = <b>36.000 J</b>."
+    },
+    {
+      "number": 35,
+      "difficulty": "Sedang",
+      "question": "Empat logam bermassa sama diberi kalor yang sama besar. Kalor jenisnya: aluminium 900, besi 450, kuningan 380, dan tembaga 390 J/kg °C. Logam yang kenaikan suhunya paling besar adalah ....",
+      "options": {
+        "A": "aluminium",
+        "B": "besi",
+        "C": "kuningan",
+        "D": "tembaga"
+      },
+      "answer": "C",
+      "explanation": "ΔT = Q : (m × c). Jika Q dan m sama, kenaikan suhu terbesar dialami zat dengan kalor jenis terkecil, yaitu <b>kuningan</b> (380 J/kg °C)."
+    },
+    {
+      "number": 36,
+      "difficulty": "Sedang",
+      "question": "Pada malam hari, nelayan berangkat melaut dengan memanfaatkan angin darat. Angin darat terjadi karena ....",
+      "options": {
+        "A": "laut lebih cepat dingin sehingga udara bergerak dari laut ke darat",
+        "B": "daratan lebih panas sehingga udara bergerak dari laut ke darat",
+        "C": "udara di atas laut lebih dingin daripada di atas daratan",
+        "D": "daratan lebih cepat dingin sehingga udara bergerak dari darat ke laut"
+      },
+      "answer": "D",
+      "explanation": "Pada malam hari daratan lebih cepat melepaskan kalor (lebih dingin) daripada laut. Udara di atas laut yang lebih hangat naik dan digantikan udara dari darat. Peristiwa ini termasuk konveksi."
+    },
+    {
+      "number": 37,
+      "difficulty": "Sedang",
+      "question": "Pegangan panci biasanya terbuat dari plastik atau kayu karena bahan tersebut ....",
+      "options": {
+        "A": "merupakan konduktor kalor",
+        "B": "mudah memuai",
+        "C": "memiliki kalor jenis kecil",
+        "D": "merupakan isolator kalor"
+      },
+      "answer": "D",
+      "explanation": "Plastik dan kayu adalah isolator (penghantar kalor yang buruk), sehingga tangan tidak kepanasan saat memegang panci."
+    },
+    {
+      "number": 38,
+      "difficulty": "Sedang",
+      "question": "Air memiliki sifat anomali, yaitu pada suhu 4 °C air memiliki ....",
+      "options": {
+        "A": "volume terbesar dan massa jenis terkecil",
+        "B": "volume terkecil dan massa jenis terbesar",
+        "C": "volume dan massa jenis terbesar",
+        "D": "volume dan massa jenis terkecil"
+      },
+      "answer": "B",
+      "explanation": "Jika didinginkan dari 4 °C ke 0 °C, air justru memuai. Karena itu, pada 4 °C volume air paling kecil dan massa jenisnya paling besar. Inilah sebabnya es terapung dan dasar danau tidak membeku."
+    },
+    {
+      "number": 39,
+      "difficulty": "Sulit",
+      "question": "Sejumlah air menyerap kalor 25.200 J sehingga suhunya naik 3 °C. Jika kalor jenis air 4.200 J/kg °C, massa air tersebut adalah ....",
+      "options": {
+        "A": "0,5 kg",
+        "B": "6 kg",
+        "C": "18 kg",
+        "D": "2 kg"
+      },
+      "answer": "D",
+      "explanation": "m = Q : (c × ΔT) = 25.200 : (4.200 × 3) = 25.200 : 12.600 = <b>2 kg</b>."
+    },
+    {
+      "number": 40,
+      "difficulty": "Sulit",
+      "question": "Sebatang rel baja panjangnya 10 m. Koefisien muai panjang baja 0,000011 /°C. Jika suhu rel dapat naik 30 °C, celah minimal antarsambungan rel agar rel tidak melengkung adalah ....",
+      "options": {
+        "A": "0,33 mm",
+        "B": "3,3 mm",
+        "C": "33 mm",
+        "D": "1,1 mm"
+      },
+      "answer": "B",
+      "explanation": "ΔL = L₀ × α × ΔT = 10 m × 0,000011 × 30 = 0,0033 m = <b>3,3 mm</b>."
+    }
+  ]
+}

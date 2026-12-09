@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:19:34",
+  "generated": "2026-12-09T14:46:20",
   "kuis": [
     {
       "title": "Bahasa Indonesia Kelas VII - Cerita Fiksi",
@@ -518,6 +518,78 @@
       "path": "Kelas7/IPA/Bagian-Bagian Sel dan Fungsinya/soal_paket_3.json"
     },
     {
+      "title": "IPA Kelas VII - Latihan AAS Ganjil Biologi",
+      "topic": "Karakteristik dan Klasifikasi Makhluk Hidup serta Organisasi Kehidupan",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Biologi Kelas VII: ciri makhluk hidup, takson dan tata nama ilmiah, kunci determinasi, lima kingdom, sel hewan dan sel tumbuhan beserta organelnya, pengamatan sel dengan mikroskop, serta tingkatan organisasi kehidupan dari sel sampai organisme. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan AAS Ganjil Biologi"
+      ],
+      "path": "Kelas7/IPA/Latihan AAS Ganjil Biologi/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Latihan AAS Ganjil Biologi (Paket 2)",
+      "topic": "Karakteristik dan Klasifikasi Makhluk Hidup serta Organisasi Kehidupan",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Biologi Kelas VII: ciri makhluk hidup, takson dan tata nama ilmiah, kunci determinasi, lima kingdom, sel hewan dan sel tumbuhan beserta organelnya, pengamatan sel dengan mikroskop, serta tingkatan organisasi kehidupan. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan AAS Ganjil Biologi"
+      ],
+      "path": "Kelas7/IPA/Latihan AAS Ganjil Biologi/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Latihan AAS Ganjil Biologi (Paket 3)",
+      "topic": "Karakteristik dan Klasifikasi Makhluk Hidup serta Organisasi Kehidupan",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Biologi Kelas VII: ciri makhluk hidup, takson dan tata nama ilmiah, kunci determinasi, lima kingdom, sel hewan dan sel tumbuhan beserta organelnya, pengamatan sel dengan mikroskop, serta tingkatan organisasi kehidupan. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan AAS Ganjil Biologi"
+      ],
+      "path": "Kelas7/IPA/Latihan AAS Ganjil Biologi/soal_paket_3.json"
+    },
+    {
+      "title": "IPA Kelas VII - Latihan AAS Ganjil Fisika",
+      "topic": "Sains dan Pengukuran, Klasifikasi Materi dan Perubahan Zat, serta Suhu, Kalor, dan Pemuaian",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Fisika Kelas VII: besaran dan satuan, alat ukur (jangka sorong dan mikrometer sekrup), metode ilmiah, wujud dan perubahan wujud zat, unsur-senyawa-campuran, pemisahan campuran, perubahan fisika dan kimia, massa jenis, skala suhu, kalor, perpindahan kalor, dan pemuaian. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan AAS Ganjil Fisika"
+      ],
+      "path": "Kelas7/IPA/Latihan AAS Ganjil Fisika/soal.json"
+    },
+    {
+      "title": "IPA Kelas VII - Latihan AAS Ganjil Fisika (Paket 2)",
+      "topic": "Sains dan Pengukuran, Klasifikasi Materi dan Perubahan Zat, serta Suhu, Kalor, dan Pemuaian",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Fisika Kelas VII: besaran dan satuan, alat ukur, metode ilmiah, wujud dan perubahan wujud zat, unsur-senyawa-campuran, pemisahan campuran, perubahan fisika dan kimia, massa jenis, skala suhu, kalor, perpindahan kalor, dan pemuaian. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan AAS Ganjil Fisika"
+      ],
+      "path": "Kelas7/IPA/Latihan AAS Ganjil Fisika/soal_paket_2.json"
+    },
+    {
+      "title": "IPA Kelas VII - Latihan AAS Ganjil Fisika (Paket 3)",
+      "topic": "Sains dan Pengukuran, Klasifikasi Materi dan Perubahan Zat, serta Suhu, Kalor, dan Pemuaian",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Fisika Kelas VII: besaran dan satuan, alat ukur, metode ilmiah, wujud dan perubahan wujud zat, unsur-senyawa-campuran, pemisahan campuran, perubahan fisika dan kimia, massa jenis, skala suhu, kalor, perpindahan kalor, dan pemuaian. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "IPA",
+      "topik": [
+        "Latihan AAS Ganjil Fisika"
+      ],
+      "path": "Kelas7/IPA/Latihan AAS Ganjil Fisika/soal_paket_3.json"
+    },
+    {
       "title": "IPA Kelas VII - Tabel Periodik Unsur",
       "topic": "Lambang Unsur, Golongan dan Periode, Logam-Metaloid-Nonlogam, dan Sejarah Tabel Periodik",
       "summary": "30% Mudah | 50% Sedang | 20% Sulit. Kerjakan dengan jujur dan teliti.",
@@ -768,6 +840,42 @@
         "06 Data dan Diagram"
       ],
       "path": "Kelas7/Matematika/06 Data dan Diagram/soal_paket_3.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Latihan AAS Ganjil",
+      "topic": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil Matematika Kelas VII: operasi bilangan bulat, faktorisasi prima, FPB dan KPK, operasi pecahan, desimal, persen, bentuk baku, rasio, skala, perbandingan senilai dan berbalik nilai, serta unsur, operasi, dan nilai bentuk aljabar. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "Latihan AAS Ganjil"
+      ],
+      "path": "Kelas7/Matematika/Latihan AAS Ganjil/soal.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Latihan AAS Ganjil (Paket 2)",
+      "topic": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil Matematika Kelas VII: operasi bilangan bulat, faktorisasi prima, FPB dan KPK, operasi pecahan, desimal, persen, bentuk baku, rasio, skala, perbandingan senilai dan berbalik nilai, serta unsur, operasi, dan nilai bentuk aljabar. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "Latihan AAS Ganjil"
+      ],
+      "path": "Kelas7/Matematika/Latihan AAS Ganjil/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Latihan AAS Ganjil (Paket 3)",
+      "topic": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+      "summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil Matematika Kelas VII: operasi bilangan bulat, faktorisasi prima, FPB dan KPK, operasi pecahan, desimal, persen, bentuk baku, rasio, skala, perbandingan senilai dan berbalik nilai, serta unsur, operasi, dan nilai bentuk aljabar. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "Latihan AAS Ganjil"
+      ],
+      "path": "Kelas7/Matematika/Latihan AAS Ganjil/soal_paket_3.json"
     },
     {
       "title": "Pendidikan Pancasila Kelas VII - Patuh Terhadap Norma",

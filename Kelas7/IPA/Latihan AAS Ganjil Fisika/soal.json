@@ -1,0 +1,529 @@
+{
+  "title": "IPA Kelas VII - Latihan AAS Ganjil Fisika",
+  "topic": "Sains dan Pengukuran, Klasifikasi Materi dan Perubahan Zat, serta Suhu, Kalor, dan Pemuaian",
+  "subtitle": "40 Soal Pilihan Ganda",
+  "difficulty_summary": "40 soal pilihan ganda mengikuti materi AAS Ganjil IPA Fisika Kelas VII: besaran dan satuan, alat ukur (jangka sorong dan mikrometer sekrup), metode ilmiah, wujud dan perubahan wujud zat, unsur-senyawa-campuran, pemisahan campuran, perubahan fisika dan kimia, massa jenis, skala suhu, kalor, perpindahan kalor, dan pemuaian. Tingkat kesulitan: 12 mudah, 20 sedang, 8 sulit.",
+  "total_questions": 40,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Kelompok besaran berikut yang seluruhnya merupakan besaran pokok adalah ....",
+      "options": {
+        "A": "panjang, massa, dan kecepatan",
+        "B": "panjang, suhu, dan waktu",
+        "C": "massa, berat, dan volume",
+        "D": "luas, kuat arus, dan waktu"
+      },
+      "answer": "B",
+      "explanation": "Ada tujuh besaran pokok: panjang, massa, waktu, suhu, kuat arus listrik, intensitas cahaya, dan jumlah zat.<br>Kecepatan, berat, volume, dan luas termasuk besaran turunan karena diturunkan dari besaran pokok."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Satuan suhu dalam Sistem Internasional (SI) adalah ....",
+      "options": {
+        "A": "derajat Celsius (°C)",
+        "B": "derajat Fahrenheit (°F)",
+        "C": "kelvin (K)",
+        "D": "derajat Reamur (°R)"
+      },
+      "answer": "C",
+      "explanation": "Satuan SI untuk suhu adalah kelvin (K). Celsius, Fahrenheit, dan Reamur memang sering dipakai, tetapi bukan satuan SI."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Mistar (penggaris) biasa memiliki ketelitian sebesar ....",
+      "options": {
+        "A": "0,1 mm atau 0,01 cm",
+        "B": "0,01 mm",
+        "C": "1 cm",
+        "D": "1 mm atau 0,1 cm"
+      },
+      "answer": "D",
+      "explanation": "Skala terkecil mistar adalah 1 mm (0,1 cm), jadi ketelitiannya 1 mm.<br>Ketelitian 0,1 mm dimiliki jangka sorong, sedangkan 0,01 mm dimiliki mikrometer sekrup."
+    },
+    {
+      "number": 4,
+      "difficulty": "Mudah",
+      "question": "Dalam metode ilmiah, langkah yang dilakukan tepat setelah merumuskan masalah adalah ....",
+      "options": {
+        "A": "menyusun hipotesis",
+        "B": "menarik kesimpulan",
+        "C": "menganalisis data",
+        "D": "melakukan eksperimen"
+      },
+      "answer": "A",
+      "explanation": "Urutan metode ilmiah: mengamati/merumuskan masalah → menyusun hipotesis (dugaan sementara) → melakukan eksperimen → menganalisis data → menarik kesimpulan → mengomunikasikan hasil."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Kelompok berikut yang seluruhnya merupakan besaran turunan adalah ....",
+      "options": {
+        "A": "massa, volume, dan waktu",
+        "B": "panjang, luas, dan suhu",
+        "C": "luas, volume, dan massa jenis",
+        "D": "kecepatan, kuat arus, dan jumlah zat"
+      },
+      "answer": "C",
+      "explanation": "Besaran turunan diturunkan dari besaran pokok:<br>• luas = panjang × lebar (m²)<br>• volume = panjang × lebar × tinggi (m³)<br>• massa jenis = massa : volume (kg/m³)<br>Massa, waktu, panjang, suhu, kuat arus, dan jumlah zat adalah besaran pokok."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Pada pengukuran diameter tabung dengan jangka sorong, angka skala utama yang terbaca adalah 4,2 cm dan garis nonius yang berimpit dengan skala utama adalah garis ke-7. Hasil pengukurannya adalah ....",
+      "options": {
+        "A": "4,27 cm",
+        "B": "4,07 cm",
+        "C": "4,20 cm",
+        "D": "4,90 cm"
+      },
+      "answer": "A",
+      "explanation": "Ketelitian jangka sorong 0,01 cm.<br>Hasil = skala utama + (garis nonius yang berimpit × 0,01 cm)<br>= 4,2 cm + 7 × 0,01 cm = 4,2 + 0,07 = <b>4,27 cm</b>."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Hasil pengukuran tebal sebuah koin dengan mikrometer sekrup menunjukkan skala utama 5,5 mm dan skala putar pada angka 28. Tebal koin tersebut adalah ....",
+      "options": {
+        "A": "5,78 mm",
+        "B": "5,28 mm",
+        "C": "5,58 mm",
+        "D": "8,30 mm"
+      },
+      "answer": "A",
+      "explanation": "Ketelitian mikrometer sekrup 0,01 mm.<br>Hasil = skala utama + (skala putar × 0,01 mm)<br>= 5,5 mm + 28 × 0,01 mm = 5,5 + 0,28 = <b>5,78 mm</b>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah mobil melaju dengan kecepatan 72 km/jam. Kecepatan tersebut jika dinyatakan dalam satuan SI adalah ....",
+      "options": {
+        "A": "7,2 m/s",
+        "B": "72 m/s",
+        "C": "200 m/s",
+        "D": "20 m/s"
+      },
+      "answer": "D",
+      "explanation": "Satuan SI kecepatan adalah m/s.<br>72 km/jam = 72 × 1.000 m : 3.600 s = 72.000 : 3.600 = <b>20 m/s</b>.<br>Cara cepat: bagi nilai km/jam dengan 3,6."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sedang",
+      "question": "Sebuah gelas ukur berisi air 60 mL. Setelah sebuah batu dimasukkan, permukaan air naik menjadi 85 mL. Volume batu tersebut adalah ....",
+      "options": {
+        "A": "25 cm³",
+        "B": "60 cm³",
+        "C": "85 cm³",
+        "D": "145 cm³"
+      },
+      "answer": "A",
+      "explanation": "Volume benda tidak beraturan diukur dari selisih volume air:<br>V batu = 85 mL − 60 mL = 25 mL.<br>Karena 1 mL = 1 cm³, volume batu = <b>25 cm³</b>."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sedang",
+      "question": "Alat yang paling tepat digunakan untuk mengukur tebal selembar kertas adalah ....",
+      "options": {
+        "A": "mistar",
+        "B": "jangka sorong",
+        "C": "meteran kain",
+        "D": "mikrometer sekrup"
+      },
+      "answer": "D",
+      "explanation": "Tebal kertas sekitar 0,1 mm, jauh lebih kecil daripada ketelitian mistar (1 mm) dan hampir sama dengan ketelitian jangka sorong (0,1 mm). Mikrometer sekrup berketelitian 0,01 mm sehingga paling tepat untuk benda yang sangat tipis."
+    },
+    {
+      "number": 11,
+      "difficulty": "Sedang",
+      "question": "Pada botol bahan kimia di laboratorium terdapat simbol bergambar nyala api. Simbol tersebut menunjukkan bahwa bahan kimia itu bersifat ....",
+      "options": {
+        "A": "mudah terbakar",
+        "B": "beracun",
+        "C": "korosif",
+        "D": "mudah meledak"
+      },
+      "answer": "A",
+      "explanation": "Simbol nyala api berarti mudah terbakar (flammable), sehingga bahan harus dijauhkan dari api dan sumber panas.<br>Beracun disimbolkan tengkorak, korosif disimbolkan cairan yang merusak tangan/logam, dan mudah meledak disimbolkan benda yang meledak."
+    },
+    {
+      "number": 12,
+      "difficulty": "Sulit",
+      "question": "Rina menyelidiki pengaruh banyaknya cahaya terhadap pertumbuhan tinggi tanaman kacang hijau. Tiga pot diletakkan di tempat dengan cahaya berbeda, sedangkan jenis tanah, volume air siraman, dan jenis biji dibuat sama. Pasangan variabel yang tepat adalah ....",
+      "options": {
+        "A": "bebas: tinggi tanaman; terikat: banyaknya cahaya; kontrol: jenis biji",
+        "B": "bebas: banyaknya cahaya; terikat: tinggi tanaman; kontrol: jenis tanah dan volume air",
+        "C": "bebas: jenis tanah; terikat: tinggi tanaman; kontrol: banyaknya cahaya",
+        "D": "bebas: volume air; terikat: banyaknya cahaya; kontrol: tinggi tanaman"
+      },
+      "answer": "B",
+      "explanation": "• Variabel bebas: yang sengaja dibuat berbeda → banyaknya cahaya.<br>• Variabel terikat: yang diamati sebagai akibat → tinggi tanaman.<br>• Variabel kontrol: yang dibuat sama agar percobaan adil → jenis tanah, volume air, jenis biji."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sulit",
+      "question": "Urutan panjang berikut dari yang paling panjang adalah ....<br>(1) 0,2 km &nbsp; (2) 1.500 cm &nbsp; (3) 250 m &nbsp; (4) 18.000 mm",
+      "options": {
+        "A": "(1), (3), (2), (4)",
+        "B": "(4), (2), (3), (1)",
+        "C": "(3), (1), (2), (4)",
+        "D": "(3), (1), (4), (2)"
+      },
+      "answer": "D",
+      "explanation": "Ubah semua ke meter:<br>(1) 0,2 km = 200 m<br>(2) 1.500 cm = 15 m<br>(3) 250 m<br>(4) 18.000 mm = 18 m<br>Dari yang terpanjang: 250 m → 200 m → 18 m → 15 m, yaitu <b>(3), (1), (4), (2)</b>."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sulit",
+      "question": "Sebuah balok kayu berukuran 20 cm × 10 cm × 5 cm. Volume balok tersebut dalam satuan SI adalah ....",
+      "options": {
+        "A": "1 × 10⁻² m³",
+        "B": "1 × 10³ m³",
+        "C": "1 × 10⁻³ m³",
+        "D": "1 × 10⁻⁶ m³"
+      },
+      "answer": "C",
+      "explanation": "V = 20 cm × 10 cm × 5 cm = 1.000 cm³.<br>1 m³ = 1.000.000 cm³, jadi 1.000 cm³ = 1.000 : 1.000.000 m³ = 0,001 m³ = <b>1 × 10⁻³ m³</b>.<br>Cara lain: ubah dulu ke meter, 0,2 m × 0,1 m × 0,05 m = 0,001 m³."
+    },
+    {
+      "number": 15,
+      "difficulty": "Mudah",
+      "question": "Zat berikut yang termasuk unsur adalah ....",
+      "options": {
+        "A": "air",
+        "B": "garam dapur",
+        "C": "emas",
+        "D": "udara"
+      },
+      "answer": "C",
+      "explanation": "Unsur adalah zat tunggal yang tidak dapat diuraikan lagi menjadi zat lain yang lebih sederhana secara kimia, misalnya emas (Au).<br>Air dan garam dapur adalah senyawa, sedangkan udara adalah campuran."
+    },
+    {
+      "number": 16,
+      "difficulty": "Mudah",
+      "question": "Kapur barus di dalam lemari lama-kelamaan habis tanpa meninggalkan cairan. Peristiwa ini disebut ....",
+      "options": {
+        "A": "menguap",
+        "B": "menyublim",
+        "C": "mencair",
+        "D": "mengkristal"
+      },
+      "answer": "B",
+      "explanation": "Kapur barus berubah langsung dari padat menjadi gas tanpa melalui wujud cair. Perubahan padat → gas disebut <b>menyublim</b>. Kebalikannya (gas → padat) disebut mengkristal/mendeposisi."
+    },
+    {
+      "number": 17,
+      "difficulty": "Mudah",
+      "question": "Butiran air yang menempel di daun pada pagi hari terbentuk melalui peristiwa ....",
+      "options": {
+        "A": "menguap",
+        "B": "membeku",
+        "C": "menyublim",
+        "D": "mengembun"
+      },
+      "answer": "D",
+      "explanation": "Uap air di udara yang menyentuh permukaan daun yang dingin berubah menjadi titik-titik air. Perubahan gas → cair disebut <b>mengembun</b>, dan pada peristiwa ini zat melepas kalor."
+    },
+    {
+      "number": 18,
+      "difficulty": "Mudah",
+      "question": "Zat yang bentuknya selalu mengikuti wadah tetapi volumenya tetap adalah zat ....",
+      "options": {
+        "A": "padat",
+        "B": "gas",
+        "C": "cair",
+        "D": "plasma"
+      },
+      "answer": "C",
+      "explanation": "• Padat: bentuk dan volume tetap.<br>• Cair: bentuk berubah mengikuti wadah, volume tetap.<br>• Gas: bentuk dan volume berubah mengikuti wadah."
+    },
+    {
+      "number": 19,
+      "difficulty": "Sedang",
+      "question": "Contoh campuran homogen adalah ....",
+      "options": {
+        "A": "air gula",
+        "B": "air dan pasir",
+        "C": "minyak dan air",
+        "D": "air kopi tubruk"
+      },
+      "answer": "A",
+      "explanation": "Campuran homogen (larutan) adalah campuran yang komponennya tidak dapat dibedakan lagi, seperti air gula.<br>Air dan pasir, minyak dan air, serta kopi tubruk (ampasnya terlihat) adalah campuran heterogen."
+    },
+    {
+      "number": 20,
+      "difficulty": "Sedang",
+      "question": "Kelompok peristiwa berikut yang seluruhnya merupakan perubahan kimia adalah ....",
+      "options": {
+        "A": "es mencair, kayu dibakar, dan gula larut",
+        "B": "kertas digunting, besi berkarat, dan air mendidih",
+        "C": "lilin meleleh, kaca pecah, dan nasi menjadi basi",
+        "D": "besi berkarat, nasi menjadi basi, dan kayu dibakar"
+      },
+      "answer": "D",
+      "explanation": "Perubahan kimia menghasilkan zat baru: karat, nasi basi (asam dan berbau), dan arang/abu dari kayu.<br>Es mencair, gula larut, kertas digunting, air mendidih, lilin meleleh, dan kaca pecah adalah perubahan fisika karena tidak terbentuk zat baru."
+    },
+    {
+      "number": 21,
+      "difficulty": "Sedang",
+      "question": "Perhatikan zat berikut!<br>(1) oksigen &nbsp; (2) air &nbsp; (3) karbon dioksida &nbsp; (4) besi &nbsp; (5) garam dapur<br>Zat yang termasuk senyawa ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (3)",
+        "B": "(2), (3), dan (5)",
+        "C": "(1), (4), dan (5)",
+        "D": "(2), (4), dan (5)"
+      },
+      "answer": "B",
+      "explanation": "Senyawa tersusun atas dua unsur atau lebih dengan perbandingan tetap:<br>• air (H₂O)<br>• karbon dioksida (CO₂)<br>• garam dapur (NaCl)<br>Oksigen (O₂) dan besi (Fe) adalah unsur."
+    },
+    {
+      "number": 22,
+      "difficulty": "Sedang",
+      "question": "Petani garam memisahkan garam dari air laut dengan cara menjemur air laut di bawah sinar matahari. Metode pemisahan ini disebut ....",
+      "options": {
+        "A": "penyaringan (filtrasi)",
+        "B": "kromatografi",
+        "C": "sublimasi",
+        "D": "penguapan (evaporasi)"
+      },
+      "answer": "D",
+      "explanation": "Air laut dijemur sehingga airnya menguap dan garam tertinggal sebagai kristal. Cara ini disebut <b>penguapan (evaporasi)</b>. Filtrasi memisahkan padatan yang tidak larut, kromatografi memisahkan zat warna, dan sublimasi memisahkan zat yang dapat menyublim."
+    },
+    {
+      "number": 23,
+      "difficulty": "Sedang",
+      "question": "Metode pemisahan campuran yang tepat untuk memperoleh air murni dari air laut adalah ....",
+      "options": {
+        "A": "filtrasi (penyaringan)",
+        "B": "dekantasi",
+        "C": "kromatografi",
+        "D": "distilasi (penyulingan)"
+      },
+      "answer": "D",
+      "explanation": "Pada distilasi, air laut dipanaskan sampai airnya menguap. Uap air lalu didinginkan sehingga mengembun menjadi air murni, sedangkan garam tertinggal. Metode ini memanfaatkan perbedaan titik didih."
+    },
+    {
+      "number": 24,
+      "difficulty": "Sedang",
+      "question": "Pernyataan yang tepat tentang susunan dan gerak partikel zat padat adalah ....",
+      "options": {
+        "A": "partikelnya tersusun rapat dan teratur, serta hanya bergetar di tempatnya",
+        "B": "partikelnya berjauhan dan bergerak sangat bebas",
+        "C": "partikelnya agak renggang dan dapat berpindah tempat",
+        "D": "partikelnya tersusun tidak teratur dan bergerak bebas ke segala arah"
+      },
+      "answer": "A",
+      "explanation": "• Padat: rapat, teratur, gaya tarik kuat, hanya bergetar di tempat.<br>• Cair: agak renggang, dapat berpindah tempat.<br>• Gas: sangat berjauhan, bergerak bebas ke segala arah."
+    },
+    {
+      "number": 25,
+      "difficulty": "Sulit",
+      "question": "Sebuah benda bermassa 540 g memiliki volume 200 cm³. Massa jenis benda tersebut adalah ....",
+      "options": {
+        "A": "2,7 kg/m³",
+        "B": "27 kg/m³",
+        "C": "2.700 kg/m³",
+        "D": "270 kg/m³"
+      },
+      "answer": "C",
+      "explanation": "ρ = m : V = 540 g : 200 cm³ = 2,7 g/cm³.<br>1 g/cm³ = 1.000 kg/m³, sehingga 2,7 g/cm³ = <b>2.700 kg/m³</b> (massa jenis aluminium)."
+    },
+    {
+      "number": 26,
+      "difficulty": "Sulit",
+      "question": "Tiga benda P, Q, dan R masing-masing memiliki massa jenis 0,6 g/cm³, 1,0 g/cm³, dan 2,5 g/cm³. Jika ketiganya dimasukkan ke dalam air (massa jenis 1 g/cm³), posisi benda yang benar adalah ....",
+      "options": {
+        "A": "P terapung, Q melayang, dan R tenggelam",
+        "B": "P tenggelam, Q melayang, dan R terapung",
+        "C": "P melayang, Q terapung, dan R tenggelam",
+        "D": "P terapung, Q tenggelam, dan R melayang"
+      },
+      "answer": "A",
+      "explanation": "Bandingkan massa jenis benda dengan massa jenis air:<br>• ρ benda &lt; ρ air → terapung (P)<br>• ρ benda = ρ air → melayang (Q)<br>• ρ benda &gt; ρ air → tenggelam (R)"
+    },
+    {
+      "number": 27,
+      "difficulty": "Sulit",
+      "question": "Sebuah benda bermassa 300 g dimasukkan ke dalam gelas ukur berisi 200 mL air sehingga permukaan air naik menjadi 300 mL. Jika massa jenis air 1 g/cm³, pernyataan yang tepat adalah ....",
+      "options": {
+        "A": "massa jenis benda 3 g/cm³ sehingga benda tenggelam",
+        "B": "massa jenis benda 1 g/cm³ sehingga benda melayang",
+        "C": "massa jenis benda 1,5 g/cm³ sehingga benda terapung",
+        "D": "massa jenis benda 0,3 g/cm³ sehingga benda terapung"
+      },
+      "answer": "A",
+      "explanation": "V benda = 300 mL − 200 mL = 100 mL = 100 cm³.<br>ρ = m : V = 300 g : 100 cm³ = 3 g/cm³.<br>Karena 3 g/cm³ lebih besar dari massa jenis air, benda <b>tenggelam</b>."
+    },
+    {
+      "number": 28,
+      "difficulty": "Mudah",
+      "question": "Suhu 50 °C jika dinyatakan dalam skala Kelvin adalah ....",
+      "options": {
+        "A": "223 K",
+        "B": "323 K",
+        "C": "273 K",
+        "D": "50 K"
+      },
+      "answer": "B",
+      "explanation": "T (K) = t (°C) + 273 = 50 + 273 = <b>323 K</b>."
+    },
+    {
+      "number": 29,
+      "difficulty": "Mudah",
+      "question": "Kalor dari matahari dapat sampai ke bumi walaupun melewati ruang hampa. Perpindahan kalor ini disebut ....",
+      "options": {
+        "A": "konduksi",
+        "B": "radiasi",
+        "C": "konveksi",
+        "D": "isolasi"
+      },
+      "answer": "B",
+      "explanation": "Radiasi adalah perpindahan kalor tanpa zat perantara (berupa gelombang), sehingga dapat melewati ruang hampa. Konduksi dan konveksi memerlukan zat perantara."
+    },
+    {
+      "number": 30,
+      "difficulty": "Mudah",
+      "question": "Pada sambungan rel kereta api diberi celah. Tujuannya adalah ....",
+      "options": {
+        "A": "menghemat bahan besi rel",
+        "B": "agar kereta api dapat melaju lebih cepat",
+        "C": "memberi ruang bagi rel untuk memuai saat suhu naik",
+        "D": "agar air hujan dapat mengalir"
+      },
+      "answer": "C",
+      "explanation": "Saat siang hari panas, batang rel memuai (bertambah panjang). Celah memberi ruang pemuaian sehingga rel tidak melengkung."
+    },
+    {
+      "number": 31,
+      "difficulty": "Mudah",
+      "question": "Perpindahan kalor melalui zat perantara tanpa disertai perpindahan partikel zat perantaranya disebut ....",
+      "options": {
+        "A": "konveksi",
+        "B": "radiasi",
+        "C": "evaporasi",
+        "D": "konduksi"
+      },
+      "answer": "D",
+      "explanation": "Pada konduksi, partikel zat hanya bergetar dan meneruskan kalor ke partikel di sebelahnya, contohnya sendok logam yang ikut panas saat dipakai mengaduk teh panas. Pada konveksi, partikel zatnya ikut berpindah."
+    },
+    {
+      "number": 32,
+      "difficulty": "Sedang",
+      "question": "Suhu 40 °C jika dinyatakan dalam skala Fahrenheit adalah ....",
+      "options": {
+        "A": "72 °F",
+        "B": "104 °F",
+        "C": "32 °F",
+        "D": "40 °F"
+      },
+      "answer": "B",
+      "explanation": "t(°F) = (9/5 × t°C) + 32 = (9/5 × 40) + 32 = 72 + 32 = <b>104 °F</b>."
+    },
+    {
+      "number": 33,
+      "difficulty": "Sedang",
+      "question": "Suhu sebuah kota tercatat 77 °F. Jika dinyatakan dalam skala Celsius, suhunya adalah ....",
+      "options": {
+        "A": "45 °C",
+        "B": "25 °C",
+        "C": "20 °C",
+        "D": "60 °C"
+      },
+      "answer": "B",
+      "explanation": "t(°C) = 5/9 × (t°F − 32) = 5/9 × (77 − 32) = 5/9 × 45 = <b>25 °C</b>."
+    },
+    {
+      "number": 34,
+      "difficulty": "Sedang",
+      "question": "Air bermassa 2 kg dipanaskan dari 25 °C menjadi 75 °C. Jika kalor jenis air 4.200 J/kg °C, kalor yang diperlukan adalah ....",
+      "options": {
+        "A": "210.000 J",
+        "B": "42.000 J",
+        "C": "420.000 J",
+        "D": "630.000 J"
+      },
+      "answer": "C",
+      "explanation": "Q = m × c × ΔT<br>= 2 kg × 4.200 J/kg °C × (75 − 25) °C<br>= 2 × 4.200 × 50 = <b>420.000 J</b> (420 kJ)."
+    },
+    {
+      "number": 35,
+      "difficulty": "Sedang",
+      "question": "Es bermassa 0,5 kg bersuhu 0 °C dileburkan seluruhnya menjadi air bersuhu 0 °C. Jika kalor lebur es 336.000 J/kg, kalor yang diperlukan adalah ....",
+      "options": {
+        "A": "336.000 J",
+        "B": "672.000 J",
+        "C": "16.800 J",
+        "D": "168.000 J"
+      },
+      "answer": "D",
+      "explanation": "Saat melebur, suhu tetap sehingga dipakai rumus kalor laten:<br>Q = m × L = 0,5 kg × 336.000 J/kg = <b>168.000 J</b>."
+    },
+    {
+      "number": 36,
+      "difficulty": "Sedang",
+      "question": "Peristiwa berikut yang merupakan contoh perpindahan kalor secara konveksi adalah ....",
+      "options": {
+        "A": "sendok terasa panas saat mengaduk teh panas",
+        "B": "badan terasa hangat di dekat api unggun",
+        "C": "terjadinya angin laut pada siang hari",
+        "D": "setrika memanaskan pakaian"
+      },
+      "answer": "C",
+      "explanation": "Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara dari laut. Udaranya ikut berpindah, jadi termasuk konveksi.<br>Sendok dan setrika adalah konduksi, sedangkan api unggun adalah radiasi."
+    },
+    {
+      "number": 37,
+      "difficulty": "Sedang",
+      "question": "Sebuah bimetal tersusun dari keping tembaga dan keping besi. Koefisien muai tembaga lebih besar daripada besi. Saat dipanaskan, bimetal akan ....",
+      "options": {
+        "A": "melengkung ke arah tembaga",
+        "B": "melengkung ke arah besi",
+        "C": "tetap lurus tetapi bertambah panjang",
+        "D": "tetap lurus dan menyusut"
+      },
+      "answer": "B",
+      "explanation": "Tembaga memuai lebih banyak daripada besi, sehingga sisi tembaga menjadi lebih panjang. Akibatnya bimetal melengkung ke arah logam yang koefisien muainya lebih kecil, yaitu <b>besi</b>. Jika didinginkan, bimetal melengkung ke arah tembaga."
+    },
+    {
+      "number": 38,
+      "difficulty": "Sedang",
+      "question": "Raksa banyak digunakan sebagai pengisi termometer karena ....",
+      "options": {
+        "A": "memuai secara teratur dan mudah dilihat karena mengilap",
+        "B": "membasahi dinding kaca",
+        "C": "titik bekunya tinggi, yaitu 0 °C",
+        "D": "tidak beracun dan murah"
+      },
+      "answer": "A",
+      "explanation": "Kelebihan raksa: mengilap sehingga mudah dilihat, memuai secara teratur, tidak membasahi dinding kaca, cepat menyerap kalor, dan jangkauan suhunya lebar (−39 °C sampai 357 °C). Kekurangannya, raksa beracun dan mahal."
+    },
+    {
+      "number": 39,
+      "difficulty": "Sulit",
+      "question": "Sebuah batang besi panjangnya 2 m pada suhu 30 °C. Koefisien muai panjang besi 0,000012 /°C. Jika besi dipanaskan sampai 80 °C, panjang besi menjadi ....",
+      "options": {
+        "A": "2,0006 m",
+        "B": "2,012 m",
+        "C": "2,0012 m",
+        "D": "2,12 m"
+      },
+      "answer": "C",
+      "explanation": "ΔL = L₀ × α × ΔT = 2 × 0,000012 × (80 − 30) = 2 × 0,000012 × 50 = 0,0012 m.<br>L = L₀ + ΔL = 2 + 0,0012 = <b>2,0012 m</b>."
+    },
+    {
+      "number": 40,
+      "difficulty": "Sulit",
+      "question": "Air bermassa 2 kg bersuhu 25 °C diberi kalor 84.000 J. Jika kalor jenis air 4.200 J/kg °C, suhu akhir air adalah ....",
+      "options": {
+        "A": "10 °C",
+        "B": "35 °C",
+        "C": "30 °C",
+        "D": "45 °C"
+      },
+      "answer": "B",
+      "explanation": "ΔT = Q : (m × c) = 84.000 : (2 × 4.200) = 84.000 : 8.400 = 10 °C.<br>Suhu akhir = 25 °C + 10 °C = <b>35 °C</b>."
+    }
+  ]
+}
