@@ -7,20 +7,40 @@
     "estimated_slides": 24,
     "estimated_duration_minutes": 90,
     "design_theme": {
-      "style": "Modern educational, bersih, infografis sains yang cerah",
-      "primary_color": "#1D4ED8",
-      "secondary_color": "#F97316",
-      "accent_color": "#EAB308",
-      "background_color": "#F8FAFC",
+      "style": "Infografis sains bergaya poster lomba sains: kaya ilustrasi, teks sedikit, rapi, bersih, bernuansa mint-biru lembut",
+      "primary_color": "#1E4D6B",
+      "secondary_color": "#E8772E",
+      "accent_color": "#3E9B6E",
+      "background_color": "#EEF6F4",
       "text_color": "#1E293B",
-      "font_heading": "Poppins",
-      "font_body": "Inter",
+      "font_heading": "Montserrat ExtraBold",
+      "font_body": "Open Sans",
+      "chapter_colors": {
+        "Bab 1 Sains dan Pengukuran": "#1E4D6B",
+        "Bab 2 Zat dan Perubahannya": "#3E9B6E",
+        "Bab 3 Suhu, Kalor, dan Pemuaian": "#C0392B"
+      },
+      "asset_folder": "aset-ppt/ (satu folder dengan file JSON ini; setiap aset tersedia dalam PNG dan SVG)",
+      "layout_templates": {
+        "sampul": "Pakai aset aset-ppt/latar-sampul.png sebagai latar penuh (gradasi mint-biru, cincin konsentris tipis, ornamen heksagon/molekul garis tipis, piring bundar putih di kanan, bar tiga warna navy-hijau-merah di bawah). Di kiri: teks kecil KAPITAL merah sebagai eyebrow, judul sangat besar Montserrat ExtraBold warna #1E4D6B dua baris, subjudul hijau #3E9B6E, garis pendek hijau, lalu tiga tag pil (navy, hijau, merah) dengan titik bulat putih di kiri teks. Ilustrasi utama 3D-flat ditaruh di dalam piring bundar.",
+        "isi": "Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.",
+        "penutup": "Pakai aset aset-ppt/latar-penutup.png sebagai latar. Di tengah: teks sangat besar TERIMA KASIH! warna #1E4D6B, garis pendek hijau, lalu dua baris kecil hijau dan navy. Di bawah teks: untaian (garland) melengkung berbentuk U dari ikon-ikon fisika kecil (termometer, atom, jangka sorong, tetes air, nyala api, kepingan es) dengan daun hijau di antaranya."
+      },
+      "quality_rules": [
+        "Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja.",
+        "Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru.",
+        "Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang.",
+        "Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks.",
+        "Semua panah wajib memiliki mata panah yang jelas.",
+        "Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah.",
+        "Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh.",
+        "Jangan menampilkan label halaman atau nama slide di dalam desain."
+      ],
       "visual_guidelines": [
-        "Setiap bab memakai satu warna penanda: Pengukuran biru, Zat oranye, Suhu dan Kalor merah-kuning.",
-        "Rumus selalu ditaruh dalam kotak sorotan berlatar kuning muda dengan keterangan simbol di bawahnya.",
-        "Gunakan ilustrasi vektor datar (flat) untuk alat laboratorium dan diagram SVG untuk proses.",
-        "Batasi teks 3–5 poin per slide; detail diletakkan di catatan pembicara.",
-        "Pada contoh soal, tampilkan langkah penyelesaian bernomor dan beri warna hijau pada jawaban akhir."
+        "Latar sampul/penutup bergradasi mint ke biru pucat dengan cincin konsentris; slide isi memakai bingkai, pita judul, dan panel bersekat seperti poster infografis.",
+        "Warna bab: Bab 1 navy #1E4D6B, Bab 2 hijau #3E9B6E, Bab 3 merah #C0392B; oranye #E8772E untuk sorotan dan panah.",
+        "Rumus ditaruh dalam kotak kuning muda #FFF6D6 berbingkai tipis; jawaban akhir dalam kotak hijau muda #DFF3E8 bertulisan hijau tebal.",
+        "Diagram ilmiah memakai aset Python di folder aset-ppt agar akurat."
       ]
     },
     "learning_objectives": [
@@ -37,43 +57,57 @@
         "title": "Persiapan AAS Ganjil IPA Fisika Kelas VII",
         "type": "cover",
         "main_points": [
-          "Sains dan Pengukuran",
-          "Klasifikasi Materi dan Perubahan Zat",
-          "Suhu, Kalor, dan Pemuaian",
-          "Asesmen Akhir Semester Ganjil 2026/2027"
+          "AAS GANJIL 2026/2027 · IPA FISIKA KELAS VII",
+          "Persiapan AAS Fisika",
+          "Sains & Pengukuran · Zat & Perubahannya · Suhu, Kalor & Pemuaian",
+          "Disusun oleh Nalarin"
         ],
         "elements": [
           {
-            "jenis": "Teks",
-            "isi": "Judul besar: \"Persiapan AAS Ganjil IPA Fisika\"; subjudul: \"Kelas VII · Semester Ganjil 2026/2027\""
+            "jenis": "Teks eyebrow",
+            "isi": "\"AAS GANJIL 2026/2027 · IPA FISIKA KELAS VII\" huruf kapital kecil warna merah #C0392B"
+          },
+          {
+            "jenis": "Teks judul",
+            "isi": "\"Persiapan AAS Fisika\" dalam dua baris (\"Persiapan\" / \"AAS Fisika\"), sangat besar, Montserrat ExtraBold #1E4D6B"
+          },
+          {
+            "jenis": "Teks subjudul",
+            "isi": "\"Sains & Pengukuran · Zat & Perubahannya · Suhu, Kalor & Pemuaian\" warna hijau #3E9B6E, diikuti garis pendek hijau"
           },
           {
             "jenis": "Teks",
-            "isi": "Tiga label materi berbentuk pil: Pengukuran, Zat dan Perubahannya, Suhu dan Kalor"
+            "isi": "\"DISUSUN OLEH\" kecil abu-abu, di bawahnya \"Nalarin\" tebal navy"
           },
           {
-            "jenis": "Gambar",
-            "isi": "Ilustrasi flat meja laboratorium berisi jangka sorong, gelas ukur, termometer, dan gelas kimia berasap"
+            "jenis": "Tag pil",
+            "isi": "Tiga pil: \"Pengukuran\" (navy), \"Zat\" (hijau), \"Suhu & Kalor\" (merah), masing-masing dengan titik bulat putih di kiri"
           },
           {
-            "jenis": "Ikon",
-            "isi": "Ikon kecil penggaris, tetes air, dan api di samping tiap label materi"
+            "jenis": "Ilustrasi utama",
+            "isi": "Di dalam piring bundar besar: komposisi 3D-flat jangka sorong, termometer bercairan merah, gelas kimia berisi cairan oranye yang beruap, dan dua kepingan es"
           },
           {
-            "jenis": "Logo",
-            "isi": "Tempat logo Nalarin di pojok kanan bawah"
+            "jenis": "Ilustrasi kecil",
+            "isi": "Di dalam piring bundar kecil: model atom berwarna; di pojok kanan bawah: mikrometer sekrup kecil tergeletak miring"
           }
         ],
         "image_used": {
-          "description": "Ilustrasi flat meja laboratorium dengan jangka sorong, gelas ukur berisi cairan biru, termometer, dan gelas kimia di atas pembakar spiritus.",
-          "purpose": "Membuka sesi dan memperlihatkan sekilas tiga materi yang akan diulang."
+          "description": "Komposisi alat laboratorium fisika di dalam piring bundar putih, mengikuti gaya sampul poster sains.",
+          "purpose": "Membuka sesi dengan tampilan yang menarik dan memperlihatkan tiga bab."
         },
         "visual_design": {
-          "layout": "Judul dan subjudul rata kiri di setengah kiri slide; ilustrasi laboratorium di setengah kanan; tiga label materi berjajar di bawah judul.",
-          "style": "Latar terang dengan bentuk gelombang biru di sisi bawah, judul tebal biru tua, label pil berwarna sesuai penanda bab."
+          "layout": "Teks di setengah kiri rata kiri; piring bundar dan ilustrasi di setengah kanan; bar tiga warna di tepi bawah.",
+          "style": "Sampul poster sains yang bersih dan elegan."
         },
-        "speaker_notes": "Sambut siswa. Jelaskan bahwa sesi ini mengulang semua materi Fisika yang keluar di AAS, lalu ditutup dengan kuis 40 soal.",
-        "prompt": "Buat slide 1 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Persiapan AAS Ganjil IPA Fisika Kelas VII\nPoin utama yang ditulis di slide:\n- Sains dan Pengukuran\n- Klasifikasi Materi dan Perubahan Zat\n- Suhu, Kalor, dan Pemuaian\n- Asesmen Akhir Semester Ganjil 2026/2027\nElemen yang perlu ditambahkan:\n- [Teks] Judul besar: \"Persiapan AAS Ganjil IPA Fisika\"; subjudul: \"Kelas VII · Semester Ganjil 2026/2027\"\n- [Teks] Tiga label materi berbentuk pil: Pengukuran, Zat dan Perubahannya, Suhu dan Kalor\n- [Gambar] Ilustrasi flat meja laboratorium berisi jangka sorong, gelas ukur, termometer, dan gelas kimia berasap\n- [Ikon] Ikon kecil penggaris, tetes air, dan api di samping tiap label materi\n- [Logo] Tempat logo Nalarin di pojok kanan bawah\nVisual utama: Ilustrasi flat meja laboratorium dengan jangka sorong, gelas ukur berisi cairan biru, termometer, dan gelas kimia di atas pembakar spiritus. Tujuannya: Membuka sesi dan memperlihatkan sekilas tiga materi yang akan diulang.\nTata letak: Judul dan subjudul rata kiri di setengah kiri slide; ilustrasi laboratorium di setengah kanan; tiga label materi berjajar di bawah judul.\nRancangan visual: Latar terang dengan bentuk gelombang biru di sisi bawah, judul tebal biru tua, label pil berwarna sesuai penanda bab. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "Sambut siswa. Jelaskan bahwa sesi ini mengulang semua materi Fisika AAS, lalu ditutup dengan kuis 40 soal.",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-sampul.png",
+            "penempatan": "latar penuh slide; ilustrasi utama diletakkan tepat di dalam piring bundar putih besar, model atom di piring kecil"
+          }
+        ],
+        "prompt": "Buat slide 1 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Persiapan AAS Ganjil IPA Fisika Kelas VII\nPoin utama yang ditulis di slide:\n- AAS GANJIL 2026/2027 · IPA FISIKA KELAS VII\n- Persiapan AAS Fisika\n- Sains & Pengukuran · Zat & Perubahannya · Suhu, Kalor & Pemuaian\n- Disusun oleh Nalarin\nElemen yang perlu ditambahkan:\n- [Teks eyebrow] \"AAS GANJIL 2026/2027 · IPA FISIKA KELAS VII\" huruf kapital kecil warna merah #C0392B\n- [Teks judul] \"Persiapan AAS Fisika\" dalam dua baris (\"Persiapan\" / \"AAS Fisika\"), sangat besar, Montserrat ExtraBold #1E4D6B\n- [Teks subjudul] \"Sains & Pengukuran · Zat & Perubahannya · Suhu, Kalor & Pemuaian\" warna hijau #3E9B6E, diikuti garis pendek hijau\n- [Teks] \"DISUSUN OLEH\" kecil abu-abu, di bawahnya \"Nalarin\" tebal navy\n- [Tag pil] Tiga pil: \"Pengukuran\" (navy), \"Zat\" (hijau), \"Suhu & Kalor\" (merah), masing-masing dengan titik bulat putih di kiri\n- [Ilustrasi utama] Di dalam piring bundar besar: komposisi 3D-flat jangka sorong, termometer bercairan merah, gelas kimia berisi cairan oranye yang beruap, dan dua kepingan es\n- [Ilustrasi kecil] Di dalam piring bundar kecil: model atom berwarna; di pojok kanan bawah: mikrometer sekrup kecil tergeletak miring\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-sampul.png: latar penuh slide; ilustrasi utama diletakkan tepat di dalam piring bundar putih besar, model atom di piring kecil\nVisual utama: Komposisi alat laboratorium fisika di dalam piring bundar putih, mengikuti gaya sampul poster sains. Tujuannya: Membuka sesi dengan tampilan yang menarik dan memperlihatkan tiga bab.\nTata letak: Teks di setengah kiri rata kiri; piring bundar dan ilustrasi di setengah kanan; bar tiga warna di tepi bawah.\nTemplate: Pakai aset aset-ppt/latar-sampul.png sebagai latar penuh (gradasi mint-biru, cincin konsentris tipis, ornamen heksagon/molekul garis tipis, piring bundar putih di kanan, bar tiga warna navy-hijau-merah di bawah). Di kiri: teks kecil KAPITAL merah sebagai eyebrow, judul sangat besar Montserrat ExtraBold warna #1E4D6B dua baris, subjudul hijau #3E9B6E, garis pendek hijau, lalu tiga tag pil (navy, hijau, merah) dengan titik bulat putih di kiri teks. Ilustrasi utama 3D-flat ditaruh di dalam piring bundar.\nRancangan visual: Sampul poster sains yang bersih dan elegan. Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 2,
@@ -83,449 +117,568 @@
           "Bab 1 – Sains dan Pengukuran: besaran, satuan, alat ukur, metode ilmiah",
           "Bab 2 – Zat: wujud, klasifikasi materi, pemisahan, perubahan fisika-kimia, massa jenis",
           "Bab 3 – Suhu dan Kalor: skala suhu, kalor, perpindahan kalor, pemuaian",
-          "Setelah materi: kerjakan Kuis Latihan AAS Fisika (3 paket × 40 soal)"
+          "AAS IPA: Jumat, 11 Desember 2026, 07.30–09.00 · Kuis latihan: 3 paket × 40 soal"
         ],
         "elements": [
           {
-            "jenis": "Diagram",
-            "isi": "Peta konsep tiga cabang dari lingkaran pusat \"IPA Fisika Kelas VII\"; setiap cabang memuat 4–5 kata kunci subbab"
+            "jenis": "Bagian 1",
+            "isi": "Subjudul \"BAB 1 · Sains & Pengukuran\" (navy). Ilustrasi berkelompok: penggaris, jangka sorong, stopwatch, neraca. Daftar 4 kata kunci berikon: besaran & satuan · alat ukur · jangka sorong & mikrometer · metode ilmiah"
           },
           {
-            "jenis": "Ikon",
-            "isi": "Ikon penggaris (Bab 1), molekul (Bab 2), termometer (Bab 3)"
+            "jenis": "Bagian 2",
+            "isi": "Subjudul \"BAB 2 · Zat & Perubahannya\" (hijau). Ilustrasi: es batu, gelas air, awan uap, gelas kimia. Kata kunci: wujud zat · unsur-senyawa-campuran · pemisahan campuran · perubahan fisika & kimia · massa jenis"
           },
           {
-            "jenis": "Teks",
-            "isi": "Kotak kecil di bawah: \"Jadwal AAS IPA: Jumat, 11 Desember 2026, 07.30–09.00\""
+            "jenis": "Bagian 3",
+            "isi": "Subjudul \"BAB 3 · Suhu, Kalor & Pemuaian\" (merah). Ilustrasi: termometer, nyala api, matahari, sambungan rel. Kata kunci: skala suhu · kalor · perpindahan kalor · pemuaian"
+          },
+          {
+            "jenis": "Strip bawah",
+            "isi": "Strip selebar panel berlatar kuning muda: ikon kalender + \"AAS IPA · Jumat, 11 Desember 2026 · 07.30–09.00\" dan ikon kertas + \"Kuis latihan: 3 paket × 40 soal\""
           }
         ],
         "image_used": {
-          "description": "Peta konsep berbentuk mind map dengan tiga cabang berwarna sesuai penanda bab.",
-          "purpose": "Memberi gambaran utuh materi dan urutan belajar."
+          "description": "Tiga kolom bab penuh ilustrasi, masing-masing dengan warna babnya.",
+          "purpose": "Memberi gambaran utuh materi dan jadwal."
         },
         "visual_design": {
-          "layout": "Peta konsep di tengah memenuhi 75% slide; kotak jadwal di bawah tengah.",
-          "style": "Mind map rapi dengan garis lengkung, ikon bulat, dan teks singkat."
+          "layout": "Panel dibagi tiga kolom sama lebar dengan garis pemisah vertikal; strip jadwal melintang di bawah ketiganya.",
+          "style": "Gaya poster infografis. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Tunjukkan bahwa ketiga bab saling terkait: pengukuran dipakai saat menghitung massa jenis dan kalor.",
-        "prompt": "Buat slide 2 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Peta Materi AAS Fisika\nPoin utama yang ditulis di slide:\n- Bab 1 – Sains dan Pengukuran: besaran, satuan, alat ukur, metode ilmiah\n- Bab 2 – Zat: wujud, klasifikasi materi, pemisahan, perubahan fisika-kimia, massa jenis\n- Bab 3 – Suhu dan Kalor: skala suhu, kalor, perpindahan kalor, pemuaian\n- Setelah materi: kerjakan Kuis Latihan AAS Fisika (3 paket × 40 soal)\nElemen yang perlu ditambahkan:\n- [Diagram] Peta konsep tiga cabang dari lingkaran pusat \"IPA Fisika Kelas VII\"; setiap cabang memuat 4–5 kata kunci subbab\n- [Ikon] Ikon penggaris (Bab 1), molekul (Bab 2), termometer (Bab 3)\n- [Teks] Kotak kecil di bawah: \"Jadwal AAS IPA: Jumat, 11 Desember 2026, 07.30–09.00\"\nVisual utama: Peta konsep berbentuk mind map dengan tiga cabang berwarna sesuai penanda bab. Tujuannya: Memberi gambaran utuh materi dan urutan belajar.\nTata letak: Peta konsep di tengah memenuhi 75% slide; kotak jadwal di bawah tengah.\nRancangan visual: Mind map rapi dengan garis lengkung, ikon bulat, dan teks singkat. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 2 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Peta Materi AAS Fisika\nPoin utama yang ditulis di slide:\n- Bab 1 – Sains dan Pengukuran: besaran, satuan, alat ukur, metode ilmiah\n- Bab 2 – Zat: wujud, klasifikasi materi, pemisahan, perubahan fisika-kimia, massa jenis\n- Bab 3 – Suhu dan Kalor: skala suhu, kalor, perpindahan kalor, pemuaian\n- AAS IPA: Jumat, 11 Desember 2026, 07.30–09.00 · Kuis latihan: 3 paket × 40 soal\nElemen yang perlu ditambahkan:\n- [Bagian 1] Subjudul \"BAB 1 · Sains & Pengukuran\" (navy). Ilustrasi berkelompok: penggaris, jangka sorong, stopwatch, neraca. Daftar 4 kata kunci berikon: besaran & satuan · alat ukur · jangka sorong & mikrometer · metode ilmiah\n- [Bagian 2] Subjudul \"BAB 2 · Zat & Perubahannya\" (hijau). Ilustrasi: es batu, gelas air, awan uap, gelas kimia. Kata kunci: wujud zat · unsur-senyawa-campuran · pemisahan campuran · perubahan fisika & kimia · massa jenis\n- [Bagian 3] Subjudul \"BAB 3 · Suhu, Kalor & Pemuaian\" (merah). Ilustrasi: termometer, nyala api, matahari, sambungan rel. Kata kunci: skala suhu · kalor · perpindahan kalor · pemuaian\n- [Strip bawah] Strip selebar panel berlatar kuning muda: ikon kalender + \"AAS IPA · Jumat, 11 Desember 2026 · 07.30–09.00\" dan ikon kertas + \"Kuis latihan: 3 paket × 40 soal\"\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Tiga kolom bab penuh ilustrasi, masing-masing dengan warna babnya. Tujuannya: Memberi gambaran utuh materi dan jadwal.\nTata letak: Panel dibagi tiga kolom sama lebar dengan garis pemisah vertikal; strip jadwal melintang di bawah ketiganya.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Gaya poster infografis. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 3,
         "title": "Pemanasan: Fisika di Sekitar Kita",
         "type": "apersepsi",
         "main_points": [
-          "Mengapa rel kereta api diberi celah?",
-          "Mengapa kapur barus di lemari lama-lama habis?",
+          "Mengapa sambungan rel kereta diberi celah?",
+          "Ke mana perginya kapur barus di lemari?",
           "Mengapa kapal besi bisa terapung?",
-          "Bagaimana dokter tahu kita demam?"
+          "Apa yang sebenarnya diukur termometer?"
         ],
         "elements": [
           {
-            "jenis": "Gambar",
-            "isi": "Empat foto/ilustrasi: sambungan rel kereta, kapur barus di lemari, kapal laut, termometer di mulut anak"
+            "jenis": "Bagian tengah",
+            "isi": "Tokoh siswa SMP berseragam putih-biru dengan gelembung tanda tanya besar kuning, ditaruh di tengah panel"
           },
           {
-            "jenis": "Teks",
-            "isi": "Satu pertanyaan pendek di bawah setiap gambar"
+            "jenis": "Bagian kiri atas",
+            "isi": "Ilustrasi sambungan rel kereta dengan celah disorot lingkaran oranye + pertanyaan 1"
           },
           {
-            "jenis": "Elemen interaktif",
-            "isi": "Tanda tanya besar beranimasi muncul satu per satu (animasi appear)"
+            "jenis": "Bagian kanan atas",
+            "isi": "Ilustrasi lemari terbuka dengan butiran kapur barus mengecil dan uap tipis + pertanyaan 2"
+          },
+          {
+            "jenis": "Bagian kiri bawah",
+            "isi": "Ilustrasi kapal laut besar di atas air + pertanyaan 3"
+          },
+          {
+            "jenis": "Bagian kanan bawah",
+            "isi": "Ilustrasi termometer di mulut anak yang demam + pertanyaan 4"
+          },
+          {
+            "jenis": "Animasi",
+            "isi": "Keempat bagian muncul satu per satu"
           }
         ],
         "image_used": {
-          "description": "Empat kartu bergambar fenomena sehari-hari yang berkaitan dengan pemuaian, menyublim, massa jenis, dan suhu.",
-          "purpose": "Membangkitkan rasa ingin tahu dan mengaitkan materi dengan pengalaman siswa."
+          "description": "Empat ilustrasi peristiwa sehari-hari mengelilingi tokoh siswa yang bertanya.",
+          "purpose": "Membangkitkan rasa ingin tahu."
         },
         "visual_design": {
-          "layout": "Kisi 2 × 2 kartu bergambar dengan pertanyaan di bawah tiap kartu.",
-          "style": "Kartu sudut membulat dengan bayangan halus dan warna latar lembut."
+          "layout": "Panel dibagi 2 × 2 dengan garis pemisah; tokoh siswa bertanya di titik tengah persilangan garis.",
+          "style": "Ilustrasi ceria dan besar; teks pertanyaan tebal di bawah tiap gambar. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Minta siswa menebak jawabannya. Jawaban akan ditemukan sepanjang presentasi.",
-        "prompt": "Buat slide 3 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Pemanasan: Fisika di Sekitar Kita\nPoin utama yang ditulis di slide:\n- Mengapa rel kereta api diberi celah?\n- Mengapa kapur barus di lemari lama-lama habis?\n- Mengapa kapal besi bisa terapung?\n- Bagaimana dokter tahu kita demam?\nElemen yang perlu ditambahkan:\n- [Gambar] Empat foto/ilustrasi: sambungan rel kereta, kapur barus di lemari, kapal laut, termometer di mulut anak\n- [Teks] Satu pertanyaan pendek di bawah setiap gambar\n- [Elemen interaktif] Tanda tanya besar beranimasi muncul satu per satu (animasi appear)\nVisual utama: Empat kartu bergambar fenomena sehari-hari yang berkaitan dengan pemuaian, menyublim, massa jenis, dan suhu. Tujuannya: Membangkitkan rasa ingin tahu dan mengaitkan materi dengan pengalaman siswa.\nTata letak: Kisi 2 × 2 kartu bergambar dengan pertanyaan di bawah tiap kartu.\nRancangan visual: Kartu sudut membulat dengan bayangan halus dan warna latar lembut. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 3 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Pemanasan: Fisika di Sekitar Kita\nPoin utama yang ditulis di slide:\n- Mengapa sambungan rel kereta diberi celah?\n- Ke mana perginya kapur barus di lemari?\n- Mengapa kapal besi bisa terapung?\n- Apa yang sebenarnya diukur termometer?\nElemen yang perlu ditambahkan:\n- [Bagian tengah] Tokoh siswa SMP berseragam putih-biru dengan gelembung tanda tanya besar kuning, ditaruh di tengah panel\n- [Bagian kiri atas] Ilustrasi sambungan rel kereta dengan celah disorot lingkaran oranye + pertanyaan 1\n- [Bagian kanan atas] Ilustrasi lemari terbuka dengan butiran kapur barus mengecil dan uap tipis + pertanyaan 2\n- [Bagian kiri bawah] Ilustrasi kapal laut besar di atas air + pertanyaan 3\n- [Bagian kanan bawah] Ilustrasi termometer di mulut anak yang demam + pertanyaan 4\n- [Animasi] Keempat bagian muncul satu per satu\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Empat ilustrasi peristiwa sehari-hari mengelilingi tokoh siswa yang bertanya. Tujuannya: Membangkitkan rasa ingin tahu.\nTata letak: Panel dibagi 2 × 2 dengan garis pemisah; tokoh siswa bertanya di titik tengah persilangan garis.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Ilustrasi ceria dan besar; teks pertanyaan tebal di bawah tiap gambar. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 4,
         "title": "Besaran Pokok dan Besaran Turunan",
-        "type": "section_intro",
+        "type": "concept",
         "main_points": [
-          "Besaran: sesuatu yang dapat diukur dan dinyatakan dengan angka dan satuan",
           "7 besaran pokok: panjang (m), massa (kg), waktu (s), suhu (K), kuat arus (A), intensitas cahaya (cd), jumlah zat (mol)",
-          "Besaran turunan diturunkan dari besaran pokok: luas (m²), volume (m³), kecepatan (m/s), massa jenis (kg/m³)",
-          "Ingat: berat dan gaya satuannya newton (N), bukan kg"
+          "Besaran turunan: luas (m²), volume (m³), kecepatan (m/s), massa jenis (kg/m³)",
+          "Berat dan gaya satuannya newton (N), bukan besaran pokok"
         ],
         "elements": [
           {
-            "jenis": "Tabel",
-            "isi": "Tabel 3 kolom (Besaran Pokok | Satuan SI | Lambang) berisi 7 baris"
-          },
-          {
-            "jenis": "Kotak",
-            "isi": "Kotak kecil besaran turunan berisi 4 contoh beserta rumusnya: luas = p × l, volume = p × l × t, kecepatan = jarak/waktu, massa jenis = m/V"
-          },
-          {
-            "jenis": "Ikon",
-            "isi": "Ikon kecil di setiap baris tabel: penggaris, timbangan, jam, termometer, baterai, lampu, tabung molekul"
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita \"BAB 1 · SAINS DAN PENGUKURAN\" di pojok kiri atas"
+            "isi": "BAB 1 · SAINS DAN PENGUKURAN"
+          },
+          {
+            "jenis": "Bagian kiri",
+            "isi": "Subjudul \"7 Besaran Pokok\". Kisi 7 ubin kecil (4 + 3), tiap ubin: ikon berwarna (penggaris, timbangan, jam, termometer, baterai, lampu, tabung molekul) + nama besaran tebal + satuan dan lambang, mis. \"kilogram (kg)\""
+          },
+          {
+            "jenis": "Bagian kanan",
+            "isi": "Subjudul \"Besaran Turunan\". Empat ubin: ikon ubin lantai \"luas = p × l → m²\", ikon kubus \"volume = p × l × t → m³\", ikon mobil \"kecepatan = jarak : waktu → m/s\", ikon balok logam \"massa jenis = m : V → kg/m³\""
+          },
+          {
+            "jenis": "Strip bawah",
+            "isi": "Kotak peringatan oranye muda dengan ilustrasi neraca pegas: \"Berat & gaya → newton (N), bukan besaran pokok\""
           }
         ],
         "image_used": {
-          "description": "Tabel besaran pokok berikon dan kotak besaran turunan.",
+          "description": "Ubin-ubin ikon besaran pokok dan besaran turunan.",
           "purpose": "Siswa dapat mengelompokkan besaran dan menyebutkan satuan SI-nya."
         },
         "visual_design": {
-          "layout": "Tabel besaran pokok di kiri (60%), kotak besaran turunan di kanan (40%).",
-          "style": "Tabel dengan baris berselang warna biru muda. Warna penanda bab Pengukuran (biru)."
+          "layout": "Panel dibagi dua kolom (kiri 55%, kanan 45%) dengan garis pemisah vertikal; strip peringatan melintang di bawah.",
+          "style": "Ubin putih bersudut membulat dengan ikon berwarna di atas teks. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Tekankan jebakan soal: kecepatan, berat, volume, dan luas BUKAN besaran pokok.",
-        "prompt": "Buat slide 4 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Besaran Pokok dan Besaran Turunan\nPoin utama yang ditulis di slide:\n- Besaran: sesuatu yang dapat diukur dan dinyatakan dengan angka dan satuan\n- 7 besaran pokok: panjang (m), massa (kg), waktu (s), suhu (K), kuat arus (A), intensitas cahaya (cd), jumlah zat (mol)\n- Besaran turunan diturunkan dari besaran pokok: luas (m²), volume (m³), kecepatan (m/s), massa jenis (kg/m³)\n- Ingat: berat dan gaya satuannya newton (N), bukan kg\nElemen yang perlu ditambahkan:\n- [Tabel] Tabel 3 kolom (Besaran Pokok | Satuan SI | Lambang) berisi 7 baris\n- [Kotak] Kotak kecil besaran turunan berisi 4 contoh beserta rumusnya: luas = p × l, volume = p × l × t, kecepatan = jarak/waktu, massa jenis = m/V\n- [Ikon] Ikon kecil di setiap baris tabel: penggaris, timbangan, jam, termometer, baterai, lampu, tabung molekul\n- [Label bab] Pita \"BAB 1 · SAINS DAN PENGUKURAN\" di pojok kiri atas\nVisual utama: Tabel besaran pokok berikon dan kotak besaran turunan. Tujuannya: Siswa dapat mengelompokkan besaran dan menyebutkan satuan SI-nya.\nTata letak: Tabel besaran pokok di kiri (60%), kotak besaran turunan di kanan (40%).\nRancangan visual: Tabel dengan baris berselang warna biru muda. Warna penanda bab Pengukuran (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 4 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Besaran Pokok dan Besaran Turunan\nPoin utama yang ditulis di slide:\n- 7 besaran pokok: panjang (m), massa (kg), waktu (s), suhu (K), kuat arus (A), intensitas cahaya (cd), jumlah zat (mol)\n- Besaran turunan: luas (m²), volume (m³), kecepatan (m/s), massa jenis (kg/m³)\n- Berat dan gaya satuannya newton (N), bukan besaran pokok\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 1 · SAINS DAN PENGUKURAN\n- [Bagian kiri] Subjudul \"7 Besaran Pokok\". Kisi 7 ubin kecil (4 + 3), tiap ubin: ikon berwarna (penggaris, timbangan, jam, termometer, baterai, lampu, tabung molekul) + nama besaran tebal + satuan dan lambang, mis. \"kilogram (kg)\"\n- [Bagian kanan] Subjudul \"Besaran Turunan\". Empat ubin: ikon ubin lantai \"luas = p × l → m²\", ikon kubus \"volume = p × l × t → m³\", ikon mobil \"kecepatan = jarak : waktu → m/s\", ikon balok logam \"massa jenis = m : V → kg/m³\"\n- [Strip bawah] Kotak peringatan oranye muda dengan ilustrasi neraca pegas: \"Berat & gaya → newton (N), bukan besaran pokok\"\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Ubin-ubin ikon besaran pokok dan besaran turunan. Tujuannya: Siswa dapat mengelompokkan besaran dan menyebutkan satuan SI-nya.\nTata letak: Panel dibagi dua kolom (kiri 55%, kanan 45%) dengan garis pemisah vertikal; strip peringatan melintang di bawah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Ubin putih bersudut membulat dengan ikon berwarna di atas teks. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 5,
         "title": "Satuan SI dan Konversi Satuan",
         "type": "concept",
         "main_points": [
-          "Tangga satuan panjang: km – hm – dam – m – dm – cm – mm (turun ×10, naik :10)",
-          "1 m² = 10.000 cm²; 1 m³ = 1.000.000 cm³; 1 liter = 1 dm³ = 1.000 cm³ (1 mL = 1 cm³)",
-          "Waktu: 1 jam = 60 menit = 3.600 s",
-          "Kecepatan: km/jam → m/s dibagi 3,6 (72 km/jam = 20 m/s)"
+          "Tangga satuan panjang: turun satu anak tangga × 10, naik satu anak tangga : 10",
+          "1 m² = 10.000 cm² · 1 m³ = 1.000.000 cm³ · 1 L = 1.000 cm³ (1 mL = 1 cm³)",
+          "1 jam = 60 menit = 3.600 s",
+          "km/jam : 3,6 = m/s → 72 km/jam = 20 m/s"
         ],
         "elements": [
           {
-            "jenis": "Diagram SVG",
-            "isi": "Tangga satuan panjang berupa 7 anak tangga menurun dari km ke mm, dengan panah \"×10\" turun dan \":10\" naik"
-          },
-          {
-            "jenis": "Kotak rumus",
-            "isi": "Kotak sorotan kuning: \"km/jam : 3,6 = m/s\""
-          },
-          {
-            "jenis": "Teks",
-            "isi": "Dua contoh singkat: 2,5 jam = 9.000 s; 1,5 L = 1.500 cm³"
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita BAB 1 di pojok kiri atas"
+            "isi": "BAB 1 · SAINS DAN PENGUKURAN"
+          },
+          {
+            "jenis": "Bagian kiri",
+            "isi": "Subjudul \"Tangga Satuan Panjang\" + aset tangga satuan + tokoh siswa kecil berjalan menuruni tangga"
+          },
+          {
+            "jenis": "Bagian kanan atas",
+            "isi": "Subjudul \"Luas, Volume, Waktu\". Empat ubin berikon: ubin lantai (1 m² = 10.000 cm²), kubus (1 m³ = 1.000.000 cm³), botol air (1 L = 1.000 cm³), jam dinding (1 jam = 3.600 s)"
+          },
+          {
+            "jenis": "Bagian kanan bawah",
+            "isi": "Subjudul \"Kecepatan\". Ilustrasi speedometer mobil + kotak rumus kuning \"km/jam : 3,6 = m/s\" + kotak hijau \"72 km/jam = 20 m/s\""
           }
         ],
         "image_used": {
-          "description": "Diagram tangga satuan berwarna gradasi biru dengan panah perkalian dan pembagian.",
+          "description": "Tangga satuan, ubin konversi berikon, dan speedometer.",
           "purpose": "Membantu siswa mengonversi satuan dengan cepat dan tepat."
         },
         "visual_design": {
-          "layout": "Tangga satuan di kiri; daftar konversi penting dan kotak rumus di kanan.",
-          "style": "Diagram SVG datar, angka besar dan tebal. Warna penanda bab Pengukuran (biru)."
+          "layout": "Panel dibagi dua kolom; kolom kanan dibagi dua baris oleh garis pemisah horizontal.",
+          "style": "Infografis bersekat dengan ikon besar. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Latih secara lisan: 0,2 km = ... m; 18.000 mm = ... m. Ingatkan untuk menyamakan satuan sebelum membandingkan.",
-        "prompt": "Buat slide 5 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Satuan SI dan Konversi Satuan\nPoin utama yang ditulis di slide:\n- Tangga satuan panjang: km – hm – dam – m – dm – cm – mm (turun ×10, naik :10)\n- 1 m² = 10.000 cm²; 1 m³ = 1.000.000 cm³; 1 liter = 1 dm³ = 1.000 cm³ (1 mL = 1 cm³)\n- Waktu: 1 jam = 60 menit = 3.600 s\n- Kecepatan: km/jam → m/s dibagi 3,6 (72 km/jam = 20 m/s)\nElemen yang perlu ditambahkan:\n- [Diagram SVG] Tangga satuan panjang berupa 7 anak tangga menurun dari km ke mm, dengan panah \"×10\" turun dan \":10\" naik\n- [Kotak rumus] Kotak sorotan kuning: \"km/jam : 3,6 = m/s\"\n- [Teks] Dua contoh singkat: 2,5 jam = 9.000 s; 1,5 L = 1.500 cm³\n- [Label bab] Pita BAB 1 di pojok kiri atas\nVisual utama: Diagram tangga satuan berwarna gradasi biru dengan panah perkalian dan pembagian. Tujuannya: Membantu siswa mengonversi satuan dengan cepat dan tepat.\nTata letak: Tangga satuan di kiri; daftar konversi penting dan kotak rumus di kanan.\nRancangan visual: Diagram SVG datar, angka besar dan tebal. Warna penanda bab Pengukuran (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/tangga-satuan-panjang.png",
+            "penempatan": "bagian kiri, setinggi bagian"
+          }
+        ],
+        "prompt": "Buat slide 5 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Satuan SI dan Konversi Satuan\nPoin utama yang ditulis di slide:\n- Tangga satuan panjang: turun satu anak tangga × 10, naik satu anak tangga : 10\n- 1 m² = 10.000 cm² · 1 m³ = 1.000.000 cm³ · 1 L = 1.000 cm³ (1 mL = 1 cm³)\n- 1 jam = 60 menit = 3.600 s\n- km/jam : 3,6 = m/s → 72 km/jam = 20 m/s\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 1 · SAINS DAN PENGUKURAN\n- [Bagian kiri] Subjudul \"Tangga Satuan Panjang\" + aset tangga satuan + tokoh siswa kecil berjalan menuruni tangga\n- [Bagian kanan atas] Subjudul \"Luas, Volume, Waktu\". Empat ubin berikon: ubin lantai (1 m² = 10.000 cm²), kubus (1 m³ = 1.000.000 cm³), botol air (1 L = 1.000 cm³), jam dinding (1 jam = 3.600 s)\n- [Bagian kanan bawah] Subjudul \"Kecepatan\". Ilustrasi speedometer mobil + kotak rumus kuning \"km/jam : 3,6 = m/s\" + kotak hijau \"72 km/jam = 20 m/s\"\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/tangga-satuan-panjang.png: bagian kiri, setinggi bagian\nVisual utama: Tangga satuan, ubin konversi berikon, dan speedometer. Tujuannya: Membantu siswa mengonversi satuan dengan cepat dan tepat.\nTata letak: Panel dibagi dua kolom; kolom kanan dibagi dua baris oleh garis pemisah horizontal.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Infografis bersekat dengan ikon besar. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 6,
         "title": "Alat Ukur dan Ketelitiannya",
         "type": "rules",
         "main_points": [
-          "Mistar: ketelitian 1 mm (0,1 cm)",
-          "Jangka sorong: ketelitian 0,1 mm (0,01 cm), dapat mengukur diameter dalam, diameter luar, dan kedalaman",
-          "Mikrometer sekrup: ketelitian 0,01 mm, untuk benda sangat tipis (kertas, kawat, koin)",
-          "Massa → neraca; waktu → stopwatch; suhu → termometer; volume benda tak beraturan → gelas ukur atau gelas berpancuran"
+          "Mistar: ketelitian 1 mm",
+          "Jangka sorong: ketelitian 0,1 mm; mengukur diameter dalam, diameter luar, kedalaman",
+          "Mikrometer sekrup: ketelitian 0,01 mm; untuk benda sangat tipis",
+          "Neraca → massa · stopwatch → waktu · termometer → suhu · gelas ukur → volume benda tak beraturan"
         ],
         "elements": [
           {
-            "jenis": "Gambar",
-            "isi": "Tiga ilustrasi alat ukur panjang berjajar: mistar, jangka sorong, mikrometer sekrup, masing-masing berlabel ketelitian"
-          },
-          {
-            "jenis": "Ikon",
-            "isi": "Baris ikon kecil: neraca Ohaus, stopwatch, termometer, gelas ukur, dengan nama besarannya"
-          },
-          {
-            "jenis": "Kotak",
-            "isi": "Kotak tips: \"Benda makin kecil/tipis → pilih alat dengan ketelitian makin kecil\""
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita BAB 1"
+            "isi": "BAB 1 · SAINS DAN PENGUKURAN"
+          },
+          {
+            "jenis": "Bagian atas",
+            "isi": "Subjudul \"Alat Ukur Panjang\". Tiga ilustrasi besar berjajar: mistar, jangka sorong, mikrometer sekrup. Di bawah tiap alat: lencana bulat berisi ketelitian (1 mm · 0,1 mm · 0,01 mm) dan contoh penggunaan (panjang buku · diameter cincin · tebal kertas)"
+          },
+          {
+            "jenis": "Bagian bawah",
+            "isi": "Subjudul \"Alat Ukur Lain\". Empat ilustrasi dengan label: neraca Ohaus → massa, stopwatch → waktu, termometer → suhu, gelas ukur berisi batu → volume"
+          },
+          {
+            "jenis": "Strip tips",
+            "isi": "Kotak kuning: ikon bola lampu + \"Benda makin tipis → pilih alat yang makin teliti\""
           }
         ],
         "image_used": {
-          "description": "Ilustrasi vektor tiga alat ukur panjang dan empat ikon alat ukur lain.",
-          "purpose": "Siswa dapat memilih alat ukur yang tepat untuk suatu pengukuran."
+          "description": "Ilustrasi tujuh alat ukur yang dikelompokkan.",
+          "purpose": "Siswa dapat memilih alat ukur yang tepat."
         },
         "visual_design": {
-          "layout": "Tiga gambar alat ukur panjang di baris atas; baris ikon alat lain di tengah; kotak tips di bawah.",
-          "style": "Ilustrasi teknis bersih dengan label garis penunjuk. Warna penanda bab Pengukuran (biru)."
+          "layout": "Panel dibagi dua baris dengan garis pemisah horizontal; strip tips di bawah.",
+          "style": "Ilustrasi alat realistis-flat dengan lencana ketelitian berwarna navy. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Tanyakan: alat apa untuk mengukur tebal kertas? diameter dalam cincin? volume batu?",
-        "prompt": "Buat slide 6 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Alat Ukur dan Ketelitiannya\nPoin utama yang ditulis di slide:\n- Mistar: ketelitian 1 mm (0,1 cm)\n- Jangka sorong: ketelitian 0,1 mm (0,01 cm), dapat mengukur diameter dalam, diameter luar, dan kedalaman\n- Mikrometer sekrup: ketelitian 0,01 mm, untuk benda sangat tipis (kertas, kawat, koin)\n- Massa → neraca; waktu → stopwatch; suhu → termometer; volume benda tak beraturan → gelas ukur atau gelas berpancuran\nElemen yang perlu ditambahkan:\n- [Gambar] Tiga ilustrasi alat ukur panjang berjajar: mistar, jangka sorong, mikrometer sekrup, masing-masing berlabel ketelitian\n- [Ikon] Baris ikon kecil: neraca Ohaus, stopwatch, termometer, gelas ukur, dengan nama besarannya\n- [Kotak] Kotak tips: \"Benda makin kecil/tipis → pilih alat dengan ketelitian makin kecil\"\n- [Label bab] Pita BAB 1\nVisual utama: Ilustrasi vektor tiga alat ukur panjang dan empat ikon alat ukur lain. Tujuannya: Siswa dapat memilih alat ukur yang tepat untuk suatu pengukuran.\nTata letak: Tiga gambar alat ukur panjang di baris atas; baris ikon alat lain di tengah; kotak tips di bawah.\nRancangan visual: Ilustrasi teknis bersih dengan label garis penunjuk. Warna penanda bab Pengukuran (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/jangka-sorong-utuh.png",
+            "penempatan": "boleh dipakai sebagai ilustrasi jangka sorong di bagian atas"
+          },
+          {
+            "file": "aset-ppt/mikrometer-utuh.png",
+            "penempatan": "boleh dipakai sebagai ilustrasi mikrometer sekrup di bagian atas"
+          }
+        ],
+        "prompt": "Buat slide 6 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Alat Ukur dan Ketelitiannya\nPoin utama yang ditulis di slide:\n- Mistar: ketelitian 1 mm\n- Jangka sorong: ketelitian 0,1 mm; mengukur diameter dalam, diameter luar, kedalaman\n- Mikrometer sekrup: ketelitian 0,01 mm; untuk benda sangat tipis\n- Neraca → massa · stopwatch → waktu · termometer → suhu · gelas ukur → volume benda tak beraturan\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 1 · SAINS DAN PENGUKURAN\n- [Bagian atas] Subjudul \"Alat Ukur Panjang\". Tiga ilustrasi besar berjajar: mistar, jangka sorong, mikrometer sekrup. Di bawah tiap alat: lencana bulat berisi ketelitian (1 mm · 0,1 mm · 0,01 mm) dan contoh penggunaan (panjang buku · diameter cincin · tebal kertas)\n- [Bagian bawah] Subjudul \"Alat Ukur Lain\". Empat ilustrasi dengan label: neraca Ohaus → massa, stopwatch → waktu, termometer → suhu, gelas ukur berisi batu → volume\n- [Strip tips] Kotak kuning: ikon bola lampu + \"Benda makin tipis → pilih alat yang makin teliti\"\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/jangka-sorong-utuh.png: boleh dipakai sebagai ilustrasi jangka sorong di bagian atas\n- aset-ppt/mikrometer-utuh.png: boleh dipakai sebagai ilustrasi mikrometer sekrup di bagian atas\nVisual utama: Ilustrasi tujuh alat ukur yang dikelompokkan. Tujuannya: Siswa dapat memilih alat ukur yang tepat.\nTata letak: Panel dibagi dua baris dengan garis pemisah horizontal; strip tips di bawah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Ilustrasi alat realistis-flat dengan lencana ketelitian berwarna navy. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 7,
         "title": "Membaca Jangka Sorong",
         "type": "example",
         "main_points": [
-          "Langkah 1: baca skala utama tepat sebelum angka nol nonius (contoh 4,2 cm)",
-          "Langkah 2: cari garis nonius yang berimpit lurus dengan skala utama (contoh garis ke-7)",
+          "Langkah 1: baca skala utama tepat sebelum angka 0 nonius → 4,2 cm",
+          "Langkah 2: cari garis nonius yang berimpit dengan skala utama → garis ke-7",
           "Langkah 3: hasil = skala utama + (nonius × 0,01 cm)",
-          "Contoh: 4,2 + 7 × 0,01 = 4,27 cm"
+          "Hasil: 4,2 + 7 × 0,01 = 4,27 cm"
         ],
         "elements": [
           {
-            "jenis": "SVG",
-            "isi": "Gambar skala jangka sorong diperbesar: skala utama 4–5 cm di atas, skala nonius 0–10 di bawah, garis nonius ke-7 diberi warna hijau dan lingkaran sorotan"
+            "jenis": "Label bab",
+            "isi": "BAB 1 · SAINS DAN PENGUKURAN"
           },
           {
-            "jenis": "Panah",
-            "isi": "Panah oranye menunjuk angka nol nonius yang jatuh setelah 4,2 cm"
+            "jenis": "Bagian atas",
+            "isi": "Subjudul \"Perhatikan Skalanya\" + aset skala jangka sorong selebar panel"
           },
           {
-            "jenis": "Kotak rumus",
-            "isi": "Hasil = SU + (n × 0,01 cm)"
+            "jenis": "Bagian kiri bawah",
+            "isi": "Subjudul \"Langkah\". Tiga langkah bernomor dalam lingkaran navy, tiap langkah dengan ikon kecil (mata, kaca pembesar, tanda tambah)"
           },
           {
-            "jenis": "Teks",
-            "isi": "Langkah penyelesaian bernomor 1–3 dengan jawaban akhir 4,27 cm berwarna hijau"
+            "jenis": "Bagian kanan bawah",
+            "isi": "Kotak rumus kuning \"Hasil = SU + (n × 0,01 cm)\" dan kotak jawaban hijau \"4,2 + 0,07 = 4,27 cm\"; ilustrasi kecil jangka sorong utuh di pojok"
           }
         ],
         "image_used": {
-          "description": "Diagram SVG pembacaan skala utama dan skala nonius jangka sorong.",
-          "purpose": "Melatih langkah membaca jangka sorong yang sering muncul di soal."
+          "description": "Skala jangka sorong diperbesar dengan sorotan angka 0 nonius dan garis ke-7.",
+          "purpose": "Melatih langkah membaca jangka sorong."
         },
         "visual_design": {
-          "layout": "Diagram skala di separuh atas memenuhi lebar slide; langkah bernomor dan kotak rumus di separuh bawah.",
-          "style": "Diagram teknis skala dengan garis tipis hitam, sorotan hijau dan oranye. Warna penanda bab Pengukuran (biru)."
+          "layout": "Panel dibagi dua baris: diagram skala di atas (55% tinggi), langkah dan rumus di bawah dalam dua kolom.",
+          "style": "Diagram teknis jelas; sorotan oranye dan hijau sesuai aset. Template slide isi (latar-isi.png)."
         },
-        "speaker_notes": "Peragakan dengan jangka sorong sungguhan bila ada. Beri satu soal latihan: skala utama 3,1 cm, nonius 4 → 3,14 cm.",
-        "prompt": "Buat slide 7 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Membaca Jangka Sorong\nPoin utama yang ditulis di slide:\n- Langkah 1: baca skala utama tepat sebelum angka nol nonius (contoh 4,2 cm)\n- Langkah 2: cari garis nonius yang berimpit lurus dengan skala utama (contoh garis ke-7)\n- Langkah 3: hasil = skala utama + (nonius × 0,01 cm)\n- Contoh: 4,2 + 7 × 0,01 = 4,27 cm\nElemen yang perlu ditambahkan:\n- [SVG] Gambar skala jangka sorong diperbesar: skala utama 4–5 cm di atas, skala nonius 0–10 di bawah, garis nonius ke-7 diberi warna hijau dan lingkaran sorotan\n- [Panah] Panah oranye menunjuk angka nol nonius yang jatuh setelah 4,2 cm\n- [Kotak rumus] Hasil = SU + (n × 0,01 cm)\n- [Teks] Langkah penyelesaian bernomor 1–3 dengan jawaban akhir 4,27 cm berwarna hijau\nVisual utama: Diagram SVG pembacaan skala utama dan skala nonius jangka sorong. Tujuannya: Melatih langkah membaca jangka sorong yang sering muncul di soal.\nTata letak: Diagram skala di separuh atas memenuhi lebar slide; langkah bernomor dan kotak rumus di separuh bawah.\nRancangan visual: Diagram teknis skala dengan garis tipis hitam, sorotan hijau dan oranye. Warna penanda bab Pengukuran (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "Peragakan dengan jangka sorong sungguhan bila ada. Latihan: skala utama 3,1 cm, nonius 4 → 3,14 cm.",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/jangka-sorong-skala.png",
+            "penempatan": "bagian atas, selebar panel"
+          },
+          {
+            "file": "aset-ppt/jangka-sorong-utuh.png",
+            "penempatan": "kecil di pojok kanan bawah"
+          }
+        ],
+        "prompt": "Buat slide 7 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Membaca Jangka Sorong\nPoin utama yang ditulis di slide:\n- Langkah 1: baca skala utama tepat sebelum angka 0 nonius → 4,2 cm\n- Langkah 2: cari garis nonius yang berimpit dengan skala utama → garis ke-7\n- Langkah 3: hasil = skala utama + (nonius × 0,01 cm)\n- Hasil: 4,2 + 7 × 0,01 = 4,27 cm\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 1 · SAINS DAN PENGUKURAN\n- [Bagian atas] Subjudul \"Perhatikan Skalanya\" + aset skala jangka sorong selebar panel\n- [Bagian kiri bawah] Subjudul \"Langkah\". Tiga langkah bernomor dalam lingkaran navy, tiap langkah dengan ikon kecil (mata, kaca pembesar, tanda tambah)\n- [Bagian kanan bawah] Kotak rumus kuning \"Hasil = SU + (n × 0,01 cm)\" dan kotak jawaban hijau \"4,2 + 0,07 = 4,27 cm\"; ilustrasi kecil jangka sorong utuh di pojok\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/jangka-sorong-skala.png: bagian atas, selebar panel\n- aset-ppt/jangka-sorong-utuh.png: kecil di pojok kanan bawah\nVisual utama: Skala jangka sorong diperbesar dengan sorotan angka 0 nonius dan garis ke-7. Tujuannya: Melatih langkah membaca jangka sorong.\nTata letak: Panel dibagi dua baris: diagram skala di atas (55% tinggi), langkah dan rumus di bawah dalam dua kolom.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Diagram teknis jelas; sorotan oranye dan hijau sesuai aset. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 8,
         "title": "Membaca Mikrometer Sekrup",
         "type": "example",
         "main_points": [
-          "Langkah 1: baca skala utama (pada selubung, termasuk garis setengah mm di bawah), contoh 5,5 mm",
-          "Langkah 2: baca skala putar yang segaris dengan garis tengah skala utama, contoh 28",
+          "Langkah 1: baca skala utama yang terlihat (garis bawah = 0,5 mm) → 5,5 mm",
+          "Langkah 2: baca skala putar yang segaris garis tengah → 28",
           "Langkah 3: hasil = skala utama + (skala putar × 0,01 mm)",
-          "Contoh: 5,5 + 28 × 0,01 = 5,78 mm"
+          "Hasil: 5,5 + 28 × 0,01 = 5,78 mm"
         ],
         "elements": [
           {
-            "jenis": "SVG",
-            "isi": "Gambar selubung mikrometer diperbesar: skala utama atas-bawah sampai 5,5 mm, skala putar melingkar dengan angka 25–30, angka 28 disorot hijau"
+            "jenis": "Label bab",
+            "isi": "BAB 1 · SAINS DAN PENGUKURAN"
           },
           {
-            "jenis": "Gambar",
-            "isi": "Ilustrasi kecil mikrometer utuh dengan label: rahang, poros, selubung, roda bergigi (ratchet)"
+            "jenis": "Bagian kiri",
+            "isi": "Subjudul \"Bagian Mikrometer\" + aset mikrometer utuh berlabel"
           },
           {
-            "jenis": "Kotak rumus",
-            "isi": "Hasil = SU + (SP × 0,01 mm)"
+            "jenis": "Bagian kanan atas",
+            "isi": "Subjudul \"Perhatikan Skalanya\" + aset skala mikrometer"
           },
           {
-            "jenis": "Teks",
-            "isi": "Langkah bernomor dengan jawaban akhir 5,78 mm berwarna hijau"
+            "jenis": "Bagian kanan bawah",
+            "isi": "Langkah bernomor, kotak rumus kuning \"Hasil = SU + (SP × 0,01 mm)\", kotak jawaban hijau \"5,5 + 0,28 = 5,78 mm\""
           }
         ],
         "image_used": {
-          "description": "Diagram SVG pembacaan skala mikrometer sekrup dan ilustrasi alat utuh.",
+          "description": "Mikrometer utuh berlabel dan skala yang diperbesar.",
           "purpose": "Melatih langkah membaca mikrometer sekrup."
         },
         "visual_design": {
-          "layout": "Ilustrasi alat utuh kecil di kiri atas; diagram skala diperbesar di tengah; langkah dan rumus di kanan.",
-          "style": "Diagram teknis dengan sorotan hijau pada angka yang dibaca. Warna penanda bab Pengukuran (biru)."
+          "layout": "Panel dibagi dua kolom (kiri 40%, kanan 60%); kolom kanan dibagi dua baris.",
+          "style": "Diagram teknis bersih. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Ingatkan perbedaan satuan: jangka sorong biasanya dibaca dalam cm, mikrometer dalam mm.",
-        "prompt": "Buat slide 8 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Membaca Mikrometer Sekrup\nPoin utama yang ditulis di slide:\n- Langkah 1: baca skala utama (pada selubung, termasuk garis setengah mm di bawah), contoh 5,5 mm\n- Langkah 2: baca skala putar yang segaris dengan garis tengah skala utama, contoh 28\n- Langkah 3: hasil = skala utama + (skala putar × 0,01 mm)\n- Contoh: 5,5 + 28 × 0,01 = 5,78 mm\nElemen yang perlu ditambahkan:\n- [SVG] Gambar selubung mikrometer diperbesar: skala utama atas-bawah sampai 5,5 mm, skala putar melingkar dengan angka 25–30, angka 28 disorot hijau\n- [Gambar] Ilustrasi kecil mikrometer utuh dengan label: rahang, poros, selubung, roda bergigi (ratchet)\n- [Kotak rumus] Hasil = SU + (SP × 0,01 mm)\n- [Teks] Langkah bernomor dengan jawaban akhir 5,78 mm berwarna hijau\nVisual utama: Diagram SVG pembacaan skala mikrometer sekrup dan ilustrasi alat utuh. Tujuannya: Melatih langkah membaca mikrometer sekrup.\nTata letak: Ilustrasi alat utuh kecil di kiri atas; diagram skala diperbesar di tengah; langkah dan rumus di kanan.\nRancangan visual: Diagram teknis dengan sorotan hijau pada angka yang dibaca. Warna penanda bab Pengukuran (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/mikrometer-utuh.png",
+            "penempatan": "bagian kiri"
+          },
+          {
+            "file": "aset-ppt/mikrometer-skala.png",
+            "penempatan": "bagian kanan atas"
+          }
+        ],
+        "prompt": "Buat slide 8 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Membaca Mikrometer Sekrup\nPoin utama yang ditulis di slide:\n- Langkah 1: baca skala utama yang terlihat (garis bawah = 0,5 mm) → 5,5 mm\n- Langkah 2: baca skala putar yang segaris garis tengah → 28\n- Langkah 3: hasil = skala utama + (skala putar × 0,01 mm)\n- Hasil: 5,5 + 28 × 0,01 = 5,78 mm\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 1 · SAINS DAN PENGUKURAN\n- [Bagian kiri] Subjudul \"Bagian Mikrometer\" + aset mikrometer utuh berlabel\n- [Bagian kanan atas] Subjudul \"Perhatikan Skalanya\" + aset skala mikrometer\n- [Bagian kanan bawah] Langkah bernomor, kotak rumus kuning \"Hasil = SU + (SP × 0,01 mm)\", kotak jawaban hijau \"5,5 + 0,28 = 5,78 mm\"\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/mikrometer-utuh.png: bagian kiri\n- aset-ppt/mikrometer-skala.png: bagian kanan atas\nVisual utama: Mikrometer utuh berlabel dan skala yang diperbesar. Tujuannya: Melatih langkah membaca mikrometer sekrup.\nTata letak: Panel dibagi dua kolom (kiri 40%, kanan 60%); kolom kanan dibagi dua baris.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Diagram teknis bersih. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 9,
         "title": "Metode Ilmiah, Variabel, dan Keselamatan Laboratorium",
         "type": "concept",
         "main_points": [
-          "Urutan: merumuskan masalah → hipotesis → eksperimen → analisis data → kesimpulan → komunikasi",
-          "Variabel bebas: yang sengaja diubah; terikat: yang diamati; kontrol: yang dibuat sama",
-          "Hipotesis berbentuk pernyataan yang dapat diuji, bukan pertanyaan",
-          "Simbol bahaya: nyala api = mudah terbakar, tengkorak = beracun, tangan terkikis = korosif; terkena bahan kimia → bilas air mengalir"
+          "Merumuskan masalah → hipotesis → eksperimen → analisis data → kesimpulan → komunikasi",
+          "Variabel bebas: diubah · terikat: diamati · kontrol: dibuat sama",
+          "Hipotesis berupa pernyataan yang dapat diuji, bukan pertanyaan",
+          "Terkena bahan kimia → bilas dengan air mengalir, lapor guru"
         ],
         "elements": [
           {
-            "jenis": "Diagram SVG",
-            "isi": "Alur metode ilmiah berupa 6 kotak bernomor yang dihubungkan panah melingkar"
-          },
-          {
-            "jenis": "Tabel",
-            "isi": "Tabel contoh variabel untuk percobaan \"pengaruh cahaya terhadap tinggi tanaman\": bebas = banyak cahaya, terikat = tinggi tanaman, kontrol = jenis tanah, volume air"
-          },
-          {
-            "jenis": "Ikon",
-            "isi": "Empat ikon simbol bahaya laboratorium berbentuk belah ketupat merah dengan keterangan singkat"
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita BAB 1"
+            "isi": "BAB 1 · SAINS DAN PENGUKURAN"
+          },
+          {
+            "jenis": "Bagian atas",
+            "isi": "Subjudul \"Langkah Metode Ilmiah\". Enam lingkaran ikon berurutan dihubungkan panah oranye: tanda tanya (rumusan masalah), bola lampu (hipotesis), tabung reaksi (eksperimen), grafik batang (analisis), tanda centang (kesimpulan), megafon (komunikasi); nama langkah di bawah tiap ikon"
+          },
+          {
+            "jenis": "Bagian kiri bawah",
+            "isi": "Subjudul \"Variabel Percobaan\". Ilustrasi tiga pot kacang hijau di bawah lampu dengan terang berbeda; tiga label berwarna: BEBAS = banyak cahaya (oranye), TERIKAT = tinggi tanaman (hijau), KONTROL = jenis tanah & volume air (navy)"
+          },
+          {
+            "jenis": "Bagian kanan bawah",
+            "isi": "Subjudul \"Keselamatan Lab\". Empat piktogram bahaya GHS asli (belah ketupat berbingkai merah): nyala api = mudah terbakar, tengkorak = beracun, cairan menetes ke tangan dan logam = korosif, bom pecah = mudah meledak; plus ikon keran air \"bilas air mengalir\" dan ikon kacamata pelindung + jas lab"
           }
         ],
         "image_used": {
-          "description": "Diagram alur metode ilmiah, tabel variabel, dan simbol bahaya bahan kimia.",
-          "purpose": "Siswa dapat menentukan variabel percobaan dan memahami aturan keselamatan."
+          "description": "Alur metode ilmiah berikon, ilustrasi percobaan tanaman, dan piktogram bahaya GHS.",
+          "purpose": "Siswa dapat menentukan variabel dan mengenali simbol bahaya."
         },
         "visual_design": {
-          "layout": "Diagram alur di sepertiga atas; tabel variabel kiri bawah; simbol bahaya kanan bawah.",
-          "style": "Infografis berpanah dengan ikon simbol bahaya standar GHS. Warna penanda bab Pengukuran (biru)."
+          "layout": "Panel dibagi: baris atas selebar panel (alur), baris bawah dua kolom (variabel | keselamatan).",
+          "style": "Piktogram GHS harus berupa gambar simbol yang benar, bukan belah ketupat kosong. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Berikan percobaan lain (jenis permukaan dan jarak tempuh bola) dan minta siswa menentukan ketiga variabelnya.",
-        "prompt": "Buat slide 9 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Metode Ilmiah, Variabel, dan Keselamatan Laboratorium\nPoin utama yang ditulis di slide:\n- Urutan: merumuskan masalah → hipotesis → eksperimen → analisis data → kesimpulan → komunikasi\n- Variabel bebas: yang sengaja diubah; terikat: yang diamati; kontrol: yang dibuat sama\n- Hipotesis berbentuk pernyataan yang dapat diuji, bukan pertanyaan\n- Simbol bahaya: nyala api = mudah terbakar, tengkorak = beracun, tangan terkikis = korosif; terkena bahan kimia → bilas air mengalir\nElemen yang perlu ditambahkan:\n- [Diagram SVG] Alur metode ilmiah berupa 6 kotak bernomor yang dihubungkan panah melingkar\n- [Tabel] Tabel contoh variabel untuk percobaan \"pengaruh cahaya terhadap tinggi tanaman\": bebas = banyak cahaya, terikat = tinggi tanaman, kontrol = jenis tanah, volume air\n- [Ikon] Empat ikon simbol bahaya laboratorium berbentuk belah ketupat merah dengan keterangan singkat\n- [Label bab] Pita BAB 1\nVisual utama: Diagram alur metode ilmiah, tabel variabel, dan simbol bahaya bahan kimia. Tujuannya: Siswa dapat menentukan variabel percobaan dan memahami aturan keselamatan.\nTata letak: Diagram alur di sepertiga atas; tabel variabel kiri bawah; simbol bahaya kanan bawah.\nRancangan visual: Infografis berpanah dengan ikon simbol bahaya standar GHS. Warna penanda bab Pengukuran (biru). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 9 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Metode Ilmiah, Variabel, dan Keselamatan Laboratorium\nPoin utama yang ditulis di slide:\n- Merumuskan masalah → hipotesis → eksperimen → analisis data → kesimpulan → komunikasi\n- Variabel bebas: diubah · terikat: diamati · kontrol: dibuat sama\n- Hipotesis berupa pernyataan yang dapat diuji, bukan pertanyaan\n- Terkena bahan kimia → bilas dengan air mengalir, lapor guru\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 1 · SAINS DAN PENGUKURAN\n- [Bagian atas] Subjudul \"Langkah Metode Ilmiah\". Enam lingkaran ikon berurutan dihubungkan panah oranye: tanda tanya (rumusan masalah), bola lampu (hipotesis), tabung reaksi (eksperimen), grafik batang (analisis), tanda centang (kesimpulan), megafon (komunikasi); nama langkah di bawah tiap ikon\n- [Bagian kiri bawah] Subjudul \"Variabel Percobaan\". Ilustrasi tiga pot kacang hijau di bawah lampu dengan terang berbeda; tiga label berwarna: BEBAS = banyak cahaya (oranye), TERIKAT = tinggi tanaman (hijau), KONTROL = jenis tanah & volume air (navy)\n- [Bagian kanan bawah] Subjudul \"Keselamatan Lab\". Empat piktogram bahaya GHS asli (belah ketupat berbingkai merah): nyala api = mudah terbakar, tengkorak = beracun, cairan menetes ke tangan dan logam = korosif, bom pecah = mudah meledak; plus ikon keran air \"bilas air mengalir\" dan ikon kacamata pelindung + jas lab\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Alur metode ilmiah berikon, ilustrasi percobaan tanaman, dan piktogram bahaya GHS. Tujuannya: Siswa dapat menentukan variabel dan mengenali simbol bahaya.\nTata letak: Panel dibagi: baris atas selebar panel (alur), baris bawah dua kolom (variabel | keselamatan).\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Piktogram GHS harus berupa gambar simbol yang benar, bukan belah ketupat kosong. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 10,
         "title": "Wujud Zat dan Susunan Partikelnya",
-        "type": "section_intro",
+        "type": "concept",
         "main_points": [
           "Padat: bentuk dan volume tetap; partikel rapat, teratur, hanya bergetar",
           "Cair: bentuk mengikuti wadah, volume tetap; partikel agak renggang, dapat berpindah",
-          "Gas: bentuk dan volume mengikuti wadah; partikel sangat jauh dan bergerak bebas",
-          "Makin bebas partikel, makin lemah gaya tarik antarpartikel"
+          "Gas: bentuk dan volume mengikuti wadah; partikel sangat renggang, bergerak bebas"
         ],
         "elements": [
           {
-            "jenis": "SVG",
-            "isi": "Tiga kotak wadah berdampingan berisi model partikel bulat: padat (tersusun rapat dalam kisi), cair (rapat tak teratur di bagian bawah), gas (jarang menyebar)"
-          },
-          {
-            "jenis": "Tabel",
-            "isi": "Tabel perbandingan 3 kolom (Padat | Cair | Gas) dengan baris bentuk, volume, jarak partikel, gerak partikel"
-          },
-          {
-            "jenis": "Gambar",
-            "isi": "Contoh foto kecil: es batu, air dalam gelas, balon berisi udara"
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita \"BAB 2 · ZAT DAN PERUBAHANNYA\""
+            "isi": "BAB 2 · ZAT DAN PERUBAHANNYA"
+          },
+          {
+            "jenis": "Bagian atas",
+            "isi": "Subjudul \"Model Partikel\" + aset model partikel tiga wujud; di atas tiap wadah ilustrasi kecil contoh: es batu, segelas air, balon"
+          },
+          {
+            "jenis": "Bagian bawah",
+            "isi": "Subjudul \"Perbandingan\". Tabel 4 kolom berkepala (Sifat | Padat | Cair | Gas) dengan 3 baris berlabel: Bentuk (tetap | ikut wadah | ikut wadah), Volume (tetap | tetap | berubah), Gerak partikel (bergetar | berpindah | bebas)"
           }
         ],
         "image_used": {
-          "description": "Model partikel tiga wujud zat dalam wadah dan tabel perbandingan.",
+          "description": "Tiga wadah model partikel yang berbeda jelas susunannya.",
           "purpose": "Membangun pemahaman wujud zat dari sudut pandang partikel."
         },
         "visual_design": {
-          "layout": "Tiga model partikel berjajar di atas, tabel perbandingan di bawah.",
-          "style": "Model partikel berupa bulatan oranye dengan garis getar kecil. Warna penanda bab Zat (oranye)."
+          "layout": "Panel dibagi dua baris: model partikel di atas (60%), tabel perbandingan di bawah.",
+          "style": "Tabel dengan kepala kolom hijau #3E9B6E dan baris berselang. Template slide isi (latar-isi.png)."
         },
-        "speaker_notes": "Animasikan partikel gas bergerak acak untuk menunjukkan perbedaan gerak.",
-        "prompt": "Buat slide 10 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Wujud Zat dan Susunan Partikelnya\nPoin utama yang ditulis di slide:\n- Padat: bentuk dan volume tetap; partikel rapat, teratur, hanya bergetar\n- Cair: bentuk mengikuti wadah, volume tetap; partikel agak renggang, dapat berpindah\n- Gas: bentuk dan volume mengikuti wadah; partikel sangat jauh dan bergerak bebas\n- Makin bebas partikel, makin lemah gaya tarik antarpartikel\nElemen yang perlu ditambahkan:\n- [SVG] Tiga kotak wadah berdampingan berisi model partikel bulat: padat (tersusun rapat dalam kisi), cair (rapat tak teratur di bagian bawah), gas (jarang menyebar)\n- [Tabel] Tabel perbandingan 3 kolom (Padat | Cair | Gas) dengan baris bentuk, volume, jarak partikel, gerak partikel\n- [Gambar] Contoh foto kecil: es batu, air dalam gelas, balon berisi udara\n- [Label bab] Pita \"BAB 2 · ZAT DAN PERUBAHANNYA\"\nVisual utama: Model partikel tiga wujud zat dalam wadah dan tabel perbandingan. Tujuannya: Membangun pemahaman wujud zat dari sudut pandang partikel.\nTata letak: Tiga model partikel berjajar di atas, tabel perbandingan di bawah.\nRancangan visual: Model partikel berupa bulatan oranye dengan garis getar kecil. Warna penanda bab Zat (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "Tanyakan mengapa gas mudah dimampatkan (jarak antarpartikel besar).",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/partikel-wujud-zat.png",
+            "penempatan": "bagian atas, selebar panel; jangan diganti dengan titik-titik yang sama untuk ketiga wujud"
+          }
+        ],
+        "prompt": "Buat slide 10 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Wujud Zat dan Susunan Partikelnya\nPoin utama yang ditulis di slide:\n- Padat: bentuk dan volume tetap; partikel rapat, teratur, hanya bergetar\n- Cair: bentuk mengikuti wadah, volume tetap; partikel agak renggang, dapat berpindah\n- Gas: bentuk dan volume mengikuti wadah; partikel sangat renggang, bergerak bebas\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 2 · ZAT DAN PERUBAHANNYA\n- [Bagian atas] Subjudul \"Model Partikel\" + aset model partikel tiga wujud; di atas tiap wadah ilustrasi kecil contoh: es batu, segelas air, balon\n- [Bagian bawah] Subjudul \"Perbandingan\". Tabel 4 kolom berkepala (Sifat | Padat | Cair | Gas) dengan 3 baris berlabel: Bentuk (tetap | ikut wadah | ikut wadah), Volume (tetap | tetap | berubah), Gerak partikel (bergetar | berpindah | bebas)\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/partikel-wujud-zat.png: bagian atas, selebar panel; jangan diganti dengan titik-titik yang sama untuk ketiga wujud\nVisual utama: Tiga wadah model partikel yang berbeda jelas susunannya. Tujuannya: Membangun pemahaman wujud zat dari sudut pandang partikel.\nTata letak: Panel dibagi dua baris: model partikel di atas (60%), tabel perbandingan di bawah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Tabel dengan kepala kolom hijau #3E9B6E dan baris berselang. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 11,
         "title": "Perubahan Wujud Zat",
         "type": "concept",
         "main_points": [
-          "Menyerap kalor: mencair (padat→cair), menguap (cair→gas), menyublim (padat→gas)",
-          "Melepas kalor: membeku (cair→padat), mengembun (gas→cair), mengkristal (gas→padat)",
+          "Menyerap kalor: mencair, menguap, menyublim",
+          "Melepas kalor: membeku, mengembun, mengkristal",
           "Contoh: kapur barus habis (menyublim), embun pagi (mengembun), pakaian kering (menguap)",
-          "Saat berubah wujud, suhu zat tetap"
+          "Selama berubah wujud, suhu zat tetap"
         ],
         "elements": [
           {
-            "jenis": "Diagram SVG",
-            "isi": "Segitiga perubahan wujud: tiga sudut PADAT, CAIR, GAS; enam panah berlabel; panah menyerap kalor berwarna merah, panah melepas kalor berwarna biru"
+            "jenis": "Label bab",
+            "isi": "BAB 2 · ZAT DAN PERUBAHANNYA"
           },
           {
-            "jenis": "Ikon",
-            "isi": "Ikon contoh di dekat panah: es mencair, panci beruap, kapur barus, embun di daun, freezer, salju"
+            "jenis": "Bagian kiri",
+            "isi": "Aset segitiga perubahan wujud (sudah berpanah dan berlabel)"
           },
           {
-            "jenis": "Legenda",
-            "isi": "Legenda warna: merah = menyerap kalor, biru = melepas kalor"
+            "jenis": "Bagian kanan",
+            "isi": "Subjudul \"Contoh Sehari-hari\". Enam baris ikon + label: es mencair (mencair), panci beruap (menguap), kapur barus (menyublim), embun di daun (mengembun), es batu di freezer (membeku), salju (mengkristal); ikon berbingkai merah untuk menyerap kalor dan biru untuk melepas kalor"
           }
         ],
         "image_used": {
-          "description": "Diagram segitiga perubahan wujud dengan enam panah berwarna dan ikon contoh.",
-          "purpose": "Siswa dapat menamai keenam perubahan wujud dan menentukan apakah kalor diserap atau dilepas."
+          "description": "Segitiga perubahan wujud dengan enam panah berwarna dan daftar contoh berikon.",
+          "purpose": "Siswa dapat menamai keenam perubahan wujud dan sifat kalornya."
         },
         "visual_design": {
-          "layout": "Diagram segitiga besar di tengah; legenda di pojok kanan bawah.",
-          "style": "Diagram berwarna kontras merah-biru dengan ikon kecil. Warna penanda bab Zat (oranye)."
+          "layout": "Panel dibagi dua kolom (kiri 60% segitiga, kanan 40% contoh) dengan garis pemisah.",
+          "style": "Warna merah-biru konsisten dengan aset. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Jembatan keledai: perubahan yang membuat partikel makin bebas selalu menyerap kalor.",
-        "prompt": "Buat slide 11 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perubahan Wujud Zat\nPoin utama yang ditulis di slide:\n- Menyerap kalor: mencair (padat→cair), menguap (cair→gas), menyublim (padat→gas)\n- Melepas kalor: membeku (cair→padat), mengembun (gas→cair), mengkristal (gas→padat)\n- Contoh: kapur barus habis (menyublim), embun pagi (mengembun), pakaian kering (menguap)\n- Saat berubah wujud, suhu zat tetap\nElemen yang perlu ditambahkan:\n- [Diagram SVG] Segitiga perubahan wujud: tiga sudut PADAT, CAIR, GAS; enam panah berlabel; panah menyerap kalor berwarna merah, panah melepas kalor berwarna biru\n- [Ikon] Ikon contoh di dekat panah: es mencair, panci beruap, kapur barus, embun di daun, freezer, salju\n- [Legenda] Legenda warna: merah = menyerap kalor, biru = melepas kalor\nVisual utama: Diagram segitiga perubahan wujud dengan enam panah berwarna dan ikon contoh. Tujuannya: Siswa dapat menamai keenam perubahan wujud dan menentukan apakah kalor diserap atau dilepas.\nTata letak: Diagram segitiga besar di tengah; legenda di pojok kanan bawah.\nRancangan visual: Diagram berwarna kontras merah-biru dengan ikon kecil. Warna penanda bab Zat (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/segitiga-perubahan-wujud.png",
+            "penempatan": "bagian kiri; jangan diganti dengan garis tanpa mata panah"
+          }
+        ],
+        "prompt": "Buat slide 11 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perubahan Wujud Zat\nPoin utama yang ditulis di slide:\n- Menyerap kalor: mencair, menguap, menyublim\n- Melepas kalor: membeku, mengembun, mengkristal\n- Contoh: kapur barus habis (menyublim), embun pagi (mengembun), pakaian kering (menguap)\n- Selama berubah wujud, suhu zat tetap\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 2 · ZAT DAN PERUBAHANNYA\n- [Bagian kiri] Aset segitiga perubahan wujud (sudah berpanah dan berlabel)\n- [Bagian kanan] Subjudul \"Contoh Sehari-hari\". Enam baris ikon + label: es mencair (mencair), panci beruap (menguap), kapur barus (menyublim), embun di daun (mengembun), es batu di freezer (membeku), salju (mengkristal); ikon berbingkai merah untuk menyerap kalor dan biru untuk melepas kalor\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/segitiga-perubahan-wujud.png: bagian kiri; jangan diganti dengan garis tanpa mata panah\nVisual utama: Segitiga perubahan wujud dengan enam panah berwarna dan daftar contoh berikon. Tujuannya: Siswa dapat menamai keenam perubahan wujud dan sifat kalornya.\nTata letak: Panel dibagi dua kolom (kiri 60% segitiga, kanan 40% contoh) dengan garis pemisah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Warna merah-biru konsisten dengan aset. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 12,
-        "title": "Klasifikasi Materi: Unsur, Senyawa, dan Campuran",
+        "title": "Klasifikasi Materi: Unsur, Senyawa, Campuran",
         "type": "concept",
         "main_points": [
-          "Unsur: zat tunggal yang tidak dapat diuraikan lagi (emas, besi, oksigen, karbon); logam dan nonlogam",
-          "Senyawa: gabungan dua unsur atau lebih dengan perbandingan tetap (air H₂O, CO₂, garam dapur NaCl)",
+          "Unsur: zat tunggal yang tidak dapat diuraikan lagi (emas, besi, oksigen); ada logam dan nonlogam",
+          "Senyawa: dua unsur atau lebih dengan perbandingan tetap (air H₂O, CO₂, garam dapur NaCl)",
           "Campuran homogen (larutan): komponen tidak dapat dibedakan (air gula, sirup, udara)",
           "Campuran heterogen: komponen masih dapat dibedakan (air lumpur, minyak dan air)"
         ],
         "elements": [
           {
-            "jenis": "Diagram",
-            "isi": "Diagram pohon: MATERI → Zat tunggal (Unsur, Senyawa) dan Campuran (Homogen, Heterogen), setiap ujung diberi 2–3 contoh"
-          },
-          {
-            "jenis": "SVG",
-            "isi": "Model partikel kecil di setiap cabang: unsur (bola satu warna), senyawa (bola dua warna terikat), campuran (berbagai bola tercampur)"
-          },
-          {
-            "jenis": "Gambar",
-            "isi": "Foto kecil contoh: cincin emas, segelas air, sirup, air lumpur"
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita BAB 2"
+            "isi": "BAB 2 · ZAT DAN PERUBAHANNYA"
+          },
+          {
+            "jenis": "Diagram pohon",
+            "isi": "Kotak MATERI (navy) → Zat tunggal (hijau) dan Campuran (oranye) → Unsur, Senyawa, Homogen, Heterogen; garis penghubung berhenti di tepi kotak"
+          },
+          {
+            "jenis": "Model partikel",
+            "isi": "Di samping tiap kotak ujung: unsur = bola satu warna, senyawa = pasangan bola dua warna terikat, homogen = bola tercampur merata, heterogen = dua kelompok bola terpisah"
+          },
+          {
+            "jenis": "Ilustrasi contoh",
+            "isi": "Di bawah tiap kotak ujung dua ilustrasi: cincin emas & tabung oksigen | segelas air & garam dapur | sirup & gelas teh manis | air lumpur & minyak di atas air"
           }
         ],
         "image_used": {
-          "description": "Diagram pohon klasifikasi materi lengkap dengan model partikel dan foto contoh.",
-          "purpose": "Siswa dapat mengelompokkan suatu zat ke dalam unsur, senyawa, atau campuran."
+          "description": "Diagram pohon klasifikasi materi lengkap dengan model partikel dan ilustrasi contoh.",
+          "purpose": "Siswa dapat mengelompokkan suatu zat."
         },
         "visual_design": {
-          "layout": "Diagram pohon dari atas ke bawah memenuhi slide; foto contoh di ujung cabang.",
-          "style": "Diagram pohon rapi dengan kotak membulat. Warna penanda bab Zat (oranye)."
+          "layout": "Diagram pohon memenuhi panel dari atas ke bawah; ilustrasi contoh berbaris di bawah.",
+          "style": "Kotak membulat berwarna, ilustrasi contoh 3D-flat. Template slide isi (latar-isi.png)."
         },
-        "speaker_notes": "Uji cepat: udara termasuk apa? garam dapur? perunggu? Jelaskan bahwa udara adalah campuran.",
-        "prompt": "Buat slide 12 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Klasifikasi Materi: Unsur, Senyawa, dan Campuran\nPoin utama yang ditulis di slide:\n- Unsur: zat tunggal yang tidak dapat diuraikan lagi (emas, besi, oksigen, karbon); logam dan nonlogam\n- Senyawa: gabungan dua unsur atau lebih dengan perbandingan tetap (air H₂O, CO₂, garam dapur NaCl)\n- Campuran homogen (larutan): komponen tidak dapat dibedakan (air gula, sirup, udara)\n- Campuran heterogen: komponen masih dapat dibedakan (air lumpur, minyak dan air)\nElemen yang perlu ditambahkan:\n- [Diagram] Diagram pohon: MATERI → Zat tunggal (Unsur, Senyawa) dan Campuran (Homogen, Heterogen), setiap ujung diberi 2–3 contoh\n- [SVG] Model partikel kecil di setiap cabang: unsur (bola satu warna), senyawa (bola dua warna terikat), campuran (berbagai bola tercampur)\n- [Gambar] Foto kecil contoh: cincin emas, segelas air, sirup, air lumpur\n- [Label bab] Pita BAB 2\nVisual utama: Diagram pohon klasifikasi materi lengkap dengan model partikel dan foto contoh. Tujuannya: Siswa dapat mengelompokkan suatu zat ke dalam unsur, senyawa, atau campuran.\nTata letak: Diagram pohon dari atas ke bawah memenuhi slide; foto contoh di ujung cabang.\nRancangan visual: Diagram pohon rapi dengan kotak membulat. Warna penanda bab Zat (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "Uji cepat: udara termasuk apa? garam dapur? Jelaskan bahwa udara adalah campuran.",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 12 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Klasifikasi Materi: Unsur, Senyawa, Campuran\nPoin utama yang ditulis di slide:\n- Unsur: zat tunggal yang tidak dapat diuraikan lagi (emas, besi, oksigen); ada logam dan nonlogam\n- Senyawa: dua unsur atau lebih dengan perbandingan tetap (air H₂O, CO₂, garam dapur NaCl)\n- Campuran homogen (larutan): komponen tidak dapat dibedakan (air gula, sirup, udara)\n- Campuran heterogen: komponen masih dapat dibedakan (air lumpur, minyak dan air)\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 2 · ZAT DAN PERUBAHANNYA\n- [Diagram pohon] Kotak MATERI (navy) → Zat tunggal (hijau) dan Campuran (oranye) → Unsur, Senyawa, Homogen, Heterogen; garis penghubung berhenti di tepi kotak\n- [Model partikel] Di samping tiap kotak ujung: unsur = bola satu warna, senyawa = pasangan bola dua warna terikat, homogen = bola tercampur merata, heterogen = dua kelompok bola terpisah\n- [Ilustrasi contoh] Di bawah tiap kotak ujung dua ilustrasi: cincin emas & tabung oksigen | segelas air & garam dapur | sirup & gelas teh manis | air lumpur & minyak di atas air\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Diagram pohon klasifikasi materi lengkap dengan model partikel dan ilustrasi contoh. Tujuannya: Siswa dapat mengelompokkan suatu zat.\nTata letak: Diagram pohon memenuhi panel dari atas ke bawah; ilustrasi contoh berbaris di bawah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Kotak membulat berwarna, ilustrasi contoh 3D-flat. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 13,
         "title": "Metode Pemisahan Campuran",
         "type": "rules",
         "main_points": [
-          "Filtrasi (penyaringan): padatan tak larut dari cairan, misalnya penjernihan air",
-          "Evaporasi (penguapan): zat terlarut dari pelarut, misalnya garam dari air laut",
-          "Distilasi (penyulingan): berdasar beda titik didih, misalnya air murni dari air laut",
-          "Kromatografi: zat warna tinta; sublimasi: kapur barus/iodin; magnet: serbuk besi"
+          "Filtrasi: beda ukuran partikel, padatan tak larut tertahan (penjernihan air)",
+          "Evaporasi: pelarut diuapkan, zat terlarut tertinggal (garam dari air laut)",
+          "Distilasi: beda titik didih, uap diembunkan kembali (air murni dari air laut)",
+          "Kromatografi: beda kecepatan merambat (zat warna tinta)",
+          "Sublimasi: zat yang dapat menyublim (kapur barus, iodin) · Magnet: sifat magnet (serbuk besi dari pasir)"
         ],
         "elements": [
           {
-            "jenis": "Gambar",
-            "isi": "Enam ilustrasi kecil alat/proses: corong dan kertas saring, tambak garam, rangkaian distilasi, kertas kromatografi dengan noda warna, cawan sublimasi, magnet menarik serbuk besi"
-          },
-          {
-            "jenis": "Teks",
-            "isi": "Satu baris prinsip pemisahan di bawah setiap ilustrasi"
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita BAB 2"
+            "isi": "BAB 2 · ZAT DAN PERUBAHANNYA"
+          },
+          {
+            "jenis": "Enam bagian",
+            "isi": "Panel dibagi 3 × 2. Tiap bagian: subjudul nama metode, ilustrasi alat/proses, satu baris prinsip, satu baris contoh. Ilustrasi: corong + kertas saring | tambak garam di bawah matahari | rangkaian distilasi (labu dipanaskan, pendingin, gelas penampung) | kertas kromatografi dengan noda warna merambat | cawan berisi kapur barus dengan corong terbalik | magnet menarik serbuk besi dari pasir"
+          },
+          {
+            "jenis": "Penegasan",
+            "isi": "Prinsip evaporasi WAJIB ditulis \"pelarut diuapkan, zat terlarut tertinggal\"; prinsip \"beda titik didih\" hanya untuk distilasi"
           }
         ],
         "image_used": {
-          "description": "Enam kartu ilustrasi metode pemisahan beserta prinsipnya.",
-          "purpose": "Siswa dapat memilih metode pemisahan yang tepat untuk suatu campuran."
+          "description": "Enam kartu ilustrasi metode pemisahan beserta prinsip dan contohnya.",
+          "purpose": "Siswa dapat memilih metode pemisahan yang tepat."
         },
         "visual_design": {
-          "layout": "Kisi 3 × 2 kartu ilustrasi dengan nama metode tebal dan prinsip singkat.",
-          "style": "Kartu ilustrasi flat dengan judul berwarna oranye. Warna penanda bab Zat (oranye)."
+          "layout": "Kisi 3 × 2 bagian bersekat garis tipis.",
+          "style": "Ilustrasi proses berwarna cerah, subjudul hijau. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Bedakan evaporasi dan distilasi: evaporasi mengambil zat padatnya, distilasi mengambil cairan murninya.",
-        "prompt": "Buat slide 13 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Metode Pemisahan Campuran\nPoin utama yang ditulis di slide:\n- Filtrasi (penyaringan): padatan tak larut dari cairan, misalnya penjernihan air\n- Evaporasi (penguapan): zat terlarut dari pelarut, misalnya garam dari air laut\n- Distilasi (penyulingan): berdasar beda titik didih, misalnya air murni dari air laut\n- Kromatografi: zat warna tinta; sublimasi: kapur barus/iodin; magnet: serbuk besi\nElemen yang perlu ditambahkan:\n- [Gambar] Enam ilustrasi kecil alat/proses: corong dan kertas saring, tambak garam, rangkaian distilasi, kertas kromatografi dengan noda warna, cawan sublimasi, magnet menarik serbuk besi\n- [Teks] Satu baris prinsip pemisahan di bawah setiap ilustrasi\n- [Label bab] Pita BAB 2\nVisual utama: Enam kartu ilustrasi metode pemisahan beserta prinsipnya. Tujuannya: Siswa dapat memilih metode pemisahan yang tepat untuk suatu campuran.\nTata letak: Kisi 3 × 2 kartu ilustrasi dengan nama metode tebal dan prinsip singkat.\nRancangan visual: Kartu ilustrasi flat dengan judul berwarna oranye. Warna penanda bab Zat (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 13 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Metode Pemisahan Campuran\nPoin utama yang ditulis di slide:\n- Filtrasi: beda ukuran partikel, padatan tak larut tertahan (penjernihan air)\n- Evaporasi: pelarut diuapkan, zat terlarut tertinggal (garam dari air laut)\n- Distilasi: beda titik didih, uap diembunkan kembali (air murni dari air laut)\n- Kromatografi: beda kecepatan merambat (zat warna tinta)\n- Sublimasi: zat yang dapat menyublim (kapur barus, iodin) · Magnet: sifat magnet (serbuk besi dari pasir)\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 2 · ZAT DAN PERUBAHANNYA\n- [Enam bagian] Panel dibagi 3 × 2. Tiap bagian: subjudul nama metode, ilustrasi alat/proses, satu baris prinsip, satu baris contoh. Ilustrasi: corong + kertas saring | tambak garam di bawah matahari | rangkaian distilasi (labu dipanaskan, pendingin, gelas penampung) | kertas kromatografi dengan noda warna merambat | cawan berisi kapur barus dengan corong terbalik | magnet menarik serbuk besi dari pasir\n- [Penegasan] Prinsip evaporasi WAJIB ditulis \"pelarut diuapkan, zat terlarut tertinggal\"; prinsip \"beda titik didih\" hanya untuk distilasi\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Enam kartu ilustrasi metode pemisahan beserta prinsip dan contohnya. Tujuannya: Siswa dapat memilih metode pemisahan yang tepat.\nTata letak: Kisi 3 × 2 bagian bersekat garis tipis.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Ilustrasi proses berwarna cerah, subjudul hijau. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 14,
@@ -534,181 +687,244 @@
         "main_points": [
           "Perubahan fisika: tidak terbentuk zat baru (es mencair, kertas digunting, gula larut, kaca pecah)",
           "Perubahan kimia: terbentuk zat baru (besi berkarat, kayu terbakar, nasi basi, tape)",
-          "Tanda perubahan kimia: perubahan warna, timbul gas, endapan, perubahan suhu, perubahan bau",
-          "Perubahan bentuk dan ukuran bukan tanda perubahan kimia"
+          "Tanda perubahan kimia: warna berubah, gas, endapan, suhu berubah, bau",
+          "Pertanyaan kunci: apakah terbentuk zat baru?"
         ],
         "elements": [
           {
-            "jenis": "Tabel",
-            "isi": "Tabel dua kolom berhadapan: PERUBAHAN FISIKA (kiri, biru) vs PERUBAHAN KIMIA (kanan, merah), masing-masing 4 contoh bergambar"
+            "jenis": "Label bab",
+            "isi": "BAB 2 · ZAT DAN PERUBAHANNYA"
           },
           {
-            "jenis": "Ikon",
-            "isi": "Lima ikon tanda perubahan kimia: palet warna, gelembung gas, endapan di tabung, termometer, hidung"
+            "jenis": "Bagian kiri",
+            "isi": "Subjudul \"PERUBAHAN FISIKA\" (biru). Empat ilustrasi berlabel: es mencair, kertas digunting, gula larut, kaca pecah"
           },
           {
-            "jenis": "Kotak",
-            "isi": "Pertanyaan kunci di bawah: \"Apakah terbentuk zat baru?\""
+            "jenis": "Bagian kanan",
+            "isi": "Subjudul \"PERUBAHAN KIMIA\" (merah). Empat ilustrasi berlabel: paku berkarat, kayu terbakar, nasi basi, tape singkong"
+          },
+          {
+            "jenis": "Strip bawah",
+            "isi": "Lima ikon tanda perubahan kimia berjajar dengan label: palet (warna), gelembung (gas), tabung berendapan (endapan), termometer (suhu), hidung (bau); di tengah tokoh siswa dengan kaca pembesar dan balon kata \"Apakah terbentuk zat baru?\""
           }
         ],
         "image_used": {
-          "description": "Tabel perbandingan bergambar dua kolom dan baris ikon tanda perubahan kimia.",
+          "description": "Perbandingan bergambar perubahan fisika dan kimia.",
           "purpose": "Siswa dapat membedakan perubahan fisika dan kimia."
         },
         "visual_design": {
-          "layout": "Dua kolom perbandingan di atas; baris ikon tanda perubahan kimia di bawah; kotak pertanyaan kunci di tengah bawah.",
-          "style": "Desain perbandingan berhadapan dengan warna kontras. Warna penanda bab Zat (oranye)."
+          "layout": "Panel dibagi dua kolom berhadapan; strip tanda perubahan kimia di bawah selebar panel.",
+          "style": "Kontras biru-merah. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Ajak siswa mengelompokkan contoh tambahan: fotosintesis, lilin meleleh, susu basi, air mendidih.",
-        "prompt": "Buat slide 14 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perubahan Fisika dan Perubahan Kimia\nPoin utama yang ditulis di slide:\n- Perubahan fisika: tidak terbentuk zat baru (es mencair, kertas digunting, gula larut, kaca pecah)\n- Perubahan kimia: terbentuk zat baru (besi berkarat, kayu terbakar, nasi basi, tape)\n- Tanda perubahan kimia: perubahan warna, timbul gas, endapan, perubahan suhu, perubahan bau\n- Perubahan bentuk dan ukuran bukan tanda perubahan kimia\nElemen yang perlu ditambahkan:\n- [Tabel] Tabel dua kolom berhadapan: PERUBAHAN FISIKA (kiri, biru) vs PERUBAHAN KIMIA (kanan, merah), masing-masing 4 contoh bergambar\n- [Ikon] Lima ikon tanda perubahan kimia: palet warna, gelembung gas, endapan di tabung, termometer, hidung\n- [Kotak] Pertanyaan kunci di bawah: \"Apakah terbentuk zat baru?\"\nVisual utama: Tabel perbandingan bergambar dua kolom dan baris ikon tanda perubahan kimia. Tujuannya: Siswa dapat membedakan perubahan fisika dan kimia.\nTata letak: Dua kolom perbandingan di atas; baris ikon tanda perubahan kimia di bawah; kotak pertanyaan kunci di tengah bawah.\nRancangan visual: Desain perbandingan berhadapan dengan warna kontras. Warna penanda bab Zat (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 14 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perubahan Fisika dan Perubahan Kimia\nPoin utama yang ditulis di slide:\n- Perubahan fisika: tidak terbentuk zat baru (es mencair, kertas digunting, gula larut, kaca pecah)\n- Perubahan kimia: terbentuk zat baru (besi berkarat, kayu terbakar, nasi basi, tape)\n- Tanda perubahan kimia: warna berubah, gas, endapan, suhu berubah, bau\n- Pertanyaan kunci: apakah terbentuk zat baru?\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 2 · ZAT DAN PERUBAHANNYA\n- [Bagian kiri] Subjudul \"PERUBAHAN FISIKA\" (biru). Empat ilustrasi berlabel: es mencair, kertas digunting, gula larut, kaca pecah\n- [Bagian kanan] Subjudul \"PERUBAHAN KIMIA\" (merah). Empat ilustrasi berlabel: paku berkarat, kayu terbakar, nasi basi, tape singkong\n- [Strip bawah] Lima ikon tanda perubahan kimia berjajar dengan label: palet (warna), gelembung (gas), tabung berendapan (endapan), termometer (suhu), hidung (bau); di tengah tokoh siswa dengan kaca pembesar dan balon kata \"Apakah terbentuk zat baru?\"\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Perbandingan bergambar perubahan fisika dan kimia. Tujuannya: Siswa dapat membedakan perubahan fisika dan kimia.\nTata letak: Panel dibagi dua kolom berhadapan; strip tanda perubahan kimia di bawah selebar panel.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Kontras biru-merah. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 15,
         "title": "Massa Jenis: Terapung, Melayang, Tenggelam",
         "type": "example",
         "main_points": [
-          "Rumus: ρ = m / V; satuan SI kg/m³ (1 g/cm³ = 1.000 kg/m³)",
+          "Rumus: ρ = m : V; satuan SI kg/m³ (1 g/cm³ = 1.000 kg/m³)",
           "Contoh: m = 540 g, V = 200 cm³ → ρ = 2,7 g/cm³ = 2.700 kg/m³ (aluminium)",
           "ρ benda < ρ air → terapung; = → melayang; > → tenggelam",
           "Kapal besi terapung karena berongga sehingga massa jenis rata-ratanya kecil"
         ],
         "elements": [
           {
-            "jenis": "Kotak rumus",
-            "isi": "Kotak sorotan: ρ = m / V, dengan keterangan simbol ρ (massa jenis), m (massa), V (volume)"
+            "jenis": "Label bab",
+            "isi": "BAB 2 · ZAT DAN PERUBAHANNYA"
           },
           {
-            "jenis": "SVG",
-            "isi": "Akuarium berisi air dengan tiga benda: P mengapung di permukaan (0,6 g/cm³), Q melayang di tengah (1,0 g/cm³), R di dasar (2,5 g/cm³)"
+            "jenis": "Bagian kiri atas",
+            "isi": "Subjudul \"Rumus\". Kotak kuning \"ρ = m : V\" dengan keterangan simbol; ikon balok logam di sampingnya"
           },
           {
-            "jenis": "Teks",
-            "isi": "Langkah contoh soal bernomor dengan jawaban akhir hijau"
+            "jenis": "Bagian kiri bawah",
+            "isi": "Subjudul \"Contoh\". Langkah bernomor: (1) ρ = 540 : 200 (2) ρ = 2,7 g/cm³ (3) × 1.000 → kotak hijau \"2.700 kg/m³\""
           },
           {
-            "jenis": "Gambar",
-            "isi": "Ilustrasi kecil kapal laut dengan rongga udara terlihat (potongan melintang)"
+            "jenis": "Bagian kanan",
+            "isi": "Subjudul \"Di dalam Air\" + aset akuarium; di bawahnya ilustrasi kapal laut potongan melintang yang memperlihatkan rongga udara dan aset tabung lapisan zat cair kecil"
           }
         ],
         "image_used": {
-          "description": "Diagram akuarium tiga benda dan potongan kapal laut.",
-          "purpose": "Siswa dapat menghitung massa jenis dan memprediksi posisi benda di air."
+          "description": "Akuarium terapung-melayang-tenggelam, kapal berongga, dan lapisan zat cair.",
+          "purpose": "Siswa dapat menghitung massa jenis dan memprediksi posisi benda."
         },
         "visual_design": {
-          "layout": "Kotak rumus dan contoh soal di kiri; diagram akuarium di kanan; ilustrasi kapal kecil di bawah kanan.",
-          "style": "Diagram berwarna air biru muda dengan benda berwarna berbeda. Warna penanda bab Zat (oranye)."
+          "layout": "Panel dibagi dua kolom (kiri 40%, kanan 60%); kolom kiri dibagi dua baris.",
+          "style": "Air biru muda, benda berwarna sesuai aset. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Tunjukkan juga urutan lapisan minyak-air-raksa sebagai penerapan massa jenis.",
-        "prompt": "Buat slide 15 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Massa Jenis: Terapung, Melayang, Tenggelam\nPoin utama yang ditulis di slide:\n- Rumus: ρ = m / V; satuan SI kg/m³ (1 g/cm³ = 1.000 kg/m³)\n- Contoh: m = 540 g, V = 200 cm³ → ρ = 2,7 g/cm³ = 2.700 kg/m³ (aluminium)\n- ρ benda < ρ air → terapung; = → melayang; > → tenggelam\n- Kapal besi terapung karena berongga sehingga massa jenis rata-ratanya kecil\nElemen yang perlu ditambahkan:\n- [Kotak rumus] Kotak sorotan: ρ = m / V, dengan keterangan simbol ρ (massa jenis), m (massa), V (volume)\n- [SVG] Akuarium berisi air dengan tiga benda: P mengapung di permukaan (0,6 g/cm³), Q melayang di tengah (1,0 g/cm³), R di dasar (2,5 g/cm³)\n- [Teks] Langkah contoh soal bernomor dengan jawaban akhir hijau\n- [Gambar] Ilustrasi kecil kapal laut dengan rongga udara terlihat (potongan melintang)\nVisual utama: Diagram akuarium tiga benda dan potongan kapal laut. Tujuannya: Siswa dapat menghitung massa jenis dan memprediksi posisi benda di air.\nTata letak: Kotak rumus dan contoh soal di kiri; diagram akuarium di kanan; ilustrasi kapal kecil di bawah kanan.\nRancangan visual: Diagram berwarna air biru muda dengan benda berwarna berbeda. Warna penanda bab Zat (oranye). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/akuarium-terapung-melayang-tenggelam.png",
+            "penempatan": "bagian kanan, besar"
+          },
+          {
+            "file": "aset-ppt/tabung-lapisan-zat-cair.png",
+            "penempatan": "bagian kanan bawah, kecil di samping kapal"
+          }
+        ],
+        "prompt": "Buat slide 15 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Massa Jenis: Terapung, Melayang, Tenggelam\nPoin utama yang ditulis di slide:\n- Rumus: ρ = m : V; satuan SI kg/m³ (1 g/cm³ = 1.000 kg/m³)\n- Contoh: m = 540 g, V = 200 cm³ → ρ = 2,7 g/cm³ = 2.700 kg/m³ (aluminium)\n- ρ benda < ρ air → terapung; = → melayang; > → tenggelam\n- Kapal besi terapung karena berongga sehingga massa jenis rata-ratanya kecil\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 2 · ZAT DAN PERUBAHANNYA\n- [Bagian kiri atas] Subjudul \"Rumus\". Kotak kuning \"ρ = m : V\" dengan keterangan simbol; ikon balok logam di sampingnya\n- [Bagian kiri bawah] Subjudul \"Contoh\". Langkah bernomor: (1) ρ = 540 : 200 (2) ρ = 2,7 g/cm³ (3) × 1.000 → kotak hijau \"2.700 kg/m³\"\n- [Bagian kanan] Subjudul \"Di dalam Air\" + aset akuarium; di bawahnya ilustrasi kapal laut potongan melintang yang memperlihatkan rongga udara dan aset tabung lapisan zat cair kecil\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/akuarium-terapung-melayang-tenggelam.png: bagian kanan, besar\n- aset-ppt/tabung-lapisan-zat-cair.png: bagian kanan bawah, kecil di samping kapal\nVisual utama: Akuarium terapung-melayang-tenggelam, kapal berongga, dan lapisan zat cair. Tujuannya: Siswa dapat menghitung massa jenis dan memprediksi posisi benda.\nTata letak: Panel dibagi dua kolom (kiri 40%, kanan 60%); kolom kiri dibagi dua baris.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Air biru muda, benda berwarna sesuai aset. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 16,
         "title": "Suhu dan Skala Termometer",
-        "type": "section_intro",
+        "type": "concept",
         "main_points": [
-          "Suhu: derajat panas atau dingin suatu benda, diukur dengan termometer",
           "Titik beku–titik didih air: Celsius 0–100, Reamur 0–80, Fahrenheit 32–212, Kelvin 273–373",
-          "C : R : (F − 32) = 5 : 4 : 9; K = C + 273",
-          "Raksa dipakai karena mengilap, memuai teratur, tidak membasahi dinding"
+          "C : R : (F − 32) = 5 : 4 : 9 dan K = C + 273",
+          "Contoh: 40 °C = 32 °R = 104 °F = 313 K",
+          "Raksa dipakai karena mengilap, memuai teratur, tidak membasahi dinding kaca"
         ],
         "elements": [
           {
-            "jenis": "SVG",
-            "isi": "Empat termometer berdiri berjajar (C, R, F, K) dengan garis putus-putus horizontal menghubungkan titik beku dan titik didih"
-          },
-          {
-            "jenis": "Kotak rumus",
-            "isi": "Rumus konversi: t°F = 9/5 t°C + 32; t°R = 4/5 t°C; T(K) = t°C + 273"
-          },
-          {
-            "jenis": "Teks",
-            "isi": "Contoh: 40 °C = 104 °F = 32 °R = 313 K"
-          },
-          {
             "jenis": "Label bab",
-            "isi": "Pita \"BAB 3 · SUHU, KALOR, DAN PEMUAIAN\""
+            "isi": "BAB 3 · SUHU, KALOR, DAN PEMUAIAN"
+          },
+          {
+            "jenis": "Bagian kiri",
+            "isi": "Subjudul \"Empat Skala Suhu\" + aset empat termometer (titik beku di bawah, titik didih di atas, 40 °C ditandai merah)"
+          },
+          {
+            "jenis": "Bagian kanan atas",
+            "isi": "Subjudul \"Rumus Konversi\". Kotak kuning berisi tiga rumus: t°F = 9/5 · t°C + 32; t°R = 4/5 · t°C; T(K) = t°C + 273"
+          },
+          {
+            "jenis": "Bagian kanan bawah",
+            "isi": "Subjudul \"Mengapa Raksa?\". Ilustrasi termometer raksa + empat ikon kecil: kilau (mengilap), garis teratur (memuai teratur), tetes tidak menempel (tidak membasahi), petir (cepat menyerap kalor)"
           }
         ],
         "image_used": {
-          "description": "Diagram empat termometer berdampingan dengan titik tetap yang sejajar.",
+          "description": "Empat termometer sejajar dengan titik tetap dan contoh 40 °C.",
           "purpose": "Siswa dapat mengonversi suhu antarskala."
         },
         "visual_design": {
-          "layout": "Empat termometer di setengah kiri; kotak rumus dan contoh di setengah kanan.",
-          "style": "Termometer bergradasi merah ke kuning. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning)."
+          "layout": "Panel dibagi dua kolom (kiri 55%); kolom kanan dibagi dua baris.",
+          "style": "Merah termometer sesuai aset. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Latih konversi 77 °F ke Celsius dan 300 K ke Celsius secara lisan.",
-        "prompt": "Buat slide 16 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Suhu dan Skala Termometer\nPoin utama yang ditulis di slide:\n- Suhu: derajat panas atau dingin suatu benda, diukur dengan termometer\n- Titik beku–titik didih air: Celsius 0–100, Reamur 0–80, Fahrenheit 32–212, Kelvin 273–373\n- C : R : (F − 32) = 5 : 4 : 9; K = C + 273\n- Raksa dipakai karena mengilap, memuai teratur, tidak membasahi dinding\nElemen yang perlu ditambahkan:\n- [SVG] Empat termometer berdiri berjajar (C, R, F, K) dengan garis putus-putus horizontal menghubungkan titik beku dan titik didih\n- [Kotak rumus] Rumus konversi: t°F = 9/5 t°C + 32; t°R = 4/5 t°C; T(K) = t°C + 273\n- [Teks] Contoh: 40 °C = 104 °F = 32 °R = 313 K\n- [Label bab] Pita \"BAB 3 · SUHU, KALOR, DAN PEMUAIAN\"\nVisual utama: Diagram empat termometer berdampingan dengan titik tetap yang sejajar. Tujuannya: Siswa dapat mengonversi suhu antarskala.\nTata letak: Empat termometer di setengah kiri; kotak rumus dan contoh di setengah kanan.\nRancangan visual: Termometer bergradasi merah ke kuning. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/termometer-empat-skala.png",
+            "penempatan": "bagian kiri; jangan menaruh angka titik beku di atas tabung"
+          }
+        ],
+        "prompt": "Buat slide 16 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Suhu dan Skala Termometer\nPoin utama yang ditulis di slide:\n- Titik beku–titik didih air: Celsius 0–100, Reamur 0–80, Fahrenheit 32–212, Kelvin 273–373\n- C : R : (F − 32) = 5 : 4 : 9 dan K = C + 273\n- Contoh: 40 °C = 32 °R = 104 °F = 313 K\n- Raksa dipakai karena mengilap, memuai teratur, tidak membasahi dinding kaca\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 3 · SUHU, KALOR, DAN PEMUAIAN\n- [Bagian kiri] Subjudul \"Empat Skala Suhu\" + aset empat termometer (titik beku di bawah, titik didih di atas, 40 °C ditandai merah)\n- [Bagian kanan atas] Subjudul \"Rumus Konversi\". Kotak kuning berisi tiga rumus: t°F = 9/5 · t°C + 32; t°R = 4/5 · t°C; T(K) = t°C + 273\n- [Bagian kanan bawah] Subjudul \"Mengapa Raksa?\". Ilustrasi termometer raksa + empat ikon kecil: kilau (mengilap), garis teratur (memuai teratur), tetes tidak menempel (tidak membasahi), petir (cepat menyerap kalor)\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/termometer-empat-skala.png: bagian kiri; jangan menaruh angka titik beku di atas tabung\nVisual utama: Empat termometer sejajar dengan titik tetap dan contoh 40 °C. Tujuannya: Siswa dapat mengonversi suhu antarskala.\nTata letak: Panel dibagi dua kolom (kiri 55%); kolom kanan dibagi dua baris.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Merah termometer sesuai aset. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 17,
         "title": "Kalor dan Perhitungannya",
         "type": "rules",
         "main_points": [
-          "Kalor: energi panas yang berpindah dari benda bersuhu tinggi ke rendah; satuan joule (1 kal = 4,2 J)",
-          "Menaikkan suhu: Q = m × c × ΔT",
-          "Mengubah wujud (suhu tetap): Q = m × L",
-          "Kalor jenis kecil → cepat panas dan cepat dingin (pasir lebih cepat panas daripada air)"
+          "Kalor: energi panas yang berpindah dari suhu tinggi ke suhu rendah; satuan joule (1 kalori = 4,2 J)",
+          "Menaikkan suhu: Q = m · c · ΔT",
+          "Mengubah wujud (suhu tetap): Q = m · L",
+          "Contoh: 2 kg air, c = 4.200 J/kg °C, 25 → 75 °C → Q = 420.000 J",
+          "Kalor jenis kecil → cepat panas (pasir lebih cepat panas daripada air)"
         ],
         "elements": [
           {
-            "jenis": "Kotak rumus",
-            "isi": "Dua kotak sorotan: Q = m·c·ΔT dan Q = m·L, dengan keterangan simbol dan satuan"
+            "jenis": "Label bab",
+            "isi": "BAB 3 · SUHU, KALOR, DAN PEMUAIAN"
           },
           {
-            "jenis": "Grafik SVG",
-            "isi": "Grafik suhu terhadap kalor untuk es → air → uap: garis naik (Q = mcΔT) dan garis datar saat melebur dan mendidih (Q = mL)"
+            "jenis": "Bagian kiri atas",
+            "isi": "Subjudul \"Dua Rumus Kalor\". Dua kotak kuning: \"Q = m · c · ΔT\" dan \"Q = m · L\", dengan keterangan simbol dan satuan"
           },
           {
-            "jenis": "Teks",
-            "isi": "Contoh: 2 kg air, c = 4.200 J/kg°C, 25 → 75 °C → Q = 420.000 J"
+            "jenis": "Bagian kiri bawah",
+            "isi": "Subjudul \"Contoh\". Ilustrasi panci berisi air di atas kompor; langkah: Q = 2 × 4.200 × (75 − 25) → kotak hijau \"420.000 J\""
+          },
+          {
+            "jenis": "Bagian kanan",
+            "isi": "Subjudul \"Grafik Pemanasan Es\" + aset grafik kalor; di bawahnya ilustrasi kecil pantai: pasir panas (ikon panas) vs air laut sejuk dengan label \"kalor jenis pasir < air\""
           }
         ],
         "image_used": {
-          "description": "Grafik pemanasan es sampai menjadi uap dengan bagian naik dan datar yang diberi label rumus.",
-          "purpose": "Siswa dapat memilih rumus kalor yang tepat dan menghitungnya."
+          "description": "Grafik pemanasan es sampai uap dengan bagian naik dan datar berlabel rumus.",
+          "purpose": "Siswa dapat memilih dan memakai rumus kalor yang tepat."
         },
         "visual_design": {
-          "layout": "Dua kotak rumus di kiri; grafik besar di kanan; contoh soal di bawah selebar slide.",
-          "style": "Grafik garis tebal merah dengan anotasi. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning)."
+          "layout": "Panel dibagi dua kolom (kiri 45%, kanan 55%); kolom kiri dibagi dua baris.",
+          "style": "Grafik dari aset, ilustrasi pendukung cerah. Template slide isi (latar-isi.png)."
         },
-        "speaker_notes": "Ingatkan untuk mengubah gram ke kilogram sebelum menghitung bila c dalam J/kg°C.",
-        "prompt": "Buat slide 17 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kalor dan Perhitungannya\nPoin utama yang ditulis di slide:\n- Kalor: energi panas yang berpindah dari benda bersuhu tinggi ke rendah; satuan joule (1 kal = 4,2 J)\n- Menaikkan suhu: Q = m × c × ΔT\n- Mengubah wujud (suhu tetap): Q = m × L\n- Kalor jenis kecil → cepat panas dan cepat dingin (pasir lebih cepat panas daripada air)\nElemen yang perlu ditambahkan:\n- [Kotak rumus] Dua kotak sorotan: Q = m·c·ΔT dan Q = m·L, dengan keterangan simbol dan satuan\n- [Grafik SVG] Grafik suhu terhadap kalor untuk es → air → uap: garis naik (Q = mcΔT) dan garis datar saat melebur dan mendidih (Q = mL)\n- [Teks] Contoh: 2 kg air, c = 4.200 J/kg°C, 25 → 75 °C → Q = 420.000 J\nVisual utama: Grafik pemanasan es sampai menjadi uap dengan bagian naik dan datar yang diberi label rumus. Tujuannya: Siswa dapat memilih rumus kalor yang tepat dan menghitungnya.\nTata letak: Dua kotak rumus di kiri; grafik besar di kanan; contoh soal di bawah selebar slide.\nRancangan visual: Grafik garis tebal merah dengan anotasi. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "Ingatkan untuk mengubah gram ke kilogram sebelum menghitung bila c dalam J/kg °C.",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/grafik-kalor-es-air-uap.png",
+            "penempatan": "bagian kanan, besar"
+          }
+        ],
+        "prompt": "Buat slide 17 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kalor dan Perhitungannya\nPoin utama yang ditulis di slide:\n- Kalor: energi panas yang berpindah dari suhu tinggi ke suhu rendah; satuan joule (1 kalori = 4,2 J)\n- Menaikkan suhu: Q = m · c · ΔT\n- Mengubah wujud (suhu tetap): Q = m · L\n- Contoh: 2 kg air, c = 4.200 J/kg °C, 25 → 75 °C → Q = 420.000 J\n- Kalor jenis kecil → cepat panas (pasir lebih cepat panas daripada air)\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 3 · SUHU, KALOR, DAN PEMUAIAN\n- [Bagian kiri atas] Subjudul \"Dua Rumus Kalor\". Dua kotak kuning: \"Q = m · c · ΔT\" dan \"Q = m · L\", dengan keterangan simbol dan satuan\n- [Bagian kiri bawah] Subjudul \"Contoh\". Ilustrasi panci berisi air di atas kompor; langkah: Q = 2 × 4.200 × (75 − 25) → kotak hijau \"420.000 J\"\n- [Bagian kanan] Subjudul \"Grafik Pemanasan Es\" + aset grafik kalor; di bawahnya ilustrasi kecil pantai: pasir panas (ikon panas) vs air laut sejuk dengan label \"kalor jenis pasir < air\"\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/grafik-kalor-es-air-uap.png: bagian kanan, besar\nVisual utama: Grafik pemanasan es sampai uap dengan bagian naik dan datar berlabel rumus. Tujuannya: Siswa dapat memilih dan memakai rumus kalor yang tepat.\nTata letak: Panel dibagi dua kolom (kiri 45%, kanan 55%); kolom kiri dibagi dua baris.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Grafik dari aset, ilustrasi pendukung cerah. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 18,
         "title": "Perpindahan Kalor",
         "type": "concept",
         "main_points": [
-          "Konduksi: melalui zat tanpa perpindahan partikel (sendok panas saat mengaduk teh)",
-          "Konveksi: disertai perpindahan partikel (air mendidih, angin darat dan angin laut)",
+          "Konduksi: lewat zat tanpa perpindahan partikel (sendok panas saat mengaduk teh)",
+          "Konveksi: disertai perpindahan partikel (air mendidih, angin laut dan angin darat)",
           "Radiasi: tanpa zat perantara (panas matahari, api unggun)",
-          "Konduktor: logam; isolator: kayu, plastik (pegangan panci); termos mencegah ketiganya"
+          "Konduktor: logam · isolator: kayu, plastik · termos menghambat ketiganya"
         ],
         "elements": [
           {
-            "jenis": "Gambar",
-            "isi": "Tiga panel ilustrasi: sendok di gelas teh panas (panah merah merambat di sendok), panci air mendidih dengan panah arus melingkar, matahari memancarkan gelombang ke bumi"
+            "jenis": "Label bab",
+            "isi": "BAB 3 · SUHU, KALOR, DAN PEMUAIAN"
           },
           {
-            "jenis": "SVG",
-            "isi": "Diagram angin laut (siang) dan angin darat (malam) dengan panah arus udara"
+            "jenis": "Baris atas",
+            "isi": "Tiga bagian berjajar, masing-masing subjudul + ilustrasi dengan panah merah aliran kalor: KONDUKSI (sendok logam di gelas teh panas, panah merambat sepanjang sendok), KONVEKSI (panci air mendidih dengan panah melingkar), RADIASI (matahari memancarkan gelombang ke bumi / anak menghangatkan tangan di api unggun)"
           },
           {
-            "jenis": "Gambar",
-            "isi": "Potongan termos berlabel: dinding mengilap (radiasi), ruang hampa (konduksi dan konveksi), tutup (konveksi)"
+            "jenis": "Baris bawah kiri",
+            "isi": "Subjudul \"Angin Laut & Angin Darat\" + aset angin"
+          },
+          {
+            "jenis": "Baris bawah kanan",
+            "isi": "Subjudul \"Termos\". Ilustrasi termos terpotong berlabel: dinding mengilap → kurangi radiasi; ruang hampa → kurangi konduksi & konveksi; tutup rapat → kurangi konveksi"
           }
         ],
         "image_used": {
-          "description": "Tiga panel ilustrasi konduksi, konveksi, radiasi; diagram angin laut-darat; potongan termos.",
-          "purpose": "Siswa dapat mengenali jenis perpindahan kalor pada peristiwa sehari-hari."
+          "description": "Tiga ilustrasi jenis perpindahan kalor, diagram angin, dan termos terpotong.",
+          "purpose": "Siswa dapat mengenali jenis perpindahan kalor."
         },
         "visual_design": {
-          "layout": "Tiga panel berjajar di atas; diagram angin dan termos berdampingan di bawah.",
-          "style": "Panah merah untuk aliran kalor, latar panel lembut. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning)."
+          "layout": "Panel dibagi dua baris; baris atas tiga kolom, baris bawah dua kolom (kiri 60%).",
+          "style": "Panah merah tebal untuk aliran kalor. Template slide isi (latar-isi.png)."
         },
-        "speaker_notes": "Tanyakan: mengapa nelayan berangkat malam hari? (angin darat).",
-        "prompt": "Buat slide 18 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perpindahan Kalor\nPoin utama yang ditulis di slide:\n- Konduksi: melalui zat tanpa perpindahan partikel (sendok panas saat mengaduk teh)\n- Konveksi: disertai perpindahan partikel (air mendidih, angin darat dan angin laut)\n- Radiasi: tanpa zat perantara (panas matahari, api unggun)\n- Konduktor: logam; isolator: kayu, plastik (pegangan panci); termos mencegah ketiganya\nElemen yang perlu ditambahkan:\n- [Gambar] Tiga panel ilustrasi: sendok di gelas teh panas (panah merah merambat di sendok), panci air mendidih dengan panah arus melingkar, matahari memancarkan gelombang ke bumi\n- [SVG] Diagram angin laut (siang) dan angin darat (malam) dengan panah arus udara\n- [Gambar] Potongan termos berlabel: dinding mengilap (radiasi), ruang hampa (konduksi dan konveksi), tutup (konveksi)\nVisual utama: Tiga panel ilustrasi konduksi, konveksi, radiasi; diagram angin laut-darat; potongan termos. Tujuannya: Siswa dapat mengenali jenis perpindahan kalor pada peristiwa sehari-hari.\nTata letak: Tiga panel berjajar di atas; diagram angin dan termos berdampingan di bawah.\nRancangan visual: Panah merah untuk aliran kalor, latar panel lembut. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "Tanyakan: mengapa nelayan berangkat melaut pada malam hari? (angin darat).",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/angin-laut-angin-darat.png",
+            "penempatan": "baris bawah kiri"
+          }
+        ],
+        "prompt": "Buat slide 18 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Perpindahan Kalor\nPoin utama yang ditulis di slide:\n- Konduksi: lewat zat tanpa perpindahan partikel (sendok panas saat mengaduk teh)\n- Konveksi: disertai perpindahan partikel (air mendidih, angin laut dan angin darat)\n- Radiasi: tanpa zat perantara (panas matahari, api unggun)\n- Konduktor: logam · isolator: kayu, plastik · termos menghambat ketiganya\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 3 · SUHU, KALOR, DAN PEMUAIAN\n- [Baris atas] Tiga bagian berjajar, masing-masing subjudul + ilustrasi dengan panah merah aliran kalor: KONDUKSI (sendok logam di gelas teh panas, panah merambat sepanjang sendok), KONVEKSI (panci air mendidih dengan panah melingkar), RADIASI (matahari memancarkan gelombang ke bumi / anak menghangatkan tangan di api unggun)\n- [Baris bawah kiri] Subjudul \"Angin Laut & Angin Darat\" + aset angin\n- [Baris bawah kanan] Subjudul \"Termos\". Ilustrasi termos terpotong berlabel: dinding mengilap → kurangi radiasi; ruang hampa → kurangi konduksi & konveksi; tutup rapat → kurangi konveksi\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/angin-laut-angin-darat.png: baris bawah kiri\nVisual utama: Tiga ilustrasi jenis perpindahan kalor, diagram angin, dan termos terpotong. Tujuannya: Siswa dapat mengenali jenis perpindahan kalor.\nTata letak: Panel dibagi dua baris; baris atas tiga kolom, baris bawah dua kolom (kiri 60%).\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Panah merah tebal untuk aliran kalor. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 19,
@@ -716,74 +932,99 @@
         "type": "example",
         "main_points": [
           "Benda memuai saat dipanaskan dan menyusut saat didinginkan",
-          "Pemuaian panjang: ΔL = L₀ × α × ΔT; L = L₀ + ΔL",
-          "Contoh: besi 2 m, α = 0,000012/°C, ΔT = 50 °C → ΔL = 0,0012 m → L = 2,0012 m",
-          "Penerapan: celah rel, kabel kendur, bimetal, pemasangan bingkai roda; botol tidak diisi penuh; anomali air pada 4 °C"
+          "Pemuaian panjang: ΔL = L₀ · α · ΔT dan L = L₀ + ΔL",
+          "Contoh: L₀ = 2 m, α = 0,000012 /°C, 30 → 80 °C → ΔL = 0,0012 m → L = 2,0012 m",
+          "Bimetal melengkung ke arah logam yang koefisien muainya lebih kecil",
+          "Penerapan: celah rel, kabel dipasang kendur, botol tidak diisi penuh, memasang bingkai roda"
         ],
         "elements": [
           {
-            "jenis": "Kotak rumus",
-            "isi": "ΔL = L₀ · α · ΔT dengan keterangan simbol"
+            "jenis": "Label bab",
+            "isi": "BAB 3 · SUHU, KALOR, DAN PEMUAIAN"
           },
           {
-            "jenis": "SVG",
-            "isi": "Batang logam sebelum dan sesudah dipanaskan dengan selisih panjang ΔL diberi tanda"
+            "jenis": "Bagian kiri atas",
+            "isi": "Subjudul \"Pemuaian Panjang\" + aset batang memuai + kotak rumus kuning \"ΔL = L₀ · α · ΔT\""
           },
           {
-            "jenis": "SVG",
-            "isi": "Bimetal tembaga-besi lurus lalu melengkung ke arah besi saat dipanaskan"
+            "jenis": "Bagian kiri bawah",
+            "isi": "Subjudul \"Contoh\". Data lengkap: L₀ = 2 m, α = 0,000012 /°C, ΔT = 80 − 30 = 50 °C; langkah ΔL = 2 × 0,000012 × 50 = 0,0012 m → kotak hijau \"L = 2,0012 m\""
           },
           {
-            "jenis": "Gambar",
-            "isi": "Empat ikon penerapan: sambungan rel, kabel listrik kendur, botol minuman, roda pedati"
+            "jenis": "Bagian kanan atas",
+            "isi": "Subjudul \"Bimetal\" + aset bimetal"
+          },
+          {
+            "jenis": "Bagian kanan bawah",
+            "isi": "Subjudul \"Penerapan\". Empat ilustrasi berlabel: sambungan rel bercelah, kabel listrik kendur di tiang, botol minuman tidak penuh, roda pedati dengan bingkai besi"
           }
         ],
         "image_used": {
-          "description": "Diagram batang memuai, bimetal melengkung, dan ikon penerapan pemuaian.",
+          "description": "Batang memuai, bimetal melengkung, dan empat penerapan pemuaian.",
           "purpose": "Siswa dapat menghitung pemuaian panjang dan menjelaskan penerapannya."
         },
         "visual_design": {
-          "layout": "Rumus dan contoh di kiri atas; diagram batang dan bimetal di kanan atas; baris ikon penerapan di bawah.",
-          "style": "Diagram teknis dengan warna logam berbeda. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning)."
+          "layout": "Panel dibagi 2 × 2 dengan garis pemisah.",
+          "style": "Diagram dari aset, ilustrasi penerapan 3D-flat. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Jawab pertanyaan pemanasan di slide 3 tentang celah rel kereta.",
-        "prompt": "Buat slide 19 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Pemuaian dan Penerapannya\nPoin utama yang ditulis di slide:\n- Benda memuai saat dipanaskan dan menyusut saat didinginkan\n- Pemuaian panjang: ΔL = L₀ × α × ΔT; L = L₀ + ΔL\n- Contoh: besi 2 m, α = 0,000012/°C, ΔT = 50 °C → ΔL = 0,0012 m → L = 2,0012 m\n- Penerapan: celah rel, kabel kendur, bimetal, pemasangan bingkai roda; botol tidak diisi penuh; anomali air pada 4 °C\nElemen yang perlu ditambahkan:\n- [Kotak rumus] ΔL = L₀ · α · ΔT dengan keterangan simbol\n- [SVG] Batang logam sebelum dan sesudah dipanaskan dengan selisih panjang ΔL diberi tanda\n- [SVG] Bimetal tembaga-besi lurus lalu melengkung ke arah besi saat dipanaskan\n- [Gambar] Empat ikon penerapan: sambungan rel, kabel listrik kendur, botol minuman, roda pedati\nVisual utama: Diagram batang memuai, bimetal melengkung, dan ikon penerapan pemuaian. Tujuannya: Siswa dapat menghitung pemuaian panjang dan menjelaskan penerapannya.\nTata letak: Rumus dan contoh di kiri atas; diagram batang dan bimetal di kanan atas; baris ikon penerapan di bawah.\nRancangan visual: Diagram teknis dengan warna logam berbeda. Warna penanda bab Suhu dan Kalor (gradasi merah-kuning). Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          },
+          {
+            "file": "aset-ppt/pemuaian-batang.png",
+            "penempatan": "bagian kiri atas"
+          },
+          {
+            "file": "aset-ppt/bimetal.png",
+            "penempatan": "bagian kanan atas"
+          }
+        ],
+        "prompt": "Buat slide 19 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Pemuaian dan Penerapannya\nPoin utama yang ditulis di slide:\n- Benda memuai saat dipanaskan dan menyusut saat didinginkan\n- Pemuaian panjang: ΔL = L₀ · α · ΔT dan L = L₀ + ΔL\n- Contoh: L₀ = 2 m, α = 0,000012 /°C, 30 → 80 °C → ΔL = 0,0012 m → L = 2,0012 m\n- Bimetal melengkung ke arah logam yang koefisien muainya lebih kecil\n- Penerapan: celah rel, kabel dipasang kendur, botol tidak diisi penuh, memasang bingkai roda\nElemen yang perlu ditambahkan:\n- [Label bab] BAB 3 · SUHU, KALOR, DAN PEMUAIAN\n- [Bagian kiri atas] Subjudul \"Pemuaian Panjang\" + aset batang memuai + kotak rumus kuning \"ΔL = L₀ · α · ΔT\"\n- [Bagian kiri bawah] Subjudul \"Contoh\". Data lengkap: L₀ = 2 m, α = 0,000012 /°C, ΔT = 80 − 30 = 50 °C; langkah ΔL = 2 × 0,000012 × 50 = 0,0012 m → kotak hijau \"L = 2,0012 m\"\n- [Bagian kanan atas] Subjudul \"Bimetal\" + aset bimetal\n- [Bagian kanan bawah] Subjudul \"Penerapan\". Empat ilustrasi berlabel: sambungan rel bercelah, kabel listrik kendur di tiang, botol minuman tidak penuh, roda pedati dengan bingkai besi\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\n- aset-ppt/pemuaian-batang.png: bagian kiri atas\n- aset-ppt/bimetal.png: bagian kanan atas\nVisual utama: Batang memuai, bimetal melengkung, dan empat penerapan pemuaian. Tujuannya: Siswa dapat menghitung pemuaian panjang dan menjelaskan penerapannya.\nTata letak: Panel dibagi 2 × 2 dengan garis pemisah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Diagram dari aset, ilustrasi penerapan 3D-flat. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 20,
         "title": "Ringkasan Rumus Fisika AAS",
         "type": "summary_table",
         "main_points": [
-          "Konversi kecepatan: km/jam : 3,6 = m/s",
-          "Massa jenis: ρ = m / V",
-          "Konversi suhu: C : R : (F − 32) = 5 : 4 : 9; K = C + 273",
-          "Kalor: Q = m·c·ΔT dan Q = m·L",
-          "Pemuaian: ΔL = L₀·α·ΔT"
+          "Jangka sorong: SU + n × 0,01 cm · Mikrometer: SU + SP × 0,01 mm",
+          "Massa jenis: ρ = m : V (kg/m³)",
+          "Suhu: C : R : (F − 32) = 5 : 4 : 9 · K = C + 273",
+          "Kalor: Q = m·c·ΔT dan Q = m·L (joule)",
+          "Pemuaian: ΔL = L₀·α·ΔT (meter)"
         ],
         "elements": [
           {
             "jenis": "Tabel",
-            "isi": "Tabel 3 kolom (Materi | Rumus | Satuan) berisi 6 baris: jangka sorong, mikrometer, massa jenis, konversi suhu, kalor, pemuaian"
+            "isi": "Tabel 3 kolom (Materi | Rumus | Satuan) berisi 6 baris: jangka sorong, mikrometer, massa jenis, konversi suhu, kalor, pemuaian; kolom Materi diberi ikon kecil berwarna bab"
           },
           {
-            "jenis": "Ikon",
-            "isi": "Ikon bab di setiap baris"
+            "jenis": "Strip bawah",
+            "isi": "Kotak kuning dengan ikon penggaris: \"Selalu samakan satuan sebelum menghitung\""
           },
           {
-            "jenis": "Teks",
-            "isi": "Catatan kaki: \"Selalu samakan satuan sebelum menghitung\""
+            "jenis": "Ilustrasi",
+            "isi": "Tokoh siswa memotret slide dengan ponsel di pojok kanan bawah"
           }
         ],
         "image_used": {
-          "description": "Tabel ringkasan rumus yang rapi dan mudah difoto siswa.",
+          "description": "Tabel ringkasan rumus berikon.",
           "purpose": "Menjadi lembar contekan belajar sebelum kuis."
         },
         "visual_design": {
-          "layout": "Tabel penuh di tengah slide dengan judul di atas.",
-          "style": "Tabel bersih, baris berselang warna, rumus dicetak tebal."
+          "layout": "Tabel memenuhi panel; strip dan tokoh siswa di bawah.",
+          "style": "Kepala tabel navy, baris berselang biru sangat muda. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Sarankan siswa memotret slide ini sebagai bahan mengulang.",
-        "prompt": "Buat slide 20 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Ringkasan Rumus Fisika AAS\nPoin utama yang ditulis di slide:\n- Konversi kecepatan: km/jam : 3,6 = m/s\n- Massa jenis: ρ = m / V\n- Konversi suhu: C : R : (F − 32) = 5 : 4 : 9; K = C + 273\n- Kalor: Q = m·c·ΔT dan Q = m·L\n- Pemuaian: ΔL = L₀·α·ΔT\nElemen yang perlu ditambahkan:\n- [Tabel] Tabel 3 kolom (Materi | Rumus | Satuan) berisi 6 baris: jangka sorong, mikrometer, massa jenis, konversi suhu, kalor, pemuaian\n- [Ikon] Ikon bab di setiap baris\n- [Teks] Catatan kaki: \"Selalu samakan satuan sebelum menghitung\"\nVisual utama: Tabel ringkasan rumus yang rapi dan mudah difoto siswa. Tujuannya: Menjadi lembar contekan belajar sebelum kuis.\nTata letak: Tabel penuh di tengah slide dengan judul di atas.\nRancangan visual: Tabel bersih, baris berselang warna, rumus dicetak tebal. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 20 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Ringkasan Rumus Fisika AAS\nPoin utama yang ditulis di slide:\n- Jangka sorong: SU + n × 0,01 cm · Mikrometer: SU + SP × 0,01 mm\n- Massa jenis: ρ = m : V (kg/m³)\n- Suhu: C : R : (F − 32) = 5 : 4 : 9 · K = C + 273\n- Kalor: Q = m·c·ΔT dan Q = m·L (joule)\n- Pemuaian: ΔL = L₀·α·ΔT (meter)\nElemen yang perlu ditambahkan:\n- [Tabel] Tabel 3 kolom (Materi | Rumus | Satuan) berisi 6 baris: jangka sorong, mikrometer, massa jenis, konversi suhu, kalor, pemuaian; kolom Materi diberi ikon kecil berwarna bab\n- [Strip bawah] Kotak kuning dengan ikon penggaris: \"Selalu samakan satuan sebelum menghitung\"\n- [Ilustrasi] Tokoh siswa memotret slide dengan ponsel di pojok kanan bawah\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Tabel ringkasan rumus berikon. Tujuannya: Menjadi lembar contekan belajar sebelum kuis.\nTata letak: Tabel memenuhi panel; strip dan tokoh siswa di bawah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Kepala tabel navy, baris berselang biru sangat muda. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 21,
@@ -791,144 +1032,167 @@
         "type": "misconception",
         "main_points": [
           "Menganggap berat dan volume sebagai besaran pokok",
-          "Lupa menyamakan satuan (gram dengan kilogram, cm dengan m) sebelum menghitung",
-          "Tertukar menyublim (padat→gas) dan mengkristal (gas→padat)",
-          "Menganggap perubahan bentuk sebagai perubahan kimia",
-          "Tertukar arah lengkung bimetal: melengkung ke logam yang α-nya lebih kecil"
+          "Lupa menyamakan satuan (g dengan kg, cm dengan m)",
+          "Tertukar menyublim (padat → gas) dan mengkristal (gas → padat)",
+          "Menulis prinsip evaporasi \"beda titik didih\" (itu distilasi)",
+          "Tertukar arah lengkung bimetal"
         ],
         "elements": [
           {
-            "jenis": "Ikon",
-            "isi": "Ikon tanda silang merah di setiap kesalahan dan centang hijau di koreksinya"
+            "jenis": "Bagian kiri",
+            "isi": "Subjudul \"KELIRU\" dengan ikon silang merah besar; lima kotak merah muda berisi kesalahan"
           },
           {
-            "jenis": "Teks",
-            "isi": "Format dua kolom: \"Keliru\" vs \"Benar\" untuk setiap poin"
+            "jenis": "Bagian kanan",
+            "isi": "Subjudul \"BENAR\" dengan ikon centang hijau besar; lima kotak hijau muda berisi koreksi yang sejajar: berat & volume besaran turunan · samakan satuan dulu · menyublim padat→gas, mengkristal gas→padat · evaporasi: pelarut diuapkan · bimetal melengkung ke logam α kecil"
           },
           {
-            "jenis": "Gambar",
-            "isi": "Ilustrasi siswa menepuk dahi (ups!) di pojok kanan"
+            "jenis": "Ilustrasi",
+            "isi": "Tokoh siswa menepuk dahi di antara kedua kolom"
           }
         ],
         "image_used": {
-          "description": "Daftar kesalahan dan koreksinya dalam format dua kolom bertanda silang dan centang.",
+          "description": "Dua kolom keliru-benar dengan ikon silang dan centang.",
           "purpose": "Mencegah siswa terjebak pengecoh soal."
         },
         "visual_design": {
-          "layout": "Tabel dua kolom memenuhi slide; ilustrasi kecil di pojok kanan atas.",
-          "style": "Warna merah lembut untuk kolom keliru dan hijau lembut untuk kolom benar."
+          "layout": "Panel dibagi dua kolom; tokoh siswa di garis tengah bawah.",
+          "style": "Merah muda #FDE2E2 untuk keliru, hijau muda #DFF3E8 untuk benar. Template slide isi (latar-isi.png)."
         },
         "speaker_notes": "Ceritakan bahwa banyak pengecoh soal AAS dibuat dari kesalahan-kesalahan ini.",
-        "prompt": "Buat slide 21 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kesalahan yang Sering Terjadi\nPoin utama yang ditulis di slide:\n- Menganggap berat dan volume sebagai besaran pokok\n- Lupa menyamakan satuan (gram dengan kilogram, cm dengan m) sebelum menghitung\n- Tertukar menyublim (padat→gas) dan mengkristal (gas→padat)\n- Menganggap perubahan bentuk sebagai perubahan kimia\n- Tertukar arah lengkung bimetal: melengkung ke logam yang α-nya lebih kecil\nElemen yang perlu ditambahkan:\n- [Ikon] Ikon tanda silang merah di setiap kesalahan dan centang hijau di koreksinya\n- [Teks] Format dua kolom: \"Keliru\" vs \"Benar\" untuk setiap poin\n- [Gambar] Ilustrasi siswa menepuk dahi (ups!) di pojok kanan\nVisual utama: Daftar kesalahan dan koreksinya dalam format dua kolom bertanda silang dan centang. Tujuannya: Mencegah siswa terjebak pengecoh soal.\nTata letak: Tabel dua kolom memenuhi slide; ilustrasi kecil di pojok kanan atas.\nRancangan visual: Warna merah lembut untuk kolom keliru dan hijau lembut untuk kolom benar. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 21 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Kesalahan yang Sering Terjadi\nPoin utama yang ditulis di slide:\n- Menganggap berat dan volume sebagai besaran pokok\n- Lupa menyamakan satuan (g dengan kg, cm dengan m)\n- Tertukar menyublim (padat → gas) dan mengkristal (gas → padat)\n- Menulis prinsip evaporasi \"beda titik didih\" (itu distilasi)\n- Tertukar arah lengkung bimetal\nElemen yang perlu ditambahkan:\n- [Bagian kiri] Subjudul \"KELIRU\" dengan ikon silang merah besar; lima kotak merah muda berisi kesalahan\n- [Bagian kanan] Subjudul \"BENAR\" dengan ikon centang hijau besar; lima kotak hijau muda berisi koreksi yang sejajar: berat & volume besaran turunan · samakan satuan dulu · menyublim padat→gas, mengkristal gas→padat · evaporasi: pelarut diuapkan · bimetal melengkung ke logam α kecil\n- [Ilustrasi] Tokoh siswa menepuk dahi di antara kedua kolom\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Dua kolom keliru-benar dengan ikon silang dan centang. Tujuannya: Mencegah siswa terjebak pengecoh soal.\nTata letak: Panel dibagi dua kolom; tokoh siswa di garis tengah bawah.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Merah muda #FDE2E2 untuk keliru, hijau muda #DFF3E8 untuk benar. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 22,
         "title": "Latihan Terbimbing",
         "type": "practice",
         "main_points": [
-          "Soal 1: Jangka sorong menunjukkan skala utama 2,5 cm dan nonius ke-3 berimpit. Hasilnya?",
-          "Soal 2: Benda 300 g dimasukkan ke gelas ukur 200 mL dan air naik menjadi 300 mL. Benda tenggelam atau terapung?",
-          "Soal 3: Berapa kalor untuk menaikkan suhu 0,5 kg air sebesar 20 °C? (c = 4.200 J/kg°C)",
-          "Kunci: 2,53 cm; ρ = 3 g/cm³ → tenggelam; 42.000 J"
+          "Soal 1: Jangka sorong menunjukkan skala utama 3,4 cm dan nonius ke-6 berimpit. Berapa hasilnya?",
+          "Soal 2: Benda bermassa 120 g bervolume 50 cm³. Berapa massa jenisnya?",
+          "Soal 3: Ubah 30 °C ke Fahrenheit dan Kelvin",
+          "Kunci: 3,46 cm · 2,4 g/cm³ · 86 °F dan 303 K"
         ],
         "elements": [
           {
-            "jenis": "Teks",
-            "isi": "Tiga kartu soal bernomor berbentuk kartu kuis"
+            "jenis": "Tiga bagian",
+            "isi": "Tiga kartu soal bernomor besar oranye, masing-masing dengan ikon (jangka sorong, balok, termometer), teks soal, lalu baris \"Diketahui · Ditanya · Jawab\" dengan garis isian"
           },
           {
-            "jenis": "Elemen interaktif",
-            "isi": "Kunci jawaban muncul dengan animasi setelah diklik (tersembunyi di awal)"
+            "jenis": "Kunci jawaban",
+            "isi": "Kunci TIDAK terlihat saat slide dibuka: taruh di kotak hijau yang muncul dengan animasi saat diklik, atau tulis di catatan pembicara"
           },
           {
             "jenis": "Ikon",
-            "isi": "Ikon pensil dan timer 2 menit di setiap kartu"
+            "isi": "Ikon timer \"2 menit\" di pojok setiap kartu"
           }
         ],
         "image_used": {
-          "description": "Tiga kartu soal bergaya kartu kuis dengan kunci jawaban tersembunyi.",
+          "description": "Tiga kartu soal bergaya lembar kerja dengan kunci tersembunyi.",
           "purpose": "Mengecek pemahaman sebelum kuis."
         },
         "visual_design": {
-          "layout": "Tiga kartu soal berjajar horizontal; area kunci jawaban di bawah setiap kartu.",
-          "style": "Kartu putih berbingkai biru dengan nomor besar oranye."
+          "layout": "Panel dibagi tiga kolom sama lebar.",
+          "style": "Kartu putih berbingkai navy, nomor oranye besar. Template slide isi (latar-isi.png)."
         },
-        "speaker_notes": "Beri waktu 2 menit per soal, lalu bahas bersama sebelum membuka kunci.",
-        "prompt": "Buat slide 22 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Latihan Terbimbing\nPoin utama yang ditulis di slide:\n- Soal 1: Jangka sorong menunjukkan skala utama 2,5 cm dan nonius ke-3 berimpit. Hasilnya?\n- Soal 2: Benda 300 g dimasukkan ke gelas ukur 200 mL dan air naik menjadi 300 mL. Benda tenggelam atau terapung?\n- Soal 3: Berapa kalor untuk menaikkan suhu 0,5 kg air sebesar 20 °C? (c = 4.200 J/kg°C)\n- Kunci: 2,53 cm; ρ = 3 g/cm³ → tenggelam; 42.000 J\nElemen yang perlu ditambahkan:\n- [Teks] Tiga kartu soal bernomor berbentuk kartu kuis\n- [Elemen interaktif] Kunci jawaban muncul dengan animasi setelah diklik (tersembunyi di awal)\n- [Ikon] Ikon pensil dan timer 2 menit di setiap kartu\nVisual utama: Tiga kartu soal bergaya kartu kuis dengan kunci jawaban tersembunyi. Tujuannya: Mengecek pemahaman sebelum kuis.\nTata letak: Tiga kartu soal berjajar horizontal; area kunci jawaban di bawah setiap kartu.\nRancangan visual: Kartu putih berbingkai biru dengan nomor besar oranye. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "Beri waktu 2 menit per soal, bahas bersama, baru tampilkan kuncinya.",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 22 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Latihan Terbimbing\nPoin utama yang ditulis di slide:\n- Soal 1: Jangka sorong menunjukkan skala utama 3,4 cm dan nonius ke-6 berimpit. Berapa hasilnya?\n- Soal 2: Benda bermassa 120 g bervolume 50 cm³. Berapa massa jenisnya?\n- Soal 3: Ubah 30 °C ke Fahrenheit dan Kelvin\n- Kunci: 3,46 cm · 2,4 g/cm³ · 86 °F dan 303 K\nElemen yang perlu ditambahkan:\n- [Tiga bagian] Tiga kartu soal bernomor besar oranye, masing-masing dengan ikon (jangka sorong, balok, termometer), teks soal, lalu baris \"Diketahui · Ditanya · Jawab\" dengan garis isian\n- [Kunci jawaban] Kunci TIDAK terlihat saat slide dibuka: taruh di kotak hijau yang muncul dengan animasi saat diklik, atau tulis di catatan pembicara\n- [Ikon] Ikon timer \"2 menit\" di pojok setiap kartu\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Tiga kartu soal bergaya lembar kerja dengan kunci tersembunyi. Tujuannya: Mengecek pemahaman sebelum kuis.\nTata letak: Panel dibagi tiga kolom sama lebar.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Kartu putih berbingkai navy, nomor oranye besar. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 23,
         "title": "Strategi Mengerjakan AAS Fisika",
         "type": "summary",
         "main_points": [
-          "Baca soal sampai habis dan garis bawahi data serta satuan yang diketahui",
-          "Tuliskan rumus dulu, lalu masukkan angka beserta satuannya",
-          "Untuk soal konsep, cari kata kunci: \"tanpa zat perantara\" = radiasi, \"zat baru\" = perubahan kimia",
-          "Kerjakan yang mudah dulu dan periksa kembali hitunganmu",
-          "Langkah berikutnya: kerjakan Kuis Latihan AAS Fisika Paket 1–3"
+          "1 Baca teliti · 2 Tulis yang diketahui · 3 Pilih rumus · 4 Hitung & cek · 5 Tulis satuan",
+          "Cari kata kunci: \"tanpa zat perantara\" = radiasi, \"zat baru\" = perubahan kimia",
+          "Kerjakan yang mudah dulu, tandai yang sulit",
+          "Lanjutkan dengan Kuis Latihan AAS Fisika Paket 1–3"
         ],
         "elements": [
           {
-            "jenis": "Ikon",
-            "isi": "Lima ikon langkah: kaca pembesar, kotak rumus, kunci, centang, kalkulator"
+            "jenis": "Bagian atas",
+            "isi": "Subjudul \"5 Langkah\". Jalur zig-zag lima lingkaran bernomor dengan ikon (kaca pembesar, catatan, kotak rumus, kalkulator, penggaris) dihubungkan garis putus-putus oranye berpanah; tokoh siswa berjalan di jalur"
           },
           {
-            "jenis": "Diagram",
-            "isi": "Alur lima langkah berupa jalur zig-zag dengan nomor dalam lingkaran"
+            "jenis": "Bagian bawah kiri",
+            "isi": "Subjudul \"Kata Kunci Soal\". Dua kartu kecil berikon: matahari → radiasi, gelas berbuih → perubahan kimia"
           },
           {
-            "jenis": "Teks",
-            "isi": "Tombol/label ajakan: \"Ayo kerjakan kuisnya!\""
+            "jenis": "Bagian bawah kanan",
+            "isi": "Tombol oranye besar \"Ayo kerjakan kuisnya!\" dengan ikon pensil dan bintang"
           }
         ],
         "image_used": {
-          "description": "Jalur langkah strategi bergaya peta perjalanan.",
-          "purpose": "Membekali siswa dengan strategi mengerjakan soal."
+          "description": "Jalur lima langkah bergaya peta perjalanan.",
+          "purpose": "Membekali siswa strategi mengerjakan soal."
         },
         "visual_design": {
-          "layout": "Diagram alur lima langkah melintang di tengah; label ajakan di bawah.",
-          "style": "Ikon bulat biru dan garis putus-putus oranye."
+          "layout": "Panel dibagi dua baris; baris bawah dua kolom.",
+          "style": "Ikon bulat navy, garis putus-putus oranye. Template slide isi (latar-isi.png)."
         },
-        "speaker_notes": "Tekankan manajemen waktu: AAS IPA berlangsung 90 menit, jadi jangan terlalu lama terpaku pada satu soal.",
-        "prompt": "Buat slide 23 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Strategi Mengerjakan AAS Fisika\nPoin utama yang ditulis di slide:\n- Baca soal sampai habis dan garis bawahi data serta satuan yang diketahui\n- Tuliskan rumus dulu, lalu masukkan angka beserta satuannya\n- Untuk soal konsep, cari kata kunci: \"tanpa zat perantara\" = radiasi, \"zat baru\" = perubahan kimia\n- Kerjakan yang mudah dulu dan periksa kembali hitunganmu\n- Langkah berikutnya: kerjakan Kuis Latihan AAS Fisika Paket 1–3\nElemen yang perlu ditambahkan:\n- [Ikon] Lima ikon langkah: kaca pembesar, kotak rumus, kunci, centang, kalkulator\n- [Diagram] Alur lima langkah berupa jalur zig-zag dengan nomor dalam lingkaran\n- [Teks] Tombol/label ajakan: \"Ayo kerjakan kuisnya!\"\nVisual utama: Jalur langkah strategi bergaya peta perjalanan. Tujuannya: Membekali siswa dengan strategi mengerjakan soal.\nTata letak: Diagram alur lima langkah melintang di tengah; label ajakan di bawah.\nRancangan visual: Ikon bulat biru dan garis putus-putus oranye. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "speaker_notes": "AAS IPA berlangsung 90 menit; jangan terlalu lama terpaku pada satu soal.",
+        "assets": [
+          {
+            "file": "aset-ppt/latar-isi.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 23 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Strategi Mengerjakan AAS Fisika\nPoin utama yang ditulis di slide:\n- 1 Baca teliti · 2 Tulis yang diketahui · 3 Pilih rumus · 4 Hitung & cek · 5 Tulis satuan\n- Cari kata kunci: \"tanpa zat perantara\" = radiasi, \"zat baru\" = perubahan kimia\n- Kerjakan yang mudah dulu, tandai yang sulit\n- Lanjutkan dengan Kuis Latihan AAS Fisika Paket 1–3\nElemen yang perlu ditambahkan:\n- [Bagian atas] Subjudul \"5 Langkah\". Jalur zig-zag lima lingkaran bernomor dengan ikon (kaca pembesar, catatan, kotak rumus, kalkulator, penggaris) dihubungkan garis putus-putus oranye berpanah; tokoh siswa berjalan di jalur\n- [Bagian bawah kiri] Subjudul \"Kata Kunci Soal\". Dua kartu kecil berikon: matahari → radiasi, gelas berbuih → perubahan kimia\n- [Bagian bawah kanan] Tombol oranye besar \"Ayo kerjakan kuisnya!\" dengan ikon pensil dan bintang\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-isi.png: latar penuh slide\nVisual utama: Jalur lima langkah bergaya peta perjalanan. Tujuannya: Membekali siswa strategi mengerjakan soal.\nTata letak: Panel dibagi dua baris; baris bawah dua kolom.\nTemplate: Pakai aset aset-ppt/latar-isi.png sebagai latar (bingkai membulat bergaris navy, pita judul biru muda #D3E6EE di atas, panel putih di dalam). Judul slide ditulis di tengah pita judul dalam huruf KAPITAL Montserrat ExtraBold #1E4D6B, didahului label bab kecil (mis. BAB 1). Panel putih dibagi menjadi 2–4 BAGIAN dengan garis pemisah tipis navy (seperti poster infografis). Setiap bagian punya subjudul Montserrat Bold #1E4D6B yang diberi garis bawah pendek, ilustrasi berwarna, dan label teks singkat yang dicetak tebal.\nRancangan visual: Ikon bulat navy, garis putus-putus oranye. Template slide isi (latar-isi.png). Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       },
       {
         "slide_number": 24,
         "title": "Terima Kasih",
         "type": "closing",
         "main_points": [
-          "Terima kasih sudah belajar bersama!",
-          "Selamat mengerjakan AAS IPA, Jumat 11 Desember 2026",
-          "Sampai jumpa di kuis Latihan AAS Fisika"
+          "TERIMA KASIH!",
+          "Selamat belajar dan semoga sukses AAS",
+          "AAS IPA · Jumat, 11 Desember 2026 · Nalarin"
         ],
         "elements": [
           {
             "jenis": "Teks",
-            "isi": "Tulisan besar \"Terima Kasih!\" di tengah"
+            "isi": "\"TERIMA KASIH!\" sangat besar di tengah, Montserrat ExtraBold #1E4D6B"
           },
           {
             "jenis": "Teks",
-            "isi": "Subteks ucapan semangat dan jadwal AAS IPA"
+            "isi": "Garis pendek hijau, lalu \"Selamat belajar dan semoga sukses AAS\" (hijau) dan \"AAS IPA · Jumat, 11 Desember 2026 · Nalarin\" (navy, kecil)"
           },
           {
-            "jenis": "Gambar",
-            "isi": "Ilustrasi siswa bersorak di samping meja laboratorium dengan konfeti"
+            "jenis": "Garland",
+            "isi": "Untaian berbentuk U di bawah teks dari ikon fisika kecil berwarna (termometer, atom, jangka sorong, tetes air, nyala api, kepingan es) diselingi daun hijau"
           },
           {
-            "jenis": "Logo",
-            "isi": "Logo Nalarin di bawah tengah"
+            "jenis": "Ilustrasi pojok",
+            "isi": "Piring bundar kecil berisi model atom di kiri bawah; mikrometer kecil tergeletak di kanan bawah"
           }
         ],
         "image_used": {
-          "description": "Ilustrasi siswa bersemangat dengan konfeti dan peralatan laboratorium.",
+          "description": "Penutup bergaya sama dengan sampul: latar cincin, teks tengah, garland ikon fisika.",
           "purpose": "Menutup presentasi dengan suasana positif."
         },
         "visual_design": {
-          "layout": "Teks terima kasih di tengah; ilustrasi di bawah atau samping; logo di bawah.",
-          "style": "Latar gradasi biru ke oranye lembut, huruf putih tebal."
+          "layout": "Teks di tengah; garland melengkung di bawah teks; ornamen kecil di pojok.",
+          "style": "Elegan dan ceria, konsisten dengan sampul."
         },
         "speaker_notes": "Tutup sesi, ucapkan semangat, dan arahkan siswa membuka kuis.",
-        "prompt": "Buat slide 24 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Terima Kasih\nPoin utama yang ditulis di slide:\n- Terima kasih sudah belajar bersama!\n- Selamat mengerjakan AAS IPA, Jumat 11 Desember 2026\n- Sampai jumpa di kuis Latihan AAS Fisika\nElemen yang perlu ditambahkan:\n- [Teks] Tulisan besar \"Terima Kasih!\" di tengah\n- [Teks] Subteks ucapan semangat dan jadwal AAS IPA\n- [Gambar] Ilustrasi siswa bersorak di samping meja laboratorium dengan konfeti\n- [Logo] Logo Nalarin di bawah tengah\nVisual utama: Ilustrasi siswa bersemangat dengan konfeti dan peralatan laboratorium. Tujuannya: Menutup presentasi dengan suasana positif.\nTata letak: Teks terima kasih di tengah; ilustrasi di bawah atau samping; logo di bawah.\nRancangan visual: Latar gradasi biru ke oranye lembut, huruf putih tebal. Warna latar #F8FAFC, teks #1E293B, warna utama #1D4ED8, sekunder #F97316, aksen #EAB308. Font judul Poppins, font isi Inter. Rasio 16:9, maksimal 5 poin teks, teks cukup besar untuk dibaca dari belakang kelas."
+        "assets": [
+          {
+            "file": "aset-ppt/latar-penutup.png",
+            "penempatan": "latar penuh slide"
+          }
+        ],
+        "prompt": "Buat slide 24 dari 24 untuk presentasi \"Persiapan AAS Ganjil IPA Fisika Kelas VII\" (Siswa SMP Kelas VII, bahasa Indonesia).\nJudul slide: Terima Kasih\nPoin utama yang ditulis di slide:\n- TERIMA KASIH!\n- Selamat belajar dan semoga sukses AAS\n- AAS IPA · Jumat, 11 Desember 2026 · Nalarin\nElemen yang perlu ditambahkan:\n- [Teks] \"TERIMA KASIH!\" sangat besar di tengah, Montserrat ExtraBold #1E4D6B\n- [Teks] Garis pendek hijau, lalu \"Selamat belajar dan semoga sukses AAS\" (hijau) dan \"AAS IPA · Jumat, 11 Desember 2026 · Nalarin\" (navy, kecil)\n- [Garland] Untaian berbentuk U di bawah teks dari ikon fisika kecil berwarna (termometer, atom, jangka sorong, tetes air, nyala api, kepingan es) diselingi daun hijau\n- [Ilustrasi pojok] Piring bundar kecil berisi model atom di kiri bawah; mikrometer kecil tergeletak di kanan bawah\nAset gambar siap pakai (sudah akurat; unggah dan pakai apa adanya, JANGAN digambar ulang atau diubah angkanya):\n- aset-ppt/latar-penutup.png: latar penuh slide\nVisual utama: Penutup bergaya sama dengan sampul: latar cincin, teks tengah, garland ikon fisika. Tujuannya: Menutup presentasi dengan suasana positif.\nTata letak: Teks di tengah; garland melengkung di bawah teks; ornamen kecil di pojok.\nTemplate: Pakai aset aset-ppt/latar-penutup.png sebagai latar. Di tengah: teks sangat besar TERIMA KASIH! warna #1E4D6B, garis pendek hijau, lalu dua baris kecil hijau dan navy. Di bawah teks: untaian (garland) melengkung berbentuk U dari ikon-ikon fisika kecil (termometer, atom, jangka sorong, tetes air, nyala api, kepingan es) dengan daun hijau di antaranya.\nRancangan visual: Elegan dan ceria, konsisten dengan sampul. Warna latar #EEF6F4, teks #1E293B, warna utama #1E4D6B, sekunder #E8772E, aksen #3E9B6E. Font judul Montserrat ExtraBold, font isi Open Sans. Rasio 16:9, teks cukup besar untuk dibaca dari belakang kelas.\nAturan wajib: (1) Setiap bagian slide wajib berisi minimal satu ilustrasi atau ikon berwarna; tidak boleh ada kartu atau kotak yang kosong atau berisi teks saja. (2) Ilustrasi bergaya 3D-flat atau clip-art edukatif yang cerah dan konsisten; tokoh siswa digambar sebagai siswa SMP Indonesia berseragam putih-biru. (3) Teks singkat: label tebal 2–6 kata, kalimat maksimal 15 kata; tidak ada paragraf panjang. (4) Tidak boleh ada teks, label, atau garis yang saling menimpa; garis penghubung berhenti di tepi kotak, tidak menembus teks. (5) Semua panah wajib memiliki mata panah yang jelas. (6) Aset dari folder aset-ppt dipakai apa adanya karena angka dan skalanya sudah benar; jangan menggambar ulang diagram ilmiah. (7) Isi ilmiah harus sama persis dengan poin utama slide ini; jangan menambah atau mengubah rumus, angka, dan contoh. (8) Jangan menampilkan label halaman atau nama slide di dalam desain."
       }
     ]
   }
