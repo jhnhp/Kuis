@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T14:46:20",
+  "generated": "2026-12-09T16:32:21",
   "kuis": [
     {
       "title": "Bahasa Indonesia Kelas VII - Cerita Fiksi",
@@ -624,6 +624,114 @@
         "Tabel Periodik Unsur"
       ],
       "path": "Kelas7/IPA/Tabel Periodik Unsur/soal_paket_3.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Ekonomi",
+      "topic": "Kegiatan Ekonomi, Kelangkaan, dan Kebutuhan",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Ekonomi: produksi (barang, nilai guna, faktor, dan jenis produksi), distribusi (fungsi, pelaku, dan jenis), konsumsi dan pelaku ekonomi (pasar input dan output), serta kelangkaan dan kebutuhan. Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Ekonomi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Ekonomi/soal.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Ekonomi (Paket 2)",
+      "topic": "Kegiatan Ekonomi, Kelangkaan, dan Kebutuhan",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Ekonomi: produksi (barang, nilai guna, faktor, dan jenis produksi), distribusi (fungsi, pelaku, dan jenis), konsumsi dan pelaku ekonomi (pasar input dan output), serta kelangkaan dan kebutuhan. Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Ekonomi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Ekonomi/soal_paket_2.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Ekonomi (Paket 3)",
+      "topic": "Kegiatan Ekonomi, Kelangkaan, dan Kebutuhan",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Ekonomi: produksi (barang, nilai guna, faktor, dan jenis produksi), distribusi (fungsi, pelaku, dan jenis), konsumsi dan pelaku ekonomi (pasar input dan output), serta kelangkaan dan kebutuhan. Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Ekonomi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Ekonomi/soal_paket_3.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Geografi",
+      "topic": "Keragaman Geografis Indonesia, Konektivitas Antarruang, dan Peta",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Geografi: letak dan keragaman geografis Indonesia, konektivitas antarruang (syarat dan bentuknya), serta peta (pengertian, syarat, jenis, fungsi, komponen, dan skala). Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Geografi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Geografi/soal.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Geografi (Paket 2)",
+      "topic": "Keragaman Geografis Indonesia, Konektivitas Antarruang, dan Peta",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Geografi: letak dan keragaman geografis Indonesia, konektivitas antarruang (syarat dan bentuknya), serta peta (pengertian, syarat, jenis, fungsi, komponen, dan skala). Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Geografi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Geografi/soal_paket_2.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Geografi (Paket 3)",
+      "topic": "Keragaman Geografis Indonesia, Konektivitas Antarruang, dan Peta",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Geografi: letak dan keragaman geografis Indonesia, konektivitas antarruang (syarat dan bentuknya), serta peta (pengertian, syarat, jenis, fungsi, komponen, dan skala). Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Geografi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Geografi/soal_paket_3.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Sosiologi",
+      "topic": "Sosialisasi dan Interaksi Sosial",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Sosiologi: pengertian, jenis, tahap, tipe, pola, dan agen sosialisasi; syarat, faktor, serta bentuk asosiatif dan disosiatif interaksi sosial. Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Sosiologi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Sosiologi/soal.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Sosiologi (Paket 2)",
+      "topic": "Sosialisasi dan Interaksi Sosial",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Sosiologi: pengertian, jenis, tahap, tipe, pola, dan agen sosialisasi; syarat, faktor, serta bentuk asosiatif dan disosiatif interaksi sosial. Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Sosiologi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Sosiologi/soal_paket_2.json"
+    },
+    {
+      "title": "IPS Kelas VII - Latihan ASAS Sosiologi (Paket 3)",
+      "topic": "Sosialisasi dan Interaksi Sosial",
+      "summary": "20 soal pilihan ganda materi ASAS Ganjil IPS Kelas VII bidang Sosiologi: pengertian, jenis, tahap, tipe, pola, dan agen sosialisasi; syarat, faktor, serta bentuk asosiatif dan disosiatif interaksi sosial. Tingkat kesulitan: 6 mudah, 10 sedang, 4 sulit.",
+      "questions": 20,
+      "kelas": "Kelas 7",
+      "mapel": "IPS",
+      "topik": [
+        "Latihan ASAS Sosiologi"
+      ],
+      "path": "Kelas7/IPS/Latihan ASAS Sosiologi/soal_paket_3.json"
     },
     {
       "title": "Matematika Kelas VII - Bilangan Bulat",
