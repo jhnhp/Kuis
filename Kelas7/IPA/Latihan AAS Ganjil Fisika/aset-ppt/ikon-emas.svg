@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="432pt" viewBox="0 0 432 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T15:53:59.438550</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7+dfsg1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 432 432 
+L 432 0 
+L 0 0 
+L 0 432 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 79.2 324 
+L 208.8 324 
+L 187.2 223.2 
+L 100.8 223.2 
+z
+" clip-path="url(#p72ebb808b6)" style="fill: #f4c430; stroke: #b8860b; stroke-width: 6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 223.2 324 
+L 352.8 324 
+L 331.2 223.2 
+L 244.8 223.2 
+z
+" clip-path="url(#p72ebb808b6)" style="fill: #f4c430; stroke: #b8860b; stroke-width: 6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 151.2 216 
+L 280.8 216 
+L 259.2 115.2 
+L 172.8 115.2 
+z
+" clip-path="url(#p72ebb808b6)" style="fill: #f4c430; stroke: #b8860b; stroke-width: 6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <!-- Au -->
+    <g style="fill: #b8860b" transform="translate(171.426563 74.15625) scale(0.6 -0.6)">
+     <defs>
+      <path id="DejaVuSans-Bold-41" d="M 3419 850 
+L 1538 850 
+L 1241 0 
+L 31 0 
+L 1759 4666 
+L 3194 4666 
+L 4922 0 
+L 3713 0 
+L 3419 850 
+z
+M 1838 1716 
+L 3116 1716 
+L 2478 3572 
+L 1838 1716 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-Bold-75" d="M 500 1363 
+L 500 3500 
+L 1625 3500 
+L 1625 3150 
+Q 1625 2866 1622 2436 
+Q 1619 2006 1619 1863 
+Q 1619 1441 1641 1255 
+Q 1663 1069 1716 984 
+Q 1784 875 1895 815 
+Q 2006 756 2150 756 
+Q 2500 756 2700 1025 
+Q 2900 1294 2900 1772 
+L 2900 3500 
+L 4019 3500 
+L 4019 0 
+L 2900 0 
+L 2900 506 
+Q 2647 200 2364 54 
+Q 2081 -91 1741 -91 
+Q 1134 -91 817 281 
+Q 500 653 500 1363 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-Bold-41"/>
+     <use xlink:href="#DejaVuSans-Bold-75" transform="translate(77.392578 0)"/>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 108 237.6 
+L 136.8 237.6 
+L 122.4 295.2 
+z
+" clip-path="url(#p72ebb808b6)" style="fill: #ffe89a"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 252 237.6 
+L 280.8 237.6 
+L 266.4 295.2 
+z
+" clip-path="url(#p72ebb808b6)" style="fill: #ffe89a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 180 129.6 
+L 208.8 129.6 
+L 194.4 187.2 
+z
+" clip-path="url(#p72ebb808b6)" style="fill: #ffe89a"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p72ebb808b6">
+   <rect x="0" y="0" width="432" height="432"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -475,8 +475,494 @@ def tangga_satuan():
     simpan(fig, "tangga-satuan-panjang")
 
 
+# ---------- ikon kecil (kotak 600x600) ----------
+GELAS = dict(fc="#EAF4FB", ec=NAVY, lw=4)
+
+
+def ikon_kanvas():
+    fig, ax = kanvas(600, 600)
+    ax.set_aspect("equal")
+    return fig, ax
+
+
+def gelas_kimia(ax, x, y, w, h, isi=None, tinggi=.45):
+    ax.add_patch(Rectangle((x, y), w, h, **GELAS, zorder=3))
+    if isi:
+        ax.add_patch(Rectangle((x + 4, y + 4), w - 8, h * tinggi, fc=isi, ec="none", zorder=4))
+    ax.plot([x, x + w], [y + h, y + h], color=NAVY, lw=6, zorder=5)
+
+
+def ikon_filtrasi():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Polygon([(170, 470), (430, 470), (320, 300), (280, 300)], fc="#EAF4FB", ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Polygon([(190, 460), (410, 460), (300, 320)], fc="white", ec="#B9A27A", lw=3, zorder=4))
+    ax.add_patch(Polygon([(215, 445), (385, 445), (345, 395), (255, 395)], fc="#8B6B3E", ec="none", zorder=5))
+    for i in range(14):
+        ax.add_patch(Circle((235 + (i * 37) % 140, 410 + (i * 13) % 30), 7, fc="#5A4426", ec="none", zorder=6))
+    ax.add_patch(Rectangle((285, 200), 30, 100, fc="#EAF4FB", ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Circle((300, 180), 9, fc="#7CC3EA", ec="none", zorder=4))
+    gelas_kimia(ax, 190, 40, 220, 150, "#9ED3F0", .5)
+    simpan(fig, "ikon-filtrasi")
+
+
+def ikon_evaporasi():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Circle((470, 480), 55, fc="#F7C548", ec="none"))
+    for k in range(8):
+        a = k * math.pi / 4
+        ax.plot([470 + 70 * math.cos(a), 470 + 95 * math.cos(a)], [480 + 70 * math.sin(a), 480 + 95 * math.sin(a)], color="#F7C548", lw=6)
+    mangkuk = Wedge((300, 250), 170, 180, 360, fc="#EAF4FB", ec=NAVY, lw=4, zorder=3)
+    ax.add_patch(mangkuk)
+    air = Rectangle((120, 60), 360, 160, fc="#9ED3F0", ec="none", zorder=4)
+    ax.add_patch(air); air.set_clip_path(mangkuk)
+    for i in range(12):
+        k = Rectangle((200 + (i * 53) % 200, 110 + (i * 23) % 60), 18, 18, fc="white", ec="#94A3B8", lw=1.5, zorder=5)
+        ax.add_patch(k); k.set_clip_path(mangkuk)
+    ax.text(300, 30, "garam tertinggal", ha="center", fontsize=16, color=NAVY)
+    for x0 in (230, 300, 370):
+        t = np.linspace(0, 1, 50)
+        ax.plot(x0 + 18 * np.sin(t * 4 * math.pi), 270 + 160 * t, color="#7CC3EA", lw=5, alpha=.9)
+        ax.add_patch(FancyArrowPatch((x0, 420), (x0, 455), arrowstyle="-|>", mutation_scale=28, color="#7CC3EA", lw=5))
+    simpan(fig, "ikon-evaporasi")
+
+
+def ikon_distilasi():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Circle((140, 260), 85, fc="#EAF4FB", ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Wedge((140, 260), 80, 200, 340, fc="#E8A87C", ec="none", zorder=4))
+    ax.add_patch(Rectangle((125, 340), 30, 70, fc="#EAF4FB", ec=NAVY, lw=4, zorder=3))
+    api(ax, 140, 110, 60)
+    ax.add_patch(Polygon([(150, 395), (470, 250), (478, 268), (158, 413)], fc="#D6EEF8", ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Polygon([(200, 385), (440, 276), (444, 284), (204, 393)], fc="#7CC3EA", ec="none", zorder=4))
+    ax.text(330, 380, "air\npendingin", fontsize=15, color=BIRU, ha="center")
+    gelas_kimia(ax, 420, 60, 130, 150, "#C9E7F7", .4)
+    ax.add_patch(Circle((468, 235), 8, fc="#7CC3EA", ec="none", zorder=4))
+    simpan(fig, "ikon-distilasi")
+
+
+def ikon_kromatografi():
+    fig, ax = ikon_kanvas()
+    gelas_kimia(ax, 150, 40, 300, 480, "#DCEFF9", .12)
+    ax.add_patch(Rectangle((240, 70), 120, 470, fc="white", ec="#94A3B8", lw=3, zorder=6))
+    ax.plot([240, 360], [130, 130], color=ABU, lw=2, ls="--", zorder=7)
+    for (y, w, c) in [(470, 22, "#2F80C9"), (390, 26, "#8E44AD"), (300, 30, "#E84393"), (210, 26, "#F1C40F"), (140, 16, "#1E293B")]:
+        ax.add_patch(Ellipse((300, y), 2 * w + 10, w + 6, fc=c, ec="none", alpha=.85, zorder=7))
+    ax.add_patch(FancyArrowPatch((395, 160), (395, 480), arrowstyle="-|>", mutation_scale=30, color=ORANYE, lw=5, zorder=8))
+    simpan(fig, "ikon-kromatografi")
+
+
+def ikon_sublimasi():
+    fig, ax = ikon_kanvas()
+    api(ax, 300, 20, 70)
+    ax.add_patch(Wedge((300, 300), 150, 180, 360, fc="#EAF4FB", ec=NAVY, lw=4, zorder=3))
+    for i in range(7):
+        ax.add_patch(Circle((215 + i * 28, 205 + (i % 2) * 16), 18, fc="white", ec="#94A3B8", lw=2, zorder=5))
+    ax.add_patch(Polygon([(160, 300), (440, 300), (325, 500), (275, 500)], fc="#F1F7FB", ec=NAVY, lw=4, alpha=.9, zorder=6))
+    ax.add_patch(Rectangle((282, 500), 36, 70, fc="#F1F7FB", ec=NAVY, lw=4, zorder=6))
+    for (x, y) in [(240, 360), (355, 370), (300, 450), (300, 330), (330, 410)]:
+        ax.add_patch(RegularPolygon((x, y), 6, radius=16, fc="white", ec="#5DADE2", lw=3, zorder=7))
+    for x0 in (250, 300, 350):
+        ax.add_patch(FancyArrowPatch((x0, 240), (x0, 290), arrowstyle="-|>", mutation_scale=20, color=ORANYE, lw=4, zorder=8))
+    simpan(fig, "ikon-sublimasi")
+
+
+def ikon_magnet():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Wedge((300, 430), 150, 0, 180, width=80, fc=MERAH, ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Rectangle((150, 330), 80, 100, fc=MERAH, ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Rectangle((370, 330), 80, 100, fc=BIRU, ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Rectangle((150, 290), 80, 40, fc="#E5E7EB", ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Rectangle((370, 290), 80, 40, fc="#E5E7EB", ec=NAVY, lw=4, zorder=3))
+    ax.text(190, 380, "U", ha="center", va="center", fontsize=30, color="white")
+    ax.text(410, 380, "S", ha="center", va="center", fontsize=30, color="white")
+    rng = np.random.default_rng(3)
+    for x in (190, 410):
+        for _ in range(18):
+            ax.plot([x + rng.uniform(-35, 35)], [rng.uniform(245, 288)], marker="s", ms=6, color="#374151")
+    ax.add_patch(Ellipse((300, 110), 440, 120, fc="#E3C58F", ec="none"))
+    for _ in range(90):
+        ax.plot([rng.uniform(110, 490)], [rng.uniform(70, 150)], marker="o", ms=4, color="#B38B4D")
+    for _ in range(14):
+        ax.plot([rng.uniform(150, 450)], [rng.uniform(90, 140)], marker="s", ms=5, color="#374151")
+    for x in (190, 410):
+        ax.add_patch(FancyArrowPatch((x, 165), (x, 235), arrowstyle="-|>", mutation_scale=26, color=ORANYE, lw=4))
+    simpan(fig, "ikon-magnet")
+
+
+def ghs(ax, cx, cy, r):
+    ax.add_patch(Polygon([(cx, cy + r), (cx + r, cy), (cx, cy - r), (cx - r, cy)], fc="white", ec="#D62828", lw=14, joinstyle="miter", zorder=3))
+
+
+def ikon_ghs_api():
+    fig, ax = ikon_kanvas(); ghs(ax, 300, 300, 250)
+    ax.add_patch(Polygon([(230, 230), (370, 230), (395, 320), (360, 400), (330, 360), (305, 450), (260, 360), (240, 390), (205, 310)], fc="black", zorder=4))
+    ax.add_patch(Polygon([(270, 240), (330, 240), (345, 300), (315, 340), (300, 310), (280, 340), (258, 300)], fc="white", zorder=5))
+    ax.add_patch(Rectangle((200, 195), 200, 25, fc="black", zorder=4))
+    simpan(fig, "ghs-mudah-terbakar")
+
+
+def ikon_ghs_racun():
+    fig, ax = ikon_kanvas(); ghs(ax, 300, 300, 250)
+    ax.add_patch(Ellipse((300, 350), 150, 140, fc="black", zorder=4))
+    ax.add_patch(Rectangle((255, 270), 90, 40, fc="black", zorder=4))
+    for x in (270, 330):
+        ax.add_patch(Circle((x, 355), 22, fc="white", zorder=5))
+    ax.add_patch(Polygon([(300, 330), (288, 305), (312, 305)], fc="white", zorder=5))
+    for a in (35, -35):
+        t = math.radians(a)
+        dx, dy = 120 * math.cos(t), 120 * math.sin(t)
+        ax.plot([300 - dx, 300 + dx], [205 - dy, 205 + dy], color="black", lw=18, solid_capstyle="round", zorder=4)
+    simpan(fig, "ghs-beracun")
+
+
+def ikon_ghs_korosif():
+    fig, ax = ikon_kanvas(); ghs(ax, 300, 300, 250)
+    for x, ang in ((235, 30), (365, -30)):
+        tr = matplotlib.transforms.Affine2D().rotate_deg_around(x, 420, ang) + ax.transData
+        ax.add_patch(Rectangle((x - 18, 400), 36, 95, fc="black", zorder=4, transform=tr))
+        for k in range(3):
+            ax.add_patch(Ellipse((x + (1 if ang < 0 else -1) * 20, 370 - k * 28), 10, 16, fc="black", zorder=4))
+    ax.add_patch(Rectangle((170, 260), 110, 40, fc="black", zorder=4))
+    for cx in (195, 225, 255):
+        ax.add_patch(Circle((cx, 300), 11, fc="white", zorder=5))
+    ax.add_patch(Rectangle((320, 260), 110, 40, fc="black", zorder=4))
+    ax.add_patch(Polygon([(340, 300), (355, 280), (372, 300), (388, 278), (405, 300)], fc="white", zorder=5))
+    ax.add_patch(Rectangle((170, 185), 260, 40, fc="black", zorder=4))
+    simpan(fig, "ghs-korosif")
+
+
+def ikon_ghs_ledak():
+    fig, ax = ikon_kanvas(); ghs(ax, 300, 300, 250)
+    ax.add_patch(Circle((265, 250), 55, fc="black", zorder=4))
+    ax.plot([300, 330], [292, 330], color="black", lw=10, zorder=4)
+    rng = np.random.default_rng(7)
+    for k in range(9):
+        a = math.radians(-30 + k * 25)
+        r = 150 + rng.uniform(-10, 30)
+        cx, cy = 290 + r * math.cos(a) * .9, 260 + r * math.sin(a) * .9
+        pts = [(cx + rng.uniform(-16, 16), cy + rng.uniform(-16, 16)) for _ in range(4)]
+        ax.add_patch(Polygon(pts, fc="black", zorder=4))
+        ax.plot([290 + 70 * math.cos(a), 290 + (r - 30) * math.cos(a) * .9], [260 + 70 * math.sin(a), 260 + (r - 30) * math.sin(a) * .9],
+                color="black", lw=5, zorder=4)
+    simpan(fig, "ghs-mudah-meledak")
+
+
+def ikon_termos():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(FancyBboxPatch((200, 60), 200, 400, boxstyle="round,pad=0,rounding_size=40", fc="#CBD5E1", ec=NAVY, lw=4))
+    ax.add_patch(FancyBboxPatch((225, 85), 150, 350, boxstyle="round,pad=0,rounding_size=30", fc="white", ec="#94A3B8", lw=3, ls="--"))
+    ax.add_patch(FancyBboxPatch((245, 105), 110, 310, boxstyle="round,pad=0,rounding_size=22", fc="#E5E7EB", ec="#9CA3AF", lw=6))
+    ax.add_patch(Rectangle((252, 112), 96, 240, fc="#E8772E", alpha=.55, ec="none"))
+    ax.add_patch(FancyBboxPatch((240, 460), 120, 60, boxstyle="round,pad=0,rounding_size=12", fc=NAVY, ec=NAVY))
+    simpan(fig, "ikon-termos")
+
+
+
+def gabung_ghs():
+    from PIL import Image, ImageDraw, ImageFont
+    import matplotlib.font_manager as fm
+    font = ImageFont.truetype(fm.findfont(fm.FontProperties(family="DejaVu Sans", weight="bold")), 64)
+    item = [("ghs-mudah-terbakar", "Mudah terbakar"), ("ghs-beracun", "Beracun"),
+            ("ghs-korosif", "Korosif"), ("ghs-mudah-meledak", "Mudah meledak")]
+    W, H = 1400, 1500
+    kanv = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(kanv)
+    for i, (f, t) in enumerate(item):
+        im = Image.open(OUT + f + ".png").convert("RGBA").resize((620, 620))
+        x, y = (i % 2) * 700 + 40, (i // 2) * 750
+        kanv.alpha_composite(im, (x, y))
+        tw = d.textlength(t, font=font)
+        d.text((x + 310 - tw / 2, y + 615), t, font=font, fill=(192, 57, 43, 255))
+    kanv.save(OUT + "ghs-simbol-bahaya.png")
+    print("   ghs-simbol-bahaya")
+
+
+
+def percobaan_tanaman():
+    fig, ax = kanvas(1200, 620)
+    for i, (n, tinggi) in enumerate([(1, 90), (3, 170), (6, 230)]):
+        cx = 220 + i * 380
+        ax.add_patch(Polygon([(cx - 90, 560), (cx + 90, 560), (cx + 70, 520), (cx - 70, 520)], fc="#94A3B8", ec=NAVY, lw=3))
+        ax.plot([cx, cx], [560, 600], color=NAVY, lw=3)
+        for k in range(n):
+            a = math.radians(-90 + (k - (n - 1) / 2) * 14)
+            ax.plot([cx + 40 * math.cos(a), cx + 160 * math.cos(a)], [510 + 40 * math.sin(a), 510 + 160 * math.sin(a)], color="#F7C548", lw=5, alpha=.9)
+        ax.add_patch(Polygon([(cx - 70, 80), (cx + 70, 80), (cx + 55, 0), (cx - 55, 0)], fc="#B5651D", ec="#7A3E10", lw=3))
+        ax.add_patch(Rectangle((cx - 75, 70), 150, 18, fc="#7A3E10", ec="none"))
+        ax.plot([cx, cx], [88, 88 + tinggi], color="#2E8B57", lw=7)
+        for j in range(1, 4):
+            y = 88 + tinggi * j / 4
+            ax.add_patch(Ellipse((cx - 28, y), 50, 22, angle=25, fc="#3E9B6E", ec="none"))
+            ax.add_patch(Ellipse((cx + 28, y + 8), 50, 22, angle=-25, fc="#3E9B6E", ec="none"))
+    simpan(fig, "percobaan-tanaman")
+
+
+
+def ikon_konduksi():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(FancyBboxPatch((140, 40), 260, 300, boxstyle="round,pad=0,rounding_size=30", fc="#F6E3C8", ec=NAVY, lw=4, zorder=3))
+    ax.add_patch(Rectangle((146, 46), 248, 220, fc="#C67C3A", ec="none", alpha=.85, zorder=4))
+    ax.add_patch(Arc((400, 200), 90, 120, theta1=-90, theta2=90, color=NAVY, lw=8, zorder=3))
+    tr = matplotlib.transforms.Affine2D().rotate_deg_around(300, 200, -25) + ax.transData
+    ax.add_patch(Rectangle((290, 120), 22, 430, fc="#B0BEC5", ec=NAVY, lw=3, zorder=5, transform=tr))
+    for k, c in enumerate(["#C0392B", "#E8772E", "#F7C548"]):
+        ax.add_patch(FancyArrowPatch((340 + k * 45, 330 + k * 90), (360 + k * 45, 375 + k * 90), arrowstyle="-|>", mutation_scale=30, color=c, lw=6, zorder=6))
+    for x0 in (190, 250):
+        t = np.linspace(0, 1, 40)
+        ax.plot(x0 + 12 * np.sin(t * 4 * math.pi), 350 + 90 * t, color="#94A3B8", lw=4)
+    simpan(fig, "ikon-konduksi")
+
+
+def ikon_konveksi():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Rectangle((110, 130), 380, 300, fc="#D6EEF8", ec=NAVY, lw=5, zorder=3))
+    ax.plot([80, 520], [430, 430], color=NAVY, lw=8, zorder=4)
+    for cx in (210, 390):
+        d = 1 if cx < 300 else -1
+        ax.add_patch(FancyArrowPatch((cx + d * 60, 170), (cx + d * 60, 370), arrowstyle="-|>", mutation_scale=30, color=MERAH, lw=6, zorder=5))
+        ax.add_patch(FancyArrowPatch((cx + d * 40, 390), (cx - d * 50, 390), arrowstyle="-|>", mutation_scale=30, color=ORANYE, lw=6, connectionstyle=f"arc3,rad={.4*d}", zorder=5))
+        ax.add_patch(FancyArrowPatch((cx - d * 60, 370), (cx - d * 60, 170), arrowstyle="-|>", mutation_scale=30, color=BIRU, lw=6, zorder=5))
+    for x in (200, 300, 400):
+        api(ax, x, 20, 50)
+    simpan(fig, "ikon-konveksi")
+
+
+def ikon_radiasi():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Circle((140, 440), 90, fc="#F7C548", ec="#E8772E", lw=4))
+    for k in range(10):
+        a = k * math.pi / 5
+        ax.plot([140 + 105 * math.cos(a), 140 + 130 * math.cos(a)], [440 + 105 * math.sin(a), 440 + 130 * math.sin(a)], color="#F7C548", lw=7)
+    for off in (-50, 0, 50):
+        t = np.linspace(0, 1, 120)
+        x = 240 + 220 * t; y = 360 - 200 * t + off
+        nx, ny = 200 / 297, 220 / 297
+        ax.plot(x + 14 * np.sin(t * 10 * math.pi) * nx, y + 14 * np.sin(t * 10 * math.pi) * ny, color=MERAH, lw=4)
+        ax.add_patch(FancyArrowPatch((x[-6], y[-6]), (x[-1] + 10, y[-1] - 10), arrowstyle="-|>", mutation_scale=28, color=MERAH, lw=4))
+    ax.add_patch(Circle((500, 110), 85, fc="#4A90D9", ec=NAVY, lw=4))
+    ax.add_patch(Ellipse((480, 130), 70, 45, fc="#3E9B6E", ec="none"))
+    ax.add_patch(Ellipse((525, 75), 50, 30, fc="#3E9B6E", ec="none"))
+    ax.text(330, 520, "tanpa zat perantara", ha="center", fontsize=17, color=NAVY)
+    simpan(fig, "ikon-radiasi")
+
+
+
+def ikon_mistar():
+    fig, ax = kanvas(1200, 300)
+    ax.add_patch(FancyBboxPatch((40, 60), 1120, 180, boxstyle="round,pad=0,rounding_size=14", fc="#F7DC6F", ec=NAVY, lw=4))
+    for i in range(0, 101):
+        x = 80 + i * 10.4
+        L = 70 if i % 10 == 0 else (45 if i % 5 == 0 else 28)
+        ax.plot([x, x], [240, 240 - L], color=NAVY, lw=2.5 if i % 10 == 0 else 1.5)
+        if i % 10 == 0:
+            ax.text(x, 130, str(i // 10), ha="center", fontsize=22, color=NAVY)
+    ax.text(1120, 90, "cm", ha="right", fontsize=20, color=ABU)
+    simpan(fig, "ikon-mistar")
+
+
+def ikon_neraca():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Rectangle((60, 60), 480, 60, fc="#94A3B8", ec=NAVY, lw=4))
+    ax.add_patch(Rectangle((90, 120), 40, 120, fc="#CBD5E1", ec=NAVY, lw=3))
+    ax.add_patch(Ellipse((110, 260), 180, 30, fc="#E5E7EB", ec=NAVY, lw=4))
+    ax.add_patch(Rectangle((80, 268), 60, 50, fc=ORANYE, ec=NAVY, lw=3))
+    for k, y in enumerate((150, 230, 310)):
+        ax.add_patch(Rectangle((180, y), 340, 22, fc="#E5E7EB", ec=NAVY, lw=3))
+        ax.add_patch(Rectangle((230 + k * 90, y + 22), 22, 34, fc=MERAH, ec=NAVY, lw=2))
+    ax.add_patch(Rectangle((500, 120), 30, 240, fc="#CBD5E1", ec=NAVY, lw=3))
+    ax.plot([520, 560], [250, 250], color=MERAH, lw=4)
+    simpan(fig, "ikon-neraca")
+
+
+def ikon_stopwatch():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Rectangle((270, 470), 60, 50, fc=NAVY))
+    ax.add_patch(Rectangle((240, 515), 120, 30, fc=NAVY))
+    ax.add_patch(Circle((300, 270), 200, fc="white", ec=NAVY, lw=14))
+    for k in range(12):
+        a = math.radians(90 - k * 30)
+        ax.plot([300 + 160 * math.cos(a), 300 + 185 * math.cos(a)], [270 + 160 * math.sin(a), 270 + 185 * math.sin(a)], color=NAVY, lw=6)
+    ax.add_patch(Wedge((300, 270), 150, 30, 90, fc="#F5B7B1", ec="none"))
+    ax.plot([300, 300 + 150 * math.cos(math.radians(30))], [270, 270 + 150 * math.sin(math.radians(30))], color=MERAH, lw=8)
+    ax.add_patch(Circle((300, 270), 16, fc=NAVY))
+    simpan(fig, "ikon-stopwatch")
+
+
+def ikon_termometer():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(FancyBboxPatch((265, 120), 70, 430, boxstyle="round,pad=0,rounding_size=35", fc="white", ec=NAVY, lw=6))
+    ax.add_patch(Circle((300, 100), 70, fc=MERAH, ec=NAVY, lw=6))
+    ax.add_patch(Rectangle((285, 110), 30, 270, fc=MERAH))
+    for k in range(8):
+        y = 180 + k * 45
+        ax.plot([340, 370 if k % 2 else 390], [y, y], color=NAVY, lw=5)
+    simpan(fig, "ikon-termometer")
+
+
+def ikon_gelas_ukur():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Rectangle((200, 50), 200, 30, fc=NAVY))
+    ax.add_patch(Rectangle((230, 80), 140, 470, fc="#EAF4FB", ec=NAVY, lw=6))
+    ax.add_patch(Rectangle((236, 86), 128, 300, fc="#9ED3F0", ec="none"))
+    ax.add_patch(Polygon([(260, 110), (340, 120), (330, 190), (270, 200)], fc="#7F8C8D", ec=NAVY, lw=3))
+    for k in range(9):
+        y = 130 + k * 45
+        ax.plot([230, 270 if k % 2 else 290], [y, y], color=NAVY, lw=4)
+    ax.add_patch(Polygon([(370, 550), (410, 560), (370, 530)], fc="#EAF4FB", ec=NAVY, lw=4))
+    simpan(fig, "ikon-gelas-ukur")
+
+
+
+def ikon_rel():
+    fig, ax = kanvas(1200, 500)
+    for x in range(60, 1160, 110):
+        ax.add_patch(Rectangle((x, 60), 60, 380, fc="#A0522D", ec="#6B3A1E", lw=3))
+    for y in (150, 330):
+        ax.add_patch(Rectangle((20, y), 560, 40, fc="#9CA3AF", ec=NAVY, lw=4))
+        ax.add_patch(Rectangle((620, y), 560, 40, fc="#9CA3AF", ec=NAVY, lw=4))
+    ax.add_patch(Circle((600, 260), 150, fill=False, ec=ORANYE, lw=8))
+    ax.text(600, 455, "celah", ha="center", fontsize=34, color=ORANYE)
+    simpan(fig, "ikon-rel")
+
+
+def ikon_kapal():
+    fig, ax = kanvas(1000, 600)
+    ax.add_patch(Polygon([(120, 300), (880, 300), (780, 140), (220, 140)], fc=MERAH, ec=NAVY, lw=5, zorder=3))
+    ax.add_patch(Rectangle((300, 300), 360, 110, fc="white", ec=NAVY, lw=5, zorder=3))
+    for x in (340, 430, 520, 610):
+        ax.add_patch(Circle((x, 355), 18, fc="#9ED3F0", ec=NAVY, lw=3, zorder=4))
+    ax.add_patch(Rectangle((560, 410), 60, 100, fc=NAVY, zorder=3))
+    ax.add_patch(Rectangle((0, 0), 1000, 210, fc="#9ED3F0", alpha=.8, ec="none", zorder=5))
+    t = np.linspace(0, 1000, 200)
+    ax.plot(t, 210 + 12 * np.sin(t / 40), color=BIRU, lw=5, zorder=6)
+    simpan(fig, "ikon-kapal")
+
+
+
+def ikon_emas():
+    fig, ax = ikon_kanvas()
+    for (x, y) in ((110, 150), (310, 150), (210, 300)):
+        ax.add_patch(Polygon([(x, y), (x + 180, y), (x + 150, y + 140), (x + 30, y + 140)],
+                             fc="#F4C430", ec="#B8860B", lw=6, zorder=3))
+        ax.add_patch(Polygon([(x + 40, y + 120), (x + 80, y + 120), (x + 60, y + 40)], fc="#FFE89A", ec="none", zorder=4))
+    ax.text(300, 520, "Au", ha="center", va="center", fontsize=60, color="#B8860B")
+    simpan(fig, "ikon-emas")
+
+
+def ikon_tetes_air():
+    fig, ax = ikon_kanvas()
+    t = np.linspace(0, 2 * np.pi, 300)
+    x = 300 + 170 * np.sin(t) * (1 - np.cos(t)) / 2 * 1.6
+    y = 260 + 230 * np.cos(t) * 0.9
+    ax.add_patch(Polygon(np.c_[x, y], fc="#9ED3F0", ec=BIRU, lw=7, zorder=3))
+    ax.text(300, 200, "H₂O", ha="center", va="center", fontsize=58, color=NAVY, zorder=4)
+    simpan(fig, "ikon-tetes-air")
+
+
+def gelas_minum(ax, isi, partikel=None):
+    ax.add_patch(Polygon([(160, 60), (440, 60), (480, 520), (120, 520)], fc="white", ec=NAVY, lw=7, zorder=2))
+    ax.add_patch(Polygon([(166, 66), (434, 66), (464, 380), (136, 380)], fc=isi, ec="none", zorder=3))
+    if partikel:
+        rng = np.random.default_rng(3)
+        for _ in range(26):
+            px, py = rng.uniform(190, 410), rng.uniform(80, 160)
+            ax.add_patch(Circle((px, py), rng.uniform(10, 20), fc=partikel, ec="none", zorder=4))
+        for _ in range(10):
+            px, py = rng.uniform(180, 430), rng.uniform(180, 350)
+            ax.add_patch(Circle((px, py), rng.uniform(6, 12), fc=partikel, ec="none", zorder=4))
+
+
+def ikon_sirup():
+    fig, ax = ikon_kanvas()
+    gelas_minum(ax, "#F28CA8")
+    simpan(fig, "ikon-sirup")
+
+
+def ikon_lumpur():
+    fig, ax = ikon_kanvas()
+    gelas_minum(ax, "#D9C7A3", partikel="#7A5230")
+    simpan(fig, "ikon-lumpur")
+
+
+def ikon_es_mencair():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Ellipse((300, 110), 460, 90, fc="#9ED3F0", ec=BIRU, lw=5, zorder=2))
+    ax.add_patch(FancyBboxPatch((180, 150), 240, 240, boxstyle="round,pad=0,rounding_size=40",
+                                fc="#DFF3FC", ec=BIRU, lw=7, zorder=3))
+    ax.plot([220, 280], [340, 340], color="white", lw=14, solid_capstyle="round", zorder=4)
+    for x, y in ((150, 230), (455, 260), (430, 170)):
+        ax.add_patch(Ellipse((x, y), 34, 54, fc="#9ED3F0", ec=BIRU, lw=4, zorder=4))
+    ax.text(300, 500, "es → air", ha="center", fontsize=48, color=NAVY)
+    simpan(fig, "ikon-es-mencair")
+
+
+def ikon_besi_berkarat():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Rectangle((60, 200), 480, 140, fc="#9CA3AF", ec=NAVY, lw=7, zorder=3))
+    rng = np.random.default_rng(5)
+    for _ in range(20):
+        x, y = rng.uniform(260, 520), rng.uniform(215, 325)
+        ax.add_patch(Ellipse((x, y), rng.uniform(30, 70), rng.uniform(20, 45), fc=rng.choice(["#A0522D", "#C2692E", "#8B4513"]), ec="none", zorder=4))
+    for x in (100, 180):
+        ax.add_patch(Circle((x, 270), 14, fc="#E5E7EB", ec=NAVY, lw=3, zorder=4))
+    ax.text(300, 480, "karat (zat baru)", ha="center", fontsize=40, color="#A0522D")
+    simpan(fig, "ikon-besi-berkarat")
+
+
+
+def ikon_lup():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(FancyBboxPatch((90, 120), 300, 380, boxstyle="round,pad=0,rounding_size=20", fc="white", ec=NAVY, lw=6, zorder=2))
+    for y in (430, 380, 330, 280):
+        ax.plot([130, 350], [y, y], color=ABU, lw=8, solid_capstyle="round", zorder=3)
+    ax.add_patch(Circle((360, 260), 110, fc="#DFF3FC", ec=NAVY, lw=12, alpha=.95, zorder=4))
+    ax.plot([440, 540], [180, 80], color=NAVY, lw=30, solid_capstyle="round", zorder=4)
+    simpan(fig, "ikon-lup")
+
+
+def ikon_catatan():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(FancyBboxPatch((120, 60), 360, 460, boxstyle="round,pad=0,rounding_size=24", fc="#FFF4D6", ec=NAVY, lw=6, zorder=2))
+    ax.add_patch(FancyBboxPatch((220, 490), 160, 60, boxstyle="round,pad=0,rounding_size=14", fc=ABU, ec=NAVY, lw=5, zorder=3))
+    for i, t in enumerate(("m = 2 kg", "c = 4.200", "ΔT = 50 °C")):
+        ax.text(160, 400 - i * 100, t, fontsize=30, color=TEKS, va="center", zorder=4)
+    simpan(fig, "ikon-catatan")
+
+
+def ikon_rumus():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(FancyBboxPatch((70, 150), 460, 300, boxstyle="round,pad=0,rounding_size=30", fc="#E8F0FE", ec=BIRU, lw=7, zorder=2))
+    ax.text(300, 300, "Q = mcΔT", ha="center", va="center", fontsize=52, color=NAVY, zorder=3)
+    simpan(fig, "ikon-rumus")
+
+
+def ikon_kalkulator():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(FancyBboxPatch((140, 50), 320, 500, boxstyle="round,pad=0,rounding_size=30", fc=NAVY, ec=NAVY, lw=4, zorder=2))
+    ax.add_patch(Rectangle((175, 410), 250, 100, fc="#C8F2D8", ec="none", zorder=3))
+    ax.text(410, 460, "420.000", ha="right", va="center", fontsize=26, color=TEKS, zorder=4)
+    for r in range(4):
+        for c in range(3):
+            warna = ORANYE if (r, c) == (0, 2) else "#E5E7EB"
+            ax.add_patch(FancyBboxPatch((180 + c * 85, 85 + r * 75), 65, 55, boxstyle="round,pad=0,rounding_size=10",
+                                        fc=warna, ec="none", zorder=3))
+    simpan(fig, "ikon-kalkulator")
+
+
+def ikon_satuan():
+    fig, ax = ikon_kanvas()
+    ax.add_patch(Polygon([(80, 300), (180, 420), (520, 420), (520, 180), (180, 180)], fc=HIJAU, ec=NAVY, lw=6, zorder=2))
+    ax.add_patch(Circle((180, 300), 24, fc="white", ec=NAVY, lw=4, zorder=3))
+    ax.text(360, 300, "kg/m³", ha="center", va="center", fontsize=50, color="white", zorder=3)
+    simpan(fig, "ikon-satuan")
+
+
 if __name__ == "__main__":
     for f in (latar_sampul, latar_penutup, latar_isi, jangka_sorong, jangka_sorong_utuh, mikrometer, mikrometer_utuh,
               partikel, segitiga_wujud, termometer, grafik_kalor, akuarium, tabung_lapisan, pemuaian_batang, bimetal,
-              angin, tangga_satuan):
+              angin, tangga_satuan, ikon_filtrasi, ikon_evaporasi, ikon_distilasi, ikon_kromatografi,
+              ikon_sublimasi, ikon_magnet, ikon_ghs_api, ikon_ghs_racun, ikon_ghs_korosif, ikon_ghs_ledak, ikon_termos, gabung_ghs, percobaan_tanaman,
+              ikon_konduksi, ikon_konveksi, ikon_radiasi,
+              ikon_mistar, ikon_neraca, ikon_stopwatch, ikon_termometer, ikon_gelas_ukur, ikon_rel, ikon_kapal, ikon_emas, ikon_tetes_air,
+              ikon_sirup, ikon_lumpur, ikon_es_mencair, ikon_besi_berkarat,
+              ikon_lup, ikon_catatan, ikon_rumus, ikon_kalkulator, ikon_satuan):
         f()
