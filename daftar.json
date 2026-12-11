@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:32:21",
+  "generated": "2026-12-11T12:22:23",
   "kuis": [
     {
       "title": "Bahasa Indonesia Kelas VII - Cerita Fiksi",
@@ -984,6 +984,42 @@
         "Latihan AAS Ganjil"
       ],
       "path": "Kelas7/Matematika/Latihan AAS Ganjil/soal_paket_3.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Latihan ASAS",
+      "topic": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+      "summary": "12 soal mudah, 20 sedang, 8 sulit. Soal 1–35 pilihan ganda, soal 36–40 esai.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "Latihan ASAS"
+      ],
+      "path": "Kelas7/Matematika/Latihan ASAS/soal.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Latihan ASAS (Paket 2)",
+      "topic": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+      "summary": "12 soal mudah, 20 sedang, 8 sulit. Soal 1–35 pilihan ganda, soal 36–40 esai.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "Latihan ASAS"
+      ],
+      "path": "Kelas7/Matematika/Latihan ASAS/soal_paket_2.json"
+    },
+    {
+      "title": "Matematika Kelas VII - Latihan ASAS (Paket 3)",
+      "topic": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+      "summary": "12 soal mudah, 20 sedang, 8 sulit. Soal 1–35 pilihan ganda, soal 36–40 esai.",
+      "questions": 40,
+      "kelas": "Kelas 7",
+      "mapel": "Matematika",
+      "topik": [
+        "Latihan ASAS"
+      ],
+      "path": "Kelas7/Matematika/Latihan ASAS/soal_paket_3.json"
     },
     {
       "title": "Pendidikan Pancasila Kelas VII - Patuh Terhadap Norma",

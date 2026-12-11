@@ -1,0 +1,602 @@
+{
+  "title": "Matematika Kelas VII - Latihan ASAS (Paket 2)",
+  "topic": "Bilangan Bulat, Bilangan Pecahan, Perbandingan, dan Bentuk Aljabar",
+  "subtitle": "Asesmen Sumatif Akhir Semester Ganjil 2026/2027 · 35 pilihan ganda + 5 esai",
+  "difficulty_summary": "12 soal mudah, 20 sedang, 8 sulit. Soal 1–35 pilihan ganda, soal 36–40 esai.",
+  "total_questions": 40,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Hasil dari (−8) × 5 + 27 adalah ....",
+      "options": {
+        "A": "13",
+        "B": "−13",
+        "C": "−67",
+        "D": "67"
+      },
+      "answer": "B",
+      "explanation": "Kalikan dulu: (−8) × 5 = −40. Lalu −40 + 27 = <b>−13</b>."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Urutan bilangan −1, 4, −7, 0, 2 dari yang terbesar adalah ....",
+      "options": {
+        "A": "−7, −1, 0, 2, 4",
+        "B": "4, 2, 0, −7, −1",
+        "C": "−1, −7, 0, 2, 4",
+        "D": "4, 2, 0, −1, −7"
+      },
+      "answer": "D",
+      "explanation": "Pada garis bilangan, makin ke kanan makin besar. Bilangan negatif yang angkanya lebih besar justru lebih kecil (−7 < −1). Urutan dari terbesar: <b>4, 2, 0, −1, −7</b>."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Faktor prima dari 90 adalah ....",
+      "options": {
+        "A": "2, 3, 5, dan 9",
+        "B": "2, 3, dan 5",
+        "C": "1, 2, 3, dan 5",
+        "D": "3 dan 5"
+      },
+      "answer": "B",
+      "explanation": "90 = 2 × 3² × 5. Faktor primanya adalah <b>2, 3, dan 5</b>. Angka 1 bukan bilangan prima dan 9 bukan bilangan prima."
+    },
+    {
+      "number": 4,
+      "image": "p2-04-termometer.png",
+      "difficulty": "Sedang",
+      "question": "Perhatikan gambar dua termometer yang menunjukkan suhu sebuah kota pada pagi dan siang hari.\nKenaikan suhu kota itu dari pagi ke siang adalah ....",
+      "options": {
+        "A": "13 °C",
+        "B": "23 °C",
+        "C": "−23 °C",
+        "D": "18 °C"
+      },
+      "answer": "B",
+      "explanation": "Pagi −5 °C, siang 18 °C. Kenaikan = 18 − (−5) = 18 + 5 = <b>23 °C</b>."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 120 − 15 × (−4) : (−6) adalah ....",
+      "options": {
+        "A": "130",
+        "B": "70",
+        "C": "110",
+        "D": "90"
+      },
+      "answer": "C",
+      "explanation": "Kerjakan × dan : dari kiri: 15 × (−4) = −60, lalu −60 : (−6) = 10.\n120 − 10 = <b>110</b>."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "FPB dari 48, 64, dan 80 adalah ....",
+      "options": {
+        "A": "8",
+        "B": "4",
+        "C": "16",
+        "D": "32"
+      },
+      "answer": "C",
+      "explanation": "48 = 2⁴ × 3, 64 = 2⁶, 80 = 2⁴ × 5. Faktor sekutu dengan pangkat terkecil adalah 2⁴ = <b>16</b>."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "KPK dari 2² × 3 × 5 dan 2 × 3² × 7 adalah ....",
+      "options": {
+        "A": "2² × 3² × 5 × 7",
+        "B": "2 × 3",
+        "C": "2² × 3²",
+        "D": "2 × 3 × 5 × 7"
+      },
+      "answer": "A",
+      "explanation": "KPK = semua faktor prima yang muncul, masing-masing dengan pangkat terbesar: 2², 3², 5, dan 7. Jadi KPK = <b>2² × 3² × 5 × 7</b> = 1.260. (2 × 3 adalah FPB-nya.)"
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Sebuah kapal selam berada pada kedalaman 85 m di bawah permukaan laut. Kapal itu naik 30 m, kemudian turun lagi 47 m. Posisi kapal selam sekarang adalah ....",
+      "options": {
+        "A": "102 m di bawah permukaan laut",
+        "B": "68 m di bawah permukaan laut",
+        "C": "8 m di bawah permukaan laut",
+        "D": "162 m di bawah permukaan laut"
+      },
+      "answer": "A",
+      "explanation": "Di bawah permukaan laut ditulis negatif: −85 + 30 − 47 = −102. Jadi kapal berada <b>102 m di bawah permukaan laut</b>."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "question": "FPB dari dua bilangan adalah 6 dan KPK-nya 72. Jika salah satu bilangan itu adalah 18, bilangan yang lain adalah ....",
+      "options": {
+        "A": "12",
+        "B": "36",
+        "C": "24",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Untuk dua bilangan berlaku a × b = FPB × KPK.\n18 × b = 6 × 72 = 432 → b = 432 : 18 = <b>24</b>.\nCek: FPB(18, 24) = 6 dan KPK(18, 24) = 72."
+    },
+    {
+      "number": 10,
+      "difficulty": "Mudah",
+      "question": "Hasil dari 5/6 − 3/8 adalah ....",
+      "options": {
+        "A": "1/12",
+        "B": "11/24",
+        "C": "2/14",
+        "D": "7/24"
+      },
+      "answer": "B",
+      "explanation": "Penyebut disamakan menjadi KPK(6, 8) = 24: 5/6 = 20/24 dan 3/8 = 9/24.\n20/24 − 9/24 = <b>11/24</b>."
+    },
+    {
+      "number": 11,
+      "difficulty": "Mudah",
+      "question": "Bentuk desimal dari 7/20 adalah ....",
+      "options": {
+        "A": "3,5",
+        "B": "0,35",
+        "C": "0,035",
+        "D": "0,7"
+      },
+      "answer": "B",
+      "explanation": "7/20 = (7 × 5)/(20 × 5) = 35/100 = <b>0,35</b>."
+    },
+    {
+      "number": 12,
+      "difficulty": "Mudah",
+      "question": "Bilangan 3,6 × 10⁵ jika ditulis dalam bentuk biasa adalah ....",
+      "options": {
+        "A": "360.000",
+        "B": "36.000",
+        "C": "3.600.000",
+        "D": "0,000036"
+      },
+      "answer": "A",
+      "explanation": "Pangkat 5 positif berarti koma digeser 5 tempat ke kanan: 3,6 → 360.000. Jadi <b>360.000</b>."
+    },
+    {
+      "number": 13,
+      "difficulty": "Sedang",
+      "question": "Hasil dari 2 1/4 + 1 5/6 − 1 1/3 adalah ....",
+      "options": {
+        "A": "2 1/4",
+        "B": "3 1/4",
+        "C": "1 3/4",
+        "D": "2 3/4"
+      },
+      "answer": "D",
+      "explanation": "Ubah ke pecahan biasa berpenyebut 12: 9/4 = 27/12, 11/6 = 22/12, 4/3 = 16/12.\n27/12 + 22/12 − 16/12 = 33/12 = 2 9/12 = <b>2 3/4</b>."
+    },
+    {
+      "number": 14,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (−3/4) × 2 2/3 adalah ....",
+      "options": {
+        "A": "−2",
+        "B": "2",
+        "C": "−1 1/2",
+        "D": "−2 1/4"
+      },
+      "answer": "A",
+      "explanation": "2 2/3 = 8/3. (−3/4) × 8/3 = −24/12 = <b>−2</b>. Negatif × positif hasilnya negatif."
+    },
+    {
+      "number": 15,
+      "image": "p2-15-garis-pecahan.png",
+      "difficulty": "Sedang",
+      "question": "Perhatikan garis bilangan pada gambar. Ruas 0 sampai 1 dibagi menjadi beberapa bagian sama panjang.\nNilai yang ditunjukkan titik P jika dinyatakan dalam persen adalah ....",
+      "options": {
+        "A": "58%",
+        "B": "5,8%",
+        "C": "62,5%",
+        "D": "60%"
+      },
+      "answer": "C",
+      "explanation": "Ruas 0–1 dibagi 8 bagian dan P berada di bagian ke-5, jadi P = 5/8.\n5/8 × 100% = 500/8 % = <b>62,5%</b>."
+    },
+    {
+      "number": 16,
+      "difficulty": "Sedang",
+      "question": "Kak Rina menabung Rp1.500.000,00 di bank dengan suku bunga tunggal 8% per tahun. Jumlah tabungan Kak Rina setelah 9 bulan adalah ....",
+      "options": {
+        "A": "Rp1.620.000,00",
+        "B": "Rp1.590.000,00",
+        "C": "Rp1.608.000,00",
+        "D": "Rp1.520.000,00"
+      },
+      "answer": "B",
+      "explanation": "Bunga 9 bulan = 9/12 × 8% × Rp1.500.000,00 = 6% × Rp1.500.000,00 = Rp90.000,00.\nTabungan = Rp1.500.000,00 + Rp90.000,00 = <b>Rp1.590.000,00</b>."
+    },
+    {
+      "number": 17,
+      "difficulty": "Sedang",
+      "question": "Seorang pedagang membeli 50 buku tulis dengan harga Rp150.000,00. Buku itu kemudian dijual dengan harga Rp2.700,00 per buah dan habis terjual. Keadaan pedagang tersebut adalah ....",
+      "options": {
+        "A": "untung 10%",
+        "B": "rugi 10%",
+        "C": "rugi 15%",
+        "D": "untung 11%"
+      },
+      "answer": "B",
+      "explanation": "Harga jual = 50 × Rp2.700,00 = Rp135.000,00, lebih kecil dari harga beli, jadi rugi.\nRugi = Rp15.000,00. Persentase = 15.000/150.000 × 100% = <b>rugi 10%</b>."
+    },
+    {
+      "number": 18,
+      "difficulty": "Sulit",
+      "question": "Sebuah tandon air terisi 3/4 bagian. Setelah dipakai sebanyak 45 liter, air yang tersisa tinggal 3/10 bagian tandon. Kapasitas tandon itu adalah ....",
+      "options": {
+        "A": "100 liter",
+        "B": "60 liter",
+        "C": "150 liter",
+        "D": "90 liter"
+      },
+      "answer": "A",
+      "explanation": "Bagian yang terpakai = 3/4 − 3/10 = 15/20 − 6/20 = 9/20.\n9/20 × kapasitas = 45 → kapasitas = 45 × 20/9 = <b>100 liter</b>."
+    },
+    {
+      "number": 19,
+      "difficulty": "Mudah",
+      "question": "Perbandingan 2,5 kg dengan 750 g dalam bentuk paling sederhana adalah ....",
+      "options": {
+        "A": "3 : 10",
+        "B": "25 : 75",
+        "C": "10 : 3",
+        "D": "5 : 3"
+      },
+      "answer": "C",
+      "explanation": "Samakan satuan: 2,5 kg = 2.500 g. 2.500 : 750, dibagi 250 menjadi <b>10 : 3</b>."
+    },
+    {
+      "number": 20,
+      "difficulty": "Mudah",
+      "question": "Pada sebuah peta, jarak 4 cm mewakili jarak sebenarnya 20 km. Skala peta tersebut adalah ....",
+      "options": {
+        "A": "1 : 50.000",
+        "B": "1 : 5.000.000",
+        "C": "1 : 80.000",
+        "D": "1 : 500.000"
+      },
+      "answer": "D",
+      "explanation": "20 km = 2.000.000 cm. Skala = 4 : 2.000.000 = <b>1 : 500.000</b>."
+    },
+    {
+      "number": 21,
+      "difficulty": "Mudah",
+      "question": "Perbandingan banyak kelereng Ari dan Bima adalah 2 : 5. Jika Ari memiliki 14 kelereng, banyak kelereng Bima adalah ....",
+      "options": {
+        "A": "21",
+        "B": "49",
+        "C": "35",
+        "D": "28"
+      },
+      "answer": "C",
+      "explanation": "2 bagian = 14 kelereng, jadi 1 bagian = 7 kelereng. Kelereng Bima = 5 × 7 = <b>35</b>."
+    },
+    {
+      "number": 22,
+      "image": "p2-22-skala-garis.png",
+      "difficulty": "Sedang",
+      "question": "Perhatikan potongan peta yang dilengkapi skala garis pada gambar.\nJarak sebenarnya kota P dan kota Q adalah ....",
+      "options": {
+        "A": "4,8 km",
+        "B": "48 km",
+        "C": "24 km",
+        "D": "9,6 km"
+      },
+      "answer": "C",
+      "explanation": "Pada skala garis, 1 cm mewakili 5 km. Jarak P–Q pada peta 4,8 cm.\nJarak sebenarnya = 4,8 × 5 = <b>24 km</b>. (Skala ini sama dengan 1 : 500.000.)"
+    },
+    {
+      "number": 23,
+      "difficulty": "Sedang",
+      "question": "Sebuah sepeda motor memerlukan 12 liter bensin untuk menempuh jarak 156 km. Jarak yang dapat ditempuh dengan 20 liter bensin adalah ....",
+      "options": {
+        "A": "240 km",
+        "B": "280 km",
+        "C": "208 km",
+        "D": "260 km"
+      },
+      "answer": "D",
+      "explanation": "Perbandingan senilai. 1 liter untuk 156 : 12 = 13 km. 20 liter untuk 20 × 13 = <b>260 km</b>."
+    },
+    {
+      "number": 24,
+      "difficulty": "Sedang",
+      "question": "Sebuah gedung dapat dibangun oleh 15 pekerja dalam 28 hari. Jika dikerjakan oleh 21 pekerja, gedung itu selesai dalam waktu ....",
+      "options": {
+        "A": "22 hari",
+        "B": "24 hari",
+        "C": "20 hari",
+        "D": "39 hari"
+      },
+      "answer": "C",
+      "explanation": "Perbandingan berbalik nilai: 15 × 28 = 21 × n → 420 = 21n → n = <b>20 hari</b>."
+    },
+    {
+      "number": 25,
+      "difficulty": "Sedang",
+      "question": "Perbandingan panjang dan lebar sebuah persegi panjang adalah 7 : 4. Jika keliling persegi panjang itu 88 cm, luasnya adalah ....",
+      "options": {
+        "A": "112 cm²",
+        "B": "352 cm²",
+        "C": "448 cm²",
+        "D": "512 cm²"
+      },
+      "answer": "C",
+      "explanation": "p + l = 88 : 2 = 44 cm, terdiri atas 7 + 4 = 11 bagian. 1 bagian = 4 cm.\np = 28 cm, l = 16 cm. Luas = 28 × 16 = <b>448 cm²</b>."
+    },
+    {
+      "number": 26,
+      "difficulty": "Sulit",
+      "question": "Jarak kota A dan kota B pada peta berskala 1 : 250.000 adalah 12 cm. Jika kedua kota itu digambar pada peta lain berskala 1 : 600.000, jaraknya pada peta tersebut adalah ....",
+      "options": {
+        "A": "28,8 cm",
+        "B": "6 cm",
+        "C": "4 cm",
+        "D": "5 cm"
+      },
+      "answer": "D",
+      "explanation": "Jarak sebenarnya = 12 × 250.000 = 3.000.000 cm.\nPada peta kedua = 3.000.000 : 600.000 = <b>5 cm</b>."
+    },
+    {
+      "number": 27,
+      "difficulty": "Sulit",
+      "question": "Persediaan beras di sebuah asrama cukup untuk 60 orang selama 20 hari. Setelah 5 hari, datang 15 orang lagi. Sisa persediaan beras itu akan habis dalam waktu ....",
+      "options": {
+        "A": "12 hari",
+        "B": "15 hari",
+        "C": "10 hari",
+        "D": "18 hari"
+      },
+      "answer": "A",
+      "explanation": "Setelah 5 hari, sisa beras cukup untuk 60 orang selama 15 hari = 900 hari-orang.\nSekarang ada 60 + 15 = 75 orang → 900 : 75 = <b>12 hari</b>."
+    },
+    {
+      "number": 28,
+      "difficulty": "Mudah",
+      "question": "Banyak suku dan konstanta pada bentuk aljabar 2p² − 7pq + 3q − 11 adalah ....",
+      "options": {
+        "A": "3 suku, konstanta 11",
+        "B": "4 suku, konstanta 11",
+        "C": "3 suku, konstanta −11",
+        "D": "4 suku, konstanta −11"
+      },
+      "answer": "D",
+      "explanation": "Suku-sukunya: 2p², −7pq, 3q, dan −11 (4 suku). Konstanta adalah suku tanpa variabel, yaitu <b>−11</b>."
+    },
+    {
+      "number": 29,
+      "difficulty": "Mudah",
+      "question": "Bentuk aljabar dari kalimat “lima kurangnya dari tiga kali suatu bilangan x” adalah ....",
+      "options": {
+        "A": "5 − 3x",
+        "B": "3x − 5",
+        "C": "3(x − 5)",
+        "D": "5x − 3"
+      },
+      "answer": "B",
+      "explanation": "“Tiga kali suatu bilangan” = 3x. “Lima kurangnya dari” 3x berarti 3x dikurangi 5: <b>3x − 5</b>."
+    },
+    {
+      "number": 30,
+      "difficulty": "Mudah",
+      "question": "Hasil penjumlahan (5x² − 2x + 4) dan (−3x² + 6x − 9) adalah ....",
+      "options": {
+        "A": "2x² + 4x − 5",
+        "B": "8x² + 4x − 5",
+        "C": "2x² − 8x + 13",
+        "D": "2x² + 4x + 13"
+      },
+      "answer": "A",
+      "explanation": "Jumlahkan suku sejenis: (5x² − 3x²) + (−2x + 6x) + (4 − 9) = <b>2x² + 4x − 5</b>."
+    },
+    {
+      "number": 31,
+      "difficulty": "Sedang",
+      "question": "Nilai dari a² − 3ab + 2b² untuk a = −2 dan b = 3 adalah ....",
+      "options": {
+        "A": "4",
+        "B": "40",
+        "C": "32",
+        "D": "−14"
+      },
+      "answer": "B",
+      "explanation": "a² = (−2)² = 4; −3ab = −3(−2)(3) = 18; 2b² = 2(9) = 18.\n4 + 18 + 18 = <b>40</b>."
+    },
+    {
+      "number": 32,
+      "difficulty": "Sedang",
+      "question": "Bentuk sederhana dari −3(2x − 4) + 2(5x − 1) adalah ....",
+      "options": {
+        "A": "4x + 14",
+        "B": "−16x + 10",
+        "C": "4x − 10",
+        "D": "4x + 10"
+      },
+      "answer": "D",
+      "explanation": "−3(2x − 4) = −6x + 12 dan 2(5x − 1) = 10x − 2.\n−6x + 12 + 10x − 2 = <b>4x + 10</b>."
+    },
+    {
+      "number": 33,
+      "difficulty": "Sedang",
+      "question": "Hasil dari (2x − 3)(3x + 4) adalah ....",
+      "options": {
+        "A": "6x² − x − 12",
+        "B": "6x² + x − 12",
+        "C": "6x² − 17x − 12",
+        "D": "6x² − x + 12"
+      },
+      "answer": "A",
+      "explanation": "(2x − 3)(3x + 4) = 6x² + 8x − 9x − 12 = <b>6x² − x − 12</b>."
+    },
+    {
+      "number": 34,
+      "image": "p2-34-segitiga.png",
+      "difficulty": "Sedang",
+      "question": "Perhatikan segitiga pada gambar. Panjang sisi-sisinya dinyatakan dalam x.\nKeliling segitiga tersebut adalah ....",
+      "options": {
+        "A": "(6x − 3) cm",
+        "B": "(5x + 3) cm",
+        "C": "(6x + 7) cm",
+        "D": "(6x + 3) cm"
+      },
+      "answer": "D",
+      "explanation": "Keliling = jumlah ketiga sisi = (2x + 1) + (x + 4) + (3x − 2) = 6x + 3. Jadi <b>(6x + 3) cm</b>."
+    },
+    {
+      "number": 35,
+      "difficulty": "Sulit",
+      "question": "Bentuk sederhana dari 2x(x − 3) − (x − 2)(x + 5) adalah ....",
+      "options": {
+        "A": "x² − 9x + 10",
+        "B": "x² − 3x + 10",
+        "C": "x² − 9x − 10",
+        "D": "3x² − 3x − 10"
+      },
+      "answer": "A",
+      "explanation": "2x(x − 3) = 2x² − 6x.\n(x − 2)(x + 5) = x² + 3x − 10.\n2x² − 6x − (x² + 3x − 10) = 2x² − 6x − x² − 3x + 10 = <b>x² − 9x + 10</b>."
+    },
+    {
+      "number": 36,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "question": "Dalam lomba cerdas cermat, jawaban benar diberi skor 5, jawaban salah diberi skor −3, dan soal yang tidak dijawab diberi skor −1. Dari 30 soal, Tim Merah menjawab 26 soal dan 20 di antaranya benar.\na. Berapa banyak soal yang dijawab salah dan yang tidak dijawab?\nb. Berapa skor akhir Tim Merah?",
+      "answer": "a. Salah = 26 − 20 = 6 soal, tidak dijawab = 30 − 26 = 4 soal.\nb. Skor = 20 × 5 + 6 × (−3) + 4 × (−1) = 100 − 18 − 4 = 78",
+      "rubric": [
+        {
+          "text": "Menentukan 6 soal salah",
+          "score": 1
+        },
+        {
+          "text": "Menentukan 4 soal tidak dijawab",
+          "score": 1
+        },
+        {
+          "text": "Menuliskan 20 × 5 + 6 × (−3) + 4 × (−1)",
+          "score": 2
+        },
+        {
+          "text": "Skor akhir 78",
+          "score": 2
+        }
+      ],
+      "explanation": "Perhatikan bahwa soal yang tidak dijawab juga mengurangi skor (−1), tidak bernilai 0 seperti biasanya."
+    },
+    {
+      "number": 37,
+      "type": "esai",
+      "difficulty": "Sedang",
+      "question": "Jarak rata-rata Bumi ke Matahari sekitar 150.000.000 km, sedangkan cahaya merambat dengan kecepatan sekitar 300.000 km per detik.\na. Tuliskan kedua bilangan tersebut dalam bentuk baku.\nb. Berapa detik waktu yang diperlukan cahaya Matahari untuk sampai ke Bumi? Tuliskan juga dalam menit dan detik.",
+      "answer": "a. 150.000.000 = 1,5 × 10⁸ km; 300.000 = 3 × 10⁵ km/detik\nb. t = (1,5 × 10⁸) : (3 × 10⁵) = 0,5 × 10³ = 5 × 10² = 500 detik = 8 menit 20 detik",
+      "rubric": [
+        {
+          "text": "1,5 × 10⁸",
+          "score": 1
+        },
+        {
+          "text": "3 × 10⁵",
+          "score": 1
+        },
+        {
+          "text": "Membagi bentuk baku: 0,5 × 10³",
+          "score": 2
+        },
+        {
+          "text": "500 detik",
+          "score": 1
+        },
+        {
+          "text": "8 menit 20 detik",
+          "score": 1
+        }
+      ],
+      "explanation": "Saat membagi bentuk baku, bagi angkanya (1,5 : 3 = 0,5) dan kurangkan pangkatnya (10⁸ : 10⁵ = 10³). Hasil 0,5 × 10³ dirapikan menjadi 5 × 10²."
+    },
+    {
+      "number": 38,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Harga sebuah laptop mula-mula Rp6.000.000,00. Bulan lalu harganya naik 15%. Bulan ini toko memberi diskon 20% dari harga yang sudah naik tersebut.\na. Berapa harga laptop setelah naik?\nb. Berapa harga laptop setelah diskon?\nc. Dibandingkan harga mula-mula, harga akhir lebih murah atau lebih mahal? Berapa persen?",
+      "answer": "a. 115% × 6.000.000 = Rp6.900.000,00\nb. 80% × 6.900.000 = Rp5.520.000,00\nc. Lebih murah Rp480.000,00, yaitu 480.000/6.000.000 × 100% = 8%",
+      "rubric": [
+        {
+          "text": "Harga setelah naik Rp6.900.000,00",
+          "score": 2
+        },
+        {
+          "text": "Harga setelah diskon Rp5.520.000,00",
+          "score": 2
+        },
+        {
+          "text": "Menyimpulkan lebih murah 8%",
+          "score": 2
+        }
+      ],
+      "explanation": "Kenaikan 15% lalu diskon 20% tidak sama dengan diskon 5%, karena diskon dihitung dari harga yang sudah naik. Faktor pengalinya 1,15 × 0,80 = 0,92, artinya harga akhir 92% dari harga mula-mula (turun 8%)."
+    },
+    {
+      "number": 39,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Perbandingan uang Ani dan Budi adalah 2 : 3, sedangkan perbandingan uang Budi dan Citra adalah 4 : 5. Jumlah uang mereka bertiga Rp2.100.000,00.\na. Tentukan perbandingan uang Ani : Budi : Citra.\nb. Hitunglah uang masing-masing.",
+      "answer": "a. A : B = 8 : 12 dan B : C = 12 : 15, jadi A : B : C = 8 : 12 : 15\nb. 35 bagian = 2.100.000 → 1 bagian = 60.000. Ani Rp480.000,00, Budi Rp720.000,00, Citra Rp900.000,00",
+      "rubric": [
+        {
+          "text": "Menyamakan bagian Budi (KPK 3 dan 4 = 12)",
+          "score": 1
+        },
+        {
+          "text": "Perbandingan 8 : 12 : 15",
+          "score": 2
+        },
+        {
+          "text": "Menghitung 1 bagian = Rp60.000,00",
+          "score": 1
+        },
+        {
+          "text": "Uang Ani, Budi, dan Citra benar",
+          "score": 2
+        }
+      ],
+      "explanation": "Bagian Budi harus sama di kedua perbandingan. Kalikan 2 : 3 dengan 4 dan 4 : 5 dengan 3. Cek: 480.000 + 720.000 + 900.000 = 2.100.000."
+    },
+    {
+      "number": 40,
+      "type": "esai",
+      "difficulty": "Sulit",
+      "question": "Harga sebuah pensil x rupiah. Harga sebuah buku tulis Rp3.000,00 lebih mahal daripada dua kali harga pensil. Rani membeli 4 pensil dan 3 buku tulis.\na. Nyatakan harga sebuah buku tulis dalam x.\nb. Nyatakan total belanja Rani dalam bentuk aljabar paling sederhana.\nc. Jika harga sebuah pensil Rp2.500,00 dan Rani membayar dengan uang Rp50.000,00, berapa uang kembaliannya?",
+      "answer": "a. Buku = 2x + 3.000\nb. 4x + 3(2x + 3.000) = 4x + 6x + 9.000 = 10x + 9.000\nc. 10(2.500) + 9.000 = 34.000; kembalian 50.000 − 34.000 = Rp16.000,00",
+      "rubric": [
+        {
+          "text": "Harga buku 2x + 3.000",
+          "score": 1
+        },
+        {
+          "text": "Menuliskan 4x + 3(2x + 3.000)",
+          "score": 1
+        },
+        {
+          "text": "Bentuk sederhana 10x + 9.000",
+          "score": 2
+        },
+        {
+          "text": "Total belanja Rp34.000,00",
+          "score": 1
+        },
+        {
+          "text": "Kembalian Rp16.000,00",
+          "score": 1
+        }
+      ],
+      "explanation": "Kunci soal cerita aljabar: tentukan dulu apa yang dimisalkan (x = harga pensil), lalu terjemahkan setiap kalimat menjadi bentuk aljabar."
+    }
+  ]
+}
