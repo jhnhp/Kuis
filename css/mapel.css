@@ -1,0 +1,152 @@
+/* Dibuat scripts/buat_ikon.py di repo Nalarin Learn; jangan diubah langsung.
+   --c warna mapel, --t warna kotak ikon (sama di kedua tema), --i2 warna kedua di dalam ikon. */
+:root{--c:#2447f9;--t:#2447f9;--i2:#ffc93d}
+:root[data-theme="dark"]{--c:#8fa2ff}
+[data-mapel="Matematika"]{--c:#2447f9;--t:#2447f9;--i2:#ffc93d}
+[data-mapel="Matematika Tingkat Lanjut"]{--c:#a16207;--t:#a16207;--i2:#63d2ff}
+[data-mapel="Fisika"]{--c:#7c3aed;--t:#7c3aed;--i2:#ffc93d}
+[data-mapel="Kimia"]{--c:#0e8f8a;--t:#0e8f8a;--i2:#ffc93d}
+[data-mapel="Biologi"]{--c:#16a34a;--t:#16a34a;--i2:#ffc93d}
+[data-mapel="IPA"]{--c:#e2620d;--t:#e2620d;--i2:#63d2ff}
+[data-mapel="Ekonomi"]{--c:#c2410c;--t:#c2410c;--i2:#63d2ff}
+[data-mapel="Bahasa Indonesia"]{--c:#be123c;--t:#be123c;--i2:#ffc93d}
+[data-mapel="Bahasa Inggris"]{--c:#0369a1;--t:#0369a1;--i2:#ffc93d}
+[data-mapel="Bahasa Inggris Tingkat Lanjut"]{--c:#a21caf;--t:#a21caf;--i2:#ffc93d}
+[data-mapel="Bahasa Indonesia Tingkat Lanjut"]{--c:#9f1239;--t:#9f1239;--i2:#ffc93d}
+[data-mapel="Bahasa Jepang"]{--c:#db2777;--t:#db2777;--i2:#ffc93d}
+[data-mapel="Bahasa Korea"]{--c:#4338ca;--t:#4338ca;--i2:#ff9ecb}
+[data-mapel="Bahasa Mandarin"]{--c:#dc2626;--t:#dc2626;--i2:#ffc93d}
+[data-mapel="IPS"]{--c:#0f766e;--t:#0f766e;--i2:#ffc93d}
+[data-mapel="IPAS"]{--c:#0d9488;--t:#0d9488;--i2:#ffc93d}
+[data-mapel="Pendidikan Pancasila"]{--c:#b91c1c;--t:#b91c1c;--i2:#ffc93d}
+[data-mapel="Geografi"]{--c:#047857;--t:#047857;--i2:#ffc93d}
+[data-mapel="Sejarah"]{--c:#92400e;--t:#92400e;--i2:#ffc93d}
+[data-mapel="Sosiologi"]{--c:#7e22ce;--t:#7e22ce;--i2:#ffc93d}
+[data-mapel="Antropologi"]{--c:#9a3412;--t:#9a3412;--i2:#63d2ff}
+[data-mapel="Agama Islam"]{--c:#15803d;--t:#15803d;--i2:#ffc93d}
+[data-mapel="Agama Kristen"]{--c:#1d4ed8;--t:#1d4ed8;--i2:#ffc93d}
+[data-mapel="Agama Katolik"]{--c:#6d28d9;--t:#6d28d9;--i2:#ffc93d}
+[data-mapel="Agama Hindu"]{--c:#c2410c;--t:#c2410c;--i2:#ffc93d}
+[data-mapel="Agama Buddha"]{--c:#b45309;--t:#b45309;--i2:#ffc93d}
+[data-mapel="Agama Khonghucu"]{--c:#b91c1c;--t:#b91c1c;--i2:#ffc93d}
+[data-mapel="Kepercayaan terhadap Tuhan YME"]{--c:#0e7490;--t:#0e7490;--i2:#ffc93d}
+[data-mapel="Informatika"]{--c:#0284c7;--t:#0284c7;--i2:#ffc93d}
+[data-mapel="Koding dan Kecerdasan Artifisial"]{--c:#4f46e5;--t:#4f46e5;--i2:#63d2ff}
+[data-mapel="PJOK"]{--c:#ea580c;--t:#ea580c;--i2:#ffc93d}
+[data-mapel="Prakarya Budi Daya"]{--c:#4d7c0f;--t:#4d7c0f;--i2:#ffc93d}
+[data-mapel="Prakarya Kerajinan"]{--c:#be185d;--t:#be185d;--i2:#ffc93d}
+[data-mapel="Prakarya Pengolahan"]{--c:#c2410c;--t:#c2410c;--i2:#ffc93d}
+[data-mapel="Prakarya Rekayasa"]{--c:#475569;--t:#475569;--i2:#ffc93d}
+[data-mapel="Seni Musik"]{--c:#9333ea;--t:#9333ea;--i2:#ffc93d}
+[data-mapel="Seni Rupa"]{--c:#e11d48;--t:#e11d48;--i2:#ffc93d}
+[data-mapel="Seni Tari"]{--c:#c026d3;--t:#c026d3;--i2:#ffc93d}
+[data-mapel="Seni Teater"]{--c:#7c2d12;--t:#7c2d12;--i2:#ffc93d}
+[data-mapel^="Simulasi UTBK"]{--c:#db2777;--t:#db2777;--i2:#ffc93d}
+[data-mapel^="Kelas "]{--c:#b45309;--t:#b45309;--i2:#63d2ff}
+[data-grup="papan-cek"]{--c:#0284c7;--t:#0284c7;--i2:#ffc93d}
+[data-grup="kompas"]{--c:#9333ea;--t:#9333ea;--i2:#ffc93d}
+[data-grup="toga"]{--c:#2447f9;--t:#2447f9;--i2:#ffc93d}
+[data-grup="utbk"]{--c:#db2777;--t:#db2777;--i2:#ffc93d}
+[data-grup="olimpiade"]{--c:#b45309;--t:#b45309;--i2:#63d2ff}
+[data-grup="umum"]{--c:#0f766e;--t:#0f766e;--i2:#ffc93d}
+:root[data-theme="dark"] [data-mapel="Matematika"]{--c:#7f95ff}
+:root[data-theme="dark"] [data-mapel="Matematika Tingkat Lanjut"]{--c:#facc15}
+:root[data-theme="dark"] [data-mapel="Fisika"]{--c:#b18cff}
+:root[data-theme="dark"] [data-mapel="Kimia"]{--c:#3cc8c0}
+:root[data-theme="dark"] [data-mapel="Biologi"]{--c:#4ade80}
+:root[data-theme="dark"] [data-mapel="IPA"]{--c:#fb923c}
+:root[data-theme="dark"] [data-mapel="Ekonomi"]{--c:#fdba74}
+:root[data-theme="dark"] [data-mapel="Bahasa Indonesia"]{--c:#fb7185}
+:root[data-theme="dark"] [data-mapel="Bahasa Inggris"]{--c:#38bdf8}
+:root[data-theme="dark"] [data-mapel="Bahasa Inggris Tingkat Lanjut"]{--c:#e879f9}
+:root[data-theme="dark"] [data-mapel="Bahasa Indonesia Tingkat Lanjut"]{--c:#f0799a}
+:root[data-theme="dark"] [data-mapel="Bahasa Jepang"]{--c:#e876a9}
+:root[data-theme="dark"] [data-mapel="Bahasa Korea"]{--c:#9e99e4}
+:root[data-theme="dark"] [data-mapel="Bahasa Mandarin"]{--c:#ea7e7e}
+:root[data-theme="dark"] [data-mapel="IPS"]{--c:#17b5a9}
+:root[data-theme="dark"] [data-mapel="IPAS"]{--c:#0fb0a2}
+:root[data-theme="dark"] [data-mapel="Pendidikan Pancasila"]{--c:#ec8282}
+:root[data-theme="dark"] [data-mapel="Geografi"]{--c:#0aba88}
+:root[data-theme="dark"] [data-mapel="Sejarah"]{--c:#ec7d39}
+:root[data-theme="dark"] [data-mapel="Sosiologi"]{--c:#be89ec}
+:root[data-theme="dark"] [data-mapel="Antropologi"]{--c:#ec7e59}
+:root[data-theme="dark"] [data-mapel="Agama Islam"]{--c:#1eb556}
+:root[data-theme="dark"] [data-mapel="Agama Kristen"]{--c:#819eee}
+:root[data-theme="dark"] [data-mapel="Agama Katolik"]{--c:#b490eb}
+:root[data-theme="dark"] [data-mapel="Agama Hindu"]{--c:#f47c4a}
+:root[data-theme="dark"] [data-mapel="Agama Buddha"]{--c:#f3791c}
+:root[data-theme="dark"] [data-mapel="Agama Khonghucu"]{--c:#ec8282}
+:root[data-theme="dark"] [data-mapel="Kepercayaan terhadap Tuhan YME"]{--c:#14a8d1}
+:root[data-theme="dark"] [data-mapel="Informatika"]{--c:#14a7f3}
+:root[data-theme="dark"] [data-mapel="Koding dan Kecerdasan Artifisial"]{--c:#9c96f0}
+:root[data-theme="dark"] [data-mapel="PJOK"]{--c:#f57d3e}
+:root[data-theme="dark"] [data-mapel="Prakarya Budi Daya"]{--c:#6fb316}
+:root[data-theme="dark"] [data-mapel="Prakarya Kerajinan"]{--c:#ee77a8}
+:root[data-theme="dark"] [data-mapel="Prakarya Pengolahan"]{--c:#f47c4a}
+:root[data-theme="dark"] [data-mapel="Prakarya Rekayasa"]{--c:#93a1b6}
+:root[data-theme="dark"] [data-mapel="Seni Musik"]{--c:#bf86f3}
+:root[data-theme="dark"] [data-mapel="Seni Rupa"]{--c:#ed7791}
+:root[data-theme="dark"] [data-mapel="Seni Tari"]{--c:#db78e7}
+:root[data-theme="dark"] [data-mapel="Seni Teater"]{--c:#e8815e}
+:root[data-theme="dark"] [data-mapel^="Simulasi UTBK"]{--c:#e876a9}
+:root[data-theme="dark"] [data-mapel^="Kelas "]{--c:#f3791c}
+:root[data-theme="dark"] [data-grup="papan-cek"]{--c:#14a7f3}
+:root[data-theme="dark"] [data-grup="kompas"]{--c:#bf86f3}
+:root[data-theme="dark"] [data-grup="toga"]{--c:#7f95ff}
+:root[data-theme="dark"] [data-grup="utbk"]{--c:#e876a9}
+:root[data-theme="dark"] [data-grup="olimpiade"]{--c:#f3791c}
+:root[data-theme="dark"] [data-grup="umum"]{--c:#17b5a9}
+[data-topik="api"],[data-topik="jantung"],[data-topik="tumbukan"],[data-topik="megafon"],[data-topik="sebaran"],[data-topik="kesebangunan"],[data-topik="kompas"],[data-topik="virus"]{--t:#dc2626;--i2:#ffc93d}
+[data-topik="termometer"],[data-topik="tangga"],[data-topik="tulang"],[data-topik="rasio"],[data-topik="enzim"],[data-topik="keranjang"],[data-topik="koran"]{--t:#ea580c;--i2:#63d2ff}
+[data-topik="penggaris"],[data-topik="baterai"],[data-topik="jejak"],[data-topik="kubus"],[data-topik="koin"],[data-topik="koper"],[data-topik="fosil"],[data-topik="corong"],[data-topik="struk"],[data-topik="timbangan"],[data-topik="lencana"]{--t:#b45309;--i2:#63d2ff}
+[data-topik="globe"],[data-topik="pohon"],[data-topik="tunas"],[data-topik="surya"],[data-topik="garis-lurus"],[data-topik="percabangan"],[data-topik="daftar"],[data-topik="kalkulator"],[data-topik="turbin"],[data-topik="parabola"]{--t:#16a34a;--i2:#ffc93d}
+[data-topik="chip"],[data-topik="tabung"],[data-topik="sel"],[data-topik="pemetaan"],[data-topik="perisai"],[data-topik="matriks"],[data-topik="lintasan"],[data-topik="gedung"],[data-topik="kalender"],[data-topik="koloid"],[data-topik="segitiga-siku"]{--t:#0f766e;--i2:#ffc93d}
+[data-topik="gelas"],[data-topik="tetes"],[data-topik="awan-matahari"],[data-topik="salju"],[data-topik="dadu"],[data-topik="membran"],[data-topik="paru"],[data-topik="lensa"],[data-topik="kaca-pembesar"],[data-topik="limit"],[data-topik="pecahan"]{--t:#0284c7;--i2:#ffc93d}
+[data-topik="papan-cek"],[data-topik="garis-bilangan"],[data-topik="atom"],[data-topik="gelombang"],[data-topik="spidometer"],[data-topik="garis-potong"],[data-topik="bank"],[data-topik="langkah"],[data-topik="jam"],[data-topik="toga"]{--t:#2447f9;--i2:#ffc93d}
+[data-topik="planet"],[data-topik="magnet"],[data-topik="sudut"],[data-topik="foton"],[data-topik="daerah"],[data-topik="tabel-periodik"],[data-topik="surat"],[data-topik="putaran"]{--t:#4f46e5;--i2:#ffc93d}
+[data-topik="dorong"],[data-topik="petir"],[data-topik="aljabar"],[data-topik="otak"],[data-topik="antena"],[data-topik="benzena"],[data-topik="vektor"],[data-topik="cerita"],[data-topik="eksponen"],[data-topik="belah"]{--t:#7c3aed;--i2:#ffc93d}
+[data-topik="pipet"],[data-topik="dna"],[data-topik="cermin"],[data-topik="arus-bolak"],[data-topik="molekul"],[data-topik="pena"],[data-topik="pil"],[data-topik="diagram-batang"],[data-topik="gambar"]{--t:#c026d3;--i2:#ffc93d}
+[data-topik="toples"],[data-topik="tekanan"],[data-topik="gender"],[data-topik="jari-jari"],[data-topik="lampu"],[data-topik="radiasi"],[data-topik="rantai"],[data-topik="target"],[data-topik="kamus"]{--t:#db2777;--i2:#ffc93d}
+[data-topik="gir"],[data-topik="pensil"]{--t:#475569;--i2:#ffc93d}
+[data-topik="matematika"]{--t:#2447f9;--i2:#ffc93d}
+[data-topik="matematika-tingkat-lanjut"]{--t:#a16207;--i2:#63d2ff}
+[data-topik="fisika"]{--t:#7c3aed;--i2:#ffc93d}
+[data-topik="kimia"]{--t:#0e8f8a;--i2:#ffc93d}
+[data-topik="biologi"]{--t:#16a34a;--i2:#ffc93d}
+[data-topik="ipa"]{--t:#e2620d;--i2:#63d2ff}
+[data-topik="ekonomi"]{--t:#c2410c;--i2:#63d2ff}
+[data-topik="bahasa-indonesia"]{--t:#be123c;--i2:#ffc93d}
+[data-topik="bahasa-inggris"]{--t:#0369a1;--i2:#ffc93d}
+[data-topik="bahasa-inggris-tingkat-lanjut"]{--t:#a21caf;--i2:#ffc93d}
+[data-topik="bahasa-indonesia-tingkat-lanjut"]{--t:#9f1239;--i2:#ffc93d}
+[data-topik="bahasa-jepang"]{--t:#db2777;--i2:#ffc93d}
+[data-topik="bahasa-korea"]{--t:#4338ca;--i2:#ff9ecb}
+[data-topik="bahasa-mandarin"]{--t:#dc2626;--i2:#ffc93d}
+[data-topik="ips"]{--t:#0f766e;--i2:#ffc93d}
+[data-topik="ipas"]{--t:#0d9488;--i2:#ffc93d}
+[data-topik="pendidikan-pancasila"]{--t:#b91c1c;--i2:#ffc93d}
+[data-topik="geografi"]{--t:#047857;--i2:#ffc93d}
+[data-topik="sejarah"]{--t:#92400e;--i2:#ffc93d}
+[data-topik="sosiologi"]{--t:#7e22ce;--i2:#ffc93d}
+[data-topik="antropologi"]{--t:#9a3412;--i2:#63d2ff}
+[data-topik="agama-islam"]{--t:#15803d;--i2:#ffc93d}
+[data-topik="agama-kristen"]{--t:#1d4ed8;--i2:#ffc93d}
+[data-topik="agama-katolik"]{--t:#6d28d9;--i2:#ffc93d}
+[data-topik="agama-hindu"]{--t:#c2410c;--i2:#ffc93d}
+[data-topik="agama-buddha"]{--t:#b45309;--i2:#ffc93d}
+[data-topik="agama-khonghucu"]{--t:#b91c1c;--i2:#ffc93d}
+[data-topik="kepercayaan-terhadap-tuhan-yme"]{--t:#0e7490;--i2:#ffc93d}
+[data-topik="informatika"]{--t:#0284c7;--i2:#ffc93d}
+[data-topik="koding-dan-kecerdasan-artifisial"]{--t:#4f46e5;--i2:#63d2ff}
+[data-topik="pjok"]{--t:#ea580c;--i2:#ffc93d}
+[data-topik="prakarya-budi-daya"]{--t:#4d7c0f;--i2:#ffc93d}
+[data-topik="prakarya-kerajinan"]{--t:#be185d;--i2:#ffc93d}
+[data-topik="prakarya-pengolahan"]{--t:#c2410c;--i2:#ffc93d}
+[data-topik="prakarya-rekayasa"]{--t:#475569;--i2:#ffc93d}
+[data-topik="seni-musik"]{--t:#9333ea;--i2:#ffc93d}
+[data-topik="seni-rupa"]{--t:#e11d48;--i2:#ffc93d}
+[data-topik="seni-tari"]{--t:#c026d3;--i2:#ffc93d}
+[data-topik="seni-teater"]{--t:#7c2d12;--i2:#ffc93d}
+[data-topik="utbk"]{--t:#db2777;--i2:#ffc93d}
+[data-topik="olimpiade"]{--t:#b45309;--i2:#63d2ff}
+[data-topik="umum"]{--t:#0f766e;--i2:#ffc93d}

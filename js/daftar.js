@@ -30,6 +30,9 @@ function paketList(list){
 // TKA SMA dibagi: mapel wajib dan mapel pilihan (kelas lain tidak dibagi)
 const TKA_WAJIB = ['Matematika', 'Bahasa Indonesia', 'Bahasa Inggris'];
 const kelompokOf = (kelas, mapel) => kelas === 'TKA SMA' ? (TKA_WAJIB.includes(mapel) ? 'Wajib' : 'Pilihan') : '';
+// ikon berwarna dari Assets/ikon.svg (lihat js/ikon.js)
+const ikonMapel = (m, kelas) => Ikon.svg(Ikon.mapel(m, kelas), 'Assets/ikon.svg');
+const topikBab = k => Ikon.bab(babName(k), k.mapel, k.kelas);
 const CHEV = '<svg class="i" style="width:20px;height:20px"><use href="#i-right"/></svg>';
 // isi kotak kecil di kartu: angka kelas ("Kelas 10" → 10), singkatan ("TKA SMA" → TKA), "Olimpiade Matematika" → OM, atau dua huruf awal
 const tileOf = s => {
@@ -75,7 +78,8 @@ function setBack(){
 
 function card(href, title, meta, mapel){
   const a = mk('a', 'b-card'); a.href = href; if(mapel) a.dataset.mapel = mapel;
-  a.appendChild(mk('div', 'b-tile', tileOf(title)));
+  const t = mk('div', 'b-tile', Ikon.punya(title) ? '' : tileOf(title)); if(Ikon.punya(title)) t.innerHTML = ikonMapel(title);
+  a.appendChild(t);
   a.appendChild(mk('b', '', title)); a.appendChild(mk('span', '', meta));
   a.insertAdjacentHTML('beforeend', `<span class="b-go">${CHEV}</span>`);
   return a;
@@ -95,17 +99,17 @@ function row(k, withCtx, label){
 }
 
 // satu baris bab: langsung ke kuisnya jika hanya satu, ke pilihan paket jika lebih dari satu
-function babRow(list, i){
+function babRow(list){
   const k0 = list[0], a = mk('a', 'b-item'); a.dataset.mapel = k0.mapel;
   a.href = list.length > 1 ? babHref(dirOf(k0)) : kuisHref(k0);
   const no = babNo(k0);
-  const n = mk('div', 'b-n', no ? String(+no) : String(i + 1)); n.appendChild(mk('small', '', 'bab')); a.appendChild(n);
+  a.insertAdjacentHTML('beforeend', Ikon.kotak(topikBab(k0), 'Assets/ikon.svg', 'b-n'));
   const main = mk('div', 'b-main');
   main.appendChild(mk('div', 'b-title', babName(k0)));
   const qs = [...new Set(list.map(k => k.questions))];
-  main.appendChild(mk('div', 'b-meta', list.length > 1
+  main.appendChild(mk('div', 'b-meta', (no ? 'Bab ' + +no + ' · ' : '') + (list.length > 1
     ? list.length + ' ' + jenisIsi(list) + (qs.length === 1 && qs[0] ? ' · ' + qs[0] + ' soal per ' + (samaJudul(list) ? 'paket' : 'kuis') : '')
-    : (k0.questions || '–') + ' soal'));
+    : (k0.questions || '–') + ' soal')));
   a.appendChild(main);
   a.insertAdjacentHTML('beforeend', `<span class="b-go">${CHEV}</span>`);
   return a;
@@ -126,6 +130,10 @@ function draw(){
   $('support').classList.toggle('hidden', !!(kelas || term));
   const hero = $('hero'); hero.classList.toggle('banner', !!kelas);
   if(mapel) hero.dataset.mapel = mapel; else delete hero.dataset.mapel;
+  const lama = hero.querySelector('.bi'); if(lama) lama.remove();
+  const grup = kelas && !mapel ? Ikon.grup(kLabel) : '';
+  if(grup) hero.dataset.grup = grup; else delete hero.dataset.grup;
+  if(kelas && (mapel || grup)) hero.insertAdjacentHTML('beforeend', `<span class="bi">${grup ? Ikon.svg(grup, 'Assets/ikon.svg') : babList.length ? Ikon.svg(topikBab(babList[0]), 'Assets/ikon.svg') : ikonMapel(mapel, kelas)}</span>`);
 
   // jejak
   const cr = $('crumbs'); cr.innerHTML = '';
@@ -176,13 +184,14 @@ function draw(){
       Object.keys(G).sort((a, b) => nat(G[a].kelas, G[b].kelas) || (G[a].kp === 'Wajib' ? -1 : G[b].kp === 'Wajib' ? 1 : 0)).forEach(kel => {
         const c = mk('section', 'card kelas');
         const def = groups[j][kel];
-        const h = mk('h3'); h.appendChild(mk('span', 'n', def.kp ? def.kp[0] : tileOf(kel)));
+        const h = mk('h3'), g = Ikon.grup(kel);
+        if(g) h.innerHTML = `<span class="mp" data-grup="${g}">${Ikon.svg(g, 'Assets/ikon.svg')}</span>`; else h.appendChild(mk('span', 'n', tileOf(kel)));
         const ha = mk('a', '', kel); ha.href = goto(def.kelas, '', def.kp); h.appendChild(ha);
         c.appendChild(h);
         const ul = mk('ul');
         Object.keys(def.m).sort(nat).forEach(m => {
           const li = mk('li'), a = mk('a'); a.href = goto(def.kelas, m); a.dataset.mapel = m;
-          a.appendChild(mk('span', 'md')); a.appendChild(mk('span', '', m)); a.appendChild(mk('small', '', def.m[m] + ' kuis'));
+          a.insertAdjacentHTML('beforeend', `<span class="mp">${/^Kelas \d/.test(m) ? tileOf(m) : ikonMapel(m, def.kelas)}</span>`); a.appendChild(mk('span', '', m)); a.appendChild(mk('small', '', def.m[m] + ' kuis'));
           li.appendChild(a); ul.appendChild(li);
         });
         c.appendChild(ul); grid.appendChild(c);
@@ -201,7 +210,7 @@ function draw(){
     const dirs = [...g.keys()].sort(nat);
     $('bcount').textContent = dirs.length + ' bab · ' + scope.length + ' kuis'; $('bcount').classList.remove('hidden');
     const ul = mk('div', 'b-list'); ul.style.marginTop = '12px';
-    dirs.slice(0, LIMIT).forEach((d, i) => ul.appendChild(babRow(g.get(d), i)));
+    dirs.slice(0, LIMIT).forEach(d => ul.appendChild(babRow(g.get(d))));
     box.appendChild(ul);
     $('more').classList.toggle('hidden', dirs.length <= LIMIT);
   } else {                                  // langkah 4: paket soal dalam satu bab

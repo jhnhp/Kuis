@@ -227,29 +227,7 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 }
 
 /* daftar kuis (gaya sama dengan Nalarin Learn) */
-/* warna mapel: --c dipakai oleh elemen dengan [data-mapel] */
-:root{--c:#2447f9}
-[data-mapel="Matematika"]{--c:#2447f9}
-[data-mapel="Fisika"]{--c:#7c3aed}
-[data-mapel="Kimia"]{--c:#0e8f8a}
-[data-mapel="Biologi"]{--c:#16a34a}
-[data-mapel="IPA"]{--c:#e2620d}
-[data-mapel="Ekonomi"]{--c:#c2410c}
-[data-mapel="Bahasa Indonesia"]{--c:#be123c}
-[data-mapel="Bahasa Inggris"]{--c:#0369a1}
-[data-mapel="Bahasa Inggris Tingkat Lanjut"]{--c:#a21caf}
-[data-mapel="Matematika Tingkat Lanjut"]{--c:#a16207}
-:root[data-theme="dark"]{--c:#7f95ff}
-:root[data-theme="dark"] [data-mapel="Matematika"]{--c:#7f95ff}
-:root[data-theme="dark"] [data-mapel="Fisika"]{--c:#b18cff}
-:root[data-theme="dark"] [data-mapel="Kimia"]{--c:#3cc8c0}
-:root[data-theme="dark"] [data-mapel="Biologi"]{--c:#4ade80}
-:root[data-theme="dark"] [data-mapel="IPA"]{--c:#fb923c}
-:root[data-theme="dark"] [data-mapel="Ekonomi"]{--c:#fdba74}
-:root[data-theme="dark"] [data-mapel="Bahasa Indonesia"]{--c:#fb7185}
-:root[data-theme="dark"] [data-mapel="Bahasa Inggris"]{--c:#38bdf8}
-:root[data-theme="dark"] [data-mapel="Bahasa Inggris Tingkat Lanjut"]{--c:#e879f9}
-:root[data-theme="dark"] [data-mapel="Matematika Tingkat Lanjut"]{--c:#facc15}
+/* warna tiap mapel ada di css/mapel.css */
 
 .nav{display:flex;gap:4px}
 .nav a{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}
@@ -267,8 +245,12 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 .b-lead{color:var(--muted);font-size:17px;max-width:56ch}
 /* kelas / mapel: banner berwarna seperti halaman kursus Nalarin Learn */
 .hero.banner{margin:14px 0 4px;border-radius:var(--r);padding:28px;color:#fff;background:var(--c);position:relative;overflow:hidden;isolation:isolate;gap:6px}
-:root[data-theme="dark"] .hero.banner{background:color-mix(in srgb,var(--c) 45%,var(--surface))}
+:root[data-theme="dark"] .hero.banner{background:color-mix(in srgb,var(--t) 78%,var(--surface))}
 .hero.banner::after{content:"";position:absolute;z-index:-1;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:34px solid rgba(255,255,255,.12)}
+.hero.banner .bi{position:absolute;z-index:-1;right:44px;top:50%;transform:translateY(-50%) rotate(-8deg);pointer-events:none}
+.hero.banner .bi svg{width:116px;height:116px;stroke-width:1.5}
+.hero.banner:has(.bi)::after{display:none}
+@media (max-width:560px){ .hero.banner .bi{right:-14px;top:-12px;transform:rotate(-8deg);opacity:.3} }
 .hero.banner h1{font-size:clamp(28px,5vw,40px);line-height:1.1;letter-spacing:-.025em;max-width:none}
 .hero.banner .b-lead{color:#fff;opacity:.9;font-size:16px}
 .hero.banner .sbox{margin-top:12px}
@@ -281,7 +263,7 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 .sbox svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
 .b-search{width:100%;height:52px;padding:0 16px 0 46px;border-radius:14px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);font:inherit;box-shadow:var(--shadow)}
 .sec-h{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;margin:28px 0 14px}
-.b-count{color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:28px 0 0}
+.b-count{color:var(--muted);font-size:14px;font-weight:600;margin:28px 0 0}
 
 /* beranda: jenjang › kelas › mapel */
 .kelas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
@@ -289,19 +271,30 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 .kelas h3{font-family:var(--display);font-size:18px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:10px}
 .kelas h3 a{color:inherit;text-decoration:none}
 .kelas h3 a:hover{color:var(--accent)}
-.kelas h3 .n{width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--accent);display:grid;place-items:center;font-size:14px;flex:none}
+.kelas h3 .n{width:36px;height:36px;border-radius:10px;background:linear-gradient(145deg,var(--t),color-mix(in srgb,var(--t) 76%,#000));color:#fff;display:grid;place-items:center;font-size:16px;flex:none}
 .kelas ul{list-style:none;padding:0}
-.kelas li a{display:flex;align-items:center;gap:10px;padding:9px 8px;margin:0 -8px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.kelas li a{display:flex;align-items:center;gap:10px;padding:7px 8px;line-height:1.35;margin:0 -8px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
 .kelas li a:hover{background:var(--surface-2)}
-.kelas li a .md{width:10px;height:10px;border-radius:3px;background:var(--c);flex:none}
-.kelas li a small{margin-left:auto;color:var(--muted);font-weight:500;font-size:13px}
+svg.ik{display:block;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+/* ikon mapel: kotak penuh warna */
+.mp{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;color:#fff;background:linear-gradient(145deg,var(--t),color-mix(in srgb,var(--t) 76%,#000))}
+.mp svg{width:20px;height:20px}
+.kelas h3 .mp{width:36px;height:36px}
+.kelas h3 .mp svg{width:23px;height:23px}
+/* ikon bab: sama penuhnya, warnanya menurut topik */
+.bb{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;color:#fff;background:linear-gradient(145deg,var(--t),color-mix(in srgb,var(--t) 76%,#000))}
+.bb svg{width:21px;height:21px}
+.kelas li a small{margin-left:auto;white-space:nowrap;color:var(--muted);font-weight:500;font-size:13px}
 
 /* langkah mapel: kartu per mapel */
 .b-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:24px}
 .b-card{position:relative;display:flex;flex-direction:column;gap:14px;min-height:150px;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--surface);text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:border-color .15s,transform .12s}
 .b-card:hover{border-color:var(--c);transform:translateY(-2px)}
 .b-card:active{transform:scale(.98)}
-.b-tile{width:48px;height:48px;border-radius:14px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.02em}
+.b-tile svg{width:32px;height:32px}
+.b-tile{background:linear-gradient(145deg,var(--t),color-mix(in srgb,var(--t) 76%,#000));color:#fff}
+.b-n svg{width:36px;height:36px}
+.b-tile{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.02em}
 .b-card b{font-family:var(--display);font-weight:800;font-size:22px;line-height:1.15;letter-spacing:-.02em;margin-top:auto}
 .b-card span{color:var(--muted);font-size:14px;margin-top:-10px}
 .b-card .b-go{position:absolute;top:20px;right:18px;margin:0}
@@ -311,8 +304,8 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 .b-item{display:flex;align-items:center;gap:16px;padding:12px 16px 12px 12px;min-height:72px;border:1px solid var(--line);border-radius:18px;background:var(--surface);text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:border-color .15s,transform .12s}
 .b-item:hover{border-color:var(--c);transform:translateY(-1px)}
 .b-item:active{transform:scale(.99)}
-.b-n{flex:none;width:54px;height:54px;border-radius:14px;background:color-mix(in srgb,var(--c) 14%,transparent);display:grid;place-items:center;align-content:center;text-align:center;font-family:var(--display);font-weight:800;font-size:20px;color:var(--c);line-height:1}
-.b-n small{display:block;font-family:var(--font);font-weight:600;font-size:10px;margin-top:2px;opacity:.8}
+.b-n{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;align-content:center;text-align:center;font-family:var(--display);font-weight:800;font-size:20px;line-height:1;color:#fff;background:linear-gradient(145deg,var(--t),color-mix(in srgb,var(--t) 76%,#000))}
+.b-n small{display:block;font-family:var(--font);font-weight:600;font-size:10px;margin-top:2px;opacity:.9}
 .b-main{flex:1;min-width:0}
 .b-title{font-weight:700;line-height:1.3}
 .b-meta{font-size:13px;color:var(--muted);margin-top:3px}
