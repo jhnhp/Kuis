@@ -7,6 +7,7 @@
   --r:22px; --font:'Inter',system-ui,sans-serif; --display:'Inter Tight','Inter',system-ui,sans-serif;
 }
 :root[data-theme="dark"]{
+  color-scheme:dark;
   --bg:#060a1c; --surface:#0e1430; --surface-2:#151c3d; --ink:#eef1ff; --muted:#9aa3c9; --line:#1f2850; --line-2:#2d3870;
   --brand:#2f52ff; --brand-hover:#4664ff; --accent:#8fa2ff; --brand-soft:#151f4d; --brand-soft-2:#22307a;
   --ok:#34d399; --ok-soft:#0d2c26; --bad:#ff6b7f; --bad-soft:#3a1622; --flag:#fbbf24; --flag-soft:#33270b;
@@ -234,6 +235,10 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 [data-mapel="Biologi"]{--c:#16a34a}
 [data-mapel="IPA"]{--c:#e2620d}
 [data-mapel="Ekonomi"]{--c:#c2410c}
+[data-mapel="Bahasa Indonesia"]{--c:#be123c}
+[data-mapel="Bahasa Inggris"]{--c:#0369a1}
+[data-mapel="Bahasa Inggris Tingkat Lanjut"]{--c:#a21caf}
+[data-mapel="Matematika Tingkat Lanjut"]{--c:#a16207}
 :root[data-theme="dark"]{--c:#7f95ff}
 :root[data-theme="dark"] [data-mapel="Matematika"]{--c:#7f95ff}
 :root[data-theme="dark"] [data-mapel="Fisika"]{--c:#b18cff}
@@ -241,6 +246,10 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 :root[data-theme="dark"] [data-mapel="Biologi"]{--c:#4ade80}
 :root[data-theme="dark"] [data-mapel="IPA"]{--c:#fb923c}
 :root[data-theme="dark"] [data-mapel="Ekonomi"]{--c:#fdba74}
+:root[data-theme="dark"] [data-mapel="Bahasa Indonesia"]{--c:#fb7185}
+:root[data-theme="dark"] [data-mapel="Bahasa Inggris"]{--c:#38bdf8}
+:root[data-theme="dark"] [data-mapel="Bahasa Inggris Tingkat Lanjut"]{--c:#e879f9}
+:root[data-theme="dark"] [data-mapel="Matematika Tingkat Lanjut"]{--c:#facc15}
 
 .nav{display:flex;gap:4px}
 .nav a{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}
@@ -388,7 +397,7 @@ footer a{color:inherit}
   #quiz{grid-template-columns:minmax(0,1fr);padding:10px 10px 0;gap:0}
   .side{display:none}
   .qcard{border-radius:var(--r);overflow:visible}
-  .qnav{position:sticky;bottom:0;background:var(--surface);padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-radius:0 0 var(--r) var(--r);z-index:10}
+  .qnav{position:sticky;bottom:calc(50px + env(safe-area-inset-bottom));background:var(--surface);padding:10px 12px;border-radius:0 0 var(--r) var(--r);z-index:10}
   .qnav .pal{display:inline-flex;flex:none;width:52px;padding:0}
   .qnav .btn{min-height:52px;min-width:0}
   .hint{display:none}
@@ -400,6 +409,8 @@ footer a{color:inherit}
   body:not([data-view="browse"]) .htitle strong{max-width:16ch;overflow:hidden;text-overflow:ellipsis}
   body:not([data-view="browse"]) .icon-btn{width:36px;height:36px;flex:none}
   body:not([data-view="browse"]) .hbar{gap:6px;padding-left:10px;padding-right:10px}
+  /* backdrop-filter membuat header menjadi acuan posisi "fixed", sehingga menu di bawah ini ikut menempel di header. */
+  body:not([data-view="browse"]) header{background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}
   /* Navigasi dipindahkan ke bawah layar agar tidak terdorong judul/timer saat mengerjakan kuis. */
   body:not([data-view="browse"]) .nav{
     position:fixed!important;left:0;right:0;bottom:0;z-index:100;
