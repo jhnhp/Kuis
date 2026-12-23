@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2447F9">
+<meta name="description" content="Data yang dikumpulkan Nalarin Kuis, dan cara mematikan statistik pengunjung.">
+<title>Privasi · Nalarin Kuis</title>
+<script>(t => document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'))((() => { try{ return localStorage.getItem('nalarin:theme'); }catch(e){} })())</script>
+<link rel="icon" type="image/png" href="Assets/Nalarin/web/favicon.png">
+<link rel="apple-touch-icon" href="Assets/Nalarin/web/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mapel.css">
+<style>
+  .pv{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+  .pv .card{padding:20px}
+  .pv h3,.pv-h{font-family:var(--display);font-weight:800;letter-spacing:-.02em}
+  .pv h3{font-size:17px;margin-bottom:4px}
+  .pv p{color:var(--muted);font-size:15px}
+  .pv-h{font-size:21px;margin:12px 0 14px}
+</style>
+</head>
+<body data-view="browse">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+  <symbol id="i-quiz" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.2-9.4C1.7 7.3 4 4 7.4 4c2 0 3.6 1.1 4.6 2.7C13 5.1 14.6 4 16.6 4 20 4 22.3 7.3 21.2 10.6 19.5 15.4 12 20 12 20z"/></symbol>
+</svg>
+
+<header>
+  <div class="hbar">
+    <a class="brand" href="index.html" aria-label="Nalarin Kuis, kembali ke daftar kuis">
+      <img class="ic" src="Assets/Nalarin/web/icon.png" alt="">
+      <img class="wm wm-b" src="Assets/Nalarin/web/wordmark-kuis-blue.png" alt="">
+      <img class="wm wm-w" src="Assets/Nalarin/web/wordmark-kuis-white.png" alt="">
+    </a>
+    <span class="grow"></span>
+    <nav class="nav" aria-label="Menu">
+      <a href="index.html" aria-label="Kuis"><svg class="i"><use href="#i-quiz"/></svg><span>Kuis</span></a>
+      <a href="https://trakteer.id/nalarin-edu" class="dukung" target="_blank" rel="noopener" aria-label="Dukung"><svg class="i"><use href="#i-heart"/></svg><span>Dukung</span></a>
+    </nav>
+    <button class="icon-btn" id="theme" aria-label="Ganti tema terang/gelap">
+      <svg class="i sun"><use href="#i-sun"/></svg><svg class="i moon"><use href="#i-moon"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="bwrap">
+  <section class="hero">
+    <h1>Privasi <em>di Nalarin.</em></h1>
+    <p class="b-lead">Kamu bisa mengerjakan kuis tanpa membuat akun dan tanpa melihat iklan. Halaman ini menjelaskan data apa saja yang dikumpulkan dan untuk apa.</p>
+  </section>
+  <h2 class="pv-h">Data yang dikumpulkan</h2>
+  <div class="pv">
+    <section class="card"><h3>Statistik pengunjung</h3><p>Kami memakai Google Analytics untuk mengetahui halaman yang dibuka, perkiraan lokasi (kota atau negara), jenis perangkat, asal kunjungan, seberapa jauh halaman digulir, tautan ke situs lain yang diklik, serta kuis yang dimulai dan diselesaikan beserta skornya. Google Analytics menyimpan cookie berisi nomor acak di perangkatmu. Nama dan jawabanmu tidak dikirim ke sana, dan fitur iklannya kami matikan.</p></section>
+    <section class="card"><h3>Hasil kuis</h3><p>Saat kamu mengumpulkan kuis, nama yang kamu tulis, skor, lama pengerjaan, dan jawabanmu disimpan di spreadsheet milik Nalarin.</p></section>
+    <section class="card"><h3>Tersimpan di perangkatmu</h3><p>Pilihan tema, nama yang terakhir kamu tulis, dan kuis yang belum dikumpulkan disimpan di browser ini.</p></section>
+  </div>
+  <section class="card support">
+    <div class="txt"><h2>Statistik pengunjung</h2><p id="st-ket" aria-live="polite"></p></div>
+    <button class="btn" id="st-tombol" type="button"></button>
+  </section>
+</main>
+
+<footer>Dibuat oleh Johan Herdi Putra, 2026 · <a href="https://trakteer.id/nalarin-edu" target="_blank" rel="noopener">Dukung Nalarin</a> · <a href="privasi.html">Privasi</a></footer>
+
+<script src="js/analitik.js"></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const warna = () => { document.querySelector('meta[name="theme-color"]').content = document.documentElement.dataset.theme === 'dark' ? '#060a1c' : '#2447F9'; };
+  $('theme').onclick = () => {
+    const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = t; warna(); try{ localStorage.setItem('nalarin:theme', t); }catch(e){}
+  };
+  warna();
+  const tampil = () => {
+    const mati = Analitik.ditolak();
+    $('st-ket').textContent = mati ? 'Dimatikan di browser ini. Kunjunganmu tidak dicatat di Google Analytics.' : 'Diizinkan di browser ini. Kamu bisa mematikannya kapan saja, dan semua materi tetap bisa dipakai.';
+    $('st-tombol').textContent = mati ? 'Izinkan lagi' : 'Matikan statistik';
+  };
+  $('st-tombol').onclick = () => { Analitik.atur(Analitik.ditolak()); tampil(); };
+  tampil();
+})();
+</script>
+</body>
+</html>

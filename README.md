@@ -10,8 +10,10 @@ Pola: **`Kelas / Mapel / Kuis / soal.json`**
 
 ```
 Kuis/
-├── index.html          ← satu-satunya file HTML (menu + kuis)
+├── index.html          ← menu + kuis
+├── privasi.html        ← data apa saja yang dikumpulkan, dan tombol mematikan statistik
 ├── css/style.css       ← tampilan (warna merek ada di bagian :root)
+├── js/analitik.js      ← statistik pengunjung (Google Analytics 4); Measurement ID diisi di ID_GA
 ├── js/kuis.js          ← mengerjakan kuis, nilai, pembahasan
 ├── js/laporan.js       ← unduh laporan PDF
 ├── js/soalpdf.js       ← unduh soal PDF untuk dicetak
