@@ -4,7 +4,9 @@
 let LIST = [], QRY = '', LIMIT = 40;
 const mk = (tag, cls, text) => { const e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; };
 const nat = (a, b) => a.localeCompare(b, 'id', {numeric: true});
-const goto = (kelas, mapel, kel) => '?' + (kelas ? 'kelas=' + encodeURIComponent(kelas) : '') + (kel ? '&kelompok=' + encodeURIComponent(kel) : '') + (mapel ? '&mapel=' + encodeURIComponent(mapel) : '');
+const SMK = _P.get('jenjang') === 'SMK';                         // dibuka dari bagian SMK di beranda
+const jenjangUrl = smk => smk ? '&jenjang=SMK' : '';
+const goto = (kelas, mapel, kel, smk) => '?' + (kelas ? 'kelas=' + encodeURIComponent(kelas) : '') + (kel ? '&kelompok=' + encodeURIComponent(kel) : '') + (mapel ? '&mapel=' + encodeURIComponent(mapel) : '') + jenjangUrl(smk);
 // Bab = folder tempat file soal berada (misalnya "TKA SMP/Matematika/01 Bilangan"); satu bab boleh berisi beberapa paket soal.
 const encPath = p => p.split('/').map(encodeURIComponent).join('/');
 const dirOf = k => k.path.split('/').slice(0, -1).join('/');
@@ -43,7 +45,7 @@ const tileOf = s => {
 };
 
 // "Kelas 11" → jenjang untuk pengelompokan di beranda (sama dengan Nalarin Learn)
-const JENJANG_ORDER = ['SMP', 'SMA', 'UTBK', 'Olimpiade', 'Lainnya'];
+const JENJANG_ORDER = ['SMP', 'SMA', 'SMK', 'UTBK', 'Olimpiade', 'Lainnya'];
 function jenjang(kelas){
   if(/^UTBK\b/i.test(kelas)) return 'UTBK';
   if(/^Olimpiade/i.test(kelas)) return 'Olimpiade';
@@ -54,6 +56,10 @@ function jenjang(kelas){
   if(n >= 7) return 'SMP';
   return 'Lainnya';
 }
+// Mapel umum Kelas 10–12 dan mapel wajib TKA sama untuk SMA dan SMK, jadi kuisnya tampil di kedua jenjang (sama dengan Nalarin Learn)
+const MAPEL_SMK = ['Bahasa Indonesia', 'Bahasa Inggris', 'Matematika', 'Pendidikan Pancasila', 'PJOK', 'Sejarah'];
+const untukSMK = k => jenjang(k.kelas) === 'SMA' && MAPEL_SMK.includes(k.mapel) && kelompokOf(k.kelas, k.mapel) !== 'Pilihan';
+const namaKelas = (kelas, kp, smk) => ((smk ? kelas.replace('TKA SMA', 'TKA SMK') : kelas) + ' ' + (kp || '')).trim();   // "TKA SMA Wajib", "TKA SMK Wajib"
 
 // Kuis bisa berdiri sendiri atau berada di dalam Nalarin Learn (folder Kuis/).
 // Jika ada ../katalog.json, tampilkan tautan Belajar dan Kelas, dan arahkan "Dukung" ke halaman dukung.html.
@@ -101,7 +107,7 @@ function row(k, withCtx, label){
 // satu baris bab: langsung ke kuisnya jika hanya satu, ke pilihan paket jika lebih dari satu
 function babRow(list){
   const k0 = list[0], a = mk('a', 'b-item'); a.dataset.mapel = k0.mapel;
-  a.href = list.length > 1 ? babHref(dirOf(k0)) : kuisHref(k0);
+  a.href = list.length > 1 ? babHref(dirOf(k0)) + jenjangUrl(SMK) : kuisHref(k0);
   const no = babNo(k0);
   a.insertAdjacentHTML('beforeend', Ikon.kotak(topikBab(k0), 'Assets/ikon.svg', 'b-n'));
   const main = mk('div', 'b-main');
@@ -121,13 +127,14 @@ function draw(){
   const babList = bab ? LIST.filter(k => dirOf(k) === bab) : [];
   if(babList.length){ kelas = kelas || babList[0].kelas; mapel = mapel || babList[0].mapel; }
   const kp = _P.get('kelompok') || (mapel ? kelompokOf(kelas, mapel) : '');
-  const kLabel = kelas + (kp ? ' ' + kp : '');      // "TKA SMA Wajib"
+  const kLabel = namaKelas(kelas, kp, SMK) + (SMK && /^Kelas/.test(kelas) ? ' SMK' : '');      // "TKA SMA Wajib", "Kelas 10 SMK"
   const bName = babList.length ? babName(babList[0]) : '';
-  const scope = bab ? babList : LIST.filter(k => (!kelas || k.kelas === kelas) && (!mapel || k.mapel === mapel) && (!kp || kelompokOf(k.kelas, k.mapel) === kp));
+  const scope = bab ? babList : LIST.filter(k => (!kelas || k.kelas === kelas) && (!mapel || k.mapel === mapel) && (!kp || kelompokOf(k.kelas, k.mapel) === kp) && (!kelas || !SMK || untukSMK(k)));
   const term = QRY.trim().toLowerCase();
   const box = $('blist'); box.innerHTML = '';
   $('more').classList.add('hidden'); $('bempty').classList.add('hidden'); $('bcount').classList.add('hidden');
   $('support').classList.toggle('hidden', !!(kelas || term));
+  $('jenjang').classList.toggle('hidden', !!(kelas || term)); $('jenjang').innerHTML = '';
   const hero = $('hero'); hero.classList.toggle('banner', !!kelas);
   if(mapel) hero.dataset.mapel = mapel; else delete hero.dataset.mapel;
   const lama = hero.querySelector('.bi'); if(lama) lama.remove();
@@ -141,8 +148,8 @@ function draw(){
   if(kelas){
     const add = (t, href) => { if(cr.children.length) cr.appendChild(mk('span', '', '›')); if(href){ const a = mk('a', '', t); a.href = href; cr.appendChild(a); } else cr.appendChild(mk('span', 'cur', t)); };
     add('Semua kelas', '?');
-    add(kLabel, mapel ? goto(kelas, '', kp) : null);
-    if(mapel) add(mapel, bab ? goto(kelas, mapel, kp) : null);
+    add(kLabel, mapel ? goto(kelas, '', kp, SMK) : null);
+    if(mapel) add(mapel, bab ? goto(kelas, mapel, kp, SMK) : null);
     if(bab) add(bName, null);
   }
   if(!kelas) $('b-h1').innerHTML = 'Mau latihan apa <em>hari ini?</em>';
@@ -171,14 +178,15 @@ function draw(){
 
   if(!kelas){                               // langkah 1: jenjang › kelas › mapel
     const groups = {};
-    scope.forEach(k => {
-      const j = jenjang(k.kelas);
-      const nama = (k.kelas + ' ' + kelompokOf(k.kelas, k.mapel)).trim();      // TKA SMA → "TKA SMA Wajib" / "TKA SMA Pilihan"
+    scope.forEach(k => (untukSMK(k) ? ['SMA', 'SMK'] : [jenjang(k.kelas)]).forEach(j => {
+      const nama = namaKelas(k.kelas, kelompokOf(k.kelas, k.mapel), j === 'SMK');      // TKA SMA → "TKA SMA Wajib" / "TKA SMA Pilihan"
       const kel = (groups[j] = groups[j] || {})[nama] = groups[j][nama] || {kelas: k.kelas, kp: kelompokOf(k.kelas, k.mapel), m: {}};
       kel.m[k.mapel] = (kel.m[k.mapel] || 0) + 1;
-    });
+    }));
     JENJANG_ORDER.filter(j => groups[j]).forEach(j => {
-      box.appendChild(mk('h2', 'sec-h', j));
+      const h2 = mk('h2', 'sec-h', j), smk = j === 'SMK'; h2.id = j.toLowerCase(); box.appendChild(h2);
+      if(smk) box.appendChild(mk('p', 'sec-p', 'Mapel umum SMK. Soalnya sama dengan SMA.'));
+      const ke = mk('a', '', j); ke.href = '#' + h2.id; $('jenjang').appendChild(ke);
       const grid = mk('div', 'kelas-grid');
       const G = groups[j];
       Object.keys(G).sort((a, b) => nat(G[a].kelas, G[b].kelas) || (G[a].kp === 'Wajib' ? -1 : G[b].kp === 'Wajib' ? 1 : 0)).forEach(kel => {
@@ -186,11 +194,11 @@ function draw(){
         const def = groups[j][kel];
         const h = mk('h3'), g = Ikon.grup(kel);
         if(g) h.innerHTML = `<span class="mp" data-grup="${g}">${Ikon.svg(g, 'Assets/ikon.svg')}</span>`; else h.appendChild(mk('span', 'n', tileOf(kel)));
-        const ha = mk('a', '', kel); ha.href = goto(def.kelas, '', def.kp); h.appendChild(ha);
+        const ha = mk('a', '', kel); ha.href = goto(def.kelas, '', def.kp, smk); h.appendChild(ha);
         c.appendChild(h);
         const ul = mk('ul');
         Object.keys(def.m).sort(nat).forEach(m => {
-          const li = mk('li'), a = mk('a'); a.href = goto(def.kelas, m); a.dataset.mapel = m;
+          const li = mk('li'), a = mk('a'); a.href = goto(def.kelas, m, '', smk); a.dataset.mapel = m;
           a.insertAdjacentHTML('beforeend', `<span class="mp">${/^Kelas \d/.test(m) ? tileOf(m) : ikonMapel(m, def.kelas)}</span>`); a.appendChild(mk('span', '', m)); a.appendChild(mk('small', '', def.m[m] + ' kuis'));
           li.appendChild(a); ul.appendChild(li);
         });
@@ -202,7 +210,7 @@ function draw(){
     const g = new Map();
     scope.forEach(k => g.set(k.mapel, (g.get(k.mapel) || 0) + 1));
     const grid = mk('div', 'b-cards');
-    [...g.keys()].sort(nat).forEach(m => grid.appendChild(card(goto(kelas, m, kp), m, g.get(m) + ' kuis', m)));
+    [...g.keys()].sort(nat).forEach(m => grid.appendChild(card(goto(kelas, m, kp, SMK), m, g.get(m) + ' kuis', m)));
     box.appendChild(grid);
   } else if(!bab){                          // langkah 3: bab
     const g = new Map();
