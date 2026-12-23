@@ -198,6 +198,9 @@ body[data-view="browse"] .htitle,body[data-view="browse"] .sep{display:none}
 .save:empty{display:none}
 .save.fail{background:var(--bad-soft);color:var(--bad)} .save.ok{background:var(--ok-soft);color:var(--ok)}
 .save button{font-weight:700;text-decoration:underline;margin-left:4px}
+.asal{margin-top:18px;color:var(--muted);font-size:13px;line-height:1.5;text-align:center}
+.asal span{display:block;margin-top:2px}
+.asal a{color:inherit}
 
 .figure{margin:0 0 20px}
 .figure img{display:block;max-width:100%;max-height:min(55dvh,460px);width:auto;height:auto;margin:0 auto;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:zoom-in;object-fit:contain}
