@@ -52,30 +52,30 @@ text{font-family:Inter,Arial,sans-serif;fill:#0a0f2c;font-size:13px}
 <!-- Contoh Zat Sehari-hari (3 Kolom Kartu) -->
 <g transform="translate(25, 175)">
   <!-- Kartu Asam -->
-  <rect x="0" y="0" width="180" height="125" rx="10" fill="#f7f8fd" stroke="#e3e6f1" stroke-width="1.5"/>
-  <rect x="0" y="0" width="180" height="6" rx="3" fill="#e0344b"/>
-  <text x="12" y="26" class="b" fill="#e0344b">Contoh Asam:</text>
-  <text x="12" y="48" class="m">• Asam lambung/HCl (pH 1-2)</text>
-  <text x="12" y="68" class="m">• Air perasan jeruk (pH 2-3)</text>
-  <text x="12" y="88" class="m">• Cuka dapur (pH 3)</text>
-  <text x="12" y="108" class="m">• Hujan asam (pH 4-5)</text>
+  <rect x="-12" y="0" width="185" height="125" rx="10" fill="#f7f8fd" stroke="#e3e6f1" stroke-width="1.5"/>
+  <rect x="-12" y="0" width="185" height="6" rx="3" fill="#e0344b"/>
+  <text x="-4" y="26" class="b" fill="#e0344b">Contoh Asam:</text>
+  <text x="-4" y="48" class="m">• Asam lambung/HCl (pH 1-2)</text>
+  <text x="-4" y="68" class="m">• Air perasan jeruk (pH 2-3)</text>
+  <text x="-4" y="88" class="m">• Cuka dapur (pH 3)</text>
+  <text x="-4" y="108" class="m">• Hujan asam (pH 4-5)</text>
 
   <!-- Kartu Netral -->
-  <rect x="205" y="0" width="180" height="125" rx="10" fill="#f7f8fd" stroke="#e3e6f1" stroke-width="1.5"/>
-  <rect x="205" y="0" width="180" height="6" rx="3" fill="#10b981"/>
-  <text x="217" y="26" class="b" fill="#0b9a6a">Contoh Netral:</text>
-  <text x="217" y="48" class="m">• Air suling/murni (pH 7,0)</text>
-  <text x="217" y="68" class="m">• Larutan garam dapur (pH 7,0)</text>
-  <text x="217" y="88" class="m">• Air minum mineral (pH ~7)</text>
-  <text x="217" y="108" class="m">• Air mata normal (pH ~7,4)</text>
+  <rect x="181" y="0" width="193" height="125" rx="10" fill="#f7f8fd" stroke="#e3e6f1" stroke-width="1.5"/>
+  <rect x="181" y="0" width="193" height="6" rx="3" fill="#10b981"/>
+  <text x="189" y="26" class="b" fill="#0b9a6a">Contoh Netral:</text>
+  <text x="189" y="48" class="m">• Air suling/murni (pH 7,0)</text>
+  <text x="189" y="68" class="m">• Larutan garam dapur (pH 7,0)</text>
+  <text x="189" y="88" class="m">• Air minum mineral (pH ~7)</text>
+  <text x="189" y="108" class="m">• Air mata normal (pH ~7,4)</text>
 
   <!-- Kartu Basa -->
-  <rect x="410" y="0" width="180" height="125" rx="10" fill="#f7f8fd" stroke="#e3e6f1" stroke-width="1.5"/>
-  <rect x="410" y="0" width="180" height="6" rx="3" fill="#2447f9"/>
-  <text x="422" y="26" class="b" fill="#2447f9">Contoh Basa:</text>
-  <text x="422" y="48" class="m">• Darah manusia (pH 7,4)</text>
-  <text x="422" y="68" class="m">• Soda kue/baking soda (pH 8,5)</text>
-  <text x="422" y="88" class="m">• Obat sakit maag/antasida (pH 10)</text>
-  <text x="422" y="108" class="m">• Sabun mandi &amp; pemutih (pH 11-13)</text>
+  <rect x="382" y="0" width="220" height="125" rx="10" fill="#f7f8fd" stroke="#e3e6f1" stroke-width="1.5"/>
+  <rect x="382" y="0" width="220" height="6" rx="3" fill="#2447f9"/>
+  <text x="390" y="26" class="b" fill="#2447f9">Contoh Basa:</text>
+  <text x="390" y="48" class="m">• Darah manusia (pH 7,4)</text>
+  <text x="390" y="68" class="m">• Soda kue/baking soda (pH 8,5)</text>
+  <text x="390" y="88" class="m">• Obat sakit maag/antasida (pH 10)</text>
+  <text x="390" y="108" class="m">• Sabun mandi &amp; pemutih (pH 11-13)</text>
 </g>
 </svg>
