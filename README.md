@@ -221,7 +221,7 @@ Contoh:
 - Gambar yang sama boleh dipakai oleh beberapa soal.
 - Jika file yang disebut tidak ditemukan, muncul kotak merah berisi nama file yang dicari, supaya salah ketik mudah ketahuan.
 - Gunakan ekstensi huruf kecil, karena GitHub Pages membedakan huruf besar dan kecil.
-- Untuk SVG, tulis `width` dan `height` di tag `<svg>` (selain `viewBox`). Tanpa ukuran itu, gambar terpotong di laporan PDF dan soal PDF.
+- Untuk SVG, tag `<svg>` wajib punya `viewBox`. `width` dan `height` boleh tidak ditulis: ukurannya ditambahkan sendiri saat laporan PDF dan soal PDF dibuat (`readyImgs` di `js/laporan.js`).
 - Gambar bisa diketuk atau diklik untuk diperbesar (tutup dengan ketuk lagi atau `Esc`).
 - Gambar soal berikutnya dimuat lebih dulu agar perpindahan soal terasa cepat.
 

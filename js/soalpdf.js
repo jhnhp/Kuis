@@ -1,5 +1,5 @@
 /* Soal PDF untuk dicetak: kop Nalarin Kuis, kolom nama/tanggal, dua soal per halaman,
-   pilihan jawaban dua kolom, dan kotak coretan (memakai loadLibs, rich, loadImg, baseOf dari berkas lain). */
+   pilihan jawaban dua kolom, dan kotak coretan (memakai loadLibs, readyImgs, rich, loadImg, baseOf dari berkas lain). */
 
 async function buildSheet(){
   const qs = data.questions, title = data.title || data.topic || 'Kuis';
@@ -43,7 +43,7 @@ async function buildSheet(){
   }
   const box = $('report');
   box.innerHTML = blocks.map(b => b.html).join('');
-  await Promise.all([...box.querySelectorAll('img')].map(im => im.decode().catch(() => {})));
+  await readyImgs(box);
   if(document.fonts) await document.fonts.ready;
   blocks.forEach((b, i) => b.el = box.children[i]);
   return blocks;

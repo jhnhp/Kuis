@@ -15,6 +15,20 @@ function loadLibs(){
 }
 const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+// Tunggu semua gambar siap. html2canvas memotong SVG yang tidak menulis width dan height, jadi ukurannya ditulis di sini.
+async function readyImgs(box){
+  await Promise.all([...box.querySelectorAll('img')].map(async im => {
+    await im.decode().catch(() => {});
+    if(!/\.svg$/i.test(im.src) || !im.clientWidth) return;
+    try{
+      const svg = new DOMParser().parseFromString(await (await fetch(im.src)).text(), 'image/svg+xml').documentElement;
+      svg.setAttribute('width', im.clientWidth); svg.setAttribute('height', im.clientHeight);
+      im.src = 'data:image/svg+xml,' + encodeURIComponent(new XMLSerializer().serializeToString(svg));
+      await im.decode();
+    }catch(e){}
+  }));
+}
+
 // Satu blok = satu potongan yang tidak dipisah antarhalaman.
 async function buildReport(){
   const qs = data.questions, N = data.total_questions, P = lastPayload;
@@ -77,7 +91,7 @@ async function buildReport(){
   }
   const box = $('report');
   box.innerHTML = blocks.join('');
-  await Promise.all([...box.querySelectorAll('img')].map(im => im.decode().catch(() => {})));
+  await readyImgs(box);
   if(document.fonts) await document.fonts.ready;
   return [...box.children];
 }
