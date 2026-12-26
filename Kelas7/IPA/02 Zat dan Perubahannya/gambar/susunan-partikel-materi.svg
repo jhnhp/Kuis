@@ -92,7 +92,7 @@ text{font-family:Inter,Arial,sans-serif;fill:#0a0f2c;font-size:13px}
   <rect x="0" y="165" width="125" height="65" rx="8" fill="#f7f8fd" stroke="#e3e6f1" stroke-width="1"/>
   <text x="62" y="185" text-anchor="middle" class="b">Kotak IV</text>
   <text x="62" y="203" text-anchor="middle" class="m">Campuran</text>
-  <text x="62" y="220" text-anchor="middle" class="b" fill="#d98200">Homogen/Heterogen</text>
+  <text x="62" y="220" text-anchor="middle" class="b" fill="#d98200" style="font-size:11px">Homogen/Heterogen</text>
 </g>
 
 <!-- Footer info -->
