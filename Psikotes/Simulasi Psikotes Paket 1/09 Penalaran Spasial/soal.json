@@ -1,0 +1,149 @@
+{
+  "title": "Simulasi Psikotes Paket 1 - Bagian 9: Penalaran Spasial",
+  "topic": "Rotasi, Pencerminan, Deret Gambar, dan Bangun Ruang",
+  "subtitle": "Latihan 10 Soal Bergambar Pilihan Ganda",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal penalaran visual dan spasial 2D/3D.",
+  "total_questions": 10,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "image": "spasial-01.svg",
+      "question": "Perhatikan gambar soal di atas. Manakah hasil rotasi <b>90° searah jarum jam</b> yang tepat?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "B",
+      "explanation": "Saat diputar 90° searah jarum jam, segitiga merah yang semula di puncak atas berpindah ke sisi kanan, sedangkan kaki berbentuk L berujung titik biru berpindah ke bawah-kiri. Bentuk yang tepat adalah <b>Gambar B</b> (A berlawanan jarum jam, C 180°, dan D telah dicerminkan)."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "image": "spasial-02.svg",
+      "question": "Perhatikan gambar di atas. Manakah hasil <b>pencerminan terhadap garis vertikal</b> yang tepat?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "D",
+      "explanation": "Pada pencerminan vertikal, sisi kiri dan kanan bertukar sedangkan atas dan bawah tetap. Lingkaran merah yang semula di kanan-bawah berpindah ke kiri-bawah, kotak hitam pindah ke kanan-bawah, dan diagonal berbalik miring. Hanya <b>Gambar D</b> yang sesuai."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "image": "spasial-03.svg",
+      "question": "Tiga dari empat gambar di atas merupakan hasil perputaran (rotasi) dari bentuk yang sama pada bidang datar. Manakah <b>satu gambar yang berbeda</b>?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "A",
+      "explanation": "Gambar B (0°), C (90° searah jarum jam), dan D (180°) memiliki orientasi yang sama: jika menelusuri batang dari kotak hijau ke ujung bertitik merah, lengan-lengannya selalu menghadap ke kanan. Pada <b>Gambar A</b>, orientasinya terbalik (hasil pencerminan)."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "image": "spasial-04.svg",
+      "question": "Perhatikan pola perubahan dari kotak pertama hingga ketiga. Gambar manakah yang tepat untuk mengisi tanda tanya (<b>?</b>)?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "C",
+      "explanation": "Ada dua pola serentak:<br>• Kuadran terarsir biru berpindah <b>searah jarum jam</b>: kiri-atas → kanan-atas → kanan-bawah → <b>kiri-bawah</b>.<br>• Titik merah berpindah <b>berlawanan arah jarum jam</b>: kiri-bawah → kanan-bawah → kanan-atas → <b>kiri-atas</b>.<br>Keduanya cocok pada <b>Gambar C</b>."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "image": "spasial-05.svg",
+      "question": "Perhatikan deret bangun datar dan titik di dalamnya. Gambar manakah yang tepat untuk melengkapi tanda tanya (<b>?</b>)?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "B",
+      "explanation": "Jumlah sisi bangun bertambah 1 di tiap langkah (3 → 4 → 5 → <b>6 sisi/segienam</b>), dan jumlah titik di dalamnya juga bertambah 1 (1 → 2 → 3 → <b>4 titik</b>). Kombinasi yang tepat adalah <b>Gambar B</b>."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "image": "spasial-06.svg",
+      "question": "Perhatikan hubungan antara dua gambar pertama. Dengan pola hubungan yang sama, gambar manakah yang tepat untuk menggantikan tanda tanya (<b>?</b>)?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "A",
+      "explanation": "Pada pasangan pertama, bangun luar (rangka) dan bangun dalam (berisi biru) saling bertukar ukuran dan peran: lingkaran di luar + persegi biru di dalam berubah menjadi persegi di luar + lingkaran biru di dalam.<br>Maka segitiga di luar + belah ketupat biru di dalam berubah menjadi <b>belah ketupat di luar + segitiga biru di dalam (Gambar A)</b>."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "image": "spasial-07.svg",
+      "question": "Jika jaring-jaring pada gambar dilipat membentuk sebuah kubus utuh, sisi manakah yang akan <b>berhadapan langsung dengan sisi P</b>?",
+      "options": {
+        "A": "Sisi Q",
+        "B": "Sisi T",
+        "C": "Sisi U",
+        "D": "Sisi R"
+      },
+      "answer": "D",
+      "explanation": "Saat dilipat dengan Q sebagai alas, T menjadi sisi belakang, U sisi depan, P sisi kiri, R sisi kanan, dan S sisi atas (tutup).<br>Dengan demikian, sisi P (kiri) berhadapan langsung dengan <b>Sisi R (kanan)</b>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "image": "spasial-08.svg",
+      "question": "Perhatikan susunan kubus satuan identik di atas. Semua kubus bertumpu penuh di atas lantai atau kubus lain tanpa rongga tersembunyi. Berapakah jumlah seluruh kubus satuan pada susunan tersebut?",
+      "options": {
+        "A": "10 kubus",
+        "B": "11 kubus",
+        "C": "12 kubus",
+        "D": "13 kubus"
+      },
+      "answer": "C",
+      "explanation": "Hitung per kolom (dari kiri ke kanan):<br>• Baris belakang: 3 + 3 + 2 = 8 kubus.<br>• Baris depan: 2 + 1 + 1 = 4 kubus.<br>Total seluruh kubus = 8 + 4 = <b>12 kubus</b>."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "image": "spasial-09.svg",
+      "question": "Perhatikan matriks pola 3×3 di atas. Setiap baris dan kolom mengikuti aturan bentuk dan pola isi tertentu. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya (<b>?</b>)?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "A",
+      "explanation": "Setiap baris memuat tepat 3 bentuk berbeda (lingkaran, persegi, segitiga) dan 3 pola isi berbeda (kosong/putih, arsir garis, penuh biru).<br>Pada baris ke-3 sudah ada segitiga berarsir garis dan lingkaran penuh, sehingga kotak ketiga wajib berupa <b>persegi kosong/putih (Gambar A)</b>."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "image": "spasial-10.svg",
+      "question": "Selembar kertas persegi dilipat dua ke kanan, lalu dilipat dua ke atas, kemudian diberi dua lubang (lingkaran hitam dan kotak merah) seperti pada langkah ke-3. Jika kertas dibuka kembali sepenuhnya, manakah pola lubang yang terbentuk?",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D"
+      },
+      "answer": "D",
+      "explanation": "Karena dilipat dua kali (sumbu vertikal dan horizontal), posisi kedua lubang dicerminkan simetris ke keempat kuadran:<br>• Lubang lingkaran hitam (dekat pusat lipatan) menghasilkan 4 lingkaran membentuk persegi kecil di tengah.<br>• Lubang kotak merah (dekat tepi kanan dan dekat garis lipatan tengah horizontal) dicerminkan ke sisi kanan dan kiri, berpasangan di dekat garis horizontal tengah.<br>Pola yang tepat adalah <b>Gambar D</b>."
+    }
+  ]
+}

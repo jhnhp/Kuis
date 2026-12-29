@@ -42,12 +42,14 @@
 [data-mapel="Seni Tari"]{--c:#c026d3;--t:#c026d3;--i2:#ffc93d}
 [data-mapel="Seni Teater"]{--c:#7c2d12;--t:#7c2d12;--i2:#ffc93d}
 [data-mapel^="Simulasi UTBK"]{--c:#db2777;--t:#db2777;--i2:#ffc93d}
+[data-mapel^="Simulasi Psikotes"]{--c:#4f46e5;--t:#4f46e5;--i2:#ffc93d}
 [data-mapel^="Kelas "]{--c:#b45309;--t:#b45309;--i2:#63d2ff}
 [data-grup="papan-cek"]{--c:#0284c7;--t:#0284c7;--i2:#ffc93d}
 [data-grup="kompas"]{--c:#9333ea;--t:#9333ea;--i2:#ffc93d}
 [data-grup="toga"]{--c:#2447f9;--t:#2447f9;--i2:#ffc93d}
 [data-grup="utbk"]{--c:#db2777;--t:#db2777;--i2:#ffc93d}
 [data-grup="olimpiade"]{--c:#b45309;--t:#b45309;--i2:#63d2ff}
+[data-grup="otak"]{--c:#4f46e5;--t:#4f46e5;--i2:#ffc93d}
 [data-grup="umum"]{--c:#0f766e;--t:#0f766e;--i2:#ffc93d}
 :root[data-theme="dark"] [data-mapel="Matematika"]{--c:#7f95ff}
 :root[data-theme="dark"] [data-mapel="Matematika Tingkat Lanjut"]{--c:#facc15}
@@ -89,12 +91,14 @@
 :root[data-theme="dark"] [data-mapel="Seni Tari"]{--c:#db78e7}
 :root[data-theme="dark"] [data-mapel="Seni Teater"]{--c:#e8815e}
 :root[data-theme="dark"] [data-mapel^="Simulasi UTBK"]{--c:#e876a9}
+:root[data-theme="dark"] [data-mapel^="Simulasi Psikotes"]{--c:#9c96f0}
 :root[data-theme="dark"] [data-mapel^="Kelas "]{--c:#f3791c}
 :root[data-theme="dark"] [data-grup="papan-cek"]{--c:#14a7f3}
 :root[data-theme="dark"] [data-grup="kompas"]{--c:#bf86f3}
 :root[data-theme="dark"] [data-grup="toga"]{--c:#7f95ff}
 :root[data-theme="dark"] [data-grup="utbk"]{--c:#e876a9}
 :root[data-theme="dark"] [data-grup="olimpiade"]{--c:#f3791c}
+:root[data-theme="dark"] [data-grup="otak"]{--c:#9c96f0}
 :root[data-theme="dark"] [data-grup="umum"]{--c:#17b5a9}
 [data-topik="api"],[data-topik="jantung"],[data-topik="tumbukan"],[data-topik="megafon"],[data-topik="sebaran"],[data-topik="kesebangunan"],[data-topik="kompas"],[data-topik="virus"]{--t:#dc2626;--i2:#ffc93d}
 [data-topik="termometer"],[data-topik="tangga"],[data-topik="tulang"],[data-topik="rasio"],[data-topik="enzim"],[data-topik="keranjang"],[data-topik="koran"]{--t:#ea580c;--i2:#63d2ff}

@@ -1,0 +1,139 @@
+{
+  "title": "Simulasi Psikotes Paket 1 - Bagian 8: Penalaran Analitik",
+  "topic": "Urutan, Jadwal, dan Penempatan Posisi",
+  "subtitle": "Latihan 10 Soal Pilihan Ganda",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal analisis syarat urutan, denah duduk, dan jadwal.",
+  "total_questions": 10,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Lima kandidat—Alya, Bimo, Citra, Dimas, dan Eka—mendapat skor tes berbeda.<br>• Skor Alya lebih tinggi daripada Bimo, tetapi lebih rendah daripada Citra.<br>• Skor Dimas paling tinggi di antara kelimanya.<br>• Skor Eka lebih rendah daripada Bimo.<br><br>Siapakah yang memperoleh skor tertinggi ketiga?",
+      "options": {
+        "A": "Citra",
+        "B": "Bimo",
+        "C": "Alya",
+        "D": "Eka"
+      },
+      "answer": "C",
+      "explanation": "Urutan skor dari tertinggi ke terendah: Dimas > Citra > Alya > Bimo > Eka.<br>Jadi skor tertinggi ketiga diraih oleh <b>Alya</b>."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Empat kota—K, L, M, dan N—terletak di sepanjang satu jalan lurus dari barat ke timur.<br>• Kota L berada di sebelah timur Kota K.<br>• Kota M berada tepat di antara Kota K dan Kota L.<br>• Kota N berada paling barat.<br><br>Urutan kota dari barat ke timur adalah ….",
+      "options": {
+        "A": "N – K – M – L",
+        "B": "K – M – L – N",
+        "C": "N – M – K – L",
+        "D": "L – M – K – N"
+      },
+      "answer": "A",
+      "explanation": "N berada paling barat, diikuti rangkaian K – M – L ke arah timur (M tepat di antara K dan L).<br>Urutan lengkapnya: <b>N – K – M – L</b>."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Jadwal presentasi empat divisi (HRD, Keuangan, Operasi, Pemasaran) berlangsung berurutan pada Senin hingga Kamis (satu divisi per hari).<br>• Keuangan presentasi tepat satu hari sebelum Pemasaran.<br>• HRD presentasi pada hari Senin.<br>• Operasi presentasi paling akhir.<br><br>Divisi manakah yang presentasi pada hari Rabu?",
+      "options": {
+        "A": "HRD",
+        "B": "Keuangan",
+        "C": "Operasi",
+        "D": "Pemasaran"
+      },
+      "answer": "D",
+      "explanation": "Senin = HRD dan Kamis = Operasi. Dua hari tersisa (Selasa dan Rabu) diisi berurutan oleh Keuangan lalu Pemasaran.<br>Jadi pada hari Rabu yang presentasi adalah <b>Pemasaran</b>."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "Enam karyawan—Fajar, Gita, Hadi, Intan, Joko, dan Kia—duduk sejajar di kursi nomor 1 sampai 6 dari kiri ke kanan.<br>• Fajar duduk di kursi nomor 1 dan Intan di kursi nomor 6.<br>• Gita duduk tepat di sebelah kanan Fajar.<br>• Hadi duduk tepat di sebelah kiri Intan.<br>• Joko duduk di sebelah kiri Kia.<br><br>Siapakah yang duduk di kursi nomor 4?",
+      "options": {
+        "A": "Joko",
+        "B": "Kia",
+        "C": "Hadi",
+        "D": "Gita"
+      },
+      "answer": "B",
+      "explanation": "Posisi yang pasti: 1 = Fajar, 2 = Gita, 5 = Hadi, 6 = Intan.<br>Tersisa kursi 3 dan 4 untuk Joko dan Kia. Karena Joko di kiri Kia, maka 3 = Joko dan 4 = <b>Kia</b>."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Lima paket kiriman (P, Q, R, S, T) memiliki berat berbeda.<br>• Paket P lebih berat daripada Q dan R.<br>• Paket S lebih berat daripada P, tetapi lebih ringan daripada T.<br>• Paket Q lebih ringan daripada R.<br><br>Paket yang paling ringan kedua adalah ….",
+      "options": {
+        "A": "Q",
+        "B": "P",
+        "C": "R",
+        "D": "S"
+      },
+      "answer": "C",
+      "explanation": "Urutan dari terberat ke teringan: T > S > P > R > Q.<br>Paket paling ringan adalah Q, sehingga paket paling ringan kedua adalah <b>R</b>."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Lima orang—Raka, Sela, Tono, Uli, dan Wira—duduk mengelilingi sebuah meja bundar dengan jarak sama.<br>• Raka duduk tepat di antara Sela dan Tono (bersebelahan langsung dengan keduanya).<br>• Wira duduk bersebelahan langsung dengan Tono.<br><br>Siapakah yang duduk tepat di antara Sela dan Wira?",
+      "options": {
+        "A": "Uli",
+        "B": "Raka",
+        "C": "Tono",
+        "D": "Tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "Rangkaian tiga kursi berurutan adalah Sela – Raka – Tono. Karena Wira bersebelahan dengan Tono (selain Raka), Wira menempati kursi di sisi lain Tono.<br>Satu kursi tersisa di antara Sela dan Wira pasti ditempati oleh <b>Uli</b>."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Empat staf—Nadia, Omar, Putri, dan Reza—mendapat jadwal jaga masing-masing satu hari pada Senin, Selasa, Rabu, dan Kamis.<br>• Nadia tidak bertugas pada hari Senin maupun Kamis.<br>• Omar bertugas tepat sehari setelah Nadia.<br>• Putri tidak bertugas pada hari Senin.<br><br>Siapakah yang PASTI bertugas pada hari Senin?",
+      "options": {
+        "A": "Nadia",
+        "B": "Omar",
+        "C": "Putri",
+        "D": "Reza"
+      },
+      "answer": "D",
+      "explanation": "Nadia hanya bisa di Selasa atau Rabu, sehingga Omar (sehari setelah Nadia) pasti di Rabu atau Kamis. Artinya Nadia, Omar, dan Putri ketiganya tidak bertugas pada hari Senin.<br>Maka hari Senin pasti diisi oleh <b>Reza</b>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Tiga rekan kerja—Lina, Maya, dan Nita—masing-masing memilih satu minuman berbeda (kopi, teh, jus) dan satu camilan berbeda (roti, donat, kue).<br>• Maya minum kopi dan tidak makan roti.<br>• Orang yang minum teh makan donat.<br>• Nita tidak makan donat.<br><br>Pasangan minuman dan camilan yang dipilih Nita adalah ….",
+      "options": {
+        "A": "Jus dan kue",
+        "B": "Jus dan roti",
+        "C": "Teh dan roti",
+        "D": "Kopi dan donat"
+      },
+      "answer": "B",
+      "explanation": "Maya minum kopi. Karena peminum teh makan donat sedangkan Nita tidak makan donat, maka Nita bukan peminum teh; Nita pasti minum <b>jus</b> dan Lina minum teh + makan donat.<br>Tersisa roti dan kue untuk Maya dan Nita. Karena Maya tidak makan roti, Maya makan kue dan Nita makan <b>roti</b>."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "question": "Enam buku (Ekonomi, Fisika, Geografi, Kimia, Matematika, Sejarah) disusun bertumpuk dari bawah (posisi 1) ke atas (posisi 6).<br>• Kimia berada di posisi paling bawah (posisi 1).<br>• Matematika tepat di atas Fisika.<br>• Ada tepat dua buku di antara Fisika dan Sejarah.<br>• Geografi tepat di bawah Sejarah.<br>• Ekonomi berada di atas Sejarah.<br><br>Buku apakah yang berada di posisi ke-4 dari bawah?",
+      "options": {
+        "A": "Geografi",
+        "B": "Matematika",
+        "C": "Sejarah",
+        "D": "Ekonomi"
+      },
+      "answer": "A",
+      "explanation": "Kimia di posisi 1. Karena Ekonomi di atas Sejarah, Sejarah tidak bisa di posisi 6; dengan jarak tepat 2 buku antara Fisika dan Sejarah serta Matematika tepat di atas Fisika, satu-satunya susunan yang memenuhi dari bawah (1) ke atas (6) adalah:<br>1. Kimia, 2. Fisika, 3. Matematika, 4. <b>Geografi</b>, 5. Sejarah, 6. Ekonomi."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "question": "Sebuah tim beranggotakan 4 orang dipilih dari 6 calon: A, B, C, D, E, dan F, dengan ketentuan:<br>• Jika A dipilih, maka B harus dipilih.<br>• C dan D tidak boleh dipilih bersamaan.<br>• Jika E tidak dipilih, maka F tidak boleh dipilih.<br>• B dan F tidak boleh dipilih bersamaan.<br><br>Manakah komposisi tim yang <b>memenuhi semua ketentuan</b>?",
+      "options": {
+        "A": "A, B, C, D",
+        "B": "A, C, E, F",
+        "C": "A, B, C, E",
+        "D": "B, C, E, F"
+      },
+      "answer": "C",
+      "explanation": "Periksa tiap pilihan:<br>• A salah karena C dan D bersamaan.<br>• B salah karena A dipilih tanpa B.<br>• D salah karena B dan F bersamaan.<br>• <b>C (A, B, C, E)</b> memenuhi seluruh ketentuan tanpa pelanggaran."
+    }
+  ]
+}

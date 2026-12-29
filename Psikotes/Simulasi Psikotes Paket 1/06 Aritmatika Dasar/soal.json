@@ -1,0 +1,139 @@
+{
+  "title": "Simulasi Psikotes Paket 1 - Bagian 6: Aritmatika Dasar",
+  "topic": "Hitungan Praktis, Persentase, dan Perbandingan",
+  "subtitle": "Latihan 10 Soal Pilihan Ganda",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal kemampuan numerik dan aritmatika praktis.",
+  "total_questions": 10,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Sebuah kemeja seharga Rp240.000 mendapat potongan harga sebesar 15%. Harga yang harus dibayar setelah diskon adalah ….",
+      "options": {
+        "A": "Rp200.000",
+        "B": "Rp204.000",
+        "C": "Rp210.000",
+        "D": "Rp216.000"
+      },
+      "answer": "B",
+      "explanation": "Besar diskon = 15% × Rp240.000 = Rp36.000.<br>Harga setelah diskon = Rp240.000 − Rp36.000 = Rp204.000."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Seorang karyawan menempuh perjalanan ke kantor sejauh 36 km dengan kecepatan rata-rata 48 km/jam. Waktu yang dibutuhkan untuk perjalanan tersebut adalah ….",
+      "options": {
+        "A": "35 menit",
+        "B": "40 menit",
+        "C": "45 menit",
+        "D": "50 menit"
+      },
+      "answer": "C",
+      "explanation": "Waktu = jarak ÷ kecepatan = 36 ÷ 48 = ¾ jam.<br>¾ × 60 menit = 45 menit."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Hasil dari <b>480 : 12 + 15 × 6 − 35</b> adalah ….",
+      "options": {
+        "A": "95",
+        "B": "105",
+        "C": "85",
+        "D": "115"
+      },
+      "answer": "A",
+      "explanation": "Kerjakan pembagian dan perkalian lebih dahulu:<br>480 : 12 = 40 dan 15 × 6 = 90.<br>40 + 90 − 35 = 95."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "Perbandingan uang Dika dan Rina adalah 3 : 5. Jika jumlah uang mereka berdua adalah Rp320.000, berapakah selisih uang mereka?",
+      "options": {
+        "A": "Rp60.000",
+        "B": "Rp75.000",
+        "C": "Rp120.000",
+        "D": "Rp80.000"
+      },
+      "answer": "D",
+      "explanation": "Jumlah bagian = 3 + 5 = 8, sedangkan selisih bagian = 5 − 3 = 2.<br>Selisih uang = (2/8) × Rp320.000 = Rp80.000."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Suatu proyek perbaikan jalan dapat diselesaikan oleh 12 pekerja dalam waktu 20 hari. Jika jumlah pekerja ditambah menjadi 15 orang dengan kecepatan kerja yang sama, berapa hari proyek itu akan selesai?",
+      "options": {
+        "A": "15 hari",
+        "B": "16 hari",
+        "C": "18 hari",
+        "D": "25 hari"
+      },
+      "answer": "B",
+      "explanation": "Perbandingan berbalik nilai: makin banyak pekerja, waktu makin singkat.<br>Total beban kerja = 12 × 20 = 240 hari-orang.<br>Waktu = 240 ÷ 15 = 16 hari."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Seorang pedagang membeli satu lusin buku tulis seharga Rp48.000, lalu menjual seluruh buku tersebut seharga Rp5.000 per buku. Persentase keuntungan yang diperoleh adalah ….",
+      "options": {
+        "A": "20%",
+        "B": "30%",
+        "C": "25%",
+        "D": "15%"
+      },
+      "answer": "C",
+      "explanation": "1 lusin = 12 buku. Total penjualan = 12 × Rp5.000 = Rp60.000.<br>Keuntungan = Rp60.000 − Rp48.000 = Rp12.000.<br>Persentase untung = (12.000 ÷ 48.000) × 100% = 25%."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Nilai rata-rata tes 8 pelamar adalah 75. Setelah 2 pelamar baru ikut tes, nilai rata-rata gabungan ke-10 pelamar menjadi 78. Berapakah nilai rata-rata dari 2 pelamar baru tersebut?",
+      "options": {
+        "A": "90",
+        "B": "85",
+        "C": "88",
+        "D": "92"
+      },
+      "answer": "A",
+      "explanation": "Total nilai 8 pelamar = 8 × 75 = 600.<br>Total nilai 10 pelamar = 10 × 78 = 780.<br>Jumlah nilai 2 pelamar baru = 780 − 600 = 180, sehingga rata-ratanya 180 ÷ 2 = 90."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Tiga kali suatu bilangan dikurangi 14 menghasilkan 49. Berapakah nilai dua kali bilangan tersebut?",
+      "options": {
+        "A": "21",
+        "B": "38",
+        "C": "44",
+        "D": "42"
+      },
+      "answer": "D",
+      "explanation": "Misalkan bilangan itu x: 3x − 14 = 49 → 3x = 63 → x = 21.<br>Nilai dua kali bilangan tersebut = 2 × 21 = 42."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "question": "Mesin A dapat mencetak 1 paket brosur dalam waktu 6 jam, sedangkan Mesin B dapat mencetak paket yang sama dalam waktu 3 jam. Jika kedua mesin bekerja bersama-sama, berapa jam waktu yang dibutuhkan untuk mencetak 1 paket brosur?",
+      "options": {
+        "A": "1,5 jam",
+        "B": "2 jam",
+        "C": "2,5 jam",
+        "D": "4,5 jam"
+      },
+      "answer": "B",
+      "explanation": "Laju gabungan = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 paket per jam.<br>Waktu untuk 1 paket = 1 ÷ (1/2) = 2 jam."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "question": "Harga sebuah tas mula-mula dinaikkan 20%, kemudian pada akhir bulan diberikan diskon 20% dari harga baru tersebut. Dibandingkan dengan harga semula, harga akhir tas itu ….",
+      "options": {
+        "A": "sama seperti harga semula",
+        "B": "naik 4%",
+        "C": "turun 2%",
+        "D": "turun 4%"
+      },
+      "answer": "D",
+      "explanation": "Misalkan harga semula 100. Setelah naik 20% menjadi 120.<br>Diskon 20% dari 120 = 24, sehingga harga akhir = 120 − 24 = 96.<br>Dibandingkan 100, harga akhir turun 4%."
+    }
+  ]
+}

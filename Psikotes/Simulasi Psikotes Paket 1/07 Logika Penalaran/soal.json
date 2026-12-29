@@ -1,0 +1,139 @@
+{
+  "title": "Simulasi Psikotes Paket 1 - Bagian 7: Logika Penalaran",
+  "topic": "Silogisme dan Penarikan Kesimpulan",
+  "subtitle": "Latihan 10 Soal Pilihan Ganda",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal penalaran deduktif dan silogisme.",
+  "total_questions": 10,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Semua pegawai divisi keuangan wajib menghadiri rapat anggaran. Sinta adalah pegawai divisi keuangan.<br><br>Kesimpulan yang paling tepat adalah ….",
+      "options": {
+        "A": "Sinta wajib menghadiri rapat anggaran.",
+        "B": "Sinta boleh tidak menghadiri rapat anggaran.",
+        "C": "Semua peserta rapat anggaran adalah pegawai divisi keuangan.",
+        "D": "Sebagian pegawai divisi keuangan tidak menghadiri rapat anggaran."
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan silogisme deduktif (modus ponens), karena semua pegawai divisi keuangan wajib hadir dan Sinta termasuk di dalamnya, maka Sinta wajib menghadiri rapat anggaran."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Semua produk ekspor telah lolos uji mutu. Sebagian produk yang dibuat pabrik X adalah produk ekspor.<br><br>Kesimpulan yang paling tepat adalah ….",
+      "options": {
+        "A": "Semua produk pabrik X telah lolos uji mutu.",
+        "B": "Tidak ada produk pabrik X yang lolos uji mutu.",
+        "C": "Sebagian produk pabrik X telah lolos uji mutu.",
+        "D": "Semua produk yang lolos uji mutu dibuat oleh pabrik X."
+      },
+      "answer": "C",
+      "explanation": "Sebagian produk pabrik X termasuk produk ekspor, dan seluruh produk ekspor telah lolos uji mutu. Maka pasti sebagian produk pabrik X telah lolos uji mutu."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Jika server mengalami gangguan, sistem pemesanan tidak dapat diakses. Hari ini sistem pemesanan dapat diakses.<br><br>Kesimpulan yang sah adalah ….",
+      "options": {
+        "A": "Server sedang mengalami gangguan ringan.",
+        "B": "Hari ini server tidak mengalami gangguan.",
+        "C": "Server hanya berjalan pada hari kerja.",
+        "D": "Sistem pemesanan tidak bergantung pada server."
+      },
+      "answer": "B",
+      "explanation": "Dengan kaidah modus tollens (jika P → Q dan terjadi ~Q, maka ~P): karena sistem dapat diakses, maka hari ini server tidak mengalami gangguan."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "Ardi adalah peserta pelatihan. Semua peserta pelatihan yang mengumpulkan tugas tepat waktu mendapatkan sertifikat. Ternyata Ardi tidak mendapatkan sertifikat.<br><br>Kesimpulan yang sah adalah ….",
+      "options": {
+        "A": "Ardi mendapatkan sertifikat susulan.",
+        "B": "Sebagian peserta yang tepat waktu tidak mendapat sertifikat.",
+        "C": "Tugas pelatihan terlalu sulit dikerjakan.",
+        "D": "Ardi tidak mengumpulkan tugas tepat waktu."
+      },
+      "answer": "D",
+      "explanation": "Ardi berstatus peserta pelatihan. Karena semua peserta yang tepat waktu mendapat sertifikat, sedangkan Ardi tidak mendapatkannya, maka Ardi pasti tidak mengumpulkan tugas tepat waktu."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Semua manajer proyek menguasai manajemen risiko. Tidak ada peserta magang yang menguasai manajemen risiko.<br><br>Kesimpulan yang sah adalah ….",
+      "options": {
+        "A": "Tidak ada peserta magang yang merupakan manajer proyek.",
+        "B": "Sebagian peserta magang adalah manajer proyek.",
+        "C": "Semua orang yang menguasai manajemen risiko adalah manajer proyek.",
+        "D": "Sebagian manajer proyek adalah peserta magang."
+      },
+      "answer": "A",
+      "explanation": "Seluruh manajer proyek berada di dalam kelompok penguasa manajemen risiko, sedangkan kelompok peserta magang terpisah penuh darinya. Maka tidak ada peserta magang yang merupakan manajer proyek."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Jika laporan bulanan selesai sebelum pukul 17.00, tim dapat pulang tepat waktu. Jika tim pulang tepat waktu, rapat evaluasi digeser ke besok pagi.<br><br>Kesimpulan yang sah dari kedua premis tersebut adalah ….",
+      "options": {
+        "A": "Jika rapat evaluasi digeser ke besok pagi, laporan bulanan selesai sebelum pukul 17.00.",
+        "B": "Jika laporan bulanan tidak selesai sebelum pukul 17.00, rapat evaluasi tidak digeser.",
+        "C": "Jika laporan bulanan selesai sebelum pukul 17.00, rapat evaluasi digeser ke besok pagi.",
+        "D": "Tim selalu pulang tepat waktu setiap akhir bulan."
+      },
+      "answer": "C",
+      "explanation": "Silogisme hipotetis: P → Q dan Q → R menghasilkan P → R. Pilihan A adalah konvers dan pilihan B adalah invers; keduanya tidak sah secara logika."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Semua gedung perkantoran di kawasan Z dilengkapi tangga darurat. Sebagian bangunan di kawasan Z tidak dilengkapi tangga darurat.<br><br>Kesimpulan yang paling tepat adalah ….",
+      "options": {
+        "A": "Sebagian gedung perkantoran di kawasan Z tidak memiliki tangga darurat.",
+        "B": "Sebagian bangunan di kawasan Z bukan gedung perkantoran.",
+        "C": "Semua bangunan di kawasan Z adalah gedung perkantoran.",
+        "D": "Tidak ada gedung perkantoran di kawasan Z."
+      },
+      "answer": "B",
+      "explanation": "Karena setiap gedung perkantoran di kawasan Z pasti memiliki tangga darurat, bangunan yang tidak dilengkapi tangga darurat pasti bukan gedung perkantoran."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Ingkaran (negasi) dari pernyataan <b>“Semua kandidat lolos seleksi administrasi dan mengikuti wawancara”</b> adalah ….",
+      "options": {
+        "A": "Tidak ada kandidat yang lolos seleksi administrasi maupun mengikuti wawancara.",
+        "B": "Semua kandidat tidak lolos seleksi administrasi atau tidak mengikuti wawancara.",
+        "C": "Ada kandidat yang tidak lolos seleksi administrasi dan tidak mengikuti wawancara.",
+        "D": "Ada kandidat yang tidak lolos seleksi administrasi atau tidak mengikuti wawancara."
+      },
+      "answer": "D",
+      "explanation": "Negasi dari “Semua x memenuhi (P dan Q)” adalah “Ada x yang memenuhi bukan (P dan Q)”. Menurut hukum De Morgan, ~(P ∧ Q) setara dengan (~P ∨ ~Q), yaitu ada kandidat yang tidak lolos seleksi administrasi atau tidak mengikuti wawancara."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "question": "Jika tim pemasaran menaikkan anggaran iklan, jumlah kunjungan situs meningkat. Jika situs mengalami pemeliharaan, jumlah kunjungan situs tidak meningkat.<br>Pekan ini, tim pemasaran menaikkan anggaran iklan.<br><br>Kesimpulan yang pasti benar adalah ….",
+      "options": {
+        "A": "Pekan ini situs tidak mengalami pemeliharaan.",
+        "B": "Pekan ini situs mengalami pemeliharaan singkat.",
+        "C": "Jumlah kunjungan situs pekan ini menurun.",
+        "D": "Anggaran iklan akan dipotong pekan depan."
+      },
+      "answer": "A",
+      "explanation": "Dari premis 1: anggaran naik → kunjungan meningkat. Dari kontraposisi premis 2: kunjungan meningkat → situs tidak mengalami pemeliharaan. Jadi pekan ini situs tidak mengalami pemeliharaan."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "question": "Hanya karyawan yang memiliki kartu akses khusus yang boleh memasuki ruang server. Bima tidak memiliki kartu akses khusus, sedangkan Bagas memiliki kartu akses khusus.<br><br>Manakah simpulan berikut yang PASTI BENAR?",
+      "options": {
+        "A": "Bagas pasti sedang berada di dalam ruang server.",
+        "B": "Bima tidak boleh memasuki ruang server.",
+        "C": "Semua pemilik kartu akses khusus bekerja di ruang server.",
+        "D": "Bagas dan Bima sama-sama boleh memasuki ruang server."
+      },
+      "answer": "B",
+      "explanation": "“Hanya pemilik kartu akses yang boleh masuk” berarti: boleh masuk → punya kartu akses. Karena Bima tidak punya kartu akses, maka Bima pasti tidak boleh masuk. Adapun Bagas memiliki izin, tetapi tidak otomatis pasti sedang berada di dalam ruangan."
+    }
+  ]
+}

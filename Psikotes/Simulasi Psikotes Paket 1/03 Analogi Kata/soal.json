@@ -1,0 +1,139 @@
+{
+  "title": "Simulasi Psikotes Paket 1 - Bagian 3: Analogi Kata",
+  "topic": "Padanan Hubungan Kata (Analogi)",
+  "subtitle": "Latihan 10 Soal Pilihan Ganda",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal kemampuan verbal (analogi kata) dengan 4 pilihan jawaban.",
+  "total_questions": 10,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "<b>ARSITEK : DENAH = KOKI : ….</b>",
+      "options": {
+        "A": "Dapur",
+        "B": "Resep",
+        "C": "Kompor",
+        "D": "Restoran"
+      },
+      "answer": "B",
+      "explanation": "Hubungannya adalah <b>profesi : rancangan panduan kerja</b>. Arsitek membuat denah sebagai panduan bangunan, sedangkan koki membuat resep sebagai panduan masakan."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "<b>BUKU : PERPUSTAKAAN = LUKISAN : ….</b>",
+      "options": {
+        "A": "Kuas",
+        "B": "Kanvas",
+        "C": "Galeri",
+        "D": "Pelukis"
+      },
+      "answer": "C",
+      "explanation": "Hubungannya adalah <b>benda : tempat koleksi/pameran</b>. Buku dikoleksi di perpustakaan, sedangkan lukisan dipamerkan di galeri."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "<b>HAUS : MINUM = LELAH : ….</b>",
+      "options": {
+        "A": "Berlari",
+        "B": "Bekerja",
+        "C": "Berjalan",
+        "D": "Istirahat"
+      },
+      "answer": "D",
+      "explanation": "Hubungannya adalah <b>kondisi fisik : tindakan mengatasinya</b>. Rasa haus diatasi dengan minum, sedangkan rasa lelah diatasi dengan istirahat."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "<b>TERMOMETER : SUHU = BAROMETER : ….</b>",
+      "options": {
+        "A": "Tekanan udara",
+        "B": "Kecepatan angin",
+        "C": "Curah hujan",
+        "D": "Kelembapan tanah"
+      },
+      "answer": "A",
+      "explanation": "Hubungannya adalah <b>alat ukur : besaran yang diukur</b>. Termometer mengukur suhu, sedangkan barometer mengukur tekanan udara."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "<b>KAYU : MEBEL = TEPUNG : ….</b>",
+      "options": {
+        "A": "Gandum",
+        "B": "Penggilingan",
+        "C": "Roti",
+        "D": "Oven"
+      },
+      "answer": "C",
+      "explanation": "Hubungannya adalah <b>bahan baku : produk olahan</b>. Kayu diolah menjadi mebel, sedangkan tepung diolah menjadi roti (gandum adalah bahan asal tepung, sehingga arahnya terbalik)."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "<b>SENAR : GITAR = TUTS : ….</b>",
+      "options": {
+        "A": "Biola",
+        "B": "Piano",
+        "C": "Drum",
+        "D": "Seruling"
+      },
+      "answer": "B",
+      "explanation": "Hubungannya adalah <b>bagian utama yang dimainkan : alat musiknya</b>. Gitar dimainkan melalui senar, sedangkan piano dimainkan melalui tuts."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "<b>KARTOGRAFI : PETA = KALIGRAFI : ….</b>",
+      "options": {
+        "A": "Patung",
+        "B": "Bangunan",
+        "C": "Musik",
+        "D": "Tulisan indah"
+      },
+      "answer": "D",
+      "explanation": "Hubungannya adalah <b>bidang seni/ilmu : hasil karyanya</b>. Kartografi menghasilkan peta, sedangkan kaligrafi menghasilkan tulisan indah."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "<b>KEMARAU : KEKERINGAN = HUJAN DERAS : ….</b>",
+      "options": {
+        "A": "Banjir",
+        "B": "Mendung",
+        "C": "Petir",
+        "D": "Payung"
+      },
+      "answer": "A",
+      "explanation": "Hubungannya adalah <b>fenomena penyebab : dampak yang ditimbulkan</b>. Kemarau panjang menyebabkan kekeringan, sedangkan hujan deras dapat menyebabkan banjir."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "question": "<b>BISIK : TERIAK = GERIMIS : ….</b>",
+      "options": {
+        "A": "Embun",
+        "B": "Badai",
+        "C": "Awan",
+        "D": "Pelangi"
+      },
+      "answer": "B",
+      "explanation": "Hubungannya adalah <b>tingkatan intensitas: lemah → sangat kuat</b>. Bisik adalah suara pelan dan teriak adalah suara sangat keras; gerimis adalah hujan ringan dan badai adalah hujan sangat lebat disertai angin kencang."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "question": "<b>ANEMIA : DARAH = INSOMNIA : ….</b>",
+      "options": {
+        "A": "Napas",
+        "B": "Makan",
+        "C": "Tidur",
+        "D": "Pencernaan"
+      },
+      "answer": "C",
+      "explanation": "Hubungannya adalah <b>gangguan medis : fungsi/aspek yang terganggu</b>. Anemia adalah gangguan kekurangan sel darah merah, sedangkan insomnia adalah gangguan sulit tidur."
+    }
+  ]
+}

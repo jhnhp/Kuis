@@ -45,10 +45,11 @@ const tileOf = s => {
 };
 
 // "Kelas 11" → jenjang untuk pengelompokan di beranda (sama dengan Nalarin Learn)
-const JENJANG_ORDER = ['SMP', 'SMA', 'SMK', 'UTBK', 'Olimpiade', 'Lainnya'];
+const JENJANG_ORDER = ['SMP', 'SMA', 'SMK', 'UTBK', 'Olimpiade', 'Psikotes', 'Lainnya'];
 function jenjang(kelas){
   if(/^UTBK\b/i.test(kelas)) return 'UTBK';
   if(/^Olimpiade/i.test(kelas)) return 'Olimpiade';
+  if(/^Psikotes\b/i.test(kelas)) return 'Psikotes';
   if(/\bSMP\b/i.test(kelas)) return 'SMP';      // "TKA SMP" ikut grup SMP
   if(/\bSMA\b/i.test(kelas)) return 'SMA';      // "TKA SMA" ikut grup SMA
   const n = parseInt((kelas.match(/\d+/) || [0])[0], 10);

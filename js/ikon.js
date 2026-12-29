@@ -118,6 +118,15 @@ const Ikon = (() => {
     ["bilangan", "garis-bilangan"],
     ["kuantitatif", "kalkulator"],
     ["penalaran matematika", "matematika"],
+    ["sinonim", "kamus"],
+    ["antonim", "cermin"],
+    ["analogi", "rantai"],
+    ["pengelompokan", "daftar"],
+    ["deret", "tangga"],
+    ["aritmatika", "kalkulator"],
+    ["logika penalaran", "timbangan"],
+    ["analitik", "percabangan"],
+    ["spasial", "kubus"],
     ["penalaran", "lampu"],
     ["norma", "pendidikan-pancasila"],
     ["geografi", "geografi"],
@@ -126,9 +135,9 @@ const Ikon = (() => {
     ["biologi", "biologi"],
     ["fisika", "fisika"],
     ["latihan", "pensil"]].map(([kata, ikon]) => [new RegExp(kata), ikon]);
-  const GRUP = [["^tka smp", "papan-cek"], ["^tka sma pilihan", "kompas"], ["^tka", "toga"], ["^utbk", "utbk"], ["^olimpiade", "olimpiade"], ["^(?!kelas)", "umum"]].map(([pola, ikon]) => [new RegExp(pola, 'i'), ikon]);
+  const GRUP = [["^tka smp", "papan-cek"], ["^tka sma pilihan", "kompas"], ["^tka", "toga"], ["^utbk", "utbk"], ["^olimpiade", "olimpiade"], ["^psikotes", "otak"], ["^(?!kelas)", "umum"]].map(([pola, ikon]) => [new RegExp(pola, 'i'), ikon]);
   const slug = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  const mapel = (m, kelas = '') => MAPEL.includes(slug(m)) ? slug(m) : /^UTBK/i.test(kelas) ? 'target' : /^Olimpiade/i.test(kelas) ? 'olimpiade' : 'umum';
+  const mapel = (m, kelas = '') => MAPEL.includes(slug(m)) ? slug(m) : /^UTBK/i.test(kelas) ? 'target' : /^Olimpiade/i.test(kelas) ? 'olimpiade' : /^Psikotes/i.test(kelas) ? 'otak' : 'umum';
   // judul yang tidak dikenal memakai ikon mapelnya
   const bab = (judul, m, kelas) => { const j = String(judul || '').toLowerCase(), a = ATURAN.find(([re]) => re.test(j)); return a ? a[1] : mapel(m, kelas); };
   // "TKA SMA Pilihan" → ikonnya; "Kelas 7" → '' (memakai angka)

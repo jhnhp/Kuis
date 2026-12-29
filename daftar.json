@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T12:22:23",
+  "generated": "2026-12-29T19:31:04",
   "kuis": [
     {
       "title": "Bahasa Indonesia Kelas VII - Cerita Fiksi",
@@ -2892,6 +2892,114 @@
         "Provinsi 2025"
       ],
       "path": "Olimpiade Matematika/Kelas 7/Provinsi 2025/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 1: Sinonim",
+      "topic": "Persamaan Kata (Sinonim)",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal kemampuan verbal (sinonim) dengan 4 pilihan jawaban.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "01 Sinonim"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/01 Sinonim/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 2: Antonim",
+      "topic": "Lawan Kata (Antonim)",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal kemampuan verbal (antonim) dengan 4 pilihan jawaban.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "02 Antonim"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/02 Antonim/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 3: Analogi Kata",
+      "topic": "Padanan Hubungan Kata (Analogi)",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal kemampuan verbal (analogi kata) dengan 4 pilihan jawaban.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "03 Analogi Kata"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/03 Analogi Kata/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 4: Pengelompokan Kata",
+      "topic": "Klasifikasi Makna dan Kebakuan Kata",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal pengelompokan kata dan ketepatan ejaan KBBI.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "04 Pengelompokan Kata"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/04 Pengelompokan Kata/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 5: Deret Angka dan Huruf",
+      "topic": "Pola Barisan Bilangan dan Huruf",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal pola deret angka dan huruf dengan 4 pilihan jawaban.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "05 Deret Angka dan Huruf"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/05 Deret Angka dan Huruf/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 6: Aritmatika Dasar",
+      "topic": "Hitungan Praktis, Persentase, dan Perbandingan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal kemampuan numerik dan aritmatika praktis.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "06 Aritmatika Dasar"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/06 Aritmatika Dasar/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 7: Logika Penalaran",
+      "topic": "Silogisme dan Penarikan Kesimpulan",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal penalaran deduktif dan silogisme.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "07 Logika Penalaran"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/07 Logika Penalaran/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 8: Penalaran Analitik",
+      "topic": "Urutan, Jadwal, dan Penempatan Posisi",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal analisis syarat urutan, denah duduk, dan jadwal.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "08 Penalaran Analitik"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/08 Penalaran Analitik/soal.json"
+    },
+    {
+      "title": "Simulasi Psikotes Paket 1 - Bagian 9: Penalaran Spasial",
+      "topic": "Rotasi, Pencerminan, Deret Gambar, dan Bangun Ruang",
+      "summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal penalaran visual dan spasial 2D/3D.",
+      "questions": 10,
+      "kelas": "Psikotes",
+      "mapel": "Simulasi Psikotes Paket 1",
+      "topik": [
+        "09 Penalaran Spasial"
+      ],
+      "path": "Psikotes/Simulasi Psikotes Paket 1/09 Penalaran Spasial/soal.json"
     },
     {
       "title": "TKA Bahasa Indonesia - Strategi Membaca dan Bentuk Soal TKA",

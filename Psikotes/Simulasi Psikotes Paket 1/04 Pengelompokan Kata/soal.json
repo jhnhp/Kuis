@@ -1,0 +1,139 @@
+{
+  "title": "Simulasi Psikotes Paket 1 - Bagian 4: Pengelompokan Kata",
+  "topic": "Klasifikasi Makna dan Kebakuan Kata",
+  "subtitle": "Latihan 10 Soal Pilihan Ganda",
+  "difficulty_summary": "30% Mudah | 50% Sedang | 20% Sulit. 10 soal pengelompokan kata dan ketepatan ejaan KBBI.",
+  "total_questions": 10,
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "Mudah",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Kapal feri",
+        "B": "Bus",
+        "C": "Kereta api",
+        "D": "Truk"
+      },
+      "answer": "A",
+      "explanation": "Bus, kereta api, dan truk adalah alat transportasi <b>darat</b>, sedangkan kapal feri adalah alat transportasi <b>air/laut</b>."
+    },
+    {
+      "number": 2,
+      "difficulty": "Mudah",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Gergaji",
+        "B": "Palu",
+        "C": "Obeng",
+        "D": "Paku"
+      },
+      "answer": "D",
+      "explanation": "Gergaji, palu, dan obeng adalah <b>perkakas (alat kerja)</b>, sedangkan paku adalah <b>bahan pengikat/material</b>."
+    },
+    {
+      "number": 3,
+      "difficulty": "Mudah",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Januari",
+        "B": "April",
+        "C": "Maret",
+        "D": "Mei"
+      },
+      "answer": "B",
+      "explanation": "Januari, Maret, dan Mei masing-masing memiliki <b>31 hari</b>, sedangkan April hanya memiliki <b>30 hari</b>."
+    },
+    {
+      "number": 4,
+      "difficulty": "Sedang",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Kilogram",
+        "B": "Ons",
+        "C": "Meter",
+        "D": "Ton"
+      },
+      "answer": "C",
+      "explanation": "Kilogram, ons, dan ton adalah satuan <b>massa/berat</b>, sedangkan meter adalah satuan <b>panjang</b>."
+    },
+    {
+      "number": 5,
+      "difficulty": "Sedang",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Paus",
+        "B": "Tuna",
+        "C": "Salmon",
+        "D": "Lele"
+      },
+      "answer": "A",
+      "explanation": "Tuna, salmon, dan lele adalah <b>ikan (Pisces)</b> yang bernapas dengan insang, sedangkan paus adalah <b>mamalia laut</b> yang bernapas dengan paru-paru."
+    },
+    {
+      "number": 6,
+      "difficulty": "Sedang",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Biola",
+        "B": "Suling",
+        "C": "Gitar",
+        "D": "Harpa"
+      },
+      "answer": "B",
+      "explanation": "Biola, gitar, dan harpa adalah alat musik <b>berdawai (kordofon)</b>, sedangkan suling adalah alat musik <b>tiup (aerofon)</b>."
+    },
+    {
+      "number": 7,
+      "difficulty": "Sedang",
+      "question": "Manakah kata berikut yang penulisannya <b>baku menurut KBBI</b>, sedangkan tiga lainnya tidak baku?",
+      "options": {
+        "A": "Apotik",
+        "B": "Praktek",
+        "C": "Analisis",
+        "D": "Resiko"
+      },
+      "answer": "C",
+      "explanation": "<b>Analisis</b> adalah bentuk baku KBBI. Bentuk baku dari tiga kata lainnya adalah <i>apotek</i>, <i>praktik</i>, dan <i>risiko</i>."
+    },
+    {
+      "number": 8,
+      "difficulty": "Sedang",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Merkurius",
+        "B": "Venus",
+        "C": "Mars",
+        "D": "Saturnus"
+      },
+      "answer": "D",
+      "explanation": "Merkurius, Venus, dan Mars adalah <b>planet dalam (planet berbatu/terestrial)</b>, sedangkan Saturnus adalah <b>planet luar (raksasa gas)</b>."
+    },
+    {
+      "number": 9,
+      "difficulty": "Sulit",
+      "question": "Manakah kata berikut yang penulisannya <b>tidak baku menurut KBBI</b>, sedangkan tiga lainnya baku?",
+      "options": {
+        "A": "Aktifitas",
+        "B": "Jadwal",
+        "C": "Kualitas",
+        "D": "Nasihat"
+      },
+      "answer": "A",
+      "explanation": "<i>Jadwal</i>, <i>kualitas</i>, dan <i>nasihat</i> sudah baku. Penulisan <i>aktifitas</i> tidak baku; bentuk bakunya menurut KBBI adalah <b>aktivitas</b>."
+    },
+    {
+      "number": 10,
+      "difficulty": "Sulit",
+      "question": "Manakah kata yang <b>tidak termasuk</b> dalam kelompoknya?",
+      "options": {
+        "A": "Inflasi",
+        "B": "Fotosintesis",
+        "C": "Deflasi",
+        "D": "Resesi"
+      },
+      "answer": "B",
+      "explanation": "Inflasi, deflasi, dan resesi adalah istilah dalam bidang <b>ekonomi</b>, sedangkan fotosintesis adalah istilah dalam bidang <b>biologi</b>."
+    }
+  ]
+}
